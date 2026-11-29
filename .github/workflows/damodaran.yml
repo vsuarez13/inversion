@@ -1,0 +1,34 @@
+name: Datos sectoriales (Damodaran)
+
+on:
+  schedule:
+    - cron: "41 5 3 * *"   # día 3 de cada mes (Damodaran publica cada enero)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  sectores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pandas xlrd openpyxl
+      - run: python scripts/damodaran.py
+      - run: |
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          git add data/damodaran.json data/damodaran_mapa.json data/damodaran_pares.json
+          git diff --cached --quiet || git commit -m "Datos sectoriales de Damodaran actualizados"
+          git pull --rebase -X theirs --quiet
+          git push
