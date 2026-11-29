@@ -1,11 +1,7 @@
 {
- "fecha": "2026-11-29T23:45:00+01:00",
- "tipo": "Revisión semanal",
- "resumen": "Nuevo: el buscador encuentra por nombre o ticker (escribe «nv», «iberd»…) entre unas 59.000 acciones y ETF de todo el mundo. Revisión semanal de hoy: Bot funcionando sin errores y todas las fichas con la tabla de Yahoo del día; los ratios comprobados en Yahoo (Nueva Expresión Textil) coinciden. Agenda: añadidas fechas confirmadas por las empresas de TotalEnergies (resultados, junta, Investor Day del 28-9-2027 y fechas ex-dividendo), Genus (resultados y junta) y Vetoquinol (ventas anuales el 14-1-2027). En Genus, la nota avisa ahora de que también su EV/EBITDA (3,9) está distorsionado por el ingreso extraordinario. Las citas confirmadas conservan el BPA esperado de Yahoo.",
- "actualizadas": [
-  "GB0002074580",
-  "FR0000120271",
-  "FR0004186856"
- ],
+ "fecha": "2026-11-30T00:55:00+01:00",
+ "tipo": "Actualización",
+ "resumen": "Cada ficha se compara ahora con su industria exacta según Damodaran (95 industrias) y con las empresas de su región (Europa, EE. UU., Japón…): en cada ratio ves la cifra del sector y cuánto se aleja en %. Nueva tabla «Frente a sus competidores» con las mayores empresas de su industria. Además, una comprobación automática vigila que precios y ratios cuadren con Yahoo.",
+ "actualizadas": [],
  "nuevas": []
 }

@@ -413,6 +413,8 @@
   const NO_FIN = { ev_ebitda: 1, ev_ventas: 1, deuda_ebitda: 1, deuda_patrimonio: 1, margen_bruto: 1, margen_ebitda: 1, margen_operativo: 1 };
   const LIMITES = { per_ttm: [0, 150], per_fwd: [0, 150], peg: [0, 15], ev_ebitda: [0, 80], ev_ventas: [0, 40], p_ventas: [0, 40], p_vc: [0, 40], deuda_ebitda: [0, 15],
     deuda_patrimonio: [0, 15], roe: [-60, 80], roic: [-60, 80], margen_bruto: [-50, 100], margen_operativo: [-50, 80], margen_ebitda: [-50, 90], margen_neto: [-50, 70], rent_dividendo: [0, 20], payout: [0, 200] };
+  const PUNTOS = { margen_bruto: 1, margen_operativo: 1, margen_ebitda: 1, margen_neto: 1, margen_fcf: 1, roe: 1, roic: 1, rent_dividendo: 1, payout: 1 };
+  const CICLICOS = /semiconductor|computers\/peripherals|oil\/gas|oilfield|coal|steel|metals & mining|precious metals|chemical \(basic\)|auto & truck|auto parts|rubber|shipbuilding|air transport|trucking|homebuilding|paper|building materials|construction supplies|machinery/i;
   function sectorDam(e) {
     if (!DAM || !DMAP || !e || e.tipo) return null;
     const m = DMAP.isin[e.isin]; if (!m) return null;
@@ -424,6 +426,8 @@
     if (!S || (S.fin && NO_FIN[k])) return null;
     const v = S.d[k], L = LIMITES[k];
     if (v == null || !L) return null;
+    // si el ROE agregado del sector es ~0 o negativo, su patrimonio está deformado (recompras, pérdidas): P/VC y ROE no sirven
+    if ((k === "p_vc" || k === "roe") && S.d.roe != null && S.d.roe < 2) return { raro: true, v };
     return v < L[0] || v > L[1] ? { raro: true, v } : { v };
   }
   function fmtRef(k, v) { const t = fmtRatio(k, v); return t || nf(v, 2); }
@@ -433,6 +437,12 @@
     const val = { per_ttm: 1, per_fwd: 1, peg: 1, ev_ebitda: 1, ev_ventas: 1, p_ventas: 1, p_vc: 1 }[k];
     if (val && v <= 0) return '<span class="veredicto neutro">Con pérdidas o negativo: no se puede comparar con su sector</span>';
     if (!r.v) return "";
+    if (PUNTOS[k]) {   // márgenes, rentabilidades y dividendo: diferencia en puntos (un % relativo engaña si el sector está cerca de cero)
+      const dp = v - r.v, ap = Math.abs(dp), umbral = Math.max(k === "rent_dividendo" ? 0.5 : 2, Math.abs(r.v) * 0.15), pts = nf(ap, 1) + " puntos";
+      if (ap < umbral) return '<span class="veredicto neutro">En línea con su sector (' + (dp >= 0 ? "+" : "−") + pts + ")</span>";
+      if (k === "rent_dividendo" || k === "payout") return '<span class="veredicto neutro">' + (dp > 0 ? "Por encima de su sector (+" : "Por debajo de su sector (−") + pts + ")</span>";
+      return '<span class="veredicto ' + (dp > 0 ? "bien" : "mal") + '">' + (dp > 0 ? "Mejor que su sector (+" : "Peor que su sector (−") + pts + ")</span>";
+    }
     const dif = (v / r.v - 1) * 100, abs = Math.abs(dif), pct = nf(abs, 0) + " %";
     if (abs < 15) return '<span class="veredicto neutro">En línea con su sector (' + (dif >= 0 ? "+" : "−") + pct + ")</span>";
     let txt, cls;
@@ -454,11 +464,12 @@
     const clave = (k, t) => { const r = refSector(S, k); return r && !r.raro ? "<span><b>" + esc(fmtRef(k, r.v)) + "</b> " + t + "</span>" : ""; };
     return '<div class="sector-caja"><h3>Su sector: ' + esc(S.nombre) + ' <span class="s-en">(' + esc(S.ind) + ", " + esc(REG_ES[S.reg] || S.reg) + ")</span></h3>" +
       '<p class="s-cifras">' + clave("per_ttm", "PER") + clave("per_fwd", "PER forward") + clave("ev_ebitda", "EV/EBITDA") + clave("p_vc", "P/VC") + clave("margen_operativo", "margen operativo") + clave("roe", "ROE") + clave("deuda_ebitda", "deuda/EBITDA") + clave("rent_dividendo", "dividendo") + "</p>" +
-      (sec && sec.claves && sec !== SECT.sectores.general ? "<p><b>Qué mirar:</b> " + esc(sec.claves) + "</p>" : "") +
+      (sec && sec.claves && sec !== SECT.sectores.general && !e.automatica ? "<p><b>Qué mirar:</b> " + esc(sec.claves) + "</p>" : "") +
       "<p>Industria y cifras de Aswath Damodaran (NYU Stern): " + esc(nf(S.d.n, 0)) + " empresas cotizadas de " + esc(REG_ES[S.reg] || S.reg) + ", datos del " + esc(fd) + " (se actualizan cada enero). " +
       "Cada ratio de abajo se compara con el de su sector: por debajo o por encima de un 15 % se considera una diferencia clara. Una empresa puede salirse de su sector por buenos motivos." +
       (S.fin ? " Al ser una empresa financiera, el EV/EBITDA, la deuda y los márgenes no son comparables y no se valoran." : "") +
-      ' <a href="' + esc(DAM.fuente.url) + '" target="_blank" rel="noopener">Fuente ↗</a></p></div>';
+      ' <a href="' + esc(DAM.fuente.url) + '" target="_blank" rel="noopener">Fuente ↗</a>' +
+      (CICLICOS.test(S.ind) ? "</p><p class=\"s-ojo\"><b>Sector cíclico:</b> sus beneficios suben y bajan mucho con el ciclo. Un PER o un EV/EBITDA muy por debajo del sector suele indicar beneficios en máximos (que pueden no durar), no necesariamente una ganga; y al revés en los mínimos del ciclo. Mira también la evolución histórica y el PER forward." : "") + "</p></div>";
   }
   function competidoresHTML(e, S) {
     const c = COMP[e.isin]; if (!c || !c.lista || !c.lista.length) return "";
