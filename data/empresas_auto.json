@@ -19,13 +19,13 @@
    "ratios": {
     "cap_bursatil": 3630000.0,
     "ev": 3570000.0,
-    "per_ttm": 17.73,
+    "per_ttm": 16.04,
     "per_fwd": 9.01,
-    "peg": 0.19,
+    "peg": 0.17,
     "ev_ebitda": 13.0,
     "ev_ventas": 9.88,
-    "p_ventas": 11.1,
-    "p_vc": 14.95,
+    "p_ventas": 10.04,
+    "p_vc": 13.52,
     "deuda_ebitda": 0.16,
     "deuda_patrimonio": 0.1431,
     "liquidez": 4.08,
@@ -56,7 +56,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://es.finance.yahoo.com/quote/NVDA/key-statistics/",
      "fecha": "2026-11-29",
-     "hora": "2026-11-29T02:36+00:00"
+     "hora": "2026-11-29T22:21+00:00"
     }
    },
    "automatica": true,
@@ -292,7 +292,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://es.finance.yahoo.com/quote/NXT.MC/key-statistics/",
      "fecha": "2026-11-29",
-     "hora": "2026-11-29T02:37+00:00"
+     "hora": "2026-11-29T22:21+00:00"
     }
    },
    "automatica": true,
