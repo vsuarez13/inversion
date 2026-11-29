@@ -48,17 +48,49 @@ def descargar(simbolo):
         semana = serie(t.history(period="5d", interval="30m", prepost=False))
     except Exception:
         semana = []
+    tz = df_d.index.tz
+    # A veces a la serie diaria de Yahoo le faltan sesiones recientes (le pasó a SanDisk: saltaba del 19 al 27 de noviembre).
+    # Se rellenan con el último precio de cada día de la serie horaria del último mes.
+    try:
+        df_h = t.history(period="1mo", interval="1h", prepost=False)
+        dias_d = {ts.date() for ts in df_d.index}
+        nuevos = {}
+        for ts, c in df_h["Close"].dropna().items():
+            dl = ts.tz_convert(tz).date()
+            if dl not in dias_d:
+                nuevos[dl] = float(c)
+        if nuevos:
+            import pandas as pd
+            for dl, c in nuevos.items():
+                diario.append([int(pd.Timestamp(dl).tz_localize(tz).timestamp()), round(c, 4)])
+            diario.sort(key=lambda x: x[0])
+            print("  huecos diarios rellenados", simbolo, sorted(str(x) for x in nuevos))
+    except Exception as ex:
+        print("  sin serie horaria", simbolo, ex)
     ultimo = intradia[-1][1] if intradia else diario[-1][1]
     ultima_hora = intradia[-1][0] if intradia else diario[-1][0]
-    # cierre anterior: último cierre diario de un día anterior al de la sesión, en la hora local de la bolsa
-    tz = df_d.index.tz
-    dia_sesion = (df_i.index[-1] if not df_i.empty else df_d.index[-1]).tz_convert(tz).date()
-    cierres = [(ts.date(), float(c)) for ts, c in df_d["Close"].dropna().items()]
-    previos = [c for d, c in cierres if d < dia_sesion]
-    cierre_anterior = round(previos[-1], 4) if previos else None
-    divisa = None
+    divisa, fi = None, {}
     try:
-        divisa = t.fast_info.get("currency")
+        fi = t.fast_info
+        divisa = fi.get("currency")
+    except Exception:
+        pass
+    # cierre anterior: el que publica Yahoo en la cotización (regularMarketPreviousClose); si no lo da, el último cierre diario anterior a la sesión
+    dia_sesion = (df_i.index[-1] if not df_i.empty else df_d.index[-1]).tz_convert(tz).date()
+    previos = [v for ts, v in diario if datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() < dia_sesion] if tz else []
+    cierre_anterior, cot = None, {}
+    try:  # la cotización de Yahoo (la misma que muestra su web); fast_info se calcula con la serie diaria y podría heredar sus huecos
+        cot = t.info or {}
+        pc = cot.get("regularMarketPreviousClose") or cot.get("previousClose")
+        cierre_anterior = round(float(pc), 4) if pc else None
+    except Exception:
+        pass
+    if cierre_anterior is None and previos:
+        cierre_anterior = round(previos[-1], 4)
+    try:  # el último precio oficial (incluye el cierre aunque falte la última vela de 5 minutos)
+        lp = cot.get("regularMarketPrice") or fi.get("lastPrice")
+        if lp and intradia:
+            ultimo = round(float(lp), 4)
     except Exception:
         pass
     return {
