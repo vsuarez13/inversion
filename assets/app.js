@@ -279,7 +279,7 @@
   function pintar(e) {
     const sec = SECT.sectores[e.sector] || SECT.sectores.general;
     const fR = e.fuentes[e.fuenteRatios] || Object.values(e.fuentes)[0] || {};
-    const fechaFuente = (f) => f && f.fecha ? (f.vivo ? "consultado el " + new Date(f.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "dato del " + fechaES(f.fecha)) : "";
+    const fechaFuente = (f) => f && f.fecha ? (f.vivo ? "consultado el " + new Date(f.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : f.hora ? "dato del " + new Date(f.hora).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "dato del " + fechaES(f.fecha)) : "";
     let h = '<a class="volver" href="#/">← Volver a mercados</a>';
     h += '<div class="e-cab"><div><h1 class="tit">' + esc(e.nombre) + "</h1>";
     h += '<p class="e-meta"><span>ISIN <b>' + esc(e.isin) + "</b></span><span>Ticker <b>" + esc(e.ticker) + "</b></span>" + (e.bolsa ? "<span>" + esc(e.bolsa) + "</span>" : "") + (e.pais ? "<span>" + esc(e.pais) + "</span>" : "") + "<span>Sector: <b>" + esc(sec.nombre) + "</b>" + (e.industria ? " (" + esc(e.industria) + ")" : "") + "</span></p>";
@@ -338,7 +338,7 @@
         h += '<p class="ratio-exp">' + esc(def.que_es) + "</p>";
         if (txt) h += barra(v, rg) + veredicto(k, v, rg);
         h += '<details class="mas"><summary>Cómo leerlo</summary><p>' + esc(def.como_leer) + "</p>" + (def.ojo ? "<p><b>Ojo:</b> " + esc(def.ojo) + "</p>" : "") + "</details>";
-        h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fR)) + "</span>" + (fR.url ? '<a class="fuente-btn" href="' + esc(fR.url) + '" target="_blank" rel="noopener" title="' + esc(fR.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
+        h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fR)) + ((e.calculados || []).includes(k) ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fR.url ? '<a class="fuente-btn" href="' + esc(fR.url) + '" target="_blank" rel="noopener" title="' + esc(fR.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
       });
       h += "</div></section>";
     });

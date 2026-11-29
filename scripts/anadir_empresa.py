@@ -2,7 +2,7 @@
 (una issue de GitHub con el ISIN en el título). Datos de Yahoo Finance vía yfinance.
 Guarda la ficha en data/empresas_auto.json y escribe el resultado en resultado.txt."""
 import json, os, re, sys
-from datetime import date
+from datetime import date, datetime, timezone
 
 import yfinance as yf
 
@@ -82,9 +82,47 @@ def ficha_etf(isin, sym, info, tipo="etf"):
                 "gestora": info.get("fundFamily") or "", "rent_ytd": num(info.get("ytdReturn"), 100 if (info.get("ytdReturn") or 0) < 1 else 1)},
         "ratios": {}, "analistas": None,
         "notas": ["Ficha automática de " + ("ETF" if tipo == "etf" else "fondo") + " con datos de Yahoo Finance."],
-        "fuentes": {"yf": {"nombre": "Yahoo Finance · ficha del " + ("ETF" if tipo == "etf" else "fondo") + " (automática)", "url": "https://finance.yahoo.com/quote/" + sym, "fecha": hoy}},
+        "fuentes": {"yf": {"nombre": "Yahoo Finance · ficha del " + ("ETF" if tipo == "etf" else "fondo") + " (automática)", "url": "https://es.finance.yahoo.com/quote/" + sym + "/", "fecha": hoy}},
         "automatica": True,
     }
+
+
+# ---------- Tabla «Estadísticas» de la página de Yahoo (la misma que ve Víctor en la web) ----------
+FILAS = {"Market Cap": "cap", "Enterprise Value": "ev", "Trailing P/E": "per_ttm", "Forward P/E": "per_fwd", "PEG Ratio (current)": "peg",
+         "PEG Ratio (5yr expected)": "peg", "Price/Sales": "p_ventas", "Price/Book": "p_vc", "Enterprise Value/Revenue": "ev_ventas",
+         "Enterprise Value/EBITDA": "ev_ebitda", "Profit Margin": "margen_neto", "Operating Margin (ttm)": "margen_operativo",
+         "Return on Equity (ttm)": "roe", "Revenue (ttm)": "ingresos", "Gross Profit (ttm)": "bruto", "EBITDA": "ebitda",
+         "Total Debt (mrq)": "deuda", "Total Debt/Equity (mrq)": "deuda_patrimonio", "Current Ratio (mrq)": "liquidez",
+         "Levered Free Cash Flow (ttm)": "fcf", "Beta (5Y Monthly)": "beta", "52 Week Change": "var_52s",
+         "Trailing Annual Dividend Yield": "rent_dividendo", "Payout Ratio": "payout"}
+
+
+def valor_yahoo(t):
+    t = t.strip().replace(",", "")
+    if t in ("", "--", "-", "N/A"):
+        return None
+    m = re.fullmatch(r"(-?[\d.]+)\s*([kMBT%]?)", t)
+    if not m:
+        return None
+    v = float(m.group(1))
+    return v * {"k": 1e3, "M": 1e6, "B": 1e9, "T": 1e12}.get(m.group(2), 1)
+
+
+def pagina_yahoo(sym):
+    """Lee la columna «Actual» de https://finance.yahoo.com/quote/<sym>/key-statistics/ (valores idénticos a la versión en español)."""
+    import html as H
+    from curl_cffi import requests
+    r = requests.get("https://finance.yahoo.com/quote/%s/key-statistics/" % sym, impersonate="chrome", timeout=30)
+    r.raise_for_status()
+    datos = {}
+    for fila in re.findall(r"<tr[^>]*>(.*?)</tr>", r.text, re.S):
+        celdas = [re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", c))).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", fila, re.S)]
+        if len(celdas) < 2:
+            continue
+        etiqueta = re.sub(r"\s+\d$", "", celdas[0])  # quita las notas al pie («52 Week Change 3»)
+        if etiqueta in FILAS and FILAS[etiqueta] not in datos:
+            datos[FILAS[etiqueta]] = valor_yahoo(celdas[1])
+    return datos if datos.get("cap") or datos.get("per_ttm") else None
 
 
 def ficha(isin, sym):
@@ -107,8 +145,8 @@ def ficha(isin, sym):
     objetivo = num(info.get("targetMeanPrice"))
     tv_ex = {"MC": "BME", "PA": "EURONEXT", "AS": "EURONEXT", "BR": "EURONEXT", "L": "LSE", "DE": "XETR", "MI": "MIL", "SW": "SIX"}
     p = sym.split(".")
-    url = "https://finance.yahoo.com/quote/" + sym + "/key-statistics"
-    return {
+    url = "https://es.finance.yahoo.com/quote/" + sym + "/key-statistics/"
+    f = {
         "nombre": info.get("longName") or info.get("shortName") or sym, "ticker": p[0], "yahoo": sym,
         "bolsa": info.get("fullExchangeName") or info.get("exchange") or "", "tv": (tv_ex.get(p[1]) + ":" + p[0]) if len(p) > 1 and p[1] in tv_ex else p[0],
         "pais": info.get("country") or isin[:2], "divisa": info.get("currency") or "", "sector": sector(info),
@@ -133,6 +171,33 @@ def ficha(isin, sym):
         "fuentes": {"yf": {"nombre": "Yahoo Finance · estadísticas (ficha automática)", "url": url, "fecha": hoy}},
         "automatica": True,
     }
+    try:
+        pg = pagina_yahoo(sym)
+    except Exception as ex:
+        pg = None
+        print("página Yahoo no disponible", sym, ex)
+    R = f["ratios"]
+    if pg:
+        # Mismos valores que la tabla «Estadísticas» de Yahoo; lo que no está en la tabla se calcula con sus propias cifras
+        mapa = {"per_ttm": "per_ttm", "per_fwd": "per_fwd", "peg": "peg", "ev_ebitda": "ev_ebitda", "ev_ventas": "ev_ventas", "p_ventas": "p_ventas",
+                "p_vc": "p_vc", "margen_neto": "margen_neto", "margen_operativo": "margen_operativo", "roe": "roe", "deuda_patrimonio": "deuda_patrimonio",
+                "liquidez": "liquidez", "beta": "beta", "var_52s": "var_52s", "rent_dividendo": "rent_dividendo", "payout": "payout"}
+        for k, src in mapa.items():
+            R[k] = pg.get(src)
+        if R.get("deuda_patrimonio") is not None:
+            R["deuda_patrimonio"] = round(R["deuda_patrimonio"] / 100, 4)   # la web lo muestra como veces, Yahoo en %
+        R["cap_bursatil"] = round(pg["cap"] / 1e6, 4) if pg.get("cap") else R["cap_bursatil"]
+        R["ev"] = round(pg["ev"] / 1e6, 4) if pg.get("ev") else R["ev"]
+        ing, eb = pg.get("ingresos"), pg.get("ebitda")
+        R["margen_bruto"] = round(pg["bruto"] / ing * 100, 3) if pg.get("bruto") and ing else None
+        R["margen_ebitda"] = round(eb / ing * 100, 3) if eb and ing else None
+        R["deuda_ebitda"] = round(pg["deuda"] / eb, 2) if pg.get("deuda") is not None and eb and eb > 0 else None
+        R["margen_fcf"] = round(pg["fcf"] / ing * 100, 3) if pg.get("fcf") is not None and ing else None
+        f["calculados"] = ["margen_bruto", "margen_ebitda", "deuda_ebitda", "margen_fcf"]
+        f["fuentes"]["yf"]["hora"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
+        f["notas"] = ["Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). "
+                      "Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."]
+    return f
 
 
 def main():

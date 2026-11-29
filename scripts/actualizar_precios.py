@@ -64,7 +64,7 @@ def descargar(simbolo):
     return {
         "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior,
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
-        "fuente": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/" + simbolo,
+        "fuente": "Yahoo Finance", "url": "https://es.finance.yahoo.com/quote/" + simbolo,
     }
 
 
@@ -184,7 +184,7 @@ def composicion(sym):
     if not top and not sect:
         return None
     return {"top": top, "sectores": dict(sorted(sect.items(), key=lambda x: -x[1])), "fecha": datetime.now(timezone.utc).date().isoformat(),
-            "fuente": {"nombre": "Yahoo Finance · composición (top 10)", "url": "https://finance.yahoo.com/quote/" + sym + "/holdings"}}
+            "fuente": {"nombre": "Yahoo Finance · composición (top 10)", "url": "https://es.finance.yahoo.com/quote/" + sym + "/holdings"}}
 
 
 # ---------- Opinión de analistas (Yahoo Finance: recuento por recomendación y precio objetivo) ----------
@@ -204,7 +204,7 @@ def analistas_yahoo(sym):
                          "mediana": info.get("targetMedianPrice"), "moneda": info.get("currency")},
             "precio": info.get("currentPrice") or info.get("regularMarketPrice"),
             "fecha": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-            "fuente": {"nombre": "Yahoo Finance · análisis de analistas", "url": "https://finance.yahoo.com/quote/" + sym + "/analysis"}}
+            "fuente": {"nombre": "Yahoo Finance · análisis de analistas", "url": "https://es.finance.yahoo.com/quote/" + sym + "/analysis"}}
 
 
 def refrescar_analistas():
@@ -233,7 +233,7 @@ FORZAR = os.environ.get("FORZAR") == "1"   # botón «Actualizar todo» de la we
 
 
 def refrescar_fichas():
-    """Renueva cada 7 días (o al pulsar «Actualizar todo») los ratios de las fichas automáticas."""
+    """Renueva cada día (o al pulsar «Actualizar todo») los ratios de las fichas automáticas."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from anadir_empresa import ficha
     ruta = os.path.join(DATOS, "empresas_auto.json")
@@ -241,7 +241,7 @@ def refrescar_fichas():
     hoy, hechas = datetime.now(timezone.utc).date(), []
     for isin, e in list(auto["empresas"].items()):
         f0 = (e.get("fuentes") or {}).get("yf", {}).get("fecha")
-        if not FORZAR and f0 and (hoy - datetime.fromisoformat(f0).date()) < timedelta(days=7):
+        if not FORZAR and f0 and f0 >= hoy.isoformat():   # una vez al día, como la tabla de Yahoo
             continue
         try:
             n = ficha(isin, e["yahoo"])
@@ -279,7 +279,7 @@ def agenda_empresa(isin, e):
     info = t.info or {}
     moneda = info.get("financialCurrency") or info.get("currency")
     out = {"nombre": e["nombre"], "yahoo": e["yahoo"], "moneda": moneda, "proximos": [], "historico": [], "noticias": [],
-           "fuente": {"nombre": "Yahoo Finance · calendario", "url": "https://finance.yahoo.com/quote/" + e["yahoo"] + "/"}}
+           "fuente": {"nombre": "Yahoo Finance · calendario", "url": "https://es.finance.yahoo.com/quote/" + e["yahoo"] + "/"}}
     cal = {}
     try:
         cal = t.calendar or {}
