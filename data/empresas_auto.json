@@ -390,6 +390,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US5949181045": {
+   "nombre": "Microsoft Corporation",
+   "ticker": "MSFT",
+   "yahoo": "MSFT",
+   "bolsa": "NasdaqGS",
+   "tv": "MSFT",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "tecnologia",
+   "industria": "Software - Infrastructure",
+   "descripcion": "",
+   "precio": {
+    "v": 492.85,
+    "fecha": "2026-11-29",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 3660000.0,
+    "ev": 3650000.0,
+    "per_ttm": 25.57,
+    "per_fwd": 24.42,
+    "peg": 1.55,
+    "ev_ebitda": 16.61,
+    "ev_ventas": 10.54,
+    "p_ventas": 10.53,
+    "p_vc": 7.73,
+    "deuda_ebitda": 0.65,
+    "deuda_patrimonio": 0.2846,
+    "liquidez": 1.23,
+    "margen_bruto": 67.657,
+    "margen_operativo": 47.1,
+    "margen_ebitda": 59.372,
+    "margen_neto": 41.17,
+    "margen_fcf": 0.863,
+    "roe": 34.22,
+    "roic": null,
+    "rent_dividendo": 0.76,
+    "payout": 19.0,
+    "beta": 1.04,
+    "var_52s": 1.26
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 54,
+    "objetivo": 637.3617,
+    "potencial": 29.32,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://es.finance.yahoo.com/quote/MSFT/key-statistics/",
+     "fecha": "2026-11-29",
+     "hora": "2026-11-29T23:56+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 25.66,
+    "cap": 3660000000000.0,
+    "beneficio": 142630000000.0,
+    "bpa": 19.16,
+    "moneda": "USD"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
