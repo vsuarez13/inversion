@@ -97,7 +97,14 @@ def descargar(simbolo):
             ultimo = round(float(lp), 4)
     except Exception:
         pass
+    huecos = [round((b[0] - a[0]) / 86400) for a, b in zip(diario[-16:], diario[-15:])]
+    control = {"yahoo_precio": cot.get("regularMarketPrice"), "yahoo_cambio": cot.get("regularMarketChange"),
+               "yahoo_prev": cot.get("regularMarketPreviousClose"), "cierre_serie": round(previos[-1], 4) if previos else None,
+               "hueco_dias": max(huecos) if huecos else 0, "hueco_hasta": diario[-1][0] if diario else None,
+               "salto_diario": round((diario[-1][1] / diario[-2][1] - 1) * 100, 2) if len(diario) > 1 and diario[-2][1] else None,
+               "futuro": simbolo.endswith("=F"), "fondo": (cot.get("quoteType") or "").upper() == "MUTUALFUND"}
     return {
+        "control": control,
         "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior, "t_cierre_anterior": t_cierre_anterior,
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
         "fuente": "Yahoo Finance", "url": "https://es.finance.yahoo.com/quote/" + simbolo,
@@ -155,7 +162,7 @@ def convertir(d):
         # el cierre de ese día: tipo de cambio del final de esa jornada (hasta ~20 h después del inicio del día)
         tasa = next((v for t, v in reversed(dia) if tc is not None and t <= tc + 20 * 3600), ultima_tasa)
         d["cierre_anterior"] = round(d["cierre_anterior"] * factor / tasa, 4)
-    d["tipo_cambio"] = {"par": "EUR/" + moneda, "valor": ultima_tasa}
+    d["tipo_cambio"] = {"par": "EUR/" + moneda, "valor": ultima_tasa, "anterior": locals().get("tasa")}
     d["divisa"] = "EUR"
     return d
 
@@ -435,6 +442,75 @@ def refrescar_composiciones():
             json.dump(auto, f, ensure_ascii=False, indent=1)
 
 
+# ---------- Comprobación automática: ¿cuadran nuestras cifras con las de Yahoo? ----------
+def verificar(errores):
+    ahora = datetime.now(timezone.utc)
+    avisos, n_series, n_fichas = {}, 0, 0
+    def av(k, txt):
+        avisos.setdefault(k, []).append(txt)
+    precios = {}
+    for nombre in os.listdir(SALIDA):
+        if nombre.startswith("_") or not nombre.endswith(".json"):
+            continue
+        try:
+            precios[nombre[:-5]] = json.load(open(os.path.join(SALIDA, nombre), encoding="utf-8"))
+        except Exception:
+            av(nombre[:-5], "El archivo de precios está dañado.")
+    for id_, d in precios.items():
+        if id_.endswith("_ls"):
+            continue
+        n_series += 1
+        c = d.get("control") or {}
+        uo, po = d.get("ultimo_original"), d.get("cierre_anterior_original")
+        # 1. % del día frente al cambio que publica Yahoo en su cotización
+        if not c.get("futuro") and not c.get("fondo") and c.get("yahoo_cambio") is not None and uo and po:
+            if abs((uo - po) - c["yahoo_cambio"]) > 0.002 * uo + 1e-9:
+                av(id_, "El %% del día no coincide con Yahoo: aquí %+.2f %%, en Yahoo %+.2f %%." % ((uo / po - 1) * 100, c["yahoo_cambio"] / (uo - c["yahoo_cambio"]) * 100))
+        # 2. la serie diaria debe acabar en el cierre anterior oficial
+        if not c.get("futuro") and c.get("yahoo_prev") and c.get("cierre_serie") and abs(c["cierre_serie"] / c["yahoo_prev"] - 1) > 0.01:
+            av(id_, "El histórico de Yahoo no cuadra con su cierre anterior oficial (%.2f frente a %.2f): puede faltar alguna sesión en el gráfico. El %% del día usa el cierre oficial." % (c["cierre_serie"], c["yahoo_prev"]))
+        # 3. huecos en el histórico reciente
+        if (c.get("hueco_dias") or 0) > 6 and not c.get("fondo"):
+            av(id_, "Faltan sesiones en el histórico reciente (hueco de %d días)." % c["hueco_dias"])
+        # 4. precio parado
+        if d.get("ultima_hora") and ahora.timestamp() - d["ultima_hora"] > 6 * 86400 and not c.get("fondo"):
+            av(id_, "Sin precios nuevos desde el %s." % datetime.fromtimestamp(d["ultima_hora"], timezone.utc).strftime("%d/%m/%Y"))
+        # 5. salto diario extraordinario (puede ser real o un split)
+        if c.get("salto_diario") is not None and abs(c["salto_diario"]) > 35:
+            av(id_, "Movimiento de %+.1f %% en una sesión: compruébalo (puede ser real, un split o un error de datos)." % c["salto_diario"])
+        # 6. el paso a euros solo puede añadir el movimiento de la divisa
+        if uo and po and d.get("ultimo") and d.get("cierre_anterior") and d.get("moneda_original") not in (None, "EUR"):
+            dif = abs((d["ultimo"] / d["cierre_anterior"] - 1) * 100 - (uo / po - 1) * 100)
+            if dif > 2.5:
+                av(id_, "La variación en euros se aleja %.1f puntos de la variación en su moneda: revisar el tipo de cambio." % dif)
+    # 7. LS Exchange frente a Yahoo (en euros), solo acciones y ETF
+    for id_, d in precios.items():
+        if id_.endswith("_ls") and id_[:-3] in precios and d.get("ultimo") and precios[id_[:-3]].get("ultimo"):
+            dif = (d["ultimo"] / precios[id_[:-3]]["ultimo"] - 1) * 100
+            if abs(dif) > 8:
+                av(id_[:-3], "El precio en LS Exchange se aleja un %+.1f %% del de su bolsa: puede ser un movimiento fuera de horario o un error." % dif)
+    # 8. ratios: leídos hoy de la tabla «Estadísticas» de Yahoo
+    hoy = ahora.date().isoformat()
+    ry = leer("ratios_yahoo.json", {})
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():
+            if e.get("tipo"):
+                continue
+            n_fichas += 1
+            fecha = (ry.get(isin) or {}).get("fecha") if archivo == "empresas.json" else ((e.get("fuentes") or {}).get("yf") or {}).get("hora", "")[:10]
+            if not fecha or fecha < hoy:
+                av(isin, "Hoy no se ha podido leer la tabla de ratios de Yahoo; se muestran los del %s." % (fecha or "último día disponible"))
+            elif archivo == "empresas_auto.json" and not e.get("calculados"):
+                av(isin, "Los ratios de esta ficha no salen de la tabla «Estadísticas» de Yahoo: pide su actualización.")
+    out = {"fecha": ahora.isoformat(timespec="minutes"), "comprobados": {"series": n_series, "fichas": n_fichas},
+           "errores": errores, "avisos": avisos}
+    with open(os.path.join(DATOS, "verificacion.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    print("verificación:", n_series, "series,", n_fichas, "fichas,", sum(len(v) for v in avisos.values()), "avisos")
+    for k, v in avisos.items():
+        print("  AVISO", k, v)
+
+
 def main():
     trabajos = []
     for i in leer("universo.json", {"indices": []})["indices"]:
@@ -473,6 +549,10 @@ def main():
     refrescar_composiciones()
     refrescar_analistas()
     refrescar_agenda()
+    try:
+        verificar(errores)
+    except Exception as ex:
+        print("verificación ERROR", ex, file=sys.stderr)
     if FORZAR:
         # fecha de la última actualización manual («Actualizar todo»), para mostrarla en la portada
         with open(os.path.join(RAIZ, "data", "ultima_manual.json"), "w", encoding="utf-8") as f:

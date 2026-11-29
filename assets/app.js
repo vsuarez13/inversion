@@ -11,6 +11,7 @@
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
   let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {}, RY = {};
+  const cargarVer = fetch("data/verificacion.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
   const cargarDatos = Promise.all([
     fetch("data/empresas.json").then((r) => r.json()),
     fetch("data/ratios.json").then((r) => r.json()),
@@ -88,6 +89,7 @@
       $("#modo").onmouseenter = () => { $("#hint-futuros").hidden = false; };
       $("#modo").onmouseleave = () => { $("#hint-futuros").hidden = modoAct !== "futuro"; };
       pintarIndices();
+      pintarComprobacion();
       fetch("data/precios/_estado.json", { cache: "no-store" }).then((r) => r.json()).then((e) => {
         $("#meta-indices").textContent = "Datos: Yahoo Finance · última actualización " + new Date(e.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + " (cada 30 min; retraso de unos 15 min según la bolsa)";
       }).catch(() => { $("#meta-indices").textContent = "Los datos se están generando: aparecerán en unos minutos."; });
@@ -123,13 +125,36 @@
     const n = NOMBRE_PAIS[p] || p;
     return '<svg class="bandera" viewBox="0 0 24 16" role="img" aria-label="' + esc(n) + '"><title>' + esc(n) + "</title>" + BANDERAS[p] + "</svg>";
   }
+  /* ---------- Comprobación automática de datos ---------- */
+  function nombreDe(id) {
+    const i = UNI && UNI.indices.find((x) => x.id === id || x.id + "_fut" === id);
+    if (i) return i.nombre + (id.endsWith("_fut") ? " (futuro)" : "");
+    const e = DB && DB.empresas[id]; return e ? e.nombre : id;
+  }
+  async function pintarComprobacion() {
+    const v = await cargarVer, el = $("#comprobacion"); if (!el) return;
+    if (!v) { el.hidden = true; return; }
+    const lista = Object.entries(v.avisos || {}), n = lista.reduce((a, [, x]) => a + x.length, 0);
+    const cuando = new Date(v.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" });
+    el.hidden = false;
+    el.className = "comprobacion " + (n ? "hay" : "ok");
+    el.innerHTML = n
+      ? "<details><summary>⚠ Comprobación automática (" + esc(cuando) + "): <b>" + n + (n === 1 ? " aviso" : " avisos") + "</b> en " + lista.length + (lista.length === 1 ? " valor" : " valores") + ". El resto cuadra con Yahoo.</summary><ul>" +
+        lista.map(([id, xs]) => '<li><a href="' + (DB && DB.empresas[id] ? "#/empresa/" + esc(id) : "#/") + '">' + esc(nombreDe(id)) + "</a>: " + xs.map(esc).join(" ") + "</li>").join("") + "</ul></details>"
+      : "✓ Comprobación automática (" + esc(cuando) + "): las " + v.comprobados.series + " series de precios y las " + v.comprobados.fichas + " fichas cuadran con Yahoo.";
+  }
+  function avisosDe(id) { return cargarVer.then((v) => (v && v.avisos && [].concat(v.avisos[id] || [], v.avisos[id + "_ls"] || [])) || []); }
+
   function pintarIndices() {
     const cont = $("#indices");
     cont.innerHTML = UNI.indices.map((i, n) => '<article class="indice g-tarjeta" id="g-' + n + '"></article>').join("");
     tarjetas = UNI.indices.map((i, n) => {
       const fut = modoAct === "futuro" && i.futuro;
       const etiqueta = bandera(i.pais) + " " + esc(i.nombre) + (fut ? ' <span class="fut">futuro</span>' : "");
-      return Grafico.tarjeta($("#g-" + n), { id: fut ? i.id + "_fut" : i.id, etiqueta, rango: rangoAct, bolsa: i.bolsa, futuro: !!fut, oficial: fut ? (i.oficial_fut || i.oficial) : i.oficial });
+      const idS = fut ? i.id + "_fut" : i.id;
+      const g = Grafico.tarjeta($("#g-" + n), { id: idS, etiqueta, rango: rangoAct, bolsa: i.bolsa, futuro: !!fut, oficial: fut ? (i.oficial_fut || i.oficial) : i.oficial });
+      Promise.all([g, avisosDe(idS)]).then(([, xs]) => { if (xs.length) $("#g-" + n).insertAdjacentHTML("beforeend", '<p class="aviso-dato peq">⚠ ' + xs.map(esc).join(" ") + "</p>"); }).catch(() => {});
+      return g;
     });
   }
   function recientes() {
@@ -403,6 +428,7 @@
     h += '<div class="e-cab"><div><h1 class="tit">' + esc(e.nombre) + "</h1>";
     h += '<p class="e-meta"><span>ISIN <b>' + esc(e.isin) + "</b></span><span>Ticker <b>" + esc(e.ticker) + "</b></span>" + (e.bolsa ? "<span>" + esc(e.bolsa) + "</span>" : "") + (e.pais ? "<span>" + esc(e.pais) + "</span>" : "") + "<span>Sector: <b>" + esc(sec.nombre) + "</b>" + (e.industria ? " (" + esc(e.industria) + ")" : "") + "</span></p>";
     if (e.descripcion) h += '<p class="e-desc">' + esc(e.descripcion) + "</p>";
+    h += '<div id="avisos-ficha"></div>';
     h += e.origen === "finnhub" ? '<span class="etiqueta vivo">Datos en vivo · Finnhub</span>' : '<span class="etiqueta">Ficha de tu base · actualizada el ' + esc(fechaES(fR.fecha)) + "</span>" +
       (e.origen === "base" ? '<a class="btn sec btn-act" href="' + esc(urlPeticion(e.isin, e.nombre, "actualizar")) + '" target="_blank" rel="noopener" title="Vuelve a descargar ahora sus ratios, analistas y agenda (unos 3 minutos)">↻ Pedir actualización</a>' : "");
     h += "</div>";
@@ -550,6 +576,7 @@
 
   function trasPintar(e) {
     proximaCita(e).catch(() => {});
+    avisosDe(e.isin).then((xs) => { const el = $("#avisos-ficha"); if (el && xs.length) el.innerHTML = '<div class="aviso-dato"><b>⚠ Dato en revisión.</b> ' + xs.map(esc).join(" ") + " Lo reviso en la próxima revisión semanal; mientras, contrástalo en la fuente.</div>"; });
     const bolsaDe = (c) => ({ US: "us", JP: "jp", HK: "hk" })[c] || "eu";
     const idx = e.indice && UNI ? UNI.indices.find((i) => i.id === e.indice) : null;
     const dibujar = (f) => Grafico.grande($("#tv-emp"), { id: f === "ls" ? e.isin + "_ls" : e.isin, etiqueta: esc(e.nombre) + (f === "ls" ? ' <span class="fut">LS Exchange</span>' : ""),
