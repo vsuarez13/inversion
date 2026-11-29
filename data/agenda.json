@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:21+00:00",
+ "actualizado": "2026-11-29T23:32+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -369,6 +369,55 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://es.finance.yahoo.com/quote/NXT.MC/"
+   }
+  },
+  "US80004C2008": {
+   "nombre": "Sandisk Corporation",
+   "yahoo": "SNDK",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-02-15T21:00+00:00",
+     "bpa_est": 7.14,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 12486089980,
+     "bpa_alto": 7.51,
+     "bpa_bajo": 7.0
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-10-29T20:00+00:00",
+     "bpa_est": 5.8,
+     "bpa_real": 6.19,
+     "sorpresa": 6.69
+    },
+    {
+     "fecha": "2026-08-05T20:00+00:00",
+     "bpa_est": 4.31,
+     "bpa_real": 4.91,
+     "sorpresa": 13.72
+    },
+    {
+     "fecha": "2026-04-30T20:00+00:00",
+     "bpa_est": 1.83,
+     "bpa_real": 2.93,
+     "sorpresa": 59.67
+    },
+    {
+     "fecha": "2026-01-29T21:00+00:00",
+     "bpa_est": 0.44,
+     "bpa_real": 0.78,
+     "sorpresa": 74.98
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://es.finance.yahoo.com/quote/SNDK/"
    }
   }
  }
