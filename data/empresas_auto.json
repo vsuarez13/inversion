@@ -56,10 +56,17 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://es.finance.yahoo.com/quote/NVDA/key-statistics/",
      "fecha": "2026-11-29",
-     "hora": "2026-11-29T23:32+00:00"
+     "hora": "2026-11-29T23:53+00:00"
     }
    },
    "automatica": true,
+   "control_per": {
+    "per": 16.04,
+    "cap": 3630000000000.0,
+    "beneficio": 226260000000.0,
+    "bpa": 9.38,
+    "moneda": "USD"
+   },
    "calculados": [
     "margen_bruto",
     "margen_ebitda",
@@ -292,10 +299,17 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://es.finance.yahoo.com/quote/NXT.MC/key-statistics/",
      "fecha": "2026-11-29",
-     "hora": "2026-11-29T23:32+00:00"
+     "hora": "2026-11-29T23:53+00:00"
     }
    },
    "automatica": true,
+   "control_per": {
+    "per": 78.79,
+    "cap": 427050000.0,
+    "beneficio": 5420000.0,
+    "bpa": 0.01,
+    "moneda": "EUR"
+   },
    "calculados": [
     "margen_bruto",
     "margen_ebitda",
@@ -359,10 +373,17 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://es.finance.yahoo.com/quote/SNDK/key-statistics/",
      "fecha": "2026-11-29",
-     "hora": "2026-11-29T23:32+00:00"
+     "hora": "2026-11-29T23:53+00:00"
     }
    },
    "automatica": true,
+   "control_per": {
+    "per": 5.0,
+    "cap": 97170000000.0,
+    "beneficio": 19420000000.0,
+    "bpa": 15.64,
+    "moneda": "USD"
+   },
    "calculados": [
     "margen_bruto",
     "margen_ebitda",
