@@ -1,0 +1,338 @@
+{
+ "actualizado": "2026-11-29T02:16+00:00",
+ "empresas": {
+  "ES0118594417": {
+   "nombre": "Indra Sistemas",
+   "yahoo": "IDR.MC",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-02-24T16:00+00:00",
+     "bpa_est": 1.01,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": true
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-07-07",
+     "dividendo": 0.3
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-10-29T00:00+00:00",
+     "bpa_est": 0.62,
+     "bpa_real": 0.77,
+     "sorpresa": 24.83
+    },
+    {
+     "fecha": "2026-07-23T00:00+00:00",
+     "bpa_est": 0.6,
+     "bpa_real": 0.82,
+     "sorpresa": 36.42
+    },
+    {
+     "fecha": "2026-02-24T23:00+00:00",
+     "bpa_est": 0.68,
+     "bpa_real": 0.82,
+     "sorpresa": 20.27
+    },
+    {
+     "fecha": "2025-10-30T00:00+00:00",
+     "bpa_est": 0.47,
+     "bpa_real": 0.44,
+     "sorpresa": -6.38
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Indra raises 2030 revenue target to over €12 bln, margin goal to 12.5%",
+     "resumen": "Investing.com -- Spanish defense and technology group Indra (BME:IDR) on Wednesday raised its 2030 targets by about a fifth, aiming for revenue of more than €12 billion and operating profit above €1.5 billion, although much of the increase reflects acquisitions already completed and its operating margin target rises by just half a percentage point to 12.5%.",
+     "fecha": "2026-11-25T07:42:36Z",
+     "medio": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/indra-raises-2030-revenue-target-074236383.html"
+    },
+    {
+     "titulo": "Indra shares rise as it keeps 2026 targets after nine-month sales up 29%",
+     "resumen": "Investing.com -- Shares in Spanish defence and IT group Indra rose nearly 2% on Thursday after it kept its 2026 targets unchanged, leaving a steep fourth-quarter ramp-up to hit them as much of its nine-month growth came from acquisitions and one-off advance payments.",
+     "fecha": "2026-10-29T10:10:57Z",
+     "medio": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/indra-shares-rise-keeps-2026-101057109.html"
+    }
+   ],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/IDR.MC/"
+   }
+  },
+  "FR0004186856": {
+   "nombre": "Vetoquinol",
+   "yahoo": "VETO.PA",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-03-25T16:00+00:00",
+     "bpa_est": null,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-06-03",
+     "dividendo": 0.93
+    }
+   ],
+   "historico": [],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/VETO.PA/"
+   }
+  },
+  "GB0002074580": {
+   "nombre": "Genus",
+   "yahoo": "GNS.L",
+   "moneda": "GBP",
+   "proximos": [
+    {
+     "fecha": "2027-02-25T16:00+00:00",
+     "bpa_est": null,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": true
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-11-12",
+     "dividendo": 0.35
+    }
+   ],
+   "historico": [],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/GNS.L/"
+   }
+  },
+  "FR0000124141": {
+   "nombre": "Veolia Environnement",
+   "yahoo": "VIE.PA",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-02-17T16:00+00:00",
+     "bpa_est": null,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": true,
+     "ingresos_est": 12791176000,
+     "bpa_alto": null,
+     "bpa_bajo": null
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-05-11",
+     "dividendo": 1.5
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2022-08-03T05:00+00:00",
+     "bpa_est": 0.29,
+     "bpa_real": 0.16,
+     "sorpresa": -44.83
+    },
+    {
+     "fecha": "2022-05-12T00:00+00:00",
+     "bpa_est": 0.43,
+     "bpa_real": 0.16,
+     "sorpresa": -62.79
+    },
+    {
+     "fecha": "2022-03-17T06:00+00:00",
+     "bpa_est": 0.52,
+     "bpa_real": 0.42,
+     "sorpresa": -19.23
+    },
+    {
+     "fecha": "2021-11-04T06:00+00:00",
+     "bpa_est": 0.27,
+     "bpa_real": 0.27,
+     "sorpresa": null
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/VIE.PA/"
+   }
+  },
+  "ES0173093024": {
+   "nombre": "Redeia Corporación",
+   "yahoo": "RED.MC",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-02-25T16:00+00:00",
+     "bpa_est": 0.19,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": true
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2027-01-05",
+     "dividendo": 0.8
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2023-02-28T12:00+00:00",
+     "bpa_est": 0.28,
+     "bpa_real": 0.21,
+     "sorpresa": -24.61
+    },
+    {
+     "fecha": "2022-10-26T04:00+00:00",
+     "bpa_est": 0.32,
+     "bpa_real": 0.28,
+     "sorpresa": -11.66
+    },
+    {
+     "fecha": "2022-07-27T12:00+00:00",
+     "bpa_est": 0.31,
+     "bpa_real": 0.27,
+     "sorpresa": -13.42
+    },
+    {
+     "fecha": "2022-04-27T02:00+00:00",
+     "bpa_est": 0.33,
+     "bpa_real": 0.28,
+     "sorpresa": -14.32
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/RED.MC/"
+   }
+  },
+  "FR0000120271": {
+   "nombre": "TotalEnergies",
+   "yahoo": "TTE.PA",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-02-10T16:00+00:00",
+     "bpa_est": 3.85,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": true,
+     "ingresos_est": 62714588000,
+     "bpa_alto": 4.71,
+     "bpa_bajo": 3.16201
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-12-31",
+     "dividendo": 3.6
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-10-29T07:00+00:00",
+     "bpa_est": 3.97,
+     "bpa_real": 4.03,
+     "sorpresa": 1.53
+    },
+    {
+     "fecha": "2026-07-23T11:00+00:00",
+     "bpa_est": 2.71,
+     "bpa_real": 2.68,
+     "sorpresa": -1.09
+    },
+    {
+     "fecha": "2026-04-29T02:00+00:00",
+     "bpa_est": 2.4,
+     "bpa_real": 2.45,
+     "sorpresa": 2.1
+    },
+    {
+     "fecha": "2026-02-11T11:00+00:00",
+     "bpa_est": 1.78,
+     "bpa_real": 1.73,
+     "sorpresa": -2.63
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/TTE.PA/"
+   }
+  },
+  "US67066G1040": {
+   "nombre": "NVIDIA Corporation",
+   "yahoo": "NVDA",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-02-24T21:00+00:00",
+     "bpa_est": 2.88,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-12-02",
+     "dividendo": 1.0
+    },
+    {
+     "tipo": "pago_dividendo",
+     "fecha": "2026-12-23",
+     "dividendo": 1.0
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-17T21:00+00:00",
+     "bpa_est": 2.47,
+     "bpa_real": 2.68,
+     "sorpresa": 8.36
+    },
+    {
+     "fecha": "2026-08-26T20:00+00:00",
+     "bpa_est": 2.09,
+     "bpa_real": 2.22,
+     "sorpresa": 6.16
+    },
+    {
+     "fecha": "2026-05-20T20:00+00:00",
+     "bpa_est": 1.77,
+     "bpa_real": 1.87,
+     "sorpresa": 5.54
+    },
+    {
+     "fecha": "2026-02-25T21:00+00:00",
+     "bpa_est": 1.54,
+     "bpa_real": 1.62,
+     "sorpresa": 5.32
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/NVDA/"
+   }
+  }
+ }
+}
