@@ -1,7 +1,11 @@
 {
- "fecha": "2026-11-29T10:15:00+01:00",
+ "fecha": "2026-11-29T23:14:00+01:00",
  "tipo": "Revisión semanal",
- "resumen": "Bot funcionando sin errores; todas las fichas tienen la tabla de Yahoo de hoy. He corregido las notas de Indra, Vetoquinol, Genus, Veolia, Redeia y TotalEnergies para que cuadren con las cifras actuales de Yahoo, y he añadido un aviso en Redeia: su EV/EBITDA en Yahoo (6,8) no suma la deuda y el real ronda 12–13 veces. Cerrada la petición de NVIDIA (su ficha ya estaba creada). Agenda sin cambios: esta vez no he podido confirmar fechas en las webs oficiales.",
- "actualizadas": ["ES0118594417", "FR0004186856", "GB0002074580", "FR0000124141", "ES0173093024", "FR0000120271"],
+ "resumen": "Bot funcionando sin errores y todas las fichas con la tabla de Yahoo del día; los ratios comprobados en Yahoo (Nueva Expresión Textil) coinciden. Agenda: añadidas fechas confirmadas por las empresas de TotalEnergies (resultados, junta, Investor Day del 28-9-2027 y fechas ex-dividendo), Genus (resultados y junta) y Vetoquinol (ventas anuales el 14-1-2027). En Genus, la nota avisa ahora de que también su EV/EBITDA (3,9) está distorsionado por el ingreso extraordinario. Las citas confirmadas conservan el BPA esperado de Yahoo.",
+ "actualizadas": [
+  "GB0002074580",
+  "FR0000120271",
+  "FR0004186856"
+ ],
  "nuevas": []
 }

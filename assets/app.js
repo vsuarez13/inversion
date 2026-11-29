@@ -510,8 +510,9 @@
     (man.eventos || []).forEach((m) => {
       // un evento manual confirmado sustituye a la fecha estimada de Yahoo del mismo tipo y mes
       const i = ev.findIndex((x) => x.isin === m.isin && x.tipo === m.tipo && x.fecha.slice(0, 7) === m.fecha.slice(0, 7));
-      if (i >= 0) ev.splice(i, 1);
-      ev.push(Object.assign({ confirmado: true }, m, { nombre: m.nombre || (DB.empresas[m.isin] || {}).nombre || m.isin }));
+      // conserva la estimación de BPA/ingresos de Yahoo (la fecha y la fuente son las de la empresa)
+      const prev = i >= 0 ? ev.splice(i, 1)[0] : {};
+      ev.push(Object.assign({ confirmado: true, bpa_est: prev.bpa_est, ingresos_est: prev.ingresos_est, moneda: prev.moneda || (ag.empresas[m.isin] || {}).moneda }, m, { nombre: m.nombre || (DB.empresas[m.isin] || {}).nombre || m.isin }));
     });
     return ev;
   }
@@ -535,7 +536,7 @@
       const fu = x.fuente || {};
       return '<li class="ag-item"><div class="ag-fecha"><b>' + f.d + "</b><span>" + f.m + " " + String(f.a).slice(2) + '</span></div><div class="ag-cuerpo"><div class="ag-cab"><span class="ag-tipo ' + tc + '">' + tn +
         '</span><a href="#/empresa/' + esc(x.isin) + '">' + esc(x.nombre) + '</a></div><div class="ag-det">' + det + '</div><div class="ag-pie">' + esc(fechaLarga(x.fecha)) +
-        (x.tipo === "resultados" && !x.hora_estimada ? " · " + new Date(x.fecha).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + " h (Madrid)" : "") + " · " + estado +
+        (x.tipo === "resultados" && !x.hora_estimada && x.fecha.length > 10 ? " · " + new Date(x.fecha).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + " h (Madrid)" : "") + " · " + estado +
         (fu.url ? ' · <a href="' + esc(fu.url) + '" target="_blank" rel="noopener">Fuente ↗</a>' : "") + "</div></div></li>";
     }).join("") + "</ol>";
     h += '<p class="meta">Las fechas de Yahoo pueden ser estimaciones hasta que la empresa las anuncia; en la revisión semanal las confirmo con la web de cada empresa y las marco como «Confirmado».</p></section>';

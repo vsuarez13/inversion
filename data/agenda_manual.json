@@ -1,4 +1,137 @@
 {
  "_nota": "Eventos añadidos y verificados a mano en la revisión semanal (Capital Markets Day, juntas, fechas de resultados confirmadas por la empresa). Cada uno con su fuente oficial.",
- "eventos": []
+ "eventos": [
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "ex_dividendo",
+   "fecha": "2026-12-31",
+   "titulo": "Fecha ex-dividendo del 2.º dividendo a cuenta de 2026",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "resultados",
+   "fecha": "2027-02-10",
+   "titulo": "Resultados del 4T y del año 2026",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "ex_dividendo",
+   "fecha": "2027-03-31",
+   "titulo": "Fecha ex-dividendo del 3.er dividendo a cuenta de 2026",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "resultados",
+   "fecha": "2027-04-23",
+   "titulo": "Resultados del 1T 2027",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "evento",
+   "fecha": "2027-05-21",
+   "titulo": "Junta general de accionistas 2027",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "ex_dividendo",
+   "fecha": "2027-06-30",
+   "titulo": "Fecha ex-dividendo del dividendo final de 2026",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "resultados",
+   "fecha": "2027-07-23",
+   "titulo": "Resultados del 2T y del 1.er semestre 2027",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000120271",
+   "nombre": "TotalEnergies",
+   "tipo": "evento",
+   "fecha": "2027-09-28",
+   "titulo": "Investor Day",
+   "fuente": {
+    "nombre": "TotalEnergies · calendario financiero",
+    "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "GB0002074580",
+   "nombre": "Genus",
+   "tipo": "resultados",
+   "fecha": "2027-02-25",
+   "titulo": "Resultados del primer semestre (año fiscal 2027)",
+   "fuente": {
+    "nombre": "Genus · calendario financiero (web oficial)",
+    "url": "https://www.genusplc.com/"
+   }
+  },
+  {
+   "isin": "GB0002074580",
+   "nombre": "Genus",
+   "tipo": "resultados",
+   "fecha": "2027-09-16",
+   "titulo": "Resultados del año fiscal 2027",
+   "fuente": {
+    "nombre": "Genus · calendario financiero (web oficial)",
+    "url": "https://www.genusplc.com/"
+   }
+  },
+  {
+   "isin": "GB0002074580",
+   "nombre": "Genus",
+   "tipo": "evento",
+   "fecha": "2027-11-17",
+   "titulo": "Junta general de accionistas",
+   "fuente": {
+    "nombre": "Genus · calendario financiero (web oficial)",
+    "url": "https://www.genusplc.com/"
+   }
+  },
+  {
+   "isin": "FR0004186856",
+   "nombre": "Vetoquinol",
+   "tipo": "resultados",
+   "fecha": "2027-01-14",
+   "titulo": "Ventas anuales de 2026 (tras el cierre de la bolsa)",
+   "fuente": {
+    "nombre": "Vetoquinol · comunicado de ventas del 3T 2026 (vía ABC Bourse)",
+    "url": "https://www.abcbourse.com/marches/vetoquinol-affiche-une-croissance-de-10-4-de-son-chiffre-daffaires-au-troisiem_705078"
+   }
+  }
+ ]
 }
