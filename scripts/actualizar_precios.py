@@ -422,6 +422,46 @@ def refrescar_agenda():
         json.dump({"actualizado": ahora.isoformat(timespec="minutes"), "empresas": nuevo}, f, ensure_ascii=False, indent=1)
 
 
+# ---------- Competidores: las mayores empresas de la misma industria y región (lista de Damodaran), ratios de la tabla de Yahoo ----------
+def refrescar_competidores():
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from anadir_empresa import pagina_yahoo, ratios_desde_pagina
+    mapa = leer("damodaran_mapa.json", None)
+    pares = leer("damodaran_pares.json", None)
+    if not mapa or not pares:
+        return
+    ruta = os.path.join(DATOS, "competidores.json")
+    comp = leer("competidores.json", {})
+    hoy = datetime.now(timezone.utc).date()
+    cache = {}
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():
+            if e.get("tipo") or isin not in mapa["isin"]:
+                continue
+            prev = comp.get(isin)
+            if not FORZAR and prev and (hoy - datetime.fromisoformat(prev["fecha"]).date()) < timedelta(days=7):
+                continue
+            ii, ri = mapa["isin"][isin]
+            ind, reg = mapa["industrias"][ii], mapa["regiones"][ri]
+            candidatos = [p for p in pares.get(ind + "|" + reg, []) if p[1] != isin][:6]
+            lista = []
+            for nombre, pis, sym, tam in candidatos:
+                try:
+                    if sym not in cache:
+                        pg = pagina_yahoo(sym)
+                        cache[sym] = ratios_desde_pagina(pg) if pg else None
+                        time.sleep(1)
+                    if cache[sym]:
+                        lista.append({"nombre": nombre, "isin": pis, "simbolo": sym, "ratios": cache[sym]})
+                except Exception as ex:
+                    print("competidor ERROR", sym, ex, file=sys.stderr)
+            comp[isin] = {"industria": ind, "region": reg, "fecha": hoy.isoformat(), "lista": lista,
+                          "fuente": {"nombre": "Yahoo Finance · tabla «Estadísticas» de cada empresa", "url": "https://es.finance.yahoo.com/"}}
+            print("competidores", isin, ind, reg, len(lista))
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(comp, f, ensure_ascii=False, indent=1)
+
+
 def refrescar_composiciones():
     ruta = os.path.join(DATOS, "empresas_auto.json")
     auto = leer("empresas_auto.json", {"empresas": {}})
@@ -565,6 +605,10 @@ def main():
     refrescar_composiciones()
     refrescar_analistas()
     refrescar_agenda()
+    try:
+        refrescar_competidores()
+    except Exception as ex:
+        print("competidores ERROR", ex, file=sys.stderr)
     try:
         verificar(errores)
     except Exception as ex:

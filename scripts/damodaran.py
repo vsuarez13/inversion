@@ -26,13 +26,13 @@ def tabla(nombre):
     df = x.parse(hoja, header=None)
     fila = next(i for i in range(40) if str(df.iloc[i, 0]).strip().lower() == "industry name")
     fecha = None
-    try:
-        df0 = x.parse(x.sheet_names[0], header=None)
-        for r in df0.values:
-            if str(r[0]).strip().lower().startswith("date updated"):
-                fecha = str(pd.Timestamp(r[1]).date())
-    except Exception:
-        pass
+    for r in df.iloc[:fila].values:   # «Date updated:» está en la cabecera de la propia hoja
+        for j, v in enumerate(r[:-1]):
+            if str(v).strip().lower().startswith("date updated"):
+                try:
+                    fecha = str(pd.Timestamp(r[j + 1]).date())
+                except Exception:
+                    pass
     cols = [str(c).strip() for c in df.iloc[fila].values]
     datos = {}
     for r in df.iloc[fila + 1:].values:
@@ -58,16 +58,29 @@ def col(cols, nombre, n=0):
     return idx[n] if len(idx) > n else None
 
 
+NOMBRES_US = {"pe": "pedata", "pbv": "pbvdata", "ps": "psdata"}
+
+
+def archivo(base, suf):
+    return (NOMBRES_US.get(base, base) if suf == "" else base + suf) + ".xls"
+
+
 def region(suf):
     out, fechas = {}, set()
+    def tabla_r(base):
+        try:
+            return tabla(archivo(base, suf))
+        except Exception as ex:
+            print("  sin", archivo(base, suf), repr(ex)[:120], file=sys.stderr)
+            return [], {}, None
     def poner(ind, k, v):
         if v is not None:
             out.setdefault(ind, {})[k] = v
     # EV/EBITDA, EV/EBIT (solo empresas con EBITDA positivo, como las tablas web de Damodaran)
-    c, d, f = tabla("vebitda" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("vebitda"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "n", num(r[1])); poner(ind, "ev_ebitda", num(r[col(c, "EV/EBITDA")])); poner(ind, "ev_ebit", num(r[col(c, "EV/EBIT")]))
-    c, d, f = tabla("pe" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("pe"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "per_actual", num(r[col(c, "Current PE")])); poner(ind, "per_ttm_media", num(r[col(c, "Trailing PE")]))
         poner(ind, "per_fwd", num(r[col(c, "Forward PE")]))
@@ -76,22 +89,22 @@ def region(suf):
         i = next((i for i, x in enumerate(c) if "expected growth" in x.lower()), None)
         poner(ind, "crec_bpa_5a", num(r[i], 100) if i is not None else None)
         poner(ind, "peg", num(r[col(c, "PEG Ratio")])); poner(ind, "pct_perdidas", num(r[2], 100))
-    c, d, f = tabla("pbv" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("pbv"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "p_vc", num(r[col(c, "PBV")])); poner(ind, "roe", num(r[col(c, "ROE")], 100)); poner(ind, "roic", num(r[col(c, "ROIC")], 100))
-    c, d, f = tabla("ps" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("ps"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "p_ventas", num(r[col(c, "Price/Sales")])); poner(ind, "ev_ventas", num(r[col(c, "EV/Sales")]))
-    c, d, f = tabla("margin" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("margin"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "margen_bruto", num(r[col(c, "Gross Margin")], 100)); poner(ind, "margen_neto", num(r[col(c, "Net Margin")], 100))
         poner(ind, "margen_operativo", num(r[col(c, "Pre-tax Unadjusted Operating Margin")], 100)); poner(ind, "margen_ebitda", num(r[col(c, "EBITDA/Sales")], 100))
-    c, d, f = tabla("dbtfund" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("dbtfund"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "deuda_ebitda", num(r[col(c, "Debt to EBITDA")]))
         dc = num(r[col(c, "Book Debt to Capital")])
         poner(ind, "deuda_patrimonio", round(dc / (1 - dc), 4) if dc is not None and dc < 1 else None)
-    c, d, f = tabla("divfund" + suf + ".xls"); fechas.add(f)
+    c, d, f = tabla_r("divfund"); fechas.add(f)
     for ind, r in d.items():
         poner(ind, "rent_dividendo", num(r[col(c, "Dividend Yield")], 100)); poner(ind, "payout", num(r[col(c, "Dividend Payout")], 100))
     return out, sorted(x for x in fechas if x)
@@ -143,7 +156,7 @@ def main():
             sal["fechas"] += fechas
             print("región", k, len(datos), "industrias", fechas)
         except Exception as ex:
-            print("ERROR región", k, ex, file=sys.stderr)
+            print("ERROR región", k, repr(ex), file=sys.stderr)
     sal["fechas"] = sorted(set(sal["fechas"]))
     sal["fecha_datos"] = sal["fechas"][-1] if sal["fechas"] else None
     if len(sal["regiones"]) < 3:

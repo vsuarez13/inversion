@@ -125,6 +125,21 @@ def pagina_yahoo(sym):
     return datos if datos.get("cap") or datos.get("per_ttm") else None
 
 
+def ratios_desde_pagina(pg):
+    """Ratios de la web a partir de la tabla «Estadísticas» de Yahoo (mismos valores que ve el usuario)."""
+    R = {k: pg.get(k) for k in ("per_ttm", "per_fwd", "peg", "ev_ebitda", "ev_ventas", "p_ventas", "p_vc", "margen_neto", "margen_operativo",
+                                 "roe", "liquidez", "beta", "var_52s", "rent_dividendo", "payout")}
+    R["deuda_patrimonio"] = round(pg["deuda_patrimonio"] / 100, 4) if pg.get("deuda_patrimonio") is not None else None
+    R["cap_bursatil"] = round(pg["cap"] / 1e6, 4) if pg.get("cap") else None
+    R["ev"] = round(pg["ev"] / 1e6, 4) if pg.get("ev") else None
+    ing, eb = pg.get("ingresos"), pg.get("ebitda")
+    R["margen_bruto"] = round(pg["bruto"] / ing * 100, 3) if pg.get("bruto") and ing else None
+    R["margen_ebitda"] = round(eb / ing * 100, 3) if eb and ing else None
+    R["deuda_ebitda"] = round(pg["deuda"] / eb, 2) if pg.get("deuda") is not None and eb and eb > 0 else None
+    R["margen_fcf"] = round(pg["fcf"] / ing * 100, 3) if pg.get("fcf") is not None and ing else None
+    return R
+
+
 def ficha(isin, sym):
     info = yf.Ticker(sym).info or {}
     qt = (info.get("quoteType") or "").upper()
