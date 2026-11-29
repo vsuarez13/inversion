@@ -1,0 +1,4 @@
+{
+ "_nota": "Horario de la revisión semanal (tarea programada). dia_semana: 0 = domingo. Hora de Madrid.",
+ "revision_semanal": {"dia_semana": 0, "hora": "9:55", "zona": "Europe/Madrid"}
+}

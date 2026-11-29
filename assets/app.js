@@ -78,7 +78,8 @@
       $("#base-lista").innerHTML = "<span>En tu base:</span>" + Object.keys(emp).map((k) => '<a class="chip" href="#/empresa/' + k + '">' + esc(emp[k].nombre) + "</a>").join("");
       const t = "Actualizar todo", b = "Renueva ya los ratios de todas las fichas automáticas, la opinión de los analistas y la composición de los ETF y fondos (sin esperar a la actualización semanal o diaria).";
       const urlTodo = "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b);
-      $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 30 min · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).</span>';
+      $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 30 min · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).</span><span class="act-horas" id="act-horas"></span>';
+      horasActualizacion();
       if (portadaLista) return;
       portadaLista = true;
       $("#rangos").innerHTML = Grafico.RANGOS.map(([k, t]) => '<button type="button" data-r="' + k + '"' + (k === rangoAct ? ' class="on"' : "") + ">" + t + "</button>").join("");
@@ -92,13 +93,42 @@
       }).catch(() => { $("#meta-indices").textContent = "Los datos se están generando: aparecerán en unos minutos."; });
     });
   }
+  const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+  function horasActualizacion() {
+    const j = (u) => fetch(u, { cache: "no-store" }).then((r) => r.json()).catch(() => null);
+    Promise.all([j("data/programacion.json"), j("data/ultima_manual.json")]).then(([pr, um]) => {
+      const el = $("#act-horas"); if (!el) return;
+      const h = [];
+      const rs = pr && pr.revision_semanal;
+      if (rs) h.push("Revisión semanal programada: <b>cada " + esc(DIAS[rs.dia_semana]) + " a las " + esc(rs.hora) + " h</b> (hora de Madrid)");
+      if (um && um.fecha) h.push("Última actualización manual: <b>" + esc(new Date(um.fecha).toLocaleString("es-ES", { timeZone: "Europe/Madrid", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })) + " h</b>");
+      el.innerHTML = h.join("<br>");
+    });
+  }
   function marcar(sel, b) { document.querySelectorAll(sel + " button").forEach((x) => x.classList.toggle("on", x === b)); }
+  /* Banderas en SVG (los emojis de bandera no se ven en Windows) */
+  const BANDERAS = {
+    US: '<rect width="24" height="16" fill="#b22234"/><g fill="#fff"><rect y="1.23" width="24" height="1.23"/><rect y="3.69" width="24" height="1.23"/><rect y="6.15" width="24" height="1.23"/><rect y="8.62" width="24" height="1.23"/><rect y="11.08" width="24" height="1.23"/><rect y="13.54" width="24" height="1.23"/></g><rect width="10" height="8.62" fill="#3c3b6e"/><g fill="#fff"><circle cx="2" cy="1.8" r=".55"/><circle cx="5" cy="1.8" r=".55"/><circle cx="8" cy="1.8" r=".55"/><circle cx="3.5" cy="4.3" r=".55"/><circle cx="6.5" cy="4.3" r=".55"/><circle cx="2" cy="6.8" r=".55"/><circle cx="5" cy="6.8" r=".55"/><circle cx="8" cy="6.8" r=".55"/></g>',
+    EU: '<rect width="24" height="16" fill="#003399"/><g fill="#ffcc00">' + Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6; return '<circle cx="' + (12 + 5 * Math.sin(a)).toFixed(2) + '" cy="' + (8 - 5 * Math.cos(a)).toFixed(2) + '" r=".75"/>'; }).join("") + "</g>",
+    ES: '<rect width="24" height="16" fill="#aa151b"/><rect y="4" width="24" height="8" fill="#f1bf00"/>',
+    DE: '<rect width="24" height="5.34" fill="#000"/><rect y="5.33" width="24" height="5.34" fill="#dd0000"/><rect y="10.66" width="24" height="5.34" fill="#ffce00"/>',
+    JP: '<rect width="24" height="16" fill="#fff"/><circle cx="12" cy="8" r="4.8" fill="#bc002d"/>',
+    HK: '<rect width="24" height="16" fill="#de2910"/><g fill="#fff">' + Array.from({ length: 5 }, (_, k) => '<ellipse cx="12" cy="5.2" rx="1.25" ry="2.8" transform="rotate(' + k * 72 + ' 12 8)"/>').join("") + "</g>",
+    FR: '<rect width="24" height="16" fill="#fff"/><rect width="8" height="16" fill="#002395"/><rect x="16" width="8" height="16" fill="#ed2939"/>',
+    GB: '<rect width="24" height="16" fill="#012169"/><path d="M0 0L24 16M24 0L0 16" stroke="#fff" stroke-width="3"/><path d="M0 0L24 16M24 0L0 16" stroke="#c8102e" stroke-width="1"/><path d="M12 0V16M0 8H24" stroke="#fff" stroke-width="5"/><path d="M12 0V16M0 8H24" stroke="#c8102e" stroke-width="3"/>'
+  };
+  const NOMBRE_PAIS = { US: "Estados Unidos", EU: "Zona euro", ES: "España", DE: "Alemania", JP: "Japón", HK: "Hong Kong", FR: "Francia", GB: "Reino Unido" };
+  function bandera(p) {
+    if (!BANDERAS[p]) return '<span class="pais">' + esc(p) + "</span>";
+    const n = NOMBRE_PAIS[p] || p;
+    return '<svg class="bandera" viewBox="0 0 24 16" role="img" aria-label="' + esc(n) + '"><title>' + esc(n) + "</title>" + BANDERAS[p] + "</svg>";
+  }
   function pintarIndices() {
     const cont = $("#indices");
     cont.innerHTML = UNI.indices.map((i, n) => '<article class="indice g-tarjeta" id="g-' + n + '"></article>').join("");
     tarjetas = UNI.indices.map((i, n) => {
       const fut = modoAct === "futuro" && i.futuro;
-      const etiqueta = '<span class="pais">' + esc(i.pais) + "</span> " + esc(i.nombre) + (fut ? ' <span class="fut">futuro</span>' : "");
+      const etiqueta = bandera(i.pais) + " " + esc(i.nombre) + (fut ? ' <span class="fut">futuro</span>' : "");
       return Grafico.tarjeta($("#g-" + n), { id: fut ? i.id + "_fut" : i.id, etiqueta, rango: rangoAct, bolsa: i.bolsa, futuro: !!fut, oficial: fut ? (i.oficial_fut || i.oficial) : i.oficial });
     });
   }

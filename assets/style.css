@@ -162,6 +162,7 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .g-cab{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
 .g-nom{font-weight:600}
 .g-nom .pais{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 5px;border-radius:4px;background:var(--bg);color:var(--ink2);margin-right:4px;vertical-align:1px}
+.g-nom .bandera{width:20px;height:13.33px;border-radius:2px;margin-right:5px;vertical-align:-1.5px;box-shadow:0 0 0 1px rgba(255,255,255,.18)}
 .g-nom .fut{font-size:11px;font-weight:500;color:var(--acc)}
 .g-fecha{font-size:12px;color:var(--ink2);white-space:nowrap}
 .g-fecha.viejo{color:#e0a35c;background:color-mix(in srgb,#e0a35c 15%,transparent);padding:2px 6px;border-radius:5px}
@@ -222,6 +223,8 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 /* Botón «Actualizar todo» de la portada */
 .act-todo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
 .act-todo .meta{flex:1;min-width:240px;margin:0}
+.act-horas{flex-basis:100%;font-size:13px;color:var(--ink2);line-height:1.6}
+.act-horas b{color:var(--ink);font-weight:600}
 .peq-btn{padding:8px 14px;font-size:14px}
 .peq-btn{text-decoration:none}
 /* Agenda */

@@ -432,6 +432,9 @@ def main():
     refrescar_analistas()
     refrescar_agenda()
     if FORZAR:
+        # fecha de la última actualización manual («Actualizar todo»), para mostrarla en la portada
+        with open(os.path.join(RAIZ, "data", "ultima_manual.json"), "w", encoding="utf-8") as f:
+            json.dump({"fecha": datetime.now(timezone.utc).isoformat(timespec="seconds"), "fichas_renovadas": len(renovadas)}, f, ensure_ascii=False, indent=1)
         with open(os.path.join(RAIZ, "resultado.txt"), "a", encoding="utf-8") as f:
             f.write("\nActualización completa hecha: %d fichas automáticas renovadas, analistas y composiciones al día." % len(renovadas))
     tasas = {}
