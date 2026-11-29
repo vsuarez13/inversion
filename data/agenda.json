@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T02:16+00:00",
+ "actualizado": "2026-11-29T02:34+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -52,14 +52,14 @@
      "resumen": "Investing.com -- Spanish defense and technology group Indra (BME:IDR) on Wednesday raised its 2030 targets by about a fifth, aiming for revenue of more than €12 billion and operating profit above €1.5 billion, although much of the increase reflects acquisitions already completed and its operating margin target rises by just half a percentage point to 12.5%.",
      "fecha": "2026-11-25T07:42:36Z",
      "medio": "Investing.com",
-     "url": "https://es.finance.yahoo.com/markets/stocks/articles/indra-raises-2030-revenue-target-074236383.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/indra-raises-2030-revenue-target-074236383.html"
     },
     {
      "titulo": "Indra shares rise as it keeps 2026 targets after nine-month sales up 29%",
      "resumen": "Investing.com -- Shares in Spanish defence and IT group Indra rose nearly 2% on Thursday after it kept its 2026 targets unchanged, leaving a steep fourth-quarter ramp-up to hit them as much of its nine-month growth came from acquisitions and one-off advance payments.",
      "fecha": "2026-10-29T10:10:57Z",
      "medio": "Investing.com",
-     "url": "https://es.finance.yahoo.com/markets/stocks/articles/indra-shares-rise-keeps-2026-101057109.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/indra-shares-rise-keeps-2026-101057109.html"
     }
    ],
    "fuente": {
@@ -332,6 +332,43 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://es.finance.yahoo.com/quote/NVDA/"
+   }
+  },
+  "ES0126962069": {
+   "nombre": "Nueva Expresión Textil, S.A.",
+   "yahoo": "NXT.MC",
+   "moneda": "EUR",
+   "proximos": [],
+   "historico": [
+    {
+     "fecha": "2008-11-13T15:00+00:00",
+     "bpa_est": null,
+     "bpa_real": -0.28,
+     "sorpresa": null
+    },
+    {
+     "fecha": "2008-05-14T14:00+00:00",
+     "bpa_est": -0.25,
+     "bpa_real": -0.1,
+     "sorpresa": 60.0
+    },
+    {
+     "fecha": "2007-11-16T18:00+00:00",
+     "bpa_est": -0.12,
+     "bpa_real": -0.12,
+     "sorpresa": null
+    },
+    {
+     "fecha": "2007-02-28T09:00+00:00",
+     "bpa_est": null,
+     "bpa_real": -0.5,
+     "sorpresa": null
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://es.finance.yahoo.com/quote/NXT.MC/"
    }
   }
  }

@@ -17,29 +17,29 @@
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 3633882.071,
-    "ev": 3568129.0158,
-    "per_ttm": 16.0437,
-    "per_fwd": 9.0628,
-    "peg": 0.1519,
-    "ev_ebitda": 14.667,
-    "ev_ventas": 9.862,
-    "p_ventas": 10.0437,
-    "p_vc": 13.6042,
+    "cap_bursatil": 3630000.0,
+    "ev": 3570000.0,
+    "per_ttm": 17.73,
+    "per_fwd": 9.01,
+    "peg": 0.19,
+    "ev_ebitda": 13.0,
+    "ev_ventas": 9.88,
+    "p_ventas": 11.1,
+    "p_vc": 14.95,
     "deuda_ebitda": 0.16,
     "deuda_patrimonio": 0.1431,
-    "liquidez": 4.084,
+    "liquidez": 4.08,
     "margen_bruto": 74.921,
-    "margen_operativo": 66.082,
+    "margen_operativo": 66.08,
     "margen_ebitda": 67.24,
-    "margen_neto": 62.535,
-    "margen_fcf": null,
-    "roe": 117.364,
+    "margen_neto": 62.53,
+    "margen_fcf": 27.429,
+    "roe": 117.36,
     "roic": null,
-    "rent_dividendo": 0.3483,
+    "rent_dividendo": 0.35,
     "payout": 3.54,
-    "beta": 2.247,
-    "var_52s": -16.3573
+    "beta": 2.25,
+    "var_52s": -16.36
    },
    "analistas": {
     "consenso": "Comprar",
@@ -49,16 +49,23 @@
     "fuente": "yf"
    },
    "notas": [
-    "Ficha automática con datos de Yahoo Finance, sin revisar todavía. En la próxima revisión la contrasto con otras fuentes y añado comentarios."
+    "Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
    ],
    "fuentes": {
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
-     "url": "https://es.finance.yahoo.com/quote/NVDA/key-statistics",
-     "fecha": "2026-11-29"
+     "url": "https://es.finance.yahoo.com/quote/NVDA/key-statistics/",
+     "fecha": "2026-11-29",
+     "hora": "2026-11-29T02:34+00:00"
     }
    },
-   "automatica": true
+   "automatica": true,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   },
   "FR0010655746": {
    "tipo": "etf",
@@ -92,7 +99,7 @@
    "fuentes": {
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
-     "url": "https://es.finance.yahoo.com/quote/CS1.PA",
+     "url": "https://es.finance.yahoo.com/quote/CS1.PA/",
      "fecha": "2026-11-29"
     }
    },
@@ -202,7 +209,7 @@
    "fuentes": {
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
-     "url": "https://es.finance.yahoo.com/quote/0P0001XF42.F",
+     "url": "https://es.finance.yahoo.com/quote/0P0001XF42.F/",
      "fecha": "2026-11-29"
     }
    },
@@ -246,29 +253,29 @@
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 427.0481,
-    "ev": 462.307,
-    "per_ttm": 92.4,
-    "per_fwd": 16.2248,
-    "peg": null,
-    "ev_ebitda": 41.248,
-    "ev_ventas": 11.196,
-    "p_ventas": 10.3416,
-    "p_vc": 38.5,
+    "cap_bursatil": 427.05,
+    "ev": 450.61,
+    "per_ttm": 71.1,
+    "per_fwd": null,
+    "peg": 7.39,
+    "ev_ebitda": 34.37,
+    "ev_ventas": 10.91,
+    "p_ventas": 9.35,
+    "p_vc": 37.77,
     "deuda_ebitda": 3.62,
     "deuda_patrimonio": 2.2802,
-    "liquidez": 1.059,
-    "margen_bruto": 48.363,
-    "margen_operativo": 20.545,
-    "margen_ebitda": 27.142,
-    "margen_neto": 13.133,
-    "margen_fcf": null,
-    "roe": 40.713,
+    "liquidez": 1.06,
+    "margen_bruto": 48.365,
+    "margen_operativo": 20.54,
+    "margen_ebitda": 27.149,
+    "margen_neto": 13.13,
+    "margen_fcf": -50.981,
+    "roe": 40.71,
     "roic": null,
     "rent_dividendo": 0.0,
     "payout": 0.0,
-    "beta": 0.749,
-    "var_52s": 13.5135
+    "beta": 0.75,
+    "var_52s": 13.51
    },
    "analistas": {
     "consenso": "Sin dato",
@@ -278,16 +285,23 @@
     "fuente": "yf"
    },
    "notas": [
-    "Ficha automática con datos de Yahoo Finance, sin revisar todavía. En la próxima revisión la contrasto con otras fuentes y añado comentarios."
+    "Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
    ],
    "fuentes": {
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
-     "url": "https://es.finance.yahoo.com/quote/NXT.MC/key-statistics",
-     "fecha": "2026-11-29"
+     "url": "https://es.finance.yahoo.com/quote/NXT.MC/key-statistics/",
+     "fecha": "2026-11-29",
+     "hora": "2026-11-29T02:34+00:00"
     }
    },
-   "automatica": true
+   "automatica": true,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
