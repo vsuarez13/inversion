@@ -1,7 +1,7 @@
 {
- "fecha": "2026-11-29T03:10:00+01:00",
+ "fecha": "2026-11-29T03:30:00+01:00",
  "tipo": "Actualización",
- "resumen": "La opinión de los analistas va ahora arriba, con el desglose completo (compra fuerte, comprar, mantener, vender, venta fuerte), el precio objetivo y su evolución. Nuevo enlace «ver en Investing» bajo el gráfico para cotejar múltiplos.",
+ "resumen": "Nuevo apartado «Agenda»: próximas fechas de resultados y dividendos de tu base, últimos resultados (BPA esperado frente a real) y noticias de resultados de medios fiables. Cada ficha muestra su próxima cita. Botón «Actualizar todo» en la portada.",
  "actualizadas": [],
  "nuevas": []
 }

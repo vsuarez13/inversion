@@ -15,6 +15,7 @@
     <a class="brand" href="#/">Mi panel de inversión</a>
     <nav class="nav" aria-label="Secciones">
       <a href="#/" data-nav="inicio">Mercados</a>
+      <a href="#/agenda" data-nav="agenda">Agenda</a>
       <a href="#/guia" data-nav="guia">Guía de ratios</a>
       <a href="#/cartera" data-nav="cartera">Cartera</a>
     </nav>
@@ -61,6 +62,22 @@
   <!-- FICHA DE EMPRESA -->
   <section id="v-empresa" class="vista" hidden>
     <div class="wrap" id="empresa"></div>
+  </section>
+
+  <!-- AGENDA -->
+  <section id="v-agenda" class="vista" hidden>
+    <div class="wrap">
+      <h1 class="tit">Agenda de resultados</h1>
+      <p class="intro">Cuándo presentan resultados y pagan dividendo las empresas de tu base, qué esperaban los analistas y qué dieron, y las noticias de medios fiables sobre esos resultados. Se actualiza cada día.</p>
+      <details class="mas glosario"><summary>¿Qué significa cada cosa?</summary>
+        <p><b>Resultados (en inglés, «earnings»):</b> el informe en el que la empresa cuenta cuánto ha vendido y ganado en el trimestre o el semestre. Las cotizadas los publican en fechas anunciadas; ese día la acción suele moverse mucho.</p>
+        <p><b>BPA (beneficio por acción, «EPS»):</b> beneficio neto dividido entre el número de acciones. Es la cifra que más se compara con lo que esperaban los analistas.</p>
+        <p><b>Sorpresa:</b> cuánto se ha desviado el BPA real del esperado. Positiva (verde): ganó más de lo previsto. Negativa (rojo): menos.</p>
+        <p><b>Fecha ex-dividendo:</b> el primer día en que comprar la acción ya no da derecho al próximo dividendo. Para cobrarlo hay que tenerla el día anterior. <b>Fecha de pago:</b> cuando llega el dinero.</p>
+        <p><b>Capital Markets Day (día del inversor):</b> jornada en la que la empresa presenta su estrategia y objetivos a varios años. No tiene fecha fija; los añado a mano con su fuente oficial cuando se anuncian.</p>
+      </details>
+      <div id="agenda"></div>
+    </div>
   </section>
 
   <!-- GUÍA -->

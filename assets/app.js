@@ -301,6 +301,7 @@
       h += '<div class="peq ls-precio" id="precio-ls" hidden></div></div>';
     }
     h += "</div>";
+    h += '<p class="proxima-cita" id="proxima-cita" hidden></p>';
     h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">LS Exchange · como Trade Republic</button></div></div>';
     h += '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(e.tv, e.isin);
     if (e.notas && e.notas.length) h += '<div class="notas">' + e.notas.map((n) => "<p>" + esc(n) + "</p>").join("") + "</div>";
@@ -428,6 +429,7 @@
   }
 
   function trasPintar(e) {
+    proximaCita(e).catch(() => {});
     const bolsaDe = (c) => ({ US: "us", JP: "jp", HK: "hk" })[c] || "eu";
     const idx = e.indice && UNI ? UNI.indices.find((i) => i.id === e.indice) : null;
     const dibujar = (f) => Grafico.grande($("#tv-emp"), { id: f === "ls" ? e.isin + "_ls" : e.isin, etiqueta: esc(e.nombre) + (f === "ls" ? ' <span class="fut">LS Exchange</span>' : ""),
@@ -481,17 +483,106 @@
     });
   }
 
+  /* ---------- Agenda de resultados ---------- */
+  const cargarAgenda = () => Promise.all([
+    fetch("data/agenda.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ empresas: {} })),
+    fetch("data/agenda_manual.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ eventos: [] }))
+  ]);
+  const MES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+  function diaMes(iso) { const d = new Date(iso.length <= 10 ? iso + "T12:00:00Z" : iso); return { d: d.getDate(), m: MES[d.getMonth()], a: d.getFullYear(), obj: d }; }
+  function fechaLarga(iso) { return new Date(iso.length <= 10 ? iso + "T12:00:00Z" : iso).toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+  const TIPO_EV = { resultados: ["Resultados", "t-res"], ex_dividendo: ["Fecha ex-dividendo", "t-div"], pago_dividendo: ["Pago de dividendo", "t-div"], evento: ["Evento", "t-ev"] };
+  function eurDe(v, mon) { if (v == null) return "—"; const x = aEUR(v, mon); return x != null ? nf(x, 2) + " €" : nf(v, 2) + " " + esc(mon || ""); }
+  function eurM(v, mon) { if (v == null) return null; const x = aEUR(v, mon); return x != null ? nf(x / 1e6, 0) + " M€" : null; }
+  function eventosDe(ag, man) {
+    const ev = [];
+    Object.entries(ag.empresas || {}).forEach(([isin, a]) => (a.proximos || []).forEach((p) => ev.push(Object.assign({ isin, nombre: a.nombre, moneda: a.moneda, fuente: a.fuente }, p))));
+    // Yahoo a menudo estima la fecha hasta que la empresa la anuncia (y otras fuentes dan días distintos): pendiente de confirmar salvo verificación manual
+    ev.forEach((x) => { if (x.tipo === "resultados") x.hora_estimada = true; });
+    (man.eventos || []).forEach((m) => {
+      // un evento manual confirmado sustituye a la fecha estimada de Yahoo del mismo tipo y mes
+      const i = ev.findIndex((x) => x.isin === m.isin && x.tipo === m.tipo && x.fecha.slice(0, 7) === m.fecha.slice(0, 7));
+      if (i >= 0) ev.splice(i, 1);
+      ev.push(Object.assign({ confirmado: true }, m, { nombre: m.nombre || (DB.empresas[m.isin] || {}).nombre || m.isin }));
+    });
+    return ev;
+  }
+  async function agenda() {
+    const cont = $("#agenda");
+    cont.innerHTML = '<p class="cargando">Cargando agenda…</p>';
+    await cargarDatos; await cargarFX;
+    const [ag, man] = await cargarAgenda();
+    const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+    const ev = eventosDe(ag, man).filter((x) => diaMes(x.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha));
+    let h = '<section class="grupo"><h2>Próximas citas</h2>';
+    if (!ev.length) h += '<p class="meta">No hay citas próximas en las empresas de tu base.</p>';
+    else h += '<ol class="ag-lista">' + ev.map((x) => {
+      const f = diaMes(x.fecha), [tn, tc] = TIPO_EV[x.tipo] || TIPO_EV.evento;
+      let det = "";
+      if (x.tipo === "resultados") {
+        det = (x.bpa_est != null ? "BPA esperado: <b>" + eurDe(x.bpa_est, x.moneda) + "</b>" : "Sin estimación de BPA") + (eurM(x.ingresos_est, x.moneda) ? " · ingresos esperados: " + eurM(x.ingresos_est, x.moneda) : "");
+      } else if (x.tipo !== "evento" && x.dividendo) det = "Dividendo anual: " + eurDe(x.dividendo, x.moneda) + " por acción";
+      if (x.titulo) det = esc(x.titulo) + (det ? " · " + det : "");
+      const estado = x.confirmado ? '<span class="ag-ok">Confirmado por la empresa</span>' : x.tipo === "resultados" ? '<span class="ag-est">Fecha según Yahoo' + (x.hora_estimada ? ", pendiente de confirmar" : "") + "</span>" : '<span class="ag-est">Según Yahoo</span>';
+      const fu = x.fuente || {};
+      return '<li class="ag-item"><div class="ag-fecha"><b>' + f.d + "</b><span>" + f.m + " " + String(f.a).slice(2) + '</span></div><div class="ag-cuerpo"><div class="ag-cab"><span class="ag-tipo ' + tc + '">' + tn +
+        '</span><a href="#/empresa/' + esc(x.isin) + '">' + esc(x.nombre) + '</a></div><div class="ag-det">' + det + '</div><div class="ag-pie">' + esc(fechaLarga(x.fecha)) +
+        (x.tipo === "resultados" && !x.hora_estimada ? " · " + new Date(x.fecha).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + " h (Madrid)" : "") + " · " + estado +
+        (fu.url ? ' · <a href="' + esc(fu.url) + '" target="_blank" rel="noopener">Fuente ↗</a>' : "") + "</div></div></li>";
+    }).join("") + "</ol>";
+    h += '<p class="meta">Las fechas de Yahoo pueden ser estimaciones hasta que la empresa las anuncia; en la revisión semanal las confirmo con la web de cada empresa y las marco como «Confirmado».</p></section>';
+    // Últimos resultados
+    const res = [];
+    const limite = Date.now() - 200 * 864e5, sinDatos = [];
+    Object.entries(ag.empresas || {}).forEach(([isin, a]) => {
+      const r = (a.historico || [])[0];
+      if (r && new Date(r.fecha).getTime() > limite) res.push(Object.assign({ isin, nombre: a.nombre, moneda: a.moneda, hist: a.historico }, r));
+      else sinDatos.push('<a href="#/empresa/' + esc(isin) + '">' + esc(a.nombre) + "</a>");
+    });
+    res.sort((a, b) => b.fecha.localeCompare(a.fecha));
+    h += '<section class="grupo"><h2>Últimos resultados publicados</h2>';
+    if (!res.length) h += '<p class="meta">Sin datos.</p>';
+    else h += '<div class="tabla-scroll"><table class="ag-tabla"><thead><tr><th>Empresa</th><th>Fecha</th><th>BPA esperado</th><th>BPA real</th><th>Sorpresa</th><th>Trimestres anteriores</th></tr></thead><tbody>' + res.map((r) =>
+      '<tr><td><a href="#/empresa/' + esc(r.isin) + '">' + esc(r.nombre) + "</a></td><td>" + esc(diaMes(r.fecha).d + " " + diaMes(r.fecha).m + " " + diaMes(r.fecha).a) + '</td><td class="num">' + eurDe(r.bpa_est, r.moneda) + '</td><td class="num">' + eurDe(r.bpa_real, r.moneda) +
+      '</td><td class="num ' + (r.sorpresa >= 0 ? "pos" : "neg") + '">' + (r.sorpresa == null ? "—" : (r.sorpresa >= 0 ? "+" : "") + nf(r.sorpresa, 1) + " %") + '</td><td class="ag-mini">' +
+      r.hist.slice(1).map((x) => '<span class="' + (x.sorpresa >= 0 ? "pos" : "neg") + '" title="' + esc(diaMes(x.fecha).m + " " + diaMes(x.fecha).a) + ": esperado " + eurDe(x.bpa_est, r.moneda) + ", real " + eurDe(x.bpa_real, r.moneda) + '">' + (x.sorpresa == null ? "—" : (x.sorpresa >= 0 ? "+" : "") + nf(x.sorpresa, 0) + " %") + "</span>").join("") + "</td></tr>").join("") +
+      "</tbody></table></div>";
+    if (sinDatos.length) h += '<p class="meta">Yahoo no tiene el BPA de los últimos resultados de: ' + sinDatos.join(", ") + ". Los reviso a mano en la revisión semanal.</p>";
+    h += '<p class="meta">BPA convertido a euros al cambio de hoy. Sorpresa = cuánto mejor (verde) o peor (rojo) que lo esperado por los analistas. Fuente: Yahoo Finance.</p></section>';
+    // Noticias
+    const not = [];
+    Object.entries(ag.empresas || {}).forEach(([isin, a]) => (a.noticias || []).forEach((n) => not.push(Object.assign({ isin, nombre: a.nombre }, n))));
+    not.sort((a, b) => (b.fecha || "").localeCompare(a.fecha || ""));
+    h += '<section class="grupo"><h2>Noticias sobre resultados</h2>';
+    if (!not.length) h += '<p class="meta">Ninguna noticia reciente de medios fiables sobre resultados de tus empresas.</p>';
+    else h += '<ul class="ag-noticias">' + not.slice(0, 30).map((n) => '<li><div class="ag-cab"><a class="chip peq" href="#/empresa/' + esc(n.isin) + '">' + esc(n.nombre) + '</a><span class="meta">' + esc(n.medio) + " · " + esc(n.fecha ? new Date(n.fecha).toLocaleDateString("es-ES", { day: "numeric", month: "short", year: "numeric" }) : "") +
+      '</span></div><a class="ag-tit" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titulo) + " ↗</a>" + (n.resumen ? '<p class="ag-res">' + esc(n.resumen) + "</p>" : "") + "</li>").join("") + "</ul>";
+    h += '<p class="meta">Solo medios de referencia (Reuters, Investing.com, Bloomberg, agencias y notas de prensa oficiales…) y solo noticias que mencionan a la empresa y hablan de resultados, objetivos o dividendos. Los titulares están en el idioma original.</p></section>';
+    h += '<p class="meta">Agenda actualizada el ' + esc(ag.actualizado ? new Date(ag.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "—") + " · se renueva cada día. Incluye las acciones de tu base (no ETF ni fondos).</p>";
+    cont.innerHTML = h;
+  }
+  async function proximaCita(e) {
+    const el = $("#proxima-cita"); if (!el) return;
+    const [ag, man] = await cargarAgenda();
+    const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+    const x = eventosDe(ag, man).filter((v) => v.isin === e.isin && diaMes(v.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
+    if (!x) return;
+    el.hidden = false;
+    el.innerHTML = "Próxima cita: <b>" + esc((TIPO_EV[x.tipo] || TIPO_EV.evento)[0]) + "</b> el " + esc(fechaLarga(x.fecha)) + (x.confirmado ? " (confirmado)" : x.tipo === "resultados" ? " (fecha según Yahoo)" : "") + ' · <a href="#/agenda">Ver agenda ↗</a>';
+  }
+
   /* ---------- Rutas ---------- */
   function ruta() {
     const h = location.hash || "#/";
     const m = h.match(/^#\/empresa\/([A-Za-z0-9]+)/);
-    const vista = m ? "empresa" : h.startsWith("#/guia") ? "guia" : h.startsWith("#/cartera") ? "cartera" : "inicio";
+    const vista = m ? "empresa" : h.startsWith("#/agenda") ? "agenda" : h.startsWith("#/guia") ? "guia" : h.startsWith("#/cartera") ? "cartera" : "inicio";
     document.querySelectorAll(".vista").forEach((v) => (v.hidden = v.id !== "v-" + vista));
     document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("on", a.dataset.nav === vista));
     window.scrollTo(0, 0);
     if (vista === "inicio") portada();
     else if (vista === "empresa") empresa(m[1].toUpperCase());
     else if (vista === "guia") guia();
+    else if (vista === "agenda") agenda();
   }
   window.addEventListener("hashchange", ruta);
   aviso();

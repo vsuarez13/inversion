@@ -224,3 +224,36 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .act-todo .meta{flex:1;min-width:240px;margin:0}
 .peq-btn{padding:8px 14px;font-size:14px}
 .peq-btn{text-decoration:none}
+/* Agenda */
+.glosario{margin:0 0 22px}
+.ag-lista{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ag-item{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.ag-fecha{flex:0 0 64px;text-align:center;border-right:1px solid var(--line);padding-right:12px}
+.ag-fecha b{display:block;font-size:26px;line-height:1.1}
+.ag-fecha span{white-space:nowrap;font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.04em}
+.ag-cuerpo{min-width:0;flex:1}
+.ag-cab{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.ag-cab a{color:var(--ink);font-weight:600}
+.ag-tipo{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
+.t-res{background:rgba(217,119,87,.18);color:#f0a585}
+.t-div{background:rgba(127,199,154,.16);color:var(--pos)}
+.t-ev{background:rgba(181,179,171,.16);color:var(--ink)}
+.ag-det{font-size:14px;color:var(--ink)}
+.ag-pie{font-size:12px;color:var(--ink2);margin-top:4px}
+.ag-ok{color:var(--pos)} .ag-est{color:#e0b072}
+.tabla-scroll{overflow-x:auto}
+.ag-tabla{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+.ag-tabla th,.ag-tabla td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+.ag-tabla th{color:var(--ink2);font-weight:500;font-size:13px}
+.ag-tabla .num{text-align:right;font-variant-numeric:tabular-nums}
+.ag-tabla .pos,.ag-mini .pos{color:var(--pos)} .ag-tabla .neg,.ag-mini .neg{color:var(--neg)}
+.ag-mini span{display:inline-block;margin-right:8px;font-size:13px;font-variant-numeric:tabular-nums}
+.ag-noticias{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ag-noticias li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.ag-tit{display:block;color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;margin-top:2px}
+.ag-tit:hover{text-decoration:underline}
+.ag-res{margin:6px 0 0;font-size:13px;color:var(--ink2)}
+.chip.peq{padding:2px 9px;font-size:12px}
+.proxima-cita{font-size:14px;color:var(--ink2);margin:14px 0 0;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.proxima-cita b{color:var(--ink)}
+@media (max-width:560px){.ag-item{padding:12px;gap:10px}.ag-fecha{flex-basis:46px;padding-right:8px}.ag-fecha b{font-size:22px}}
