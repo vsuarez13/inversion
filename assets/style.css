@@ -223,6 +223,7 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 /* Botón «Actualizar todo» de la portada */
 .act-todo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
 .act-todo .meta{flex:1;min-width:240px;margin:0}
+.act-aviso{display:inline-block;margin-top:4px;color:var(--acc);font-weight:600}
 .act-horas{flex-basis:100%;font-size:13px;color:var(--ink2);line-height:1.6}
 .act-horas b{color:var(--ink);font-weight:600}
 .peq-btn{padding:8px 14px;font-size:14px}
