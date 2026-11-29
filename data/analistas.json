@@ -418,5 +418,41 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/NVDA/analysis"
   }
+ },
+ "ES0126962069": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 0,
+   "buy": 1,
+   "hold": 0,
+   "sell": 0,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 0,
+    "buy": 1,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   }
+  ],
+  "n": 1,
+  "media": null,
+  "clave": "none",
+  "objetivo": {
+   "media": 1.45,
+   "alto": 1.45,
+   "bajo": 1.45,
+   "mediana": 1.45,
+   "moneda": "EUR"
+  },
+  "precio": 0.924,
+  "fecha": "2026-11-29T02:17+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/NXT.MC/analysis"
+  }
  }
 }
