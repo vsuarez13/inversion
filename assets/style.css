@@ -219,3 +219,7 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .an-hist th,.an-hist td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right;font-weight:500}
 .an-hist th:first-child,.an-hist td:first-child{text-align:left;color:var(--ink2)}
 @media (max-width:560px){.an-hist{font-size:11px}.an-hist th,.an-hist td{padding:4px 3px}}
+/* Botón «Actualizar todo» de la portada */
+.act-todo{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.act-todo .meta{flex:1;min-width:240px;margin:0}
+.peq-btn{padding:8px 14px;font-size:14px}

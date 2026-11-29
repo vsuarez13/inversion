@@ -216,7 +216,7 @@ def refrescar_analistas():
             if e.get("tipo") in ("etf", "fondo") or not e.get("yahoo"):
                 continue
             prev = todo.get(isin)
-            if prev and ahora - datetime.fromisoformat(prev["fecha"]) < timedelta(hours=20):
+            if not FORZAR and prev and ahora - datetime.fromisoformat(prev["fecha"]) < timedelta(hours=20):
                 continue
             try:
                 a = analistas_yahoo(e["yahoo"])
@@ -229,6 +229,36 @@ def refrescar_analistas():
         json.dump(todo, f, ensure_ascii=False, indent=1)
 
 
+FORZAR = os.environ.get("FORZAR") == "1"   # botón «Actualizar todo» de la web
+
+
+def refrescar_fichas():
+    """Renueva cada 7 días (o al pulsar «Actualizar todo») los ratios de las fichas automáticas."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from anadir_empresa import ficha
+    ruta = os.path.join(DATOS, "empresas_auto.json")
+    auto = leer("empresas_auto.json", {"empresas": {}})
+    hoy, hechas = datetime.now(timezone.utc).date(), []
+    for isin, e in list(auto["empresas"].items()):
+        f0 = (e.get("fuentes") or {}).get("yf", {}).get("fecha")
+        if not FORZAR and f0 and (hoy - datetime.fromisoformat(f0).date()) < timedelta(days=7):
+            continue
+        try:
+            n = ficha(isin, e["yahoo"])
+            if e.get("composicion") and not n.get("composicion"):
+                n["composicion"] = e["composicion"]
+            auto["empresas"][isin] = n
+            hechas.append(isin)
+            print("ficha renovada", isin)
+        except Exception as ex:
+            print("ficha ERROR", isin, ex, file=sys.stderr)
+        time.sleep(1)
+    if hechas:
+        with open(ruta, "w", encoding="utf-8") as f:
+            json.dump(auto, f, ensure_ascii=False, indent=1)
+    return hechas
+
+
 def refrescar_composiciones():
     ruta = os.path.join(DATOS, "empresas_auto.json")
     auto = leer("empresas_auto.json", {"empresas": {}})
@@ -237,7 +267,7 @@ def refrescar_composiciones():
         if e.get("tipo") not in ("etf", "fondo"):
             continue
         c = e.get("composicion")
-        if c and (hoy - datetime.fromisoformat(c["fecha"]).date()) < timedelta(days=7):
+        if not FORZAR and c and (hoy - datetime.fromisoformat(c["fecha"]).date()) < timedelta(days=7):
             continue
         try:
             n = composicion(e["yahoo"])
@@ -285,8 +315,12 @@ def main():
             time.sleep(1)
     with open(os.path.join(SALIDA, "_ls_ids.json"), "w", encoding="utf-8") as f:
         json.dump(ids, f, ensure_ascii=False, indent=1)
+    renovadas = refrescar_fichas()
     refrescar_composiciones()
     refrescar_analistas()
+    if FORZAR:
+        with open(os.path.join(RAIZ, "resultado.txt"), "a", encoding="utf-8") as f:
+            f.write("\nActualización completa hecha: %d fichas automáticas renovadas, analistas y composiciones al día." % len(renovadas))
     tasas = {}
     for m in ("USD", "GBP", "JPY", "HKD", "CHF", "SEK", "DKK", "NOK", "CAD", "AUD"):
         try:

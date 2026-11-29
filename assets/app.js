@@ -75,6 +75,9 @@
     cargarDatos.then(() => {
       const emp = DB.empresas;
       $("#base-lista").innerHTML = "<span>En tu base:</span>" + Object.keys(emp).map((k) => '<a class="chip" href="#/empresa/' + k + '">' + esc(emp[k].nombre) + "</a>").join("");
+      const t = "Actualizar todo", b = "Renueva ya los ratios de todas las fichas automáticas, la opinión de los analistas y la composición de los ETF y fondos (sin esperar a la actualización semanal o diaria).";
+      const urlTodo = "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b);
+      $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 30 min · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).</span>';
       if (portadaLista) return;
       portadaLista = true;
       $("#rangos").innerHTML = Grafico.RANGOS.map(([k, t]) => '<button type="button" data-r="' + k + '"' + (k === rangoAct ? ' class="on"' : "") + ">" + t + "</button>").join("");
@@ -180,8 +183,12 @@
     if (!isinValido(isin)) { cont.innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">ISIN no válido</h1><p class="intro">Revisa el código: ' + esc(isin) + "</p>"; return; }
     const base = DB.empresas[isin];
     if (base) {
-      const e = Object.assign({ origen: "base", isin, fuenteRatios: base.precio && base.precio.fuente }, base);
+      let e = Object.assign({ origen: "base", isin, fuenteRatios: base.precio && base.precio.fuente }, base);
       e.fuentes = Object.assign({}, base.fuentes);
+      // Empresas de EE. UU. guardadas automáticamente: los ratios se siguen leyendo en vivo de Finnhub
+      if (base.automatica && isin.startsWith("US") && !base.tipo) {
+        try { e = Object.assign(await empresaFinnhub(isin, base.yahoo || base.ticker), { origen: "base_vivo", automatica: true }); } catch (err) { /* si Finnhub falla, se usa la ficha guardada */ }
+      }
       try {
         const d = await Grafico.cargar(isin);
         e.precio = { v: d.ultimo_original, v_eur: d.ultimo, moneda: d.moneda_original, fecha: d.actualizado, fuente: "yfp", cambio_pct: d.cierre_anterior ? (d.ultimo / d.cierre_anterior - 1) * 100 : null };
@@ -213,6 +220,7 @@
     return '<a class="btn" href="' + urlPeticion(isin, nombre) + '" target="_blank" rel="noopener">Guardar en mi base</a>';
   }
   function botonesGitHub(isin, nombre, modo) {
+    if (modo === "vivo") return '<div class="acciones"><a class="btn sec" href="#/">Volver a mercados</a></div>';
     const repo = C.repo || "";
     const t = modo === "actualizar" ? "Actualizar: " + nombre + " (" + isin + ")" : "Añadir a mi base: " + nombre + " (" + isin + ")";
     const b = (modo === "actualizar" ? "Por favor, actualiza la ficha de " : "Por favor, añade a la base la empresa ") + nombre + " con ISIN " + isin + ".";
@@ -276,7 +284,7 @@
     h += '<div class="e-cab"><div><h1 class="tit">' + esc(e.nombre) + "</h1>";
     h += '<p class="e-meta"><span>ISIN <b>' + esc(e.isin) + "</b></span><span>Ticker <b>" + esc(e.ticker) + "</b></span>" + (e.bolsa ? "<span>" + esc(e.bolsa) + "</span>" : "") + (e.pais ? "<span>" + esc(e.pais) + "</span>" : "") + "<span>Sector: <b>" + esc(sec.nombre) + "</b>" + (e.industria ? " (" + esc(e.industria) + ")" : "") + "</span></p>";
     if (e.descripcion) h += '<p class="e-desc">' + esc(e.descripcion) + "</p>";
-    h += e.origen === "finnhub" ? '<span class="etiqueta vivo">Datos en vivo · Finnhub</span>' : '<span class="etiqueta">Ficha de tu base · actualizada el ' + esc(fechaES(fR.fecha)) + "</span>";
+    h += e.origen === "finnhub" ? '<span class="etiqueta vivo">Datos en vivo · Finnhub</span>' : e.origen === "base_vivo" ? '<span class="etiqueta vivo">En tu base · ratios en vivo de Finnhub</span>' : '<span class="etiqueta">Ficha de tu base · actualizada el ' + esc(fechaES(fR.fecha)) + "</span>";
     h += "</div>";
     if (e.precio) {
       const p = e.precio, fp = e.fuentes[p.fuente] || {};
@@ -346,8 +354,8 @@
 
     // Fuentes
     h += '<div class="fuentes"><h2>Fuentes de esta ficha</h2><ul>' + Object.values(e.fuentes).map((f) => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + "</a>" + (f.fecha ? " · " + esc(fechaFuente(f)) : "") + "</li>").join("") + "</ul></div>";
-    h += botonesGitHub(e.isin, e.nombre, e.origen === "base" ? "actualizar" : null).replace("Añadir a mi base", e.origen === "finnhub" ? "Guardar en mi base" : "Añadir a mi base");
-    if (e.origen === "finnhub") h = h.replace('<div class="acciones">', '<div class="acciones"><button type="button" class="btn sec" id="refrescar">Refrescar datos</button>');
+    h += botonesGitHub(e.isin, e.nombre, e.origen === "base" ? "actualizar" : e.origen === "base_vivo" ? "vivo" : null).replace("Añadir a mi base", e.origen === "finnhub" ? "Guardar en mi base" : "Añadir a mi base");
+    if (e.origen === "finnhub" || e.origen === "base_vivo") h = h.replace('<div class="acciones">', '<div class="acciones"><button type="button" class="btn sec" id="refrescar">Refrescar datos</button>');
 
     $("#empresa").innerHTML = h;
     trasPintar(e);
