@@ -297,3 +297,7 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .comp-tabla tr.sector td{color:var(--ink2);font-style:italic}
 .comp-tabla a{color:var(--ink)}
 .s-ojo{color:#ecc48f;background:rgba(224,176,114,.08);border-left:3px solid #e0b072;padding:8px 12px;border-radius:6px}
+/* PER de control */
+.control-per{font-size:12.5px;margin:8px 0 0;padding:7px 10px;border-radius:8px}
+.control-per.ok{color:var(--ink2)}
+.control-per.mal{color:#ecc48f;background:rgba(224,176,114,.10);border:1px solid rgba(224,176,114,.35)}

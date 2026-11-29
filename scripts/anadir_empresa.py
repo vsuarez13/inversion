@@ -93,7 +93,7 @@ FILAS = {"Market Cap": "cap", "Enterprise Value": "ev", "Trailing P/E": "per_ttm
          "Enterprise Value/EBITDA": "ev_ebitda", "Profit Margin": "margen_neto", "Operating Margin (ttm)": "margen_operativo",
          "Return on Equity (ttm)": "roe", "Revenue (ttm)": "ingresos", "Gross Profit (ttm)": "bruto", "EBITDA": "ebitda",
          "Total Debt (mrq)": "deuda", "Total Debt/Equity (mrq)": "deuda_patrimonio", "Current Ratio (mrq)": "liquidez",
-         "Levered Free Cash Flow (ttm)": "fcf", "Beta (5Y Monthly)": "beta", "52 Week Change": "var_52s",
+         "Levered Free Cash Flow (ttm)": "fcf", "Net Income Avi to Common (ttm)": "beneficio", "Diluted EPS (ttm)": "bpa", "Beta (5Y Monthly)": "beta", "52 Week Change": "var_52s",
          "Trailing Annual Dividend Yield": "rent_dividendo", "Payout Ratio": "payout"}
 
 
@@ -138,6 +138,16 @@ def ratios_desde_pagina(pg):
     R["deuda_ebitda"] = round(pg["deuda"] / eb, 2) if pg.get("deuda") is not None and eb and eb > 0 else None
     R["margen_fcf"] = round(pg["fcf"] / ing * 100, 3) if pg.get("fcf") is not None and ing else None
     return R
+
+
+def control_per(pg, info):
+    """PER de control con las cifras de la propia tabla de Yahoo: capitalización / beneficio neto atribuible (12 meses).
+    Solo si la cotización y las cuentas están en la misma moneda (si no, habría que convertir)."""
+    mon = lambda m: {"GBp": "GBP", "GBX": "GBP", "ILA": "ILS", "ZAc": "ZAR"}.get(m or "", m or "")
+    cap, ben = pg.get("cap"), pg.get("beneficio")
+    if not cap or not ben or ben <= 0 or mon(info.get("currency")) != mon(info.get("financialCurrency") or info.get("currency")):
+        return None
+    return {"per": round(cap / ben, 2), "cap": cap, "beneficio": ben, "bpa": pg.get("bpa"), "moneda": mon(info.get("financialCurrency") or info.get("currency"))}
 
 
 def ficha(isin, sym):
@@ -193,6 +203,10 @@ def ficha(isin, sym):
         print("página Yahoo no disponible", sym, ex)
     R = f["ratios"]
     if pg:
+        try:
+            f["control_per"] = control_per(pg, info)
+        except Exception:
+            f["control_per"] = None
         # Mismos valores que la tabla «Estadísticas» de Yahoo; lo que no está en la tabla se calcula con sus propias cifras
         mapa = {"per_ttm": "per_ttm", "per_fwd": "per_fwd", "peg": "peg", "ev_ebitda": "ev_ebitda", "ev_ventas": "ev_ventas", "p_ventas": "p_ventas",
                 "p_vc": "p_vc", "margen_neto": "margen_neto", "margen_operativo": "margen_operativo", "roe": "roe", "deuda_patrimonio": "deuda_patrimonio",

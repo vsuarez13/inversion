@@ -334,7 +334,7 @@
         e.ratios = Object.assign({}, base.ratios);
         Object.keys(ry.ratios).forEach((k) => { if (ry.ratios[k] != null) e.ratios[k] = ry.ratios[k]; else if (e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
         Object.keys(e.ratios).forEach((k) => { if (!(k in ry.ratios) && e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
-        e.fuentes.yf = ry.fuente; e.fuenteRatios = "yf"; e.calculados = ry.calculados;
+        e.fuentes.yf = ry.fuente; e.fuenteRatios = "yf"; e.calculados = ry.calculados; e.control_per = ry.control_per;
       } else if (base.automatica) e.fuenteRatios = "yf";
       try {
         const d = await Grafico.cargar(isin);
@@ -574,6 +574,14 @@
         h += '<article class="ratio" id="r-' + k + '"><div class="ratio-cab"><span class="ratio-nom">' + esc(def.nombre) + '</span><span class="ratio-val' + (txt ? "" : " na") + '">' + (txt || "Sin dato") + "</span></div>";
         h += '<p class="ratio-exp">' + esc(def.que_es) + "</p>";
         if (txt) h += S ? (barraSector(k, v, S) + veredictoSector(k, v, S)) : (barra(v, rg) + veredicto(k, v, rg));
+        if (k === "per_ttm" && e.control_per && v > 0) {
+          const cp = e.control_per, dif = (v / cp.per - 1) * 100;
+          const mill = (x) => nf((aEUR(x, cp.moneda) != null ? aEUR(x, cp.moneda) : x) / 1e6, 0) + (aEUR(x, cp.moneda) != null ? " M€" : " M " + esc(cp.moneda));
+          h += Math.abs(dif) > 10
+            ? '<p class="control-per mal">⚠ <b>Cifras de Yahoo no coherentes.</b> Con su propia capitalización (' + mill(cp.cap) + ") y su beneficio neto de 12 meses (" + mill(cp.beneficio) + ") el PER sería <b>" + nf(cp.per, 1) + "x</b>, no " + nf(v, 1) + "x" +
+              (cp.bpa ? " (Yahoo usa un BPA de " + nf(cp.bpa, 2) + ")" : "") + ". Otras webs, como Investing, suelen calcularlo así. Contrástalo con las cuentas de la empresa.</p>"
+            : '<p class="control-per ok">✓ Comprobado: capitalización ÷ beneficio neto de 12 meses da ' + nf(cp.per, 1) + "x, coherente con el PER de Yahoo.</p>";
+        }
         h += '<details class="mas"><summary>Cómo leerlo</summary><p>' + esc(def.como_leer) + "</p>" + (def.ojo ? "<p><b>Ojo:</b> " + esc(def.ojo) + "</p>" : "") + "</details>";
         const fK = (e.fuenteDe && e.fuenteDe[k] && e.fuentes[e.fuenteDe[k]]) || fR;
         h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fK)) + (fK !== fR ? " · " + esc(fK.nombre || "") : "") + ((e.calculados || []).includes(k) && fK === fR ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fK.url ? '<a class="fuente-btn" href="' + esc(fK.url) + '" target="_blank" rel="noopener" title="' + esc(fK.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";

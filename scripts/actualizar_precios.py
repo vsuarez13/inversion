@@ -318,7 +318,7 @@ def refrescar_fichas():
         try:
             n = ficha(isin, e["yahoo"])
             if n.get("calculados"):   # solo si se pudo leer la tabla de la página
-                ry[isin] = {"ratios": n["ratios"], "calculados": n["calculados"], "fuente": n["fuentes"]["yf"], "fecha": hoy.isoformat()}
+                ry[isin] = {"ratios": n["ratios"], "calculados": n["calculados"], "fuente": n["fuentes"]["yf"], "fecha": hoy.isoformat(), "control_per": n.get("control_per")}
                 hechas.append(isin)
                 print("ratios Yahoo", isin)
         except Exception as ex:
@@ -558,6 +558,15 @@ def verificar(errores):
                 av(isin, "Hoy no se ha podido leer la tabla de ratios de Yahoo; se muestran los del %s." % (fes(fecha) if fecha else "último día disponible"))
             elif archivo == "empresas_auto.json" and not e.get("calculados"):
                 av(isin, "Los ratios de esta ficha no salen de la tabla «Estadísticas» de Yahoo: pide su actualización.")
+    # 9. PER de control: capitalización / beneficio neto de la misma tabla de Yahoo frente al PER que publica Yahoo
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():
+            if e.get("tipo"):
+                continue
+            src = ry.get(isin) if archivo == "empresas.json" else e
+            cp, per = (src or {}).get("control_per"), ((src or {}).get("ratios") or {}).get("per_ttm")
+            if cp and per and per > 0 and abs(per / cp["per"] - 1) > 0.10:
+                av(isin, "Yahoo publica un PER de %s, pero con su propia capitalización y su beneficio neto de 12 meses sale %s: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo." % (es(per, False, 1) + "x", es(cp["per"], False, 1) + "x"))
     out = {"fecha": ahora.isoformat(timespec="minutes"), "comprobados": {"series": n_series, "fichas": n_fichas},
            "errores": errores, "avisos": avisos}
     with open(os.path.join(DATOS, "verificacion.json"), "w", encoding="utf-8") as f:
