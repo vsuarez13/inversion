@@ -48,8 +48,8 @@
     "fuente": "sa"
    },
    "notas": [
-    "Tiene más caja que deuda: 1.170 M€ de caja neta, así que el riesgo de la deuda es menor de lo que sugiere Deuda/EBITDA (bruta).",
-    "El margen de flujo de caja libre (33 %) es excepcional, probablemente por anticipos de clientes en contratos de defensa; no hay que esperar que se repita cada año."
+    "Tiene más caja que deuda: según la tabla de Yahoo su valor de empresa (9.150 M€) es inferior a su capitalización (10.030 M€), así que el riesgo de la deuda es menor de lo que sugiere Deuda/EBITDA (calculado con deuda bruta).",
+    "El flujo de caja libre de los últimos 12 meses es ligeramente negativo (margen FCF −1,6 %): en defensa los cobros dependen mucho de los anticipos de grandes contratos y varían bastante de un año a otro."
    ],
    "fuentes": {
     "sa": {
@@ -112,8 +112,7 @@
     "fuente": "sa"
    },
    "notas": [
-    "Los datos de Stockanalysis para Vetoquinol son del 11/09/2026: es una empresa pequeña y su ficha se actualiza con menos frecuencia. Se refrescará en la próxima actualización.",
-    "Su valor de empresa (694 M€) es menor que su capitalización (900 M€): tiene caja neta.",
+    "Su valor de empresa (819 M€) es menor que su capitalización (1.040 M€): tiene caja neta.",
     "Pocos analistas la siguen (4) y la familia controla la mayoría del capital: poca liquidez en bolsa."
    ],
    "fuentes": {
@@ -178,9 +177,8 @@
     "fuente": "sa"
    },
    "notas": [
-    "El PER de los últimos 12 meses (5,2), el margen neto (43 %) y el ROE (46 %) están inflados por un beneficio extraordinario: no reflejan el negocio recurrente. Usa el PER forward (21,3). Con el beneficio ajustado del año fiscal 2026 (110,3 peniques por acción) sale un PER de unas 21 veces.",
-    "Datos de Stockanalysis del 08/10/2026; precio en libras (cotiza en peniques).",
-    "Margen bruto no aplicable: Stockanalysis lo muestra como 100 %, una cifra que no tiene sentido para este negocio."
+    "El PER de los últimos 12 meses (4,9), el margen neto (43 %) y el ROE (46 %) están inflados por un beneficio extraordinario: no reflejan el negocio recurrente. Es más representativo el PER forward (20,9). Con el beneficio ajustado del año fiscal 2026 (110,3 peniques por acción) y la cotización actual (2.132 peniques) sale un PER de unas 19 veces.",
+    "Cotiza en peniques; la web muestra el precio convertido."
    ],
    "fuentes": {
     "sa": {
@@ -243,8 +241,8 @@
     "fuente": "sa"
    },
    "notas": [
-    "Deuda neta de 24.270 M€: alta, pero habitual en el sector por los contratos largos y los activos de infraestructura.",
-    "El payout cercano al 98 % está calculado sobre beneficio contable; la empresa lo cubre con caja recurrente, pero deja poco margen."
+    "Deuda alta (Deuda bruta/EBITDA de 5,9 con las cifras de Yahoo), pero habitual en el sector por los contratos largos y los activos de infraestructura.",
+    "El payout del 87 % está calculado sobre beneficio contable; la empresa lo cubre con caja recurrente, pero deja poco margen."
    ],
    "fuentes": {
     "sa": {
@@ -307,9 +305,10 @@
     "fuente": "sa"
    },
    "notas": [
-    "Deuda neta de 5.090 M€. Su Deuda/EBITDA de 5,5 es alta para un negocio normal, pero habitual en redes reguladas con ingresos garantizados.",
-    "Muy sensible a los tipos de interés: con el BCE subiendo, el sector ha bajado.",
-    "Datos de Stockanalysis del 04/10/2026."
+    "Ojo con el EV/EBITDA (6,8): Yahoo muestra un valor de empresa (9.200 M€) igual a la capitalización, sin sumar la deuda neta, aunque su propia tabla recoge unos 6.070 M€ de deuda total. Sumando esa deuda, el EV/EBITDA real ronda las 12–13 veces. Lo mismo pasa con EV/ventas.",
+    "Su Deuda/EBITDA de 5,3 es alta para un negocio normal, pero habitual en redes reguladas con ingresos garantizados.",
+    "El flujo de caja libre es negativo (margen FCF −33 %) por el fuerte plan de inversión en la red; no indica un problema de rentabilidad del negocio.",
+    "Muy sensible a los tipos de interés, como el resto de utilities reguladas."
    ],
    "fuentes": {
     "sa": {
@@ -372,10 +371,9 @@
     "fuente": "sa"
    },
    "notas": [
-    "Ha subido un 57 % en un año con el repunte del petróleo (el sector energía lleva +62,6 % en 12 meses): sus múltiplos bajos dependen de que el precio del crudo se mantenga.",
-    "Beta de 0,09: en el último año se ha movido casi sin relación con el mercado, porque la marca el precio del petróleo, no la bolsa.",
-    "Deuda neta de 27.310 M€, cómoda para su tamaño (Deuda/EBITDA 1,6).",
-    "Datos de Stockanalysis del 23/10/2026."
+    "Ha subido un 39 % en un año con el repunte del petróleo: sus múltiplos bajos dependen de que el precio del crudo se mantenga.",
+    "Beta de 0,04: en los últimos años se ha movido casi sin relación con el mercado, porque la marca el precio del petróleo, no la bolsa.",
+    "Deuda cómoda para su tamaño: Deuda bruta/EBITDA de 1,3 y valor de empresa unos 25.500 M€ por encima de la capitalización."
    ],
    "fuentes": {
     "sa": {
