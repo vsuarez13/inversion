@@ -259,6 +259,99 @@ def refrescar_fichas():
     return hechas
 
 
+# ---------- Agenda: fechas de resultados, dividendos y noticias de resultados (Yahoo Finance) ----------
+import re
+MEDIOS_FIABLES = ["reuters", "investing.com", "bloomberg", "business wire", "globenewswire", "pr newswire", "europa press", "associated press",
+                  "financial times", "marketwatch", "barron", "cnbc", "wall street journal", "dow jones", "the guardian", "yahoo finance", "afp", "efe"]
+TEMA = re.compile(r"earnings|results|quarter|\bq[1-4]\b|guidance|outlook|forecast|target|dividend|capital markets|investor day|profit|revenue|sales|"
+                  r"buyback|beneficio|resultados|dividendo|ventas|ingresos|objetivos|previsi", re.I)
+
+
+def fecha_txt(v):
+    try:
+        return v.isoformat()
+    except Exception:
+        return str(v) if v is not None else None
+
+
+def agenda_empresa(isin, e):
+    t = yf.Ticker(e["yahoo"])
+    info = t.info or {}
+    moneda = info.get("financialCurrency") or info.get("currency")
+    out = {"nombre": e["nombre"], "yahoo": e["yahoo"], "moneda": moneda, "proximos": [], "historico": [], "noticias": [],
+           "fuente": {"nombre": "Yahoo Finance · calendario", "url": "https://finance.yahoo.com/quote/" + e["yahoo"] + "/"}}
+    cal = {}
+    try:
+        cal = t.calendar or {}
+    except Exception:
+        pass
+    ahora = datetime.now(timezone.utc)
+    try:
+        ed = t.get_earnings_dates(limit=12)
+        if ed is not None:
+            for f, fila in ed.iterrows():
+                fu = f.to_pydatetime().astimezone(timezone.utc)
+                num = lambda k: (None if fila.get(k) != fila.get(k) or fila.get(k) is None else round(float(fila.get(k)), 4))
+                d = {"fecha": fu.isoformat(timespec="minutes"), "bpa_est": num("EPS Estimate"), "bpa_real": num("Reported EPS"), "sorpresa": num("Surprise(%)")}
+                if fu > ahora:
+                    loc = f.to_pydatetime()
+                    d["tipo"] = "resultados"
+                    d["hora_estimada"] = loc.hour == 11 and loc.minute == 0   # Yahoo pone 11:00 (Nueva York) cuando aún no hay hora oficial
+                    if fu.date().isoformat() == fecha_txt((cal.get("Earnings Date") or [None])[0]):
+                        d["ingresos_est"] = cal.get("Revenue Average"); d["bpa_alto"] = cal.get("Earnings High"); d["bpa_bajo"] = cal.get("Earnings Low")
+                    out["proximos"].append(d)
+                elif d["bpa_real"] is not None:
+                    out["historico"].append(d)
+    except Exception as ex:
+        print("agenda fechas ERROR", isin, ex, file=sys.stderr)
+    out["proximos"].sort(key=lambda x: x["fecha"])
+    out["proximos"] = out["proximos"][:2]
+    out["historico"] = out["historico"][:4]
+    for clave, tipo in (("Ex-Dividend Date", "ex_dividendo"), ("Dividend Date", "pago_dividendo")):
+        if cal.get(clave):
+            out["proximos"].append({"tipo": tipo, "fecha": fecha_txt(cal[clave]), "dividendo": info.get("dividendRate") or info.get("lastDividendValue")})
+    nombre_corto = re.split(r"[ ,.]", e["nombre"])[0].lower()
+    try:
+        for n in (t.news or [])[:30]:
+            c = n.get("content") or n
+            medio = ((c.get("provider") or {}).get("displayName") or "")
+            tit, res = c.get("title") or "", c.get("summary") or ""
+            url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url") or "")
+            if not url.startswith("https://") or not any(m in medio.lower() for m in MEDIOS_FIABLES):
+                continue
+            if nombre_corto not in (tit + " " + res).lower() and e["yahoo"].split(".")[0].lower() not in tit.lower():
+                continue
+            if not TEMA.search(tit + " " + res):
+                continue
+            out["noticias"].append({"titulo": tit, "resumen": res[:400], "fecha": c.get("pubDate"), "medio": medio, "url": url})
+    except Exception as ex:
+        print("agenda noticias ERROR", isin, ex, file=sys.stderr)
+    return out
+
+
+def refrescar_agenda():
+    ruta = os.path.join(DATOS, "agenda.json")
+    ag = leer("agenda.json", {"empresas": {}})
+    ahora = datetime.now(timezone.utc)
+    if not FORZAR and ag.get("actualizado") and ahora - datetime.fromisoformat(ag["actualizado"]) < timedelta(hours=20):
+        return
+    nuevo = {}
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():
+            if e.get("tipo") in ("etf", "fondo") or not e.get("yahoo") or isin in nuevo:
+                continue
+            try:
+                nuevo[isin] = agenda_empresa(isin, e)
+                print("agenda", isin, len(nuevo[isin]["proximos"]), len(nuevo[isin]["noticias"]))
+            except Exception as ex:
+                print("agenda ERROR", isin, ex, file=sys.stderr)
+                if isin in ag.get("empresas", {}):
+                    nuevo[isin] = ag["empresas"][isin]
+            time.sleep(1)
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump({"actualizado": ahora.isoformat(timespec="minutes"), "empresas": nuevo}, f, ensure_ascii=False, indent=1)
+
+
 def refrescar_composiciones():
     ruta = os.path.join(DATOS, "empresas_auto.json")
     auto = leer("empresas_auto.json", {"empresas": {}})
@@ -318,6 +411,7 @@ def main():
     renovadas = refrescar_fichas()
     refrescar_composiciones()
     refrescar_analistas()
+    refrescar_agenda()
     if FORZAR:
         with open(os.path.join(RAIZ, "resultado.txt"), "a", encoding="utf-8") as f:
             f.write("\nActualización completa hecha: %d fichas automáticas renovadas, analistas y composiciones al día." % len(renovadas))
