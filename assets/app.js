@@ -313,7 +313,7 @@
     }
     try {
       const r = await buscarFinnhub(isin);
-      if (!r) { cont.innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">No encontrada</h1><p class="intro">No he encontrado ninguna empresa con el ISIN ' + esc(isin) + ".</p>" + botonesGitHub(isin, isin); return; }
+      if (!r) { cont.innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">No encontrada</h1><p class="intro">No he encontrado ninguna empresa con el ISIN ' + esc(isin) + ".</p>" + botonesGitHub(isin, isin, "anadir"); return; }
       guardarReciente(isin, r.description);
       const esUS = isin.startsWith("US") || !r.symbol.includes(".");
       if (esUS) {
@@ -339,17 +339,17 @@
     const t = modo === "actualizar" ? "Actualizar: " + nombre + " (" + isin + ")" : "Añadir a mi base: " + nombre + " (" + isin + ")";
     const b = (modo === "actualizar" ? "Por favor, actualiza la ficha de " : "Por favor, añade a la base la empresa ") + nombre + " con ISIN " + isin + ".";
     const url = "https://github.com/" + repo + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b) + "&labels=" + encodeURIComponent(modo === "actualizar" ? "actualizar" : "añadir");
-    return '<div class="acciones"><a class="btn" href="' + url + '" target="_blank" rel="noopener">' + (modo === "actualizar" ? "Pedir actualización" : "Añadir a mi base") + '</a><a class="btn sec" href="#/">Volver a mercados</a></div>';
+    return '<div class="acciones"><a class="btn" href="' + url + '" target="_blank" rel="noopener">' + (modo === "actualizar" ? "Pedir actualización" : "Guardar en mi base") + '</a><a class="btn sec" href="#/">Volver a mercados</a></div>';
   }
 
   function pintarBasica(isin, r) {
     const tv = tvDesdeSimbolo(r.symbol);
     $("#empresa").innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">' + esc(r.description) + "</h1>" +
       '<p class="e-meta"><span>ISIN <b>' + esc(isin) + "</b></span><span>Ticker <b>" + esc(r.symbol) + "</b></span></p>" +
-      '<div class="notas"><p><b>Ficha pendiente.</b> Esta empresa todavía no está en tu base y el plan gratuito de Finnhub no da ratios de empresas fuera de EE. UU. Pulsa «Añadir a mi base»: en unos 2–3 minutos se crea automáticamente su ficha con gráfico y ratios de Yahoo Finance (luego la reviso y contrasto). Recarga la página pasado ese tiempo.</p></div>' +
-      '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(tv, isin) + botonesGitHub(isin, r.description) +
+      '<div class="notas"><p><b>Ficha pendiente.</b> Esta empresa todavía no está en tu base y el plan gratuito de Finnhub no da ratios de empresas fuera de EE. UU. Pulsa «Guardar en mi base» en el recuadro del gráfico: en unos 3 minutos se crea su ficha con gráfico y ratios de Yahoo Finanzas.</p></div>' +
+      '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(tv, isin) + botonesGitHub(isin, r.description, "vivo") +
       '<div class="fuentes"><h2>Fuentes</h2><ul><li><a href="https://finnhub.io/" rel="noopener" target="_blank">Finnhub</a>: identificación por ISIN, consultado el ' + esc(ahoraES()) + '.</li><li><a href="https://www.tradingview.com/symbols/' + esc(tv.replace(":", "-")) + '/" rel="noopener" target="_blank">TradingView</a>: gráfico en vivo.</li></ul></div>';
-    $("#tv-emp").innerHTML = '<div class="g-sin"><p>Gráfico disponible en cuanto la añadas a tu base (unos 3 minutos).</p>' + botonGuardar(isin, r.description) + "</div>";
+    $("#tv-emp").innerHTML = '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finanzas (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(isin, r.description) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>';
   }
 
   function enlaceTV(tv, isin) {
@@ -411,7 +411,6 @@
         ' · <a href="' + esc(fp.url) + '" target="_blank" rel="noopener">Fuente ↗</a></div>';
       const mc = e.ratios.cap_bursatil != null ? aEUR(e.ratios.cap_bursatil, e.divisa === "GBp" ? "GBP" : e.divisa) : null, ev = e.ratios.ev != null ? aEUR(e.ratios.ev, e.divisa === "GBp" ? "GBP" : e.divisa) : null;
       if (mc) h += '<div class="peq">Capitalización: ' + nf(mc / 1000, 2) + " mil millones €" + (ev ? " · Valor de empresa (EV): " + nf(ev / 1000, 2) + " mil millones €" : "") + "</div>";
-      if (e.origen === "finnhub") h += '<div style="margin-top:12px">' + botonGuardar(e.isin, e.nombre) + "</div>";
       h += '<div class="peq ls-precio" id="precio-ls" hidden></div></div>';
     }
     h += "</div>";
@@ -470,7 +469,7 @@
 
     // Fuentes
     h += '<div class="fuentes"><h2>Fuentes de esta ficha</h2><ul>' + Object.values(e.fuentes).map((f) => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + "</a>" + (f.fecha ? " · " + esc(fechaFuente(f)) : "") + "</li>").join("") + "</ul></div>";
-    h += botonesGitHub(e.isin, e.nombre, e.origen === "base" ? "actualizar" : e.origen === "base_vivo" ? "vivo" : null).replace("Añadir a mi base", e.origen === "finnhub" ? "Guardar en mi base" : "Añadir a mi base");
+    h += botonesGitHub(e.isin, e.nombre, e.origen === "base" ? "actualizar" : "vivo");
     if (e.origen === "finnhub" || e.origen === "base_vivo") h = h.replace('<div class="acciones">', '<div class="acciones"><button type="button" class="btn sec" id="refrescar">Refrescar datos</button>');
 
     $("#empresa").innerHTML = h;
@@ -560,7 +559,7 @@
       sel.onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; store.set("fuentePrecio", b.dataset.f); marcarF(b.dataset.f); dibujar(b.dataset.f); };
     }).catch(() => dibujar("origen").then((ok) => {
       if (!ok) $("#tv-emp").innerHTML = e.origen === "finnhub"
-        ? '<div class="g-sin"><p>Esta empresa aún no está en tu base, así que no tiene gráfico. Guárdala y en unos 3 minutos tendrás aquí su gráfico en euros (recarga la página).</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
+        ? '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finanzas (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
         : '<p class="g-sin">El gráfico se genera en la próxima actualización de datos (cada 30 min).</p>';
     }));
     const rb = $("#refrescar"); if (rb) rb.onclick = () => empresa(e.isin);
