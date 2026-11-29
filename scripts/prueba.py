@@ -1,23 +1,18 @@
-import json, time
-import yfinance as yf
-from yfinance.data import YfData
+import re, html
+from curl_cffi import requests
 out = []
 def log(*a): out.append(" ".join(str(x) for x in a))
-T = ["trailingMarketCap", "trailingEnterpriseValue", "trailingPeRatio", "trailingForwardPeRatio", "trailingPegRatio", "trailingPsRatio", "trailingPbRatio",
-     "trailingEnterprisesValueRevenueRatio", "trailingEnterprisesValueEBITDARatio"]
-for s in ["NXT.MC", "IDR.MC", "NVDA", "GNS.L"]:
-    t = yf.Ticker(s); i = t.info
-    log(s, "INFO", {k: i.get(k) for k in ("trailingPE", "forwardPE", "trailingEps", "priceToBook", "priceToSalesTrailing12Months", "enterpriseToEbitda", "enterpriseToRevenue", "marketCap", "enterpriseValue", "currentPrice", "trailingPegRatio")})
-    try:
-        d = YfData(session=None)
-        now = int(time.time())
-        url = "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/%s?symbol=%s&type=%s&period1=%d&period2=%d" % (s, s, ",".join(T), now - 86400 * 10, now + 86400)
-        r = d.cache_get(url=url) if hasattr(d, "cache_get") else d.get(url=url)
-        j = r.json()
-        for res in j["timeseries"]["result"]:
-            typ = res["meta"]["type"][0]
-            vals = res.get(typ) or []
-            log("  ", typ, [(v.get("asOfDate"), (v.get("reportedValue") or {}).get("raw")) for v in vals if v][-3:])
-    except Exception as e:
-        log(s, "TS ERR", repr(e)[:300])
+for s in ["NXT.MC", "IDR.MC"]:
+    for base in ["https://finance.yahoo.com", "https://es.finance.yahoo.com"]:
+        try:
+            r = requests.get(base + "/quote/%s/key-statistics/" % s, impersonate="chrome", timeout=30)
+            b = r.text
+            log(s, base, r.status_code, len(b))
+            filas = re.findall(r"<tr[^>]*>(.*?)</tr>", b, re.S)
+            for f in filas[:60]:
+                celdas = [html.unescape(re.sub(r"<[^>]+>", " ", c)).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", f, re.S)]
+                celdas = [re.sub(r"\s+", " ", c) for c in celdas]
+                if celdas: log("   ", celdas[:4])
+        except Exception as e:
+            log(s, base, "ERR", repr(e)[:200])
 open("data/_prueba.txt", "w").write("\n".join(out))
