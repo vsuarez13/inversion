@@ -82,11 +82,15 @@ def descargar(simbolo):
     try:  # la cotización de Yahoo (la misma que muestra su web); fast_info se calcula con la serie diaria y podría heredar sus huecos
         cot = t.info or {}
         pc = cot.get("regularMarketPreviousClose") or cot.get("previousClose")
-        cierre_anterior = round(float(pc), 4) if pc else None
+        # en los futuros Yahoo cambia de «sesión» al reabrir (domingo noche): ahí vale más el cierre diario anterior
+        cierre_anterior = round(float(pc), 4) if pc and not simbolo.endswith("=F") else None
     except Exception:
         pass
     if cierre_anterior is None and previos:
         cierre_anterior = round(previos[-1], 4)
+    # momento de ese cierre anterior (para convertirlo a euros con el tipo de cambio de ese día)
+    t_previos = [ts for ts, v in diario if datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() < dia_sesion] if tz else []
+    t_cierre_anterior = t_previos[-1] if t_previos else None
     try:  # el último precio oficial (incluye el cierre aunque falte la última vela de 5 minutos)
         lp = cot.get("regularMarketPrice") or fi.get("lastPrice")
         if lp and intradia:
@@ -94,7 +98,7 @@ def descargar(simbolo):
     except Exception:
         pass
     return {
-        "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior,
+        "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior, "t_cierre_anterior": t_cierre_anterior,
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
         "fuente": "Yahoo Finance", "url": "https://es.finance.yahoo.com/quote/" + simbolo,
     }
@@ -141,10 +145,16 @@ def convertir(d):
     d["diario"] = a_euros(d["diario"], dia, ultima_tasa)
     d["semana"] = a_euros(d["semana"], sem or dia, ultima_tasa)
     d["intradia"] = a_euros(d["intradia"], intra or dia, ultima_tasa)
-    d["ultimo"] = d["intradia"][-1][1] if d["intradia"] else d["diario"][-1][1]
+    # último precio y cierre anterior: los oficiales de Yahoo, cada uno al tipo de cambio de su momento
+    ult = d["ultimo"] * factor
+    d["ultimo"] = round(ult / ultima_tasa, 4) if d["intradia"] else (d["diario"][-1][1] if d["diario"] else round(ult / ultima_tasa, 4))
+    if d["intradia"]:
+        d["intradia"][-1][1] = d["ultimo"]
     if d["cierre_anterior"] is not None:
-        previa = [x for x in d["diario"] if x[0] < (d["intradia"][0][0] if d["intradia"] else d["diario"][-1][0])]
-        d["cierre_anterior"] = previa[-1][1] if previa else round(d["cierre_anterior"] * factor / ultima_tasa, 4)
+        tc = d.get("t_cierre_anterior")
+        # el cierre de ese día: tipo de cambio del final de esa jornada (hasta ~20 h después del inicio del día)
+        tasa = next((v for t, v in reversed(dia) if tc is not None and t <= tc + 20 * 3600), ultima_tasa)
+        d["cierre_anterior"] = round(d["cierre_anterior"] * factor / tasa, 4)
     d["tipo_cambio"] = {"par": "EUR/" + moneda, "valor": ultima_tasa}
     d["divisa"] = "EUR"
     return d
