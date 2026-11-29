@@ -154,9 +154,11 @@ def convertir(d):
     d["intradia"] = a_euros(d["intradia"], intra or dia, ultima_tasa)
     # último precio y cierre anterior: los oficiales de Yahoo, cada uno al tipo de cambio de su momento
     ult = d["ultimo"] * factor
-    d["ultimo"] = round(ult / ultima_tasa, 4) if d["intradia"] else (d["diario"][-1][1] if d["diario"] else round(ult / ultima_tasa, 4))
+    d["ultimo"] = round(ult / ultima_tasa, 4)   # precio de ahora al tipo de cambio de ahora (con o sin datos intradía)
     if d["intradia"]:
         d["intradia"][-1][1] = d["ultimo"]
+    elif d["diario"] and d.get("ultima_hora") and d["diario"][-1][0] >= d["ultima_hora"] - 86400:
+        d["diario"][-1][1] = d["ultimo"]
     if d["cierre_anterior"] is not None:
         tc = d.get("t_cierre_anterior")
         # el cierre de ese día: tipo de cambio del final de esa jornada (hasta ~20 h después del inicio del día)
@@ -443,6 +445,18 @@ def refrescar_composiciones():
 
 
 # ---------- Comprobación automática: ¿cuadran nuestras cifras con las de Yahoo? ----------
+def es(v, signo=False, dec=2):
+    t = ("%+." if signo else "%.") + str(dec) + "f"
+    return (t % v).replace(".", ",")
+
+
+def fes(iso):
+    try:
+        return datetime.fromisoformat(iso[:10]).strftime("%d/%m/%Y")
+    except Exception:
+        return iso
+
+
 def verificar(errores):
     ahora = datetime.now(timezone.utc)
     avisos, n_series, n_fichas = {}, 0, 0
@@ -465,10 +479,10 @@ def verificar(errores):
         # 1. % del día frente al cambio que publica Yahoo en su cotización
         if not c.get("futuro") and not c.get("fondo") and c.get("yahoo_cambio") is not None and uo and po:
             if abs((uo - po) - c["yahoo_cambio"]) > 0.002 * uo + 1e-9:
-                av(id_, "El %% del día no coincide con Yahoo: aquí %+.2f %%, en Yahoo %+.2f %%." % ((uo / po - 1) * 100, c["yahoo_cambio"] / (uo - c["yahoo_cambio"]) * 100))
+                av(id_, "El %% del día no coincide con Yahoo: aquí %s %%, en Yahoo %s %%." % (es((uo / po - 1) * 100, True), es(c["yahoo_cambio"] / (uo - c["yahoo_cambio"]) * 100, True)))
         # 2. la serie diaria debe acabar en el cierre anterior oficial
         if not c.get("futuro") and c.get("yahoo_prev") and c.get("cierre_serie") and abs(c["cierre_serie"] / c["yahoo_prev"] - 1) > 0.01:
-            av(id_, "El histórico de Yahoo no cuadra con su cierre anterior oficial (%.2f frente a %.2f): puede faltar alguna sesión en el gráfico. El %% del día usa el cierre oficial." % (c["cierre_serie"], c["yahoo_prev"]))
+            av(id_, "El histórico de Yahoo no cuadra con su cierre anterior oficial (%s frente a %s): puede faltar alguna sesión en el gráfico. El %% del día usa el cierre oficial." % (es(c["cierre_serie"]), es(c["yahoo_prev"])))
         # 3. huecos en el histórico reciente
         if (c.get("hueco_dias") or 0) > 6 and not c.get("fondo"):
             av(id_, "Faltan sesiones en el histórico reciente (hueco de %d días)." % c["hueco_dias"])
@@ -477,18 +491,20 @@ def verificar(errores):
             av(id_, "Sin precios nuevos desde el %s." % datetime.fromtimestamp(d["ultima_hora"], timezone.utc).strftime("%d/%m/%Y"))
         # 5. salto diario extraordinario (puede ser real o un split)
         if c.get("salto_diario") is not None and abs(c["salto_diario"]) > 35:
-            av(id_, "Movimiento de %+.1f %% en una sesión: compruébalo (puede ser real, un split o un error de datos)." % c["salto_diario"])
+            av(id_, "Movimiento de %s %% en una sesión: compruébalo (puede ser real, un split o un error de datos)." % es(c["salto_diario"], True, 1))
         # 6. el paso a euros solo puede añadir el movimiento de la divisa
-        if uo and po and d.get("ultimo") and d.get("cierre_anterior") and d.get("moneda_original") not in (None, "EUR"):
-            dif = abs((d["ultimo"] / d["cierre_anterior"] - 1) * 100 - (uo / po - 1) * 100)
-            if dif > 2.5:
-                av(id_, "La variación en euros se aleja %.1f puntos de la variación en su moneda: revisar el tipo de cambio." % dif)
+        tc = d.get("tipo_cambio") or {}
+        if uo and po and d.get("ultimo") and d.get("cierre_anterior") and d.get("moneda_original") not in (None, "EUR") and tc.get("valor") and tc.get("anterior"):
+            esperado = ((uo / po) * (tc["anterior"] / tc["valor"]) - 1) * 100   # variación en su moneda + movimiento de la divisa
+            real = (d["ultimo"] / d["cierre_anterior"] - 1) * 100
+            if abs(real - esperado) > 0.3:
+                av(id_, "La variación en euros (%s %%) no cuadra con la de su moneda más el tipo de cambio (%s %%)." % (es(real, True), es(esperado, True)))
     # 7. LS Exchange frente a Yahoo (en euros), solo acciones y ETF
     for id_, d in precios.items():
         if id_.endswith("_ls") and id_[:-3] in precios and d.get("ultimo") and precios[id_[:-3]].get("ultimo"):
             dif = (d["ultimo"] / precios[id_[:-3]]["ultimo"] - 1) * 100
             if abs(dif) > 8:
-                av(id_[:-3], "El precio en LS Exchange se aleja un %+.1f %% del de su bolsa: puede ser un movimiento fuera de horario o un error." % dif)
+                av(id_[:-3], "El precio en LS Exchange se aleja un %s %% del de su bolsa: puede ser un movimiento fuera de horario o un error." % es(dif, True, 1))
     # 8. ratios: leídos hoy de la tabla «Estadísticas» de Yahoo
     hoy = ahora.date().isoformat()
     ry = leer("ratios_yahoo.json", {})
@@ -499,7 +515,7 @@ def verificar(errores):
             n_fichas += 1
             fecha = (ry.get(isin) or {}).get("fecha") if archivo == "empresas.json" else ((e.get("fuentes") or {}).get("yf") or {}).get("hora", "")[:10]
             if not fecha or fecha < hoy:
-                av(isin, "Hoy no se ha podido leer la tabla de ratios de Yahoo; se muestran los del %s." % (fecha or "último día disponible"))
+                av(isin, "Hoy no se ha podido leer la tabla de ratios de Yahoo; se muestran los del %s." % (fes(fecha) if fecha else "último día disponible"))
             elif archivo == "empresas_auto.json" and not e.get("calculados"):
                 av(isin, "Los ratios de esta ficha no salen de la tabla «Estadísticas» de Yahoo: pide su actualización.")
     out = {"fecha": ahora.isoformat(timespec="minutes"), "comprobados": {"series": n_series, "fichas": n_fichas},
