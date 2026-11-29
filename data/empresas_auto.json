@@ -302,6 +302,73 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US80004C2008": {
+   "nombre": "Sandisk Corporation",
+   "ticker": "SNDK",
+   "yahoo": "SNDK",
+   "bolsa": "NasdaqGS",
+   "tv": "SNDK",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "tecnologia",
+   "industria": "Computer Hardware",
+   "descripcion": "",
+   "precio": {
+    "v": 85.36,
+    "fecha": "2026-11-29",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 97170.0,
+    "ev": 92210.0,
+    "per_ttm": 4.71,
+    "per_fwd": 3.01,
+    "peg": null,
+    "ev_ebitda": 4.14,
+    "ev_ventas": 3.18,
+    "p_ventas": 3.18,
+    "p_vc": 4.69,
+    "deuda_ebitda": 0.01,
+    "deuda_patrimonio": 0.0111,
+    "liquidez": 2.58,
+    "margen_bruto": 79.945,
+    "margen_operativo": 72.68,
+    "margen_ebitda": 73.214,
+    "margen_neto": 67.04,
+    "margen_fcf": 38.799,
+    "roe": 141.17,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": null,
+    "var_52s": 224.92
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 24,
+    "objetivo": 244.9583,
+    "potencial": 186.97,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://es.finance.yahoo.com/quote/SNDK/key-statistics/",
+     "fecha": "2026-11-29",
+     "hora": "2026-11-29T22:41+00:00"
+    }
+   },
+   "automatica": true,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
