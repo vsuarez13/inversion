@@ -32,7 +32,7 @@ a{color:var(--acc)}
 .buscador{margin:28px 0 12px}
 .buscador-tit{display:block;font:700 clamp(26px,4vw,38px)/1.1 var(--disp);letter-spacing:-.02em;margin-bottom:14px}
 .buscador-fila{display:flex;gap:10px;flex-wrap:wrap}
-.buscador input{flex:1 1 260px;font:500 18px/1 var(--font);padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--ink);text-transform:uppercase;letter-spacing:.04em}
+.buscador input{width:100%;font:500 18px/1 var(--font);padding:14px 16px;border:1.5px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--ink)}
 .buscador input:focus{outline:none;border-color:var(--acc)}
 .btn{font:600 16px/1 var(--font);padding:14px 22px;border-radius:var(--r);border:0;background:var(--acc);color:#1f1e1d;cursor:pointer;min-height:48px}
 .btn:hover{filter:brightness(1.08)}
@@ -261,3 +261,12 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .proxima-cita{font-size:14px;color:var(--ink2);margin:14px 0 0;padding:10px 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
 .proxima-cita b{color:var(--ink)}
 @media (max-width:560px){.ag-item{padding:12px;gap:10px}.ag-fecha{flex-basis:46px;padding-right:8px}.ag-fecha b{font-size:22px}}
+/* Sugerencias del buscador */
+.q-caja{position:relative;flex:1 1 260px;min-width:0}
+.sugerencias{position:absolute;z-index:50;left:0;right:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;background:#2b2a28;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.45);max-height:min(70vh,480px);overflow-y:auto}
+.sugerencias li[data-i]{display:flex;flex-direction:column;gap:2px;padding:9px 10px;border-radius:8px;cursor:pointer}
+.sugerencias li[data-i]:hover,.sugerencias li.on{background:var(--panel)}
+.s-nom{font-size:15px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s-meta{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.s-base{font-size:11px;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:0 6px;margin-left:4px;vertical-align:1px}
+.s-pie{font-size:12px;color:var(--ink2);padding:8px 10px 4px;border-top:1px solid var(--line);margin-top:4px}

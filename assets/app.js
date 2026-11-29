@@ -145,13 +145,90 @@
     store.set("recientes", r.slice(0, 10));
   }
 
-  $("#buscador").addEventListener("submit", (e) => {
+  /* ---------- Buscador por nombre (índice de FinanceDatabase, se carga al empezar a escribir) ---------- */
+  const norm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9& ]+/g, " ").replace(/\s+/g, " ").trim();
+  let IDX = null, IDXp = null;
+  function cargarIndice() {
+    if (!IDXp) IDXp = fetch("data/buscador.json").then((r) => r.json()).then((j) => {
+      IDX = j.filas.map((f) => ({ n: f[0], isin: f[1], s: f[2], t: f[3], c: f[4], w: norm(f[0]), sym: (f[2] || "").toLowerCase().split(".")[0] }));
+      IDX.fuente = j.fuente; return IDX;
+    }).catch(() => (IDX = []));
+    return IDXp;
+  }
+  function buscarNombre(q) {
+    const nq = norm(q); if (!nq || !IDX) return [];
+    const toks = nq.split(" "), qi = q.trim().toUpperCase(), base = (DB && DB.empresas) || {};
+    const res = [];
+    for (const x of IDX) {
+      let sc = 0;
+      if (x.isin === qi) sc = 1000;
+      else if (qi.length >= 3 && x.isin.startsWith(qi)) sc = 300;
+      if (x.sym && x.sym === nq) sc = Math.max(sc, nq.length <= 2 ? 200 : 400);
+      else if (nq.length >= 2 && toks.length === 1 && x.sym.startsWith(nq)) sc = Math.max(sc, 120);
+      const palabras = " " + x.w;
+      if (toks.every((t) => palabras.includes(" " + t))) sc = Math.max(sc, x.w.startsWith(toks[0]) ? 250 : 180);
+      else if (nq.length >= 3 && x.w.includes(nq)) sc = Math.max(sc, 60);
+      if (!sc) continue;
+      sc += x.c * 12 + (base[x.isin] ? 80 : 0) + (x.t === "A" ? 4 : 0) + (x.isin.startsWith("US") ? 0 : 3);   // a igualdad, la acción local antes que el ADR estadounidense
+      // certificados y réplicas (CDR, ADR, BDR, «yield shares»…) por detrás de la empresa original
+      if (/\b(cdr|adr|bdr|gdr|depositary|yield shares|cedear)\b/.test(x.w)) sc -= 150;
+      res.push([sc, x]);
+    }
+    const vistos = new Set(), out = [];
+    for (const [, x] of res.sort((a, b) => b[0] - a[0])) {
+      const k = x.w.replace(/\b(s a|sa|inc|plc|ag|se|nv|spa|corp|corporation|ltd|limited|co)\b/g, "").trim();
+      if (vistos.has(k)) continue;   // mismo nombre con otro ISIN (cotizaciones en otros países): se queda la mejor
+      vistos.add(k); out.push(x);
+      if (out.length === 10) break;
+    }
+    return out;
+  }
+  const TIPO_TXT = { A: "Acción", E: "ETF", F: "Fondo" };
+  let selSug = -1, sugs = [];
+  function pintarSugerencias(lista, q) {
+    const ul = $("#sugerencias"), inp = $("#q");
+    sugs = lista; selSug = -1;
+    if (!q || q.trim().length < 2) { ul.hidden = true; inp.setAttribute("aria-expanded", "false"); return; }
+    const base = (DB && DB.empresas) || {};
+    ul.innerHTML = lista.length ? lista.map((x, i) => '<li role="option" id="sug-' + i + '" data-i="' + i + '"><span class="s-nom">' + esc(x.n) + (base[x.isin] ? ' <span class="s-base">en tu base</span>' : "") +
+      '</span><span class="s-meta">' + esc(TIPO_TXT[x.t] || "") + " · " + esc(x.s || "") + " · " + esc(x.isin) + "</span></li>").join("") +
+      '<li class="s-pie">Índice: <a href="' + esc((IDX && IDX.fuente && IDX.fuente.url) || "#") + '" target="_blank" rel="noopener">FinanceDatabase ↗</a> · ¿No sale? Pega su ISIN.</li>'
+      : '<li class="s-pie">Sin coincidencias. Prueba con otra palabra del nombre o pega el ISIN.</li>';
+    ul.hidden = false; inp.setAttribute("aria-expanded", "true");
+  }
+  function marcarSug(i) {
+    const lis = $("#sugerencias").querySelectorAll("li[data-i]");
+    lis.forEach((li, k) => li.classList.toggle("on", k === i));
+    selSug = i; $("#q").setAttribute("aria-activedescendant", i >= 0 ? "sug-" + i : "");
+  }
+  function irA(isin) { $("#sugerencias").hidden = true; $("#q").value = ""; location.hash = "#/empresa/" + isin; }
+  let tBus = null;
+  $("#q").addEventListener("input", (ev) => {
+    const q = ev.target.value; $("#q-error").hidden = true;
+    clearTimeout(tBus);
+    tBus = setTimeout(() => cargarIndice().then(() => pintarSugerencias(buscarNombre(q), q)), IDX ? 60 : 0);
+  });
+  $("#q").addEventListener("focus", () => { cargarIndice(); if ($("#q").value.trim().length >= 2 && sugs.length) $("#sugerencias").hidden = false; });
+  $("#q").addEventListener("keydown", (ev) => {
+    const n = $("#sugerencias").querySelectorAll("li[data-i]").length;
+    if (ev.key === "ArrowDown" && n) { ev.preventDefault(); marcarSug((selSug + 1) % n); }
+    else if (ev.key === "ArrowUp" && n) { ev.preventDefault(); marcarSug((selSug - 1 + n) % n); }
+    else if (ev.key === "Escape") { $("#sugerencias").hidden = true; }
+  });
+  $("#sugerencias").addEventListener("mousedown", (ev) => { const li = ev.target.closest("li[data-i]"); if (li) { ev.preventDefault(); irA(sugs[+li.dataset.i].isin); } });
+  document.addEventListener("click", (ev) => { if (!ev.target.closest(".q-caja")) $("#sugerencias").hidden = true; });
+  $("#buscador").addEventListener("submit", async (e) => {
     e.preventDefault();
-    const isin = $("#q").value.trim().toUpperCase().replace(/\s+/g, "");
+    const q = $("#q").value.trim(), isin = q.toUpperCase().replace(/\s+/g, "");
     const err = $("#q-error");
-    if (!isinValido(isin)) { err.textContent = "Ese ISIN no es válido. Revisa que tenga 12 caracteres y que esté bien copiado."; err.hidden = false; return; }
-    err.hidden = true;
-    location.hash = "#/empresa/" + isin;
+    if (selSug >= 0 && sugs[selSug]) return irA(sugs[selSug].isin);
+    if (isinValido(isin)) { err.hidden = true; return irA(isin); }
+    await cargarIndice();
+    const r = buscarNombre(q);
+    if (r.length === 1 || (r.length && norm(r[0].n).startsWith(norm(q)) && q.length >= 3)) return irA(r[0].isin);
+    if (r.length) { pintarSugerencias(r, q); return; }
+    err.textContent = /^[A-Z]{2}[A-Z0-9]{10}$/.test(isin) ? "Ese ISIN no es válido. Revisa que tenga 12 caracteres y que esté bien copiado." : "No encuentro ninguna empresa con ese nombre. Prueba con otra palabra o pega el ISIN.";
+    err.hidden = false;
   });
 
   /* ---------- Finnhub ---------- */

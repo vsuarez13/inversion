@@ -29,12 +29,15 @@
   <section id="v-inicio" class="vista">
     <div class="wrap">
       <form id="buscador" class="buscador" autocomplete="off">
-        <label for="q" class="buscador-tit">Buscar empresa por ISIN</label>
+        <label for="q" class="buscador-tit">Buscar empresa o ETF</label>
         <div class="buscador-fila">
-          <input id="q" name="q" type="text" inputmode="text" placeholder="Ej.: ES0118594417" maxlength="12" spellcheck="false" aria-describedby="q-ayuda">
+          <div class="q-caja">
+            <input id="q" name="q" type="text" inputmode="search" placeholder="Nombre, ticker o ISIN (ej.: Nvidia, IDR, ES0118594417)" maxlength="80" spellcheck="false" aria-describedby="q-ayuda" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugerencias">
+            <ul id="sugerencias" class="sugerencias" role="listbox" hidden></ul>
+          </div>
           <button type="submit" class="btn">Buscar</button>
         </div>
-        <p id="q-ayuda" class="ayuda">Pega el código de 12 caracteres (dos letras del país y diez caracteres). Lo encuentras en la ficha de la acción de tu bróker.</p>
+        <p id="q-ayuda" class="ayuda">Escribe el nombre (basta con el principio: «nv», «iberd»…), el ticker o pega el ISIN de 12 caracteres. Busca entre unas 60.000 acciones y ETF de todo el mundo.</p>
         <p id="q-error" class="error" hidden></p>
       </form>
       <div id="recientes" class="chips" hidden></div>
