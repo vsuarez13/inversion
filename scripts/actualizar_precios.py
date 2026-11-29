@@ -256,6 +256,25 @@ def refrescar_fichas():
     if hechas:
         with open(ruta, "w", encoding="utf-8") as f:
             json.dump(auto, f, ensure_ascii=False, indent=1)
+    # Fichas revisadas: sus ratios también salen a diario de la misma tabla de Yahoo (las notas y el resto siguen siendo manuales)
+    ruta_ry = os.path.join(DATOS, "ratios_yahoo.json")
+    ry = leer("ratios_yahoo.json", {})
+    for isin, e in leer("empresas.json", {"empresas": {}})["empresas"].items():
+        if e.get("tipo") or not e.get("yahoo"):
+            continue
+        if not FORZAR and (ry.get(isin) or {}).get("fecha", "") >= hoy.isoformat():
+            continue
+        try:
+            n = ficha(isin, e["yahoo"])
+            if n.get("calculados"):   # solo si se pudo leer la tabla de la página
+                ry[isin] = {"ratios": n["ratios"], "calculados": n["calculados"], "fuente": n["fuentes"]["yf"], "fecha": hoy.isoformat()}
+                hechas.append(isin)
+                print("ratios Yahoo", isin)
+        except Exception as ex:
+            print("ratios Yahoo ERROR", isin, ex, file=sys.stderr)
+        time.sleep(1)
+    with open(ruta_ry, "w", encoding="utf-8") as f:
+        json.dump(ry, f, ensure_ascii=False, indent=1)
     return hechas
 
 

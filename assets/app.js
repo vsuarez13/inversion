@@ -10,15 +10,16 @@
   const ahoraES = () => new Date().toLocaleString("es-ES", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
-  let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {};
+  let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {}, RY = {};
   const cargarDatos = Promise.all([
     fetch("data/empresas.json").then((r) => r.json()),
     fetch("data/ratios.json").then((r) => r.json()),
     fetch("data/sectores.json").then((r) => r.json()),
     fetch("data/empresas_auto.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ empresas: {} })),
     fetch("data/universo.json").then((r) => r.json()),
-    fetch("data/analistas.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({}))
-  ]).then(([e, r, s, a, u, an]) => { ANA = an || {}; DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
+    fetch("data/analistas.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({})),
+    fetch("data/ratios_yahoo.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({}))
+  ]).then(([e, r, s, a, u, an, ry]) => { ANA = an || {}; RY = ry || {}; DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
 
   /* ---------- Conversión a euros ---------- */
   let FXR = { EUR: 1 };
@@ -170,7 +171,7 @@
       origen: "finnhub", isin, nombre: perfil.name || sym, ticker: sym, bolsa: perfil.exchange || "", tv: tvDesdeSimbolo(sym), pais: perfil.country || isin.slice(0, 2),
       divisa: perfil.currency || "", sector: sectorDesdeIndustria(perfil.finnhubIndustry), industria: perfil.finnhubIndustry || "", web: perfil.weburl,
       descripcion: "", precio: cot && cot.c ? { v: cot.c, cambio: cot.d, cambio_pct: cot.dp, fecha: cot.t ? new Date(cot.t * 1000).toISOString() : hoy, fuente: "fhq" } : null,
-      ratios, fuenteRatios: "fh", analistas, notas: [], fuentes: Object.assign(f, { fhq: { nombre: "Finnhub · cotización", url: "https://finnhub.io/api/v1/quote?symbol=" + sym, fecha: hoy, vivo: true } }),
+      ratios, fuenteRatios: "fh", analistas, notas: ["Ratios calculados por Finnhub, que usa su propio método: pueden diferir algo de Yahoo o Investing. Si la guardas en tu base, pasan a ser los de la tabla «Estadísticas» de Yahoo Finance, renovados cada día."], fuentes: Object.assign(f, { fhq: { nombre: "Finnhub · cotización", url: "https://finnhub.io/api/v1/quote?symbol=" + sym, fecha: hoy, vivo: true } }),
       hist: (met && met.series && met.series.annual) || null
     };
   }
@@ -185,10 +186,16 @@
     if (base) {
       let e = Object.assign({ origen: "base", isin, fuenteRatios: base.precio && base.precio.fuente }, base);
       e.fuentes = Object.assign({}, base.fuentes);
-      // Empresas de EE. UU. guardadas automáticamente: los ratios se siguen leyendo en vivo de Finnhub
-      if (base.automatica && isin.startsWith("US") && !base.tipo) {
-        try { e = Object.assign(await empresaFinnhub(isin, base.yahoo || base.ticker), { origen: "base_vivo", automatica: true }); } catch (err) { /* si Finnhub falla, se usa la ficha guardada */ }
-      }
+      // Fichas revisadas: ratios del día de la tabla «Estadísticas» de Yahoo; si Yahoo no da uno, se mantiene el de la revisión con su propia fuente
+      const ry = RY[isin];
+      if (ry && !base.automatica) {
+        const viejaFuente = Object.keys(base.fuentes || {})[0];
+        e.fuenteDe = {};
+        e.ratios = Object.assign({}, base.ratios);
+        Object.keys(ry.ratios).forEach((k) => { if (ry.ratios[k] != null) e.ratios[k] = ry.ratios[k]; else if (e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
+        Object.keys(e.ratios).forEach((k) => { if (!(k in ry.ratios) && e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
+        e.fuentes.yf = ry.fuente; e.fuenteRatios = "yf"; e.calculados = ry.calculados;
+      } else if (base.automatica) e.fuenteRatios = "yf";
       try {
         const d = await Grafico.cargar(isin);
         e.precio = { v: d.ultimo_original, v_eur: d.ultimo, moneda: d.moneda_original, fecha: d.actualizado, fuente: "yfp", cambio_pct: d.cierre_anterior ? (d.ultimo / d.cierre_anterior - 1) * 100 : null };
@@ -338,7 +345,8 @@
         h += '<p class="ratio-exp">' + esc(def.que_es) + "</p>";
         if (txt) h += barra(v, rg) + veredicto(k, v, rg);
         h += '<details class="mas"><summary>Cómo leerlo</summary><p>' + esc(def.como_leer) + "</p>" + (def.ojo ? "<p><b>Ojo:</b> " + esc(def.ojo) + "</p>" : "") + "</details>";
-        h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fR)) + ((e.calculados || []).includes(k) ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fR.url ? '<a class="fuente-btn" href="' + esc(fR.url) + '" target="_blank" rel="noopener" title="' + esc(fR.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
+        const fK = (e.fuenteDe && e.fuenteDe[k] && e.fuentes[e.fuenteDe[k]]) || fR;
+        h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fK)) + (fK !== fR ? " · " + esc(fK.nombre || "") : "") + ((e.calculados || []).includes(k) && fK === fR ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fK.url ? '<a class="fuente-btn" href="' + esc(fK.url) + '" target="_blank" rel="noopener" title="' + esc(fK.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
       });
       h += "</div></section>";
     });

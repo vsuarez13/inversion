@@ -1,7 +1,7 @@
 {
- "fecha": "2026-11-29T03:30:00+01:00",
- "tipo": "Actualización",
- "resumen": "Nuevo apartado «Agenda»: próximas fechas de resultados y dividendos de tu base, últimos resultados (BPA esperado frente a real) y noticias de resultados de medios fiables. Cada ficha muestra su próxima cita. Botón «Actualizar todo» en la portada.",
+ "fecha": "2026-11-29T03:55:00+01:00",
+ "tipo": "Corrección",
+ "resumen": "Los ratios de todas las fichas guardadas salen ahora, cada día, de la tabla «Estadísticas» de la página de Yahoo Finance, así que coinciden con lo que ves allí. Antes el bot leía otra cifra de Yahoo que podía diferir (por ejemplo, PER de Nueva Expresión Textil 92,4 en vez de 71,1). Los enlaces a Yahoo van ya a su web en español.",
  "actualizadas": [],
- "nuevas": []
+ "nuevas": ["ES0126962069"]
 }
