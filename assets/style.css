@@ -206,3 +206,16 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .c-peso{font-variant-numeric:tabular-nums;color:var(--ink)}
 .c-barra{height:6px;background:var(--line);border-radius:3px;margin-top:4px;overflow:hidden}
 .c-barra i{display:block;height:100%;background:var(--acc);border-radius:3px}
+/* Opinión de los analistas */
+.an-cab{display:flex;gap:40px;align-items:flex-end;flex-wrap:wrap;margin-bottom:14px}
+.an-cab .k{font-size:13px;color:var(--ink2);margin-bottom:2px}
+.an-cons{font-size:30px;font-weight:700;line-height:1.15}
+.an-n{font-size:30px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums}
+.an-tabla{border-collapse:collapse;margin:12px 0 16px;min-width:260px}
+.an-tabla td{padding:5px 14px 5px 0;font-size:15px}
+.an-tabla td i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.an-tabla .num,.an-hist .num{text-align:right;font-variant-numeric:tabular-nums}
+.an-hist{border-collapse:collapse;margin-top:8px;font-size:13px;width:100%;max-width:620px}
+.an-hist th,.an-hist td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:right;font-weight:500}
+.an-hist th:first-child,.an-hist td:first-child{text-align:left;color:var(--ink2)}
+@media (max-width:560px){.an-hist{font-size:11px}.an-hist th,.an-hist td{padding:4px 3px}}

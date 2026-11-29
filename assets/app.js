@@ -10,14 +10,15 @@
   const ahoraES = () => new Date().toLocaleString("es-ES", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
-  let DB = null, RATIOS = null, SECT = null, UNI = null;
+  let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {};
   const cargarDatos = Promise.all([
     fetch("data/empresas.json").then((r) => r.json()),
     fetch("data/ratios.json").then((r) => r.json()),
     fetch("data/sectores.json").then((r) => r.json()),
     fetch("data/empresas_auto.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ empresas: {} })),
-    fetch("data/universo.json").then((r) => r.json())
-  ]).then(([e, r, s, a, u]) => { DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
+    fetch("data/universo.json").then((r) => r.json()),
+    fetch("data/analistas.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({}))
+  ]).then(([e, r, s, a, u, an]) => { ANA = an || {}; DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
 
   /* ---------- Conversión a euros ---------- */
   let FXR = { EUR: 1 };
@@ -224,13 +225,14 @@
     $("#empresa").innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">' + esc(r.description) + "</h1>" +
       '<p class="e-meta"><span>ISIN <b>' + esc(isin) + "</b></span><span>Ticker <b>" + esc(r.symbol) + "</b></span></p>" +
       '<div class="notas"><p><b>Ficha pendiente.</b> Esta empresa todavía no está en tu base y el plan gratuito de Finnhub no da ratios de empresas fuera de EE. UU. Pulsa «Añadir a mi base»: en unos 2–3 minutos se crea automáticamente su ficha con gráfico y ratios de Yahoo Finance (luego la reviso y contrasto). Recarga la página pasado ese tiempo.</p></div>' +
-      '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(tv) + botonesGitHub(isin, r.description) +
+      '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(tv, isin) + botonesGitHub(isin, r.description) +
       '<div class="fuentes"><h2>Fuentes</h2><ul><li><a href="https://finnhub.io/" rel="noopener" target="_blank">Finnhub</a>: identificación por ISIN, consultado el ' + esc(ahoraES()) + '.</li><li><a href="https://www.tradingview.com/symbols/' + esc(tv.replace(":", "-")) + '/" rel="noopener" target="_blank">TradingView</a>: gráfico en vivo.</li></ul></div>';
     $("#tv-emp").innerHTML = '<div class="g-sin"><p>Gráfico disponible en cuanto la añadas a tu base (unos 3 minutos).</p>' + botonGuardar(isin, r.description) + "</div>";
   }
 
-  function enlaceTV(tv) {
-    return '<p class="meta">Análisis técnico avanzado: <a href="https://www.tradingview.com/symbols/' + esc(String(tv).replace(":", "-")) + '/" target="_blank" rel="noopener">abrir en TradingView ↗</a></p>';
+  function enlaceTV(tv, isin) {
+    return '<p class="meta">Análisis técnico avanzado: <a href="https://www.tradingview.com/symbols/' + esc(String(tv).replace(":", "-")) + '/" target="_blank" rel="noopener">abrir en TradingView ↗</a>' +
+      (isin ? ' · Cotejar múltiplos: <a href="https://es.investing.com/search/?q=' + esc(isin) + '" target="_blank" rel="noopener">ver en Investing ↗</a>' : "") + "</p>";
   }
   function simbolosCfg(nombre, tv) {
     return { symbols: [[nombre, tv + "|12M"]], chartOnly: false, width: "100%", height: "100%", autosize: true, showVolume: false, hideDateRanges: false, scalePosition: "right", scaleMode: "Normal", chartType: "area", dateRanges: ["1d|1", "1m|30", "3m|60", "12m|1D", "60m|1W", "all|1M"] };
@@ -292,7 +294,7 @@
     }
     h += "</div>";
     h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">LS Exchange · como Trade Republic</button></div></div>';
-    h += '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(e.tv);
+    h += '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(e.tv, e.isin);
     if (e.notas && e.notas.length) h += '<div class="notas">' + e.notas.map((n) => "<p>" + esc(n) + "</p>").join("") + "</div>";
     if (e.tipo === "etf" || e.tipo === "fondo") {
       const x = e.etf || {}, idx = e.indice && UNI ? UNI.indices.find((i) => i.id === e.indice) : null;
@@ -312,6 +314,7 @@
       $("#empresa").innerHTML = h;
       return trasPintar(e);
     }
+    h += analistasHTML(e);
     h += '<div class="sector-caja"><h3>Cómo se valora este sector: ' + esc(sec.nombre) + "</h3><p>" + esc(sec.claves) + "</p>" +
       (sec.ref ? "<p>Referencia (mediana en EE. UU., Damodaran, enero 2026): " + (sec.ref.ev_ebitda ? "EV/EBITDA " + nf(sec.ref.ev_ebitda, 1) + "x" : "") + (sec.ref.per_fwd ? " · PER forward " + nf(sec.ref.per_fwd, 1) + "x" : "") + ' (' + esc(sec.ref.damodaran) + ') · <a href="' + esc(SECT.fuente_referencia.url_ev_ebitda) + '" target="_blank" rel="noopener">Fuente ↗</a></p>' : "") +
       "<p>" + esc(SECT.nota) + "</p></div>";
@@ -331,24 +334,6 @@
       h += "</div></section>";
     });
 
-    // Analistas
-    h += '<section class="grupo"><h2>Opinión de los analistas</h2>';
-    const a = e.analistas;
-    if (a && a.recs) {
-      const r = a.recs, tot = r.strongBuy + r.buy + r.hold + r.sell + r.strongSell || 1;
-      const seg = [["Compra fuerte", r.strongBuy, "#0e8a4f"], ["Comprar", r.buy, "#5cbf8a"], ["Mantener", r.hold, "#9aa3ad"], ["Vender", r.sell, "#f08a7a"], ["Venta fuerte", r.strongSell, "#c62f2f"]];
-      const fa = e.fuentes[a.fuente] || {};
-      h += '<div class="analistas"><div class="kpi"><div class="k">Analistas</div><div class="v">' + tot + '</div></div><div class="kpi"><div class="k">A favor de comprar</div><div class="v">' + Math.round(((r.strongBuy + r.buy) / tot) * 100) + ' %</div></div></div>';
-      h += '<div class="recs" role="img" aria-label="Reparto de recomendaciones">' + seg.map((s) => '<span style="width:' + (s[1] / tot) * 100 + "%;background:" + s[2] + '"></span>').join("") + "</div>";
-      h += '<div class="recs-ley">' + seg.map((s) => '<span><i style="background:' + s[2] + '"></i>' + s[0] + ": " + s[1] + "</span>").join("") + "</div>";
-      h += '<p class="meta">Recomendaciones del mes ' + esc(a.periodo) + ' · <a href="' + esc(fa.url) + '" target="_blank" rel="noopener">Fuente ↗</a>. El precio objetivo es de pago en Finnhub.</p>';
-    } else if (a) {
-      const fa = e.fuentes[a.fuente] || {};
-      h += '<div class="analistas"><div class="kpi"><div class="k">Consenso</div><div class="v">' + esc(a.consenso) + '</div></div><div class="kpi"><div class="k">Analistas</div><div class="v">' + esc(a.n) + '</div></div><div class="kpi"><div class="k">Precio objetivo medio</div><div class="v">' + (aEUR(a.objetivo, e.divisa) != null ? nf(aEUR(a.objetivo, e.divisa), 2) + " €" : nf(a.objetivo, 2)) + '</div></div><div class="kpi"><div class="k">Potencial</div><div class="v cambio ' + (a.potencial >= 0 ? "pos" : "neg") + '">' + (a.potencial >= 0 ? "+" : "") + nf(a.potencial, 1) + " %</div></div></div>";
-      h += '<p class="meta">Dato del ' + esc(fechaES(fa.fecha)) + ' · <a href="' + esc(fa.url) + '" target="_blank" rel="noopener">Fuente ↗</a>. Los analistas recomiendan comprar con mucha más frecuencia que vender: úsalo como una opinión más.</p>';
-    } else h += '<p class="meta">Sin datos de analistas.</p>';
-    h += "</section>";
-
     // Histórico (solo Finnhub)
     if (e.hist) {
       const cands = [["pe", "PER", false], ["evEbitda", "EV/EBITDA", false], ["netMargin", "Margen neto (%)", true], ["operatingMargin", "Margen operativo (%)", true], ["roe", "ROE (%)", true], ["eps", "Beneficio por acción", false]];
@@ -367,6 +352,54 @@
     $("#empresa").innerHTML = h;
     trasPintar(e);
   }
+  /* ---------- Opinión de los analistas ---------- */
+  const RECS = [["strongBuy", "Compra fuerte", "#1f9d55"], ["buy", "Comprar", "#8fd4a8"], ["hold", "Mantener", "#b5b3ab"], ["sell", "Vender", "#f08a7a"], ["strongSell", "Venta fuerte", "#d93a3a"]];
+  const CLAVE_ES = { strong_buy: "strongBuy", buy: "buy", hold: "hold", sell: "sell", strong_sell: "strongSell", underperform: "sell", outperform: "buy" };
+  function consensoDeMedia(m) { return m == null ? null : m <= 1.5 ? "strongBuy" : m <= 2.5 ? "buy" : m <= 3.5 ? "hold" : m <= 4.5 ? "sell" : "strongSell"; }
+  function analistasHTML(e) {
+    let A = null;
+    const y = ANA[e.isin];
+    if (y && y.actual) {
+      const pr = (e.precio && e.precio.moneda === y.objetivo.moneda && e.precio.v) || y.precio;
+      A = { c: y.actual, media: y.media, clave: CLAVE_ES[y.clave] || consensoDeMedia(y.media), obj: y.objetivo, precio: pr, moneda: y.objetivo.moneda, hist: y.historico,
+        fuente: y.fuente, fecha: y.fecha, n: y.n };
+    } else if (e.analistas && e.analistas.recs) {
+      const r = e.analistas.recs, f = e.fuentes[e.analistas.fuente] || {}, tot = RECS.reduce((a, [k]) => a + (r[k] || 0), 0);
+      const media = tot ? (r.strongBuy * 1 + r.buy * 2 + r.hold * 3 + r.sell * 4 + r.strongSell * 5) / tot : null;
+      A = { c: r, media, clave: consensoDeMedia(media), obj: null, fuente: { nombre: f.nombre, url: f.url }, fecha: null, periodo: e.analistas.periodo };
+    }
+    let h = '<section class="grupo"><h2>Opinión de los analistas</h2>';
+    if (!A) {
+      const a = e.analistas;
+      if (a && a.consenso) h += '<p class="meta">Consenso: <b>' + esc(a.consenso) + "</b> (" + esc(a.n) + " analistas). Todavía no tengo el desglose por recomendación; aparecerá en la próxima actualización diaria.</p>";
+      else h += '<p class="meta">Sin datos de analistas para este valor.</p>';
+      return h + "</section>";
+    }
+    const c = A.c, tot = RECS.reduce((a, [k]) => a + (c[k] || 0), 0) || 1, cons = RECS.find(([k]) => k === A.clave);
+    h += '<div class="an-cab"><div><div class="k">Consenso</div><div class="an-cons" style="color:' + (cons ? cons[2] : "var(--ink)") + '">' + (cons ? cons[1] : "—") + "</div>" +
+      (A.media != null ? '<div class="meta">Nota media ' + nf(A.media, 2) + " sobre 5 (1 = compra fuerte, 5 = venta fuerte)</div>" : "") + "</div>" +
+      '<div><div class="k">Analistas</div><div class="an-n">' + tot + "</div></div></div>";
+    h += '<div class="recs" role="img" aria-label="Reparto de recomendaciones">' + RECS.map(([k, , col]) => (c[k] ? '<span style="width:' + (c[k] / tot) * 100 + "%;background:" + col + '"></span>' : "")).join("") + "</div>";
+    h += '<table class="an-tabla"><tbody>' + RECS.map(([k, nom, col]) => '<tr><td><i style="background:' + col + '"></i><span style="color:' + col + '">' + nom + '</span></td><td class="num">' + (c[k] || 0) +
+      '</td><td class="num meta">' + Math.round(((c[k] || 0) / tot) * 100) + " %</td></tr>").join("") + "</tbody></table>";
+    if (A.obj && A.obj.media) {
+      const eu = (v) => (v == null ? "—" : aEUR(v, A.moneda) != null ? nf(aEUR(v, A.moneda), 2) + " €" : nf(v, 2) + " " + esc(A.moneda || ""));
+      const pot = A.precio ? (A.obj.media / A.precio - 1) * 100 : null;
+      h += '<div class="analistas"><div class="kpi"><div class="k">Precio objetivo medio</div><div class="v">' + eu(A.obj.media) + "</div></div>" +
+        '<div class="kpi"><div class="k">Potencial</div><div class="v cambio ' + (pot >= 0 ? "pos" : "neg") + '">' + (pot == null ? "—" : (pot >= 0 ? "+" : "") + nf(pot, 1) + " %") + "</div></div>" +
+        '<div class="kpi"><div class="k">Objetivo más bajo</div><div class="v">' + eu(A.obj.bajo) + "</div></div>" +
+        '<div class="kpi"><div class="k">Objetivo más alto</div><div class="v">' + eu(A.obj.alto) + "</div></div></div>";
+    }
+    if (A.hist && A.hist.length > 1) {
+      const et = { "0m": "Este mes", "-1m": "Hace 1 mes", "-2m": "Hace 2 meses", "-3m": "Hace 3 meses" };
+      h += '<details class="mas"><summary>Cómo ha cambiado en los últimos meses</summary><table class="an-hist"><thead><tr><th></th>' + RECS.map(([, n, col]) => '<th style="color:' + col + '">' + n + "</th>").join("") + "</tr></thead><tbody>" +
+        A.hist.map((r) => "<tr><td>" + (et[r.periodo] || esc(r.periodo)) + "</td>" + RECS.map(([k]) => '<td class="num">' + r[k] + "</td>").join("") + "</tr>").join("") + "</tbody></table></details>";
+    }
+    h += '<p class="meta">' + (A.fecha ? "Dato del " + esc(new Date(A.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })) + " (se actualiza a diario)" : "Recomendaciones del mes " + esc(A.periodo || "") + " (en vivo)") +
+      ' · <a href="' + esc(A.fuente.url) + '" target="_blank" rel="noopener">Fuente: ' + esc(A.fuente.nombre) + " ↗</a>. Los analistas recomiendan comprar mucho más a menudo que vender: tómalo como una opinión más.</p>";
+    return h + "</section>";
+  }
+
   function composicionHTML(e) {
     const c = e.composicion;
     const barra = (nom, peso, max, sub) => '<li><div class="c-fila"><span class="c-nom">' + esc(nom) + (sub ? ' <span class="c-sub">' + esc(sub) + "</span>" : "") +

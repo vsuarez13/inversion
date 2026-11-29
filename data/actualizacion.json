@@ -1,7 +1,7 @@
 {
- "fecha": "2026-11-27T01:20:00+01:00",
+ "fecha": "2026-11-29T03:10:00+01:00",
  "tipo": "Actualización",
- "resumen": "Composición de ETF y fondos (10 mayores posiciones y sectores). Precios de LS Exchange, la bolsa de Trade Republic, en cada ficha (botón «Precio de»). Botón «Fuente oficial» en cada índice.",
+ "resumen": "La opinión de los analistas va ahora arriba, con el desglose completo (compra fuerte, comprar, mantener, vender, venta fuerte), el precio objetivo y su evolución. Nuevo enlace «ver en Investing» bajo el gráfico para cotejar múltiplos.",
  "actualizadas": [],
- "nuevas": ["FR0010655746", "IE000N4ZYX28"]
+ "nuevas": []
 }

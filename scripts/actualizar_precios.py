@@ -187,6 +187,48 @@ def composicion(sym):
             "fuente": {"nombre": "Yahoo Finance · composición (top 10)", "url": "https://finance.yahoo.com/quote/" + sym + "/holdings"}}
 
 
+# ---------- Opinión de analistas (Yahoo Finance: recuento por recomendación y precio objetivo) ----------
+CLAVES = ["strongBuy", "buy", "hold", "sell", "strongSell"]
+
+
+def analistas_yahoo(sym):
+    t = yf.Ticker(sym)
+    filas = t.recommendations_summary
+    if filas is None or filas.empty:
+        return None
+    hist = [{"periodo": str(f["period"]), **{k: int(f[k]) for k in CLAVES}} for f in filas.to_dict("records")]
+    info = t.info or {}
+    return {"actual": hist[0], "historico": hist, "n": info.get("numberOfAnalystOpinions"),
+            "media": info.get("recommendationMean"), "clave": info.get("recommendationKey"),
+            "objetivo": {"media": info.get("targetMeanPrice"), "alto": info.get("targetHighPrice"), "bajo": info.get("targetLowPrice"),
+                         "mediana": info.get("targetMedianPrice"), "moneda": info.get("currency")},
+            "precio": info.get("currentPrice") or info.get("regularMarketPrice"),
+            "fecha": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+            "fuente": {"nombre": "Yahoo Finance · análisis de analistas", "url": "https://finance.yahoo.com/quote/" + sym + "/analysis"}}
+
+
+def refrescar_analistas():
+    ruta = os.path.join(DATOS, "analistas.json")
+    todo = leer("analistas.json", {})
+    ahora = datetime.now(timezone.utc)
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():
+            if e.get("tipo") in ("etf", "fondo") or not e.get("yahoo"):
+                continue
+            prev = todo.get(isin)
+            if prev and ahora - datetime.fromisoformat(prev["fecha"]) < timedelta(hours=20):
+                continue
+            try:
+                a = analistas_yahoo(e["yahoo"])
+                if a:
+                    todo[isin] = a
+                    print("analistas", isin, a["actual"])
+            except Exception as ex:
+                print("analistas ERROR", isin, ex, file=sys.stderr)
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(todo, f, ensure_ascii=False, indent=1)
+
+
 def refrescar_composiciones():
     ruta = os.path.join(DATOS, "empresas_auto.json")
     auto = leer("empresas_auto.json", {"empresas": {}})
@@ -244,6 +286,7 @@ def main():
     with open(os.path.join(SALIDA, "_ls_ids.json"), "w", encoding="utf-8") as f:
         json.dump(ids, f, ensure_ascii=False, indent=1)
     refrescar_composiciones()
+    refrescar_analistas()
     tasas = {}
     for m in ("USD", "GBP", "JPY", "HKD", "CHF", "SEK", "DKK", "NOK", "CAD", "AUD"):
         try:
