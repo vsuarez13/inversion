@@ -1,0 +1,34 @@
+name: Índice del buscador
+
+on:
+  schedule:
+    - cron: "17 4 * * 1"   # lunes 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  indice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet financedatabase
+      - run: python scripts/indice_buscador.py
+      - run: |
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          git add data/buscador.json
+          git diff --cached --quiet || git commit -m "Índice del buscador actualizado"
+          git pull --rebase -X theirs --quiet
+          git push
