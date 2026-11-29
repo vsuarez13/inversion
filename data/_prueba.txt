@@ -1,0 +1,64 @@
+LINKS ['https://www.stern.nyu.edu/~adamodar/pc/datasets/indname.xls', 'https://www.stern.nyu.edu/~adamodar/pc/datasets/indname.xlsx']
+FILE vebitdaEurope.xls 58368 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (8, 3) header row None
+  sheet Industry Averages (105, 10) header row 8
+   cols ['Industry Name', 'Number of firms', 'EV/EBITDAR&D', 'EV/EBITDA', 'EV/EBIT', 'EV/EBIT (1-t)', 'EV/EBITDAR&D', 'EV/EBITDA', 'EV/EBIT', 'EV/EBIT (1-t)']
+   prev ['nan', 'nan', 'Only positive EBITDA firms', 'nan', 'nan', 'nan', 'All firms', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '8.273763689916914', '8.411678369856356', '11.139197019140877', '14.966470986962035', '9.486288122884456', '9.667222372422168', '11.188087297435956', '15.032159288406966']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Enterprise value multiples', 'Home Page:', 'http://www.damodaran.com']
+FILE peEurope.xls 61952 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (11, 3) header row None
+  sheet Industry Averages (104, 10) header row 7
+   cols ['Industry Name', 'Number of firms', '% of Money Losing firms (Trailing)', 'Current PE', 'Trailing PE', 'Forward PE', 'Aggregate Mkt Cap/ Net Income (all firms)', 'Aggregate Mkt Cap/ Trailing Net Income (only money making firms)', 'Expected growth - next 5 years', 'PEG Ratio']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '0.4457831325301205', '66.8410711949984', '22.144338230487826', '16.196582183931316', '19.015896559882986', '16.106465632957946', '0.09474333333333335', '1.7000104457261314']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Price Earnings multiples', 'Home Page:', 'http://www.damodaran.com']
+FILE pbvEurope.xls 52736 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (8, 3) header row None
+  sheet Industry Averages (104, 9) header row 7
+   cols ['Industry Name', 'Number of firms', 'PBV', 'ROE', 'EV/ Invested Capital', 'ROIC', 'nan', 'nan', 'nan']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '1.8034446823004926', '0.0917740322141609', '5.353131141739008', '0.5089609803619859', 'nan', 'nan', 'nan']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Market value (equity and enterprise value) as multiple of book value (equity and invested capital)', 'Home Page:', 'http://www.damodaran.com']
+FILE psEurope.xls 52736 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (8, 3) header row None
+  sheet Industry Averages (104, 9) header row 7
+   cols ['Industry Name', 'Number of firms', 'Price/Sales', 'Net Margin', 'EV/Sales', 'Pre-tax Operating Margin', 'nan', 'nan', 'nan']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '0.9154149500838276', '0.04446797219051669', '1.2679644876936245', '0.11333165839564122', 'nan', 'nan', 'nan']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Revenue multiples ', 'Home Page:', 'http://www.damodaran.com']
+FILE marginEurope.xls 77824 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (23, 3) header row None
+  sheet Industry Averages (105, 19) header row 8
+   cols ['Industry Name', 'Number of firms', 'Gross Margin', 'Net Margin', 'Pre-tax, Pre-stock compensation Operating Margin', 'Pre-tax Unadjusted Operating Margin', 'After-tax Unadjusted Operating Margin', 'Pre-tax Lease adjusted Margin', 'After-tax Lease Adjusted Margin', 'Pre-tax Lease & R&D adj Margin', 'After-tax Lease & R&D adj Margin', 'EBITDA/Sales', 'EBITDASG&A/Sales', 'EBITDAR&D/Sales', 'COGS/Sales', 'R&D/Sales', 'SG&A/ Sales', 'Stock-Based Compensation/Sales', 'Lease Expense/Sales']
+   prev ['nan', 'nan', 'Gross Income Based', 'Net Income Based', 'Operating Income Based', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'EBITDA Based', 'nan', 'nan', 'Expense Ratios', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '0.354810061348712', '0.04446797219051669', '0.11786690817545338', '0.11259892250088147', '0.09632189834550411', '0.11333165839564122', '0.09694871173591288', '0.11381847363293426', '0.09743552697320594', '0.13116120006826015', '0.24075209676627438', '0.13366286910839473']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Profit margins (net, operating and EBITDA)', 'Home Page:', 'http://www.damodaran.com']
+FILE dbtfundEurope.xls 75264 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (17, 3) header row None
+  sheet Industry Averages (104, 15) header row 7
+   cols ['Industry Name', 'Number of firms', 'Book Debt to Capital', 'Market Debt to Capital (Unadjusted)', 'Market D/E (unadjusted)', 'Market Debt to Capital (adjusted for leases)', 'Market D/E (adjusted for leases)', 'Interest Coverage Ratio', 'Debt to EBITDA', 'Effective tax rate', 'Institutional Holdings', 'Std dev in Stock Prices', 'EBITDA/EV', 'Net PP&E/Total Assets', 'Capital Spending/Total Assets']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '0.48386741849580706', '0.3420321612672787', '0.5198311241565386', '0.3459604214278716', '0.5289594586663361', '5.128692032873093', '3.691773147847165', '0.14455754809953816', '0.28596301587301587', '0.3966620011294499', '0.11641274902303692', '0.10022023409761986']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Debt to capital & debt to equity ratios, with key drivers.', 'Home Page:', 'http://www.damodaran.com']
+FILE divfundEurope.xls 66048 ['Variables & FAQ', 'Indusry Averages']
+  sheet Variables & FAQ (12, 4) header row None
+  sheet Indusry Averages (104, 10) header row 7
+   cols ['Industry Name', 'Number of firms', 'Total Dividends (US $ millions)', 'Special Dividends as % of Total Dividends', 'Dividend Payout', 'Dividend Yield', 'Market Cap (US $ millions)', 'ROE', 'Institutional Holdings', 'Std Dev in Stock Prices']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '2880.1107', '0', '0.9314612221401114', '0.04524744949695019', '63652.44299999999', '0.0917740322141609', '0.28596301587301587', '0.3966620011294499']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Dividend Payout ratios and dividend yields, with key drivers', 'Home Page:', 'http://www.damodaran.com']
+FILE debtdetailsEurope.xls 62464 ['Variables & FAQ', 'Industry Averagtes']
+  sheet Variables & FAQ (11, 4) header row None
+  sheet Industry Averagtes (104, 11) header row 7
+   cols ['Industry Name', 'Number of firms', 'Lease Debt (My Estimate)', 'Conventional Debt', 'Total Debt with leases', 'Interest expense', 'Book interest rate', 'Short term Debt as % of Total Debt', 'Lease Debt (Accounting)', 'Debt Repaid during year', 'Debt raised during year']
+   prev ['Variable definitions:', 'https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/variable.htm', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '83', '519.2747920698239', '33150.28699999999', '33669.56179206981', '1526.5980000000004', '0.04605082302907365', '0.027630714323247325', '0', '11566.515999999994', '10062.667']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Debt breakdown with book interest rate', 'Home Page:', 'http://www.damodaran.com']
+FILE vebitda.xls 58880 ['Variables & FAQ', 'Industry Averages']
+  sheet Variables & FAQ (8, 3) header row None
+  sheet Industry Averages (105, 10) header row 8
+   cols ['Industry Name', 'Number of firms', 'EV/EBITDAR&D', 'EV/EBITDA', 'EV/EBIT', 'EV/EBIT (1-t)', 'EV/EBITDAR&D', 'EV/EBITDA', 'EV/EBIT', 'EV/EBIT (1-t)']
+   prev ['nan', 'nan', 'Only positive EBITDA firms', 'nan', 'nan', 'nan', 'All firms', 'nan', 'nan', 'nan']
+   row1 ['Advertising', '52', '10.209563566636072', '11.998645075035455', '20.908715533874364', '28.28800522713611', '12.409683125746072', '15.118160169791338', '21.152055235295933', '28.61722653844196']
+   date-ish ['Date updated:', '2026-01-05 00:00:00', 'Created by:', 'Aswath Damodaran, adamodar@stern.nyu.edu', 'What is this data?', 'Enterprise value multiples', 'Home Page:', 'http://www.damodaran.com']
