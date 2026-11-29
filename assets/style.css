@@ -283,3 +283,16 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .comprobacion a{color:var(--ink)}
 .aviso-dato{margin:12px 0 4px;padding:10px 14px;border-radius:10px;background:rgba(224,176,114,.10);border:1px solid rgba(224,176,114,.4);color:#ecc48f;font-size:14px}
 .aviso-dato.peq{font-size:12px;padding:6px 10px;margin:8px 0 0}
+/* Comparación con su sector (Damodaran) */
+.s-barra{position:relative}
+.s-ref{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink2);border-radius:1px}
+.s-en{font-weight:400;color:var(--ink2);font-size:13px}
+.s-cifras{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--ink2)}
+.s-cifras b{color:var(--ink);font-variant-numeric:tabular-nums}
+.comp-tabla{border-collapse:collapse;width:100%;font-size:14px;min-width:720px}
+.comp-tabla th,.comp-tabla td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+.comp-tabla th{color:var(--ink2);font-weight:500;font-size:13px}
+.comp-tabla .num{text-align:right;font-variant-numeric:tabular-nums}
+.comp-tabla tr.esta td{background:rgba(217,119,87,.10);font-weight:600}
+.comp-tabla tr.sector td{color:var(--ink2);font-style:italic}
+.comp-tabla a{color:var(--ink)}

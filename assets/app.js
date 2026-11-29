@@ -12,6 +12,14 @@
 
   let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {}, RY = {};
   const cargarVer = fetch("data/verificacion.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
+  let DAM = null, DMAP = null, COMP = {}, IND_ES = {};
+  let cargarSectP = null;
+  const cargarSect = () => cargarSectP || (cargarSectP = Promise.all([
+    fetch("data/damodaran.json").then((r) => r.json()).catch(() => null),
+    fetch("data/damodaran_mapa.json").then((r) => r.json()).catch(() => null),
+    fetch("data/competidores.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({})),
+    fetch("data/industrias_es.json").then((r) => r.json()).catch(() => ({}))
+  ]).then(([d, m, c, es]) => { DAM = d; DMAP = m; COMP = c || {}; IND_ES = es || {}; }));
   const cargarDatos = Promise.all([
     fetch("data/empresas.json").then((r) => r.json()),
     fetch("data/ratios.json").then((r) => r.json()),
@@ -399,6 +407,73 @@
   }
   const masEsMejor = { margen_bruto: 1, margen_operativo: 1, margen_ebitda: 1, margen_neto: 1, margen_fcf: 1, roe: 1, roic: 1, liquidez: 1 };
   const menosEsMejor = { per_ttm: 1, per_fwd: 1, peg: 1, ev_ebitda: 1, ev_ventas: 1, p_ventas: 1, p_vc: 1, deuda_ebitda: 1, deuda_patrimonio: 1 };
+  /* ---------- Comparación con su industria (Damodaran, por región) ---------- */
+  const REG_ES = { us: "EE. UU.", europa: "Europa", japon: "Japón", resto: "Australia, N. Zelanda y Canadá", emergentes: "emergentes", china: "China", india: "India", global: "todo el mundo" };
+  const FINANCIERAS = /bank|insurance|reinsurance|financial svcs|brokerage|investments & asset|r\.e\.i\.t|reits/i;
+  const NO_FIN = { ev_ebitda: 1, ev_ventas: 1, deuda_ebitda: 1, deuda_patrimonio: 1, margen_bruto: 1, margen_ebitda: 1, margen_operativo: 1 };
+  const LIMITES = { per_ttm: [0, 150], per_fwd: [0, 150], peg: [0, 15], ev_ebitda: [0, 80], ev_ventas: [0, 40], p_ventas: [0, 40], p_vc: [0, 40], deuda_ebitda: [0, 15],
+    deuda_patrimonio: [0, 15], roe: [-60, 80], roic: [-60, 80], margen_bruto: [-50, 100], margen_operativo: [-50, 80], margen_ebitda: [-50, 90], margen_neto: [-50, 70], rent_dividendo: [0, 20], payout: [0, 200] };
+  function sectorDam(e) {
+    if (!DAM || !DMAP || !e || e.tipo) return null;
+    const m = DMAP.isin[e.isin]; if (!m) return null;
+    const ind = DMAP.industrias[m[0]], reg = DMAP.regiones[m[1]];
+    const d = (DAM.regiones[reg] || {})[ind]; if (!d) return null;
+    return { ind, reg, d, g: (DAM.regiones.global || {})[ind] || {}, fin: FINANCIERAS.test(ind), nombre: IND_ES[ind] || ind };
+  }
+  function refSector(S, k) {
+    if (!S || (S.fin && NO_FIN[k])) return null;
+    const v = S.d[k], L = LIMITES[k];
+    if (v == null || !L) return null;
+    return v < L[0] || v > L[1] ? { raro: true, v } : { v };
+  }
+  function fmtRef(k, v) { const t = fmtRatio(k, v); return t || nf(v, 2); }
+  function veredictoSector(k, v, S) {
+    const r = refSector(S, k); if (!r || v == null) return "";
+    if (r.raro) return '<span class="veredicto neutro">El dato de su sector no es representativo (' + esc(fmtRef(k, r.v)) + ")</span>";
+    const val = { per_ttm: 1, per_fwd: 1, peg: 1, ev_ebitda: 1, ev_ventas: 1, p_ventas: 1, p_vc: 1 }[k];
+    if (val && v <= 0) return '<span class="veredicto neutro">Con pérdidas o negativo: no se puede comparar con su sector</span>';
+    if (!r.v) return "";
+    const dif = (v / r.v - 1) * 100, abs = Math.abs(dif), pct = nf(abs, 0) + " %";
+    if (abs < 15) return '<span class="veredicto neutro">En línea con su sector (' + (dif >= 0 ? "+" : "−") + pct + ")</span>";
+    let txt, cls;
+    if (val) { cls = dif < 0 ? "bien" : "mal"; txt = dif < 0 ? "Un " + pct + " más barata que su sector" : "Un " + pct + " más cara que su sector"; }
+    else if (k === "deuda_ebitda" || k === "deuda_patrimonio") { cls = dif < 0 ? "bien" : "mal"; txt = dif < 0 ? "Menos endeudada que su sector (−" + pct + ")" : "Más endeudada que su sector (+" + pct + ")"; }
+    else if (masEsMejor[k]) { cls = dif > 0 ? "bien" : "mal"; txt = dif > 0 ? "Mejor que su sector (+" + pct + ")" : "Peor que su sector (−" + pct + ")"; }
+    else { cls = "neutro"; txt = (dif > 0 ? "Por encima de su sector (+" : "Por debajo de su sector (−") + pct + ")"; }
+    return '<span class="veredicto ' + cls + '">' + txt + "</span>";
+  }
+  function barraSector(k, v, S) {
+    const r = refSector(S, k); if (!r || r.raro || v == null) return "";
+    const lo = Math.min(0, v, r.v), hi = Math.max(v, r.v) * 1.35 || 1, p = (x) => ((x - lo) / (hi - lo)) * 100;
+    const g = S.g[k], gl = g != null && LIMITES[k] && g >= LIMITES[k][0] && g <= LIMITES[k][1] && S.reg !== "global";
+    return '<div class="barra s-barra" aria-hidden="true"><div class="s-ref" style="left:' + p(r.v) + '%"></div><div class="punto" style="left:' + Math.max(2, Math.min(98, p(v))) + '%"></div></div>' +
+      '<div class="rango"><span>Su sector en ' + esc(REG_ES[S.reg] || S.reg) + ": <b>" + esc(fmtRef(k, r.v)) + "</b>" + (gl ? " · en todo el mundo: " + esc(fmtRef(k, g)) : "") + "</span></div>";
+  }
+  function cajaSector(e, S, sec) {
+    const fd = DAM.fecha_datos ? new Date(DAM.fecha_datos + "T12:00:00Z").toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" }) : "";
+    const clave = (k, t) => { const r = refSector(S, k); return r && !r.raro ? "<span><b>" + esc(fmtRef(k, r.v)) + "</b> " + t + "</span>" : ""; };
+    return '<div class="sector-caja"><h3>Su sector: ' + esc(S.nombre) + ' <span class="s-en">(' + esc(S.ind) + ", " + esc(REG_ES[S.reg] || S.reg) + ")</span></h3>" +
+      '<p class="s-cifras">' + clave("per_ttm", "PER") + clave("per_fwd", "PER forward") + clave("ev_ebitda", "EV/EBITDA") + clave("p_vc", "P/VC") + clave("margen_operativo", "margen operativo") + clave("roe", "ROE") + clave("deuda_ebitda", "deuda/EBITDA") + clave("rent_dividendo", "dividendo") + "</p>" +
+      (sec && sec.claves && sec !== SECT.sectores.general ? "<p><b>Qué mirar:</b> " + esc(sec.claves) + "</p>" : "") +
+      "<p>Industria y cifras de Aswath Damodaran (NYU Stern): " + esc(nf(S.d.n, 0)) + " empresas cotizadas de " + esc(REG_ES[S.reg] || S.reg) + ", datos del " + esc(fd) + " (se actualizan cada enero). " +
+      "Cada ratio de abajo se compara con el de su sector: por debajo o por encima de un 15 % se considera una diferencia clara. Una empresa puede salirse de su sector por buenos motivos." +
+      (S.fin ? " Al ser una empresa financiera, el EV/EBITDA, la deuda y los márgenes no son comparables y no se valoran." : "") +
+      ' <a href="' + esc(DAM.fuente.url) + '" target="_blank" rel="noopener">Fuente ↗</a></p></div>';
+  }
+  function competidoresHTML(e, S) {
+    const c = COMP[e.isin]; if (!c || !c.lista || !c.lista.length) return "";
+    const cols = [["per_ttm", "PER"], ["per_fwd", "PER fwd"], ["ev_ebitda", "EV/EBITDA"], ["p_vc", "P/VC"], ["margen_operativo", "Margen op."], ["roe", "ROE"], ["deuda_ebitda", "Deuda/EBITDA"], ["rent_dividendo", "Dividendo"]].filter(([k]) => !(S && S.fin && NO_FIN[k]));
+    const celda = (k, v) => '<td class="num">' + (v == null ? "—" : esc(fmtRatio(k, v) || nf(v, 2))) + "</td>";
+    const base = (DB && DB.empresas) || {};
+    let h = '<section class="grupo"><h2>Frente a sus competidores</h2><div class="tabla-scroll"><table class="comp-tabla"><thead><tr><th>Empresa</th>' + cols.map(([, t]) => "<th>" + t + "</th>").join("") + "</tr></thead><tbody>";
+    h += '<tr class="esta"><td>' + esc(e.nombre) + " <span class=\"c-sub\">(esta)</span></td>" + cols.map(([k]) => celda(k, e.ratios[k])).join("") + "</tr>";
+    h += c.lista.map((x) => "<tr><td>" + '<a href="#/empresa/' + esc(x.isin) + '">' + esc(x.nombre) + "</a>" + (base[x.isin] ? ' <span class="s-base">en tu base</span>' : "") + "</td>" + cols.map(([k]) => celda(k, x.ratios[k])).join("") + "</tr>").join("");
+    if (S) h += '<tr class="sector"><td>Su sector (' + esc(REG_ES[S.reg] || S.reg) + ")</td>" + cols.map(([k]) => { const r = refSector(S, k); return celda(k, r && !r.raro ? r.v : null); }).join("") + "</tr>";
+    h += "</tbody></table></div>";
+    h += '<p class="meta">Las mayores empresas de su misma industria y región según Damodaran. Ratios de la tabla «Estadísticas» de Yahoo Finanzas de cada una, del ' + esc(fechaES(c.fecha)) + " (se renuevan cada semana). La fila «Su sector» son las cifras de Damodaran de enero.</p></section>";
+    return h;
+  }
+
   function veredicto(k, v, rg) {
     if (!rg || v == null) return "";
     const [a, b] = rg;
@@ -420,7 +495,11 @@
       '<div class="rango"><span>Rango normal del sector: ' + nf(a, 1) + "–" + nf(b, 1) + "</span></div>";
   }
 
-  function pintar(e) {
+  async function pintar(e) {
+    await cargarSect().catch(() => {});
+    pintarSync(e);
+  }
+  function pintarSync(e) {
     const sec = SECT.sectores[e.sector] || SECT.sectores.general;
     const fR = e.fuentes[e.fuenteRatios] || Object.values(e.fuentes)[0] || {};
     const fechaFuente = (f) => f && f.fecha ? (f.vivo ? "consultado el " + new Date(f.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : f.hora ? "dato del " + new Date(f.hora).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "dato del " + fechaES(f.fecha)) : "";
@@ -469,9 +548,11 @@
       return trasPintar(e);
     }
     h += analistasHTML(e);
-    h += '<div class="sector-caja"><h3>Cómo se valora este sector: ' + esc(sec.nombre) + "</h3><p>" + esc(sec.claves) + "</p>" +
+    const S = sectorDam(e);
+    if (S) h += cajaSector(e, S, sec);
+    else h += '<div class="sector-caja"><h3>Cómo se valora este sector: ' + esc(sec.nombre) + "</h3><p>" + esc(sec.claves) + "</p>" +
       (sec.ref ? "<p>Referencia (mediana en EE. UU., Damodaran, enero 2026): " + (sec.ref.ev_ebitda ? "EV/EBITDA " + nf(sec.ref.ev_ebitda, 1) + "x" : "") + (sec.ref.per_fwd ? " · PER forward " + nf(sec.ref.per_fwd, 1) + "x" : "") + ' (' + esc(sec.ref.damodaran) + ') · <a href="' + esc(SECT.fuente_referencia.url_ev_ebitda) + '" target="_blank" rel="noopener">Fuente ↗</a></p>' : "") +
-      "<p>" + esc(SECT.nota) + "</p></div>";
+      "<p>" + esc(SECT.nota) + " No he podido identificar su industria en la lista de Damodaran, así que uso este rango orientativo.</p></div>";
 
     RATIOS.grupos.forEach((g) => {
       const items = g.ratios.filter((k) => k in e.ratios);
@@ -481,13 +562,14 @@
         const def = RATIOS.ratios[k], v = e.ratios[k], txt = fmtRatio(k, v), rg = sec.rangos && sec.rangos[k];
         h += '<article class="ratio" id="r-' + k + '"><div class="ratio-cab"><span class="ratio-nom">' + esc(def.nombre) + '</span><span class="ratio-val' + (txt ? "" : " na") + '">' + (txt || "Sin dato") + "</span></div>";
         h += '<p class="ratio-exp">' + esc(def.que_es) + "</p>";
-        if (txt) h += barra(v, rg) + veredicto(k, v, rg);
+        if (txt) h += S ? (barraSector(k, v, S) + veredictoSector(k, v, S)) : (barra(v, rg) + veredicto(k, v, rg));
         h += '<details class="mas"><summary>Cómo leerlo</summary><p>' + esc(def.como_leer) + "</p>" + (def.ojo ? "<p><b>Ojo:</b> " + esc(def.ojo) + "</p>" : "") + "</details>";
         const fK = (e.fuenteDe && e.fuenteDe[k] && e.fuentes[e.fuenteDe[k]]) || fR;
         h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fK)) + (fK !== fR ? " · " + esc(fK.nombre || "") : "") + ((e.calculados || []).includes(k) && fK === fR ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fK.url ? '<a class="fuente-btn" href="' + esc(fK.url) + '" target="_blank" rel="noopener" title="' + esc(fK.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
       });
       h += "</div></section>";
     });
+    h += competidoresHTML(e, S);
 
     // Histórico (solo Finnhub)
     if (e.hist) {
