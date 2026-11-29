@@ -270,3 +270,6 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .s-meta{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
 .s-base{font-size:11px;color:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:0 6px;margin-left:4px;vertical-align:1px}
 .s-pie{font-size:12px;color:var(--ink2);padding:8px 10px 4px;border-top:1px solid var(--line);margin-top:4px}
+/* Botón «Pedir actualización» junto a la etiqueta de la ficha */
+.btn-act{display:inline-flex;align-items:center;margin-left:10px;padding:4px 12px;min-height:0;line-height:1.4;font-size:13px;text-decoration:none;vertical-align:middle}
+@media (max-width:560px){.btn-act{margin:8px 0 0}}

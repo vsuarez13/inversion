@@ -46,7 +46,7 @@ jobs:
 
       - name: Actualizar precios
         env:
-          FORZAR: ${{ (github.event.inputs.todo == 'true' || startsWith(github.event.issue.title, 'Actualizar todo')) && '1' || '0' }}
+          FORZAR: ${{ (github.event.inputs.todo == 'true' || startsWith(github.event.issue.title, 'Actualizar')) && '1' || '0' }}
         run: python scripts/actualizar_precios.py
 
       - name: Guardar cambios

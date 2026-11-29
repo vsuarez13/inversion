@@ -333,6 +333,11 @@
   function botonGuardar(isin, nombre) {
     return '<a class="btn" href="' + urlPeticion(isin, nombre) + '" target="_blank" rel="noopener">Guardar en mi base</a>';
   }
+  function urlPeticion(isin, nombre, modo) {
+    const t = (modo === "actualizar" ? "Actualizar: " : "Añadir a mi base: ") + nombre + " (" + isin + ")";
+    const b = (modo === "actualizar" ? "Por favor, actualiza la ficha de " : "Por favor, añade a la base la empresa ") + nombre + " con ISIN " + isin + ".";
+    return "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b);
+  }
   function botonesGitHub(isin, nombre, modo) {
     if (modo === "vivo") return '<div class="acciones"><a class="btn sec" href="#/">Volver a mercados</a></div>';
     const repo = C.repo || "";
@@ -398,7 +403,8 @@
     h += '<div class="e-cab"><div><h1 class="tit">' + esc(e.nombre) + "</h1>";
     h += '<p class="e-meta"><span>ISIN <b>' + esc(e.isin) + "</b></span><span>Ticker <b>" + esc(e.ticker) + "</b></span>" + (e.bolsa ? "<span>" + esc(e.bolsa) + "</span>" : "") + (e.pais ? "<span>" + esc(e.pais) + "</span>" : "") + "<span>Sector: <b>" + esc(sec.nombre) + "</b>" + (e.industria ? " (" + esc(e.industria) + ")" : "") + "</span></p>";
     if (e.descripcion) h += '<p class="e-desc">' + esc(e.descripcion) + "</p>";
-    h += e.origen === "finnhub" ? '<span class="etiqueta vivo">Datos en vivo · Finnhub</span>' : e.origen === "base_vivo" ? '<span class="etiqueta vivo">En tu base · ratios en vivo de Finnhub</span>' : '<span class="etiqueta">Ficha de tu base · actualizada el ' + esc(fechaES(fR.fecha)) + "</span>";
+    h += e.origen === "finnhub" ? '<span class="etiqueta vivo">Datos en vivo · Finnhub</span>' : '<span class="etiqueta">Ficha de tu base · actualizada el ' + esc(fechaES(fR.fecha)) + "</span>" +
+      (e.origen === "base" ? '<a class="btn sec btn-act" href="' + esc(urlPeticion(e.isin, e.nombre, "actualizar")) + '" target="_blank" rel="noopener" title="Vuelve a descargar ahora sus ratios, analistas y agenda (unos 3 minutos)">↻ Pedir actualización</a>' : "");
     h += "</div>";
     if (e.precio) {
       const p = e.precio, fp = e.fuentes[p.fuente] || {};
@@ -432,7 +438,7 @@
         "<p>El índice se mide desde el cierre oficial de su bolsa (en España, a las 17:30). Trade Republic mide el ETF desde su último precio en LS Exchange, que cotiza hasta las 23:00 y sigue moviéndose con los futuros cuando la bolsa ya ha cerrado. Si el mercado sube o baja por la tarde-noche, el ETF se lo apunta ese mismo día y el índice al día siguiente.</p>" +
         "<p>En pocos días se compensan: compara periodos de 1 mes o más y verás que el ETF y su índice (línea gris) casi coinciden. La pequeña diferencia restante es la comisión, los dividendos (en los ETF de acumulación) y el tipo de cambio.</p></div>";
       h += '<div class="fuentes"><h2>Fuentes de esta ficha</h2><ul>' + Object.values(e.fuentes).map((f) => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + "</a>" + (f.fecha ? " · " + esc(fechaFuente(f)) : "") + "</li>").join("") + "</ul></div>";
-      h += botonesGitHub(e.isin, e.nombre, "actualizar");
+      h += botonesGitHub(e.isin, e.nombre, "vivo");
       $("#empresa").innerHTML = h;
       return trasPintar(e);
     }
@@ -469,7 +475,7 @@
 
     // Fuentes
     h += '<div class="fuentes"><h2>Fuentes de esta ficha</h2><ul>' + Object.values(e.fuentes).map((f) => '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + "</a>" + (f.fecha ? " · " + esc(fechaFuente(f)) : "") + "</li>").join("") + "</ul></div>";
-    h += botonesGitHub(e.isin, e.nombre, e.origen === "base" ? "actualizar" : "vivo");
+    h += botonesGitHub(e.isin, e.nombre, "vivo");
     if (e.origen === "finnhub" || e.origen === "base_vivo") h = h.replace('<div class="acciones">', '<div class="acciones"><button type="button" class="btn sec" id="refrescar">Refrescar datos</button>');
 
     $("#empresa").innerHTML = h;
