@@ -433,3 +433,18 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .ed-broker label{display:flex;gap:8px;align-items:center}
 .ed-pegar{margin-top:10px;padding:10px;border:1px dashed var(--line);border-radius:10px}
 .ed-pegar textarea{width:100%;box-sizing:border-box;margin:6px 0;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:13px/1.5 ui-monospace,monospace}
+/* editor de cartera: alta ágil */
+.ed-add{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.ed-add .q-caja{flex:1 1 320px}
+.ed-def{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--ink2)}
+.ed-def select{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;font-size:14px}
+.ed-ok{margin:10px 0 0;padding:8px 12px;border-radius:10px;background:color-mix(in srgb,var(--up,#1a7f37) 12%,transparent);font-size:14px}
+.ed-lista{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.ed-pos.plegada{padding:10px 14px}
+.ed-pos.plegada .ed-cab{margin-bottom:0}
+.ed-pos.abierta{border-color:var(--acc,#2f6feb);box-shadow:0 0 0 1px var(--acc,#2f6feb)}
+.ed-res{flex:1 1 220px;min-width:0}
+.ed-res b{font-size:15px}
+.ed-lnk{background:none;border:0;color:var(--ink2);text-decoration:underline;font-size:12px;cursor:pointer;padding:0 4px}
+.peq-btn{padding:5px 10px;font-size:13px}
+.vacio{padding:12px 0}

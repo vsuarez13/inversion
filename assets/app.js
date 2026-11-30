@@ -81,7 +81,6 @@
   /* ---------- Portada ---------- */
   let portadaLista = false, tarjetas = [], rangoAct = store.get("rango", "sesion"), modoAct = "mercado";
   function portada() {
-    recientes();
     cargarDatos.then(() => {
       const emp = DB.empresas;
       $("#base-lista").innerHTML = "<span>En tu base:</span>" + Object.keys(emp).map((k) => '<a class="chip" href="#/empresa/' + k + '">' + esc(emp[k].nombre) + "</a>").join("");
