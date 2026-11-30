@@ -791,43 +791,114 @@
    }
   },
   "IE00BYX5MD61": {
-   "tipo": "etf",
-   "nombre": "Fidelity Ucits II Icav - Fidelity Msci Europe Index Fund",
-   "ticker": "FEP3",
-   "yahoo": "FEP3.MU",
-   "bolsa": "Munich",
-   "tv": "FEP3",
+   "tipo": "fondo",
+   "nombre": "Fidelity MSCI Europe Indx EUR P Acc",
+   "ticker": "0P0001CJGN",
+   "yahoo": "0P0001CJGN.F",
+   "bolsa": "Frankfurt",
+   "tv": "0P0001CJGN",
    "pais": "IE",
    "divisa": "EUR",
    "sector": "general",
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 10.807,
+    "v": 10.7549,
     "fecha": "2026-11-30",
     "fuente": "yf"
    },
    "etf": {
-    "ter": null,
+    "ter": 0.001,
     "patrimonio": null,
     "categoria": "",
     "gestora": "",
-    "rent_ytd": null
+    "rent_ytd": 12.1415
    },
    "ratios": {},
    "analistas": null,
    "notas": [
-    "Ficha automática de ETF con datos de Yahoo Finance."
+    "Ficha automática de fondo con datos de Yahoo Finance."
    ],
    "fuentes": {
     "yf": {
-     "nombre": "Yahoo Finance · ficha del ETF (automática)",
-     "url": "https://finance.yahoo.com/quote/FEP3.MU/",
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/",
      "fecha": "2026-11-30"
     }
    },
    "automatica": true,
-   "composicion": null
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "ASML.AS",
+      "nombre": "ASML Holding NV",
+      "peso": 4.42
+     },
+     {
+      "simbolo": "ROP.SW",
+      "nombre": "Roche Holding AG Ordinary Shares new",
+      "peso": 2.49
+     },
+     {
+      "simbolo": "SHEL.L",
+      "nombre": "Shell PLC",
+      "peso": 2.26
+     },
+     {
+      "simbolo": "NOVN.SW",
+      "nombre": "Novartis AG Registered Shares",
+      "peso": 2.15
+     },
+     {
+      "simbolo": "HSBA.L",
+      "nombre": "HSBC Holdings PLC",
+      "peso": 2.12
+     },
+     {
+      "simbolo": "AZN.L",
+      "nombre": "AstraZeneca PLC",
+      "peso": 2.04
+     },
+     {
+      "simbolo": "NESN.SW",
+      "nombre": "Nestle SA",
+      "peso": 1.91
+     },
+     {
+      "simbolo": "SAP.DE",
+      "nombre": "SAP SE",
+      "peso": 1.73
+     },
+     {
+      "simbolo": "SIE.DE",
+      "nombre": "Siemens AG",
+      "peso": 1.55
+     },
+     {
+      "simbolo": "ALV.DE",
+      "nombre": "Allianz SE",
+      "peso": 1.34
+     }
+    ],
+    "sectores": {
+     "Financiero": 23.36,
+     "Industria": 18.17,
+     "Salud": 14.21,
+     "Tecnología": 9.16,
+     "Consumo básico": 9.08,
+     "Energía": 5.99,
+     "Consumo cíclico": 5.89,
+     "Materiales": 5.34,
+     "Utilities": 4.81,
+     "Comunicaciones": 3.36,
+     "Inmobiliario": 0.64
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/holdings"
+    }
+   }
   },
   "IE00B1G3DH73": {
    "tipo": "fondo",
@@ -940,43 +1011,114 @@
    }
   },
   "IE00BDZVHT63": {
-   "tipo": "etf",
-   "nombre": "Fidelity UCITS II ICAV - Fidelity MSCI Pacific Ex-Japan Index Fund",
-   "ticker": "FEP0",
-   "yahoo": "FEP0.MU",
-   "bolsa": "Munich",
-   "tv": "FEP0",
+   "tipo": "fondo",
+   "nombre": "Fidelity MSCI Pac ex Jpn Idx USD P Acc",
+   "ticker": "0P0001COSJ",
+   "yahoo": "0P0001COSJ",
+   "bolsa": "OTC Markets OTCPK",
+   "tv": "0P0001COSJ",
    "pais": "IE",
-   "divisa": "EUR",
+   "divisa": "USD",
    "sector": "general",
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 7.329,
+    "v": 7.9225,
     "fecha": "2026-11-30",
     "fuente": "yf"
    },
    "etf": {
-    "ter": null,
+    "ter": 0.0013,
     "patrimonio": null,
     "categoria": "",
     "gestora": "",
-    "rent_ytd": null
+    "rent_ytd": 12.517
    },
    "ratios": {},
    "analistas": null,
    "notas": [
-    "Ficha automática de ETF con datos de Yahoo Finance."
+    "Ficha automática de fondo con datos de Yahoo Finance."
    ],
    "fuentes": {
     "yf": {
-     "nombre": "Yahoo Finance · ficha del ETF (automática)",
-     "url": "https://finance.yahoo.com/quote/FEP0.MU/",
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P0001COSJ/",
      "fecha": "2026-11-30"
     }
    },
    "automatica": true,
-   "composicion": null
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "BHP.AX",
+      "nombre": "BHP Group Ltd",
+      "peso": 9.04
+     },
+     {
+      "simbolo": "CBA.AX",
+      "nombre": "Commonwealth Bank of Australia",
+      "peso": 8.62
+     },
+     {
+      "simbolo": "D05.SI",
+      "nombre": "DBS Group Holdings Ltd",
+      "peso": 5.18
+     },
+     {
+      "simbolo": "1299.HK",
+      "nombre": "AIA Group Ltd",
+      "peso": 4.37
+     },
+     {
+      "simbolo": "NAB.AX",
+      "nombre": "National Australia Bank Ltd",
+      "peso": 4.0
+     },
+     {
+      "simbolo": "WBC.AX",
+      "nombre": "Westpac Banking Corp",
+      "peso": 3.89
+     },
+     {
+      "simbolo": "ANZ.AX",
+      "nombre": "ANZ Group Holdings Ltd",
+      "peso": 3.8
+     },
+     {
+      "simbolo": "O39.SI",
+      "nombre": "Oversea-Chinese Banking Corp Ltd",
+      "peso": 3.3
+     },
+     {
+      "simbolo": "CSL.AX",
+      "nombre": "CSL Ltd",
+      "peso": 2.97
+     },
+     {
+      "simbolo": "MQG.AX",
+      "nombre": "Macquarie Group Ltd",
+      "peso": 2.84
+     }
+    ],
+    "sectores": {
+     "Financiero": 47.35,
+     "Materiales": 14.71,
+     "Industria": 8.58,
+     "Inmobiliario": 6.54,
+     "Consumo cíclico": 5.97,
+     "Salud": 4.54,
+     "Utilities": 3.45,
+     "Energía": 2.94,
+     "Consumo básico": 2.91,
+     "Comunicaciones": 2.16,
+     "Tecnología": 0.85
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P0001COSJ/holdings"
+    }
+   }
   }
  }
 }
