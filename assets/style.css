@@ -452,3 +452,6 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .cf-quitar{background:none;border:1px solid var(--line);color:var(--ink2);border-radius:999px;padding:1px 8px;font:inherit;font-size:12px;cursor:pointer;opacity:.55}
 .cart-fila:hover .cf-quitar,.cf-quitar:focus,.cf-quitar.si{opacity:1}
 .cf-quitar:hover,.cf-quitar.si{color:var(--down,#d1242f);border-color:currentColor}
+.ed-apo{margin-top:14px;padding:10px 14px;border:1px dashed var(--line);border-radius:12px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;font-size:14px}
+.ed-apo .meta{flex-basis:100%;margin:0}
+.ed-apo input{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;width:110px;margin-left:6px}

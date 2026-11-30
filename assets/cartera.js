@@ -94,6 +94,11 @@
       }
       if (f.valor != null) { total += f.valor; cambio += f.cambioE || 0; if (f.coste) { coste += f.coste; conCoste += f.valor; } }
     });
+    // Si la plataforma da su «Invertido» (aportado neto), la ganancia de sus activos se mide contra él, como en MyInvestor
+    const APO = (C.ajustes && C.ajustes.aportado) || {};
+    const gruposApo = {};
+    filas.forEach((f) => { const g = f.p.broker || SIN_BROKER; if (APO[g] == null || f.p.tipo === "efectivo" || f.valor == null) return; (gruposApo[g] = gruposApo[g] || { v: 0, c: 0, vSin: 0 }); gruposApo[g].v += f.valor; gruposApo[g].c += f.coste || 0; if (!f.coste) gruposApo[g].vSin += f.valor; });
+    Object.entries(gruposApo).forEach(([g, x]) => { coste += APO[g] - x.c; conCoste += x.vSin; x.apo = APO[g]; x.gan = x.v - APO[g]; });
     const cambioPct = total - cambio ? (cambio / (total - cambio)) * 100 : null, gan = conCoste - coste, ganPct = coste ? (gan / coste) * 100 : null;
     const horas = filas.map((f) => f.c && f.c.hora).filter(Boolean), ultima = horas.length ? new Date(Math.max(...horas) * 1000) : null;
     let h = '<div class="cart-resumen">' +
@@ -102,7 +107,7 @@
       '<div class="kpi"><div class="k">Ganancia total</div><div class="v ' + signoCls(gan) + '">' + (coste ? (gan >= 0 ? "+" : "−") + eur(Math.abs(gan)) : "—") + '</div><div class="s ' + signoCls(ganPct) + '">' + (coste ? pct(ganPct) : "") + "</div></div>" +
       '<div class="kpi"><div class="k">Invertido</div><div class="v">' + (coste ? eur(coste) : "—") + "</div></div></div>";
     const soloFondos = filas.every((f) => !f.c || f.c.manual || f.c.estado === "fondo");
-    h += '<p class="meta cart-hora">' + (ultima ? (soloFondos ? "Valor liquidativo del " + esc(ultima.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "short" })) + " (los fondos publican un precio al día, normalmente a la mañana siguiente). «Hoy» es la variación de ese último valor. " : "Precios hasta las " + esc(ultima.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(ultima.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) + ". ") : "") + (efectivo ? "La ganancia y lo invertido no cuentan el efectivo sin invertir. " : "") +
+    h += '<p class="meta cart-hora">' + (ultima ? (soloFondos ? "Valor liquidativo del " + esc(ultima.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "short" })) + " (los fondos publican un precio al día, normalmente a la mañana siguiente). «Hoy» es la variación de ese último valor. " : "Precios hasta las " + esc(ultima.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(ultima.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) + ". ") : "") + (efectivo ? "La ganancia y lo invertido no cuentan el efectivo sin invertir. " : "") + (Object.keys(gruposApo).length ? "Ganancia total = valor − lo aportado según tu plataforma (" + Object.keys(gruposApo).map(esc).join(", ") + "); la de cada fondo cuenta desde su entrada en él (traspasos y rebalanceos rehacen su coste). " : "") +
       "Se renuevan cada 5 minutos de 7:00 a 23:00 (lunes a viernes) y esta página se refresca sola cada minuto. Acciones y ETF: precio de LS Exchange (tiempo real) cuando lo hay; si no, el de su bolsa (Yahoo, hasta 15 min de retraso).</p>";
     const grupos = {};
     filas.forEach((f) => { const g = f.p.broker || SIN_BROKER; (grupos[g] = grupos[g] || []).push(f); });
@@ -110,7 +115,7 @@
     const varias = ordenG.length > 1 || ordenG[0] !== SIN_BROKER;
     h += ordenG.map((g) => {
       const fs = grupos[g], vt = fs.reduce((x, f) => x + (f.valor || 0), 0), ct = fs.reduce((x, f) => x + (f.cambioE || 0), 0), cp = vt - ct ? (ct / (vt - ct)) * 100 : null;
-      return (varias ? '<div class="cart-grupo"><h3>' + esc(g) + '</h3><span class="cg-tot">' + eur(vt) + (total ? " · " + nf((vt / total) * 100, 1) + " % de la cartera" : "") + ' · <span class="' + signoCls(ct) + '">' + pct(cp) + " hoy</span></span></div>" : "") +
+      return (varias ? '<div class="cart-grupo"><h3>' + esc(g) + '</h3><span class="cg-tot">' + eur(vt) + (total ? " · " + nf((vt / total) * 100, 1) + " % de la cartera" : "") + ' · <span class="' + signoCls(ct) + '">' + pct(cp) + " hoy</span>" + (gruposApo[g] ? ' · ganancia <span class="' + signoCls(gruposApo[g].gan) + '">' + (gruposApo[g].gan >= 0 ? "+" : "−") + eur(Math.abs(gruposApo[g].gan)) + " (" + pct((gruposApo[g].gan / gruposApo[g].apo) * 100) + ")</span> sobre " + eur(gruposApo[g].apo) + " aportados" : "") + "</span></div>" : "") +
         '<div class="cart-lista">' + fila(fs) + "</div>";
     }).join("");
     function fila(fs) { return fs.sort((a, b) => (b.valor || 0) - (a.valor || 0)).map((f) => {
@@ -210,6 +215,10 @@
       '<div class="q-caja"><input id="ed-q" type="search" placeholder="➕ Añadir acción, ETF o fondo: nombre, ticker o ISIN" autocomplete="off"><ul id="ed-sug" class="sugerencias" hidden></ul></div>' +
       '<button class="btn sec" id="ed-ef" title="Dinero sin invertir dentro de la plataforma">🪙 + Efectivo en la cartera</button>' +
       '<button class="btn sec" id="ed-rf">+ Renta fija, depósito o liquidez</button></div>';
+    const brs = [...new Set(b.posiciones.map((p) => p.broker).filter(Boolean))];
+    if (brs.length) { const ap = (b.ajustes && b.ajustes.aportado) || {};
+      h += '<div class="ed-apo"><b>Aportado neto por plataforma</b> <span class="meta">(opcional: copia el «Invertido» que te da la plataforma; con él la ganancia total sale igual que en ella. Actualízalo cuando aportes o retires).</span>' +
+        brs.map((x) => '<label>' + esc(x) + ' <input type="text" inputmode="decimal" class="num" data-apo="' + esc(x) + '" value="' + esc(ap[x] ?? "") + '" placeholder="Ej.: 3115,84"> €</label>').join("") + "</div>"; }
     if (avisoAlta) { h += '<p class="ed-ok">' + avisoAlta + "</p>"; avisoAlta = ""; }
     const orden = b.posiciones.map((p, i) => i).reverse();   // lo último que añades, arriba
     h += '<div class="ed-lista">' + (b.posiciones.length ? orden.map((i) => editorPos(b.posiciones[i], i)).join("") : '<p class="meta vacio">Aún no hay activos. Búscalos arriba.</p>') + "</div>";
@@ -327,7 +336,9 @@
     $("#ed-broker-def").onchange = (ev) => ls.set(LS_BROKER, ev.target.value || "");
     $("#ed-rf").onclick = () => { const n = { id: nuevoId(), nombre: "Depósito / renta fija", tipo: "rf", manual: { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) } }; const bd = ls.get(LS_BROKER, ""); if (bd) n.broker = bd; b.posiciones.push(n); abierta = n.id; guardarLocal(); pintarEditor(); enfocar(); };
     cont.oninput = cont.onchange = (ev) => {
-      const t = ev.target, pd = t.closest(".ed-pos"); if (!pd || t === inp) return;
+      const t = ev.target;
+      if (t.dataset.apo) { b.ajustes = b.ajustes || {}; const ap = (b.ajustes.aportado = b.ajustes.aportado || {}); const v = numES(t.value); if (v == null) delete ap[t.dataset.apo]; else ap[t.dataset.apo] = v; guardarLocal(); return; }
+      const pd = t.closest(".ed-pos"); if (!pd || t === inp) return;
       const p = b.posiciones[+pd.dataset.i];
       if (t.dataset.f === "broker" && t.value === "__otra") { p.broker = "Otra plataforma"; guardarLocal(); pintarEditor(); return; }
       if (t.dataset.f) { p[t.dataset.f] = t.value; if (t.dataset.f === "tipo" && ev.type === "change") { if (MANUAL(t.value) && !p.manual) p.manual = { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) }; guardarLocal(); pintarEditor(); return; } }

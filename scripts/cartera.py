@@ -40,6 +40,11 @@ def validar(c):
     """Deja solo campos conocidos y valores válidos (lo que llega de la petición es texto libre)."""
     out = {"version": 1, "actualizado": datetime.now(timezone.utc).isoformat(timespec="minutes"), "posiciones": [],
            "ajustes": {"historial_desde": fecha_ok((c.get("ajustes") or {}).get("historial_desde"))}}
+    apo = (c.get("ajustes") or {}).get("aportado") or {}
+    if isinstance(apo, dict):   # «Invertido» que da cada plataforma (aportado neto), para la ganancia real
+        apo = {str(k)[:40]: round(num(v, 0), 2) for k, v in list(apo.items())[:10] if num(v, 0) is not None}
+        if apo:
+            out["ajustes"]["aportado"] = apo
     for i, p in enumerate((c.get("posiciones") or [])[:200]):
         tipo = p.get("tipo") if p.get("tipo") in TIPOS else "accion"
         isin = str(p.get("isin") or "").upper().strip()

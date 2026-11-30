@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T22:57+00:00",
+ "actualizado": "2026-11-30T23:37+00:00",
  "posiciones": [
   {
    "id": "pmx3upc4k554",
@@ -122,6 +122,9 @@
   }
  ],
  "ajustes": {
-  "historial_desde": null
+  "historial_desde": null,
+  "aportado": {
+   "MyInvestor · Cartera Metal": 3115.84
+  }
  }
 }
