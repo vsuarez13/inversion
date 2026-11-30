@@ -48,6 +48,7 @@ jobs:
             git checkout -q -- data 2>/dev/null || true
             git pull --rebase -X theirs --quiet || true
             python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
+            python scripts/cartera.py calcular >> registro.txt 2>&1 || true
             bash scripts/publicar_vivo.sh || echo "no se pudo publicar, se reintenta en la siguiente vuelta"
             espera=$((300 - (SECONDS - t0))); [ $espera -gt 20 ] && sleep $espera
           done

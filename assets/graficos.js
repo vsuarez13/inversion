@@ -21,6 +21,7 @@
     return fetch(url, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("sin vivo"); return r.json(); }).catch(local);
   }
   window.datosVivo = datosVivo;
+  window.mercadoAbierto = (bolsa, futuro) => abiertoAhora(bolsa, futuro);
   function cargar(id, fresco) {
     if (!cache[id] || fresco) cache[id] = datosVivo("data/precios/" + encodeURIComponent(id) + ".json");
     return cache[id];

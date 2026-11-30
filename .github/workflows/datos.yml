@@ -26,6 +26,7 @@ concurrency:
 
 jobs:
   datos:
+    if: github.event_name != 'issues' || (!startsWith(github.event.issue.title, 'Cartera') && github.event.issue.user.login == github.repository_owner)   # peticiones: solo las tuyas
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -47,7 +48,9 @@ jobs:
       - name: Actualizar precios
         env:
           FORZAR: ${{ (github.event.inputs.todo == 'true' || startsWith(github.event.issue.title, 'Actualizar')) && '1' || '0' }}
-        run: python scripts/actualizar_precios.py
+        run: |
+          python scripts/actualizar_precios.py
+          python scripts/cartera.py calcular || true
 
       - name: Guardar cambios
         run: |

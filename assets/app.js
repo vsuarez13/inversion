@@ -978,7 +978,10 @@
     else if (vista === "empresa") empresa(m[1].toUpperCase());
     else if (vista === "guia") guia();
     else if (vista === "agenda") agenda();
+    else if (vista === "cartera" && window.Cartera) window.Cartera.mostrar();
   }
+  // utilidades que usa la página de la cartera (assets/cartera.js)
+  window.APP = { esc, nf, aEUR, norm, pestanas, altoCab, cargarDatos, cargarFX, cargarIndice, buscarNombre, fechaES, get DB() { return DB; } };
   window.addEventListener("hashchange", ruta);
   aviso();
   ruta();

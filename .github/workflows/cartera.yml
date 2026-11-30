@@ -1,0 +1,52 @@
+name: Mi cartera
+
+# Se lanza al enviar desde la web «Guardar cartera» (una petición con título «Cartera: …» y los datos en el cuerpo).
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: cartera
+  cancel-in-progress: false
+
+jobs:
+  cartera:
+    if: startsWith(github.event.issue.title, 'Cartera') && github.event.issue.user.login == github.repository_owner   # solo peticiones tuyas
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet yfinance
+      - name: Guardar la cartera y dar de alta los activos nuevos
+        env:
+          CUERPO: ${{ github.event.issue.body }}
+        run: python scripts/cartera.py aplicar
+      - name: Precios (para los activos nuevos) e histórico
+        env:
+          SOLO_PRECIOS: "1"
+        run: |
+          python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
+          python scripts/cartera.py calcular
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          bash scripts/publicar_vivo.sh || true
+          git add data/cartera.json data/cartera_calc.json data/empresas_auto.json
+          git diff --cached --quiet || git commit -m "Cartera actualizada"
+          git pull --rebase -X theirs --quiet
+          git push
+          cat resultado.txt
+          if grep -q "Cartera guardada" resultado.txt; then gh issue close "$NUM" --reason completed; fi
