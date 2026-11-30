@@ -469,7 +469,7 @@
     const fd = DAM.fecha_datos ? new Date(DAM.fecha_datos + "T12:00:00Z").toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" }) : "";
     const clave = (k, t) => { const r = refSector(S, k); return r && !r.raro ? "<span><b>" + esc(fmtRef(k, r.v)) + "</b> " + t + "</span>" : ""; };
     return '<div class="sector-caja"><h3>Su sector: ' + esc(S.nombre) + ' <span class="s-en">(' + esc(S.ind) + ", " + esc(REG_ES[S.reg] || S.reg) + ")</span></h3>" +
-      '<p class="s-cifras">' + clave("per_ttm", "PER") + clave("per_fwd", "PER forward") + clave("ev_ebitda", "EV/EBITDA") + clave("p_vc", "P/VC") + clave("margen_operativo", "margen operativo") + clave("roe", "ROE") + clave("deuda_ebitda", "deuda/EBITDA") + clave("rent_dividendo", "dividendo") + "</p>" +
+      '<p class="s-cifras">' + ["per_ttm", "per_fwd", "ev_ebitda", "p_vc", "margen_operativo", "roe", "deuda_ebitda", "rent_dividendo"].map((k) => clave(k, RATIOS.ratios[k].corto)).join("") + "</p>" +
       (sec && sec.claves && sec !== SECT.sectores.general && !e.automatica ? "<p><b>Qué mirar:</b> " + esc(sec.claves) + "</p>" : "") +
       "<p>Industria y cifras de Aswath Damodaran (NYU Stern): " + esc(nf(S.d.n, 0)) + " empresas cotizadas de " + esc(REG_ES[S.reg] || S.reg) + ", datos del " + esc(fd) + " (se actualizan cada enero). " +
       "Cada ratio de abajo se compara con el de su sector: por debajo o por encima de un 15 % se considera una diferencia clara. Una empresa puede salirse de su sector por buenos motivos." +
@@ -479,7 +479,7 @@
   }
   function competidoresHTML(e, S) {
     const c = COMP[e.isin]; if (!c || !c.lista || !c.lista.length) return "";
-    const cols = [["per_ttm", "PER"], ["per_fwd", "PER fwd"], ["ev_ebitda", "EV/EBITDA"], ["p_vc", "P/VC"], ["margen_operativo", "Margen op."], ["roe", "ROE"], ["deuda_ebitda", "Deuda/EBITDA"], ["rent_dividendo", "Dividendo"]].filter(([k]) => !(S && S.fin && NO_FIN[k]));
+    const cols = ["per_ttm", "per_fwd", "ev_ebitda", "p_vc", "margen_operativo", "roe", "deuda_ebitda", "rent_dividendo"].map((k) => [k, RATIOS.ratios[k].corto || k]).filter(([k]) => !(S && S.fin && NO_FIN[k]));
     const celda = (k, v) => '<td class="num">' + (v == null ? "—" : esc(fmtRatio(k, v) || nf(v, 2))) + "</td>";
     const base = (DB && DB.empresas) || {};
     let h = '<section class="grupo"><h2>Frente a sus competidores</h2><div class="tabla-scroll"><table class="comp-tabla"><thead><tr><th>Empresa</th>' + cols.map(([, t]) => "<th>" + t + "</th>").join("") + "</tr></thead><tbody>";
@@ -571,13 +571,15 @@
       (sec.ref ? "<p>Referencia (mediana en EE. UU., Damodaran, enero 2026): " + (sec.ref.ev_ebitda ? "EV/EBITDA " + nf(sec.ref.ev_ebitda, 1) + "x" : "") + (sec.ref.per_fwd ? " · PER forward " + nf(sec.ref.per_fwd, 1) + "x" : "") + ' (' + esc(sec.ref.damodaran) + ') · <a href="' + esc(SECT.fuente_referencia.url_ev_ebitda) + '" target="_blank" rel="noopener">Fuente ↗</a></p>' : "") +
       "<p>" + esc(SECT.nota) + " No he podido identificar su industria en la lista de Damodaran, así que uso este rango orientativo.</p></div>";
 
+    const paneles = [];
     RATIOS.grupos.forEach((g) => {
       const items = g.ratios.filter((k) => k in e.ratios);
       if (!items.length) return;
-      h += '<section class="grupo"><h2>' + esc(g.nombre) + '</h2><div class="ratios">';
+      const h0 = h; h = "";
       items.forEach((k) => {
         const def = RATIOS.ratios[k], v = e.ratios[k], txt = fmtRatio(k, v), rg = sec.rangos && sec.rangos[k];
-        h += '<article class="ratio" id="r-' + k + '"><div class="ratio-cab"><span class="ratio-nom">' + esc(def.nombre) + '</span><span class="ratio-val' + (txt ? "" : " na") + '">' + (txt || "Sin dato") + "</span></div>";
+        const ver = txt ? (S ? veredictoSector(k, v, S) : veredicto(k, v, rg)) : "";
+        h += '<article class="ratio' + (/veredicto bien/.test(ver) ? " es-bien" : /veredicto mal/.test(ver) ? " es-mal" : "") + '" id="r-' + k + '"><div class="ratio-cab"><span class="ratio-nom">' + esc(def.en || def.nombre) + '</span><span class="ratio-val' + (txt ? "" : " na") + '">' + (txt || "Sin dato") + "</span></div>";
         h += '<p class="ratio-exp">' + esc(def.que_es) + "</p>";
         if (txt) h += S ? (barraSector(k, v, S) + veredictoSector(k, v, S)) : (barra(v, rg) + veredicto(k, v, rg));
         if (k === "per_ttm" && e.control_per && v > 0) {
@@ -592,9 +594,22 @@
         const fK = (e.fuenteDe && e.fuenteDe[k] && e.fuentes[e.fuenteDe[k]]) || fR;
         h += '<div class="ratio-pie"><span>' + esc(fechaFuente(fK)) + (fK !== fR ? " · " + esc(fK.nombre || "") : "") + ((e.calculados || []).includes(k) && fK === fR ? " · cálculo propio con cifras de esta fuente" : "") + "</span>" + (fK.url ? '<a class="fuente-btn" href="' + esc(fK.url) + '" target="_blank" rel="noopener" title="' + esc(fK.nombre) + '">Fuente ↗</a>' : "") + "</div></article>";
       });
-      h += "</div></section>";
+      // resumen de la pestaña: cuántos ratios salen mejor, peor o en línea con su sector
+      const bien = (h.match(/veredicto bien/g) || []).length, mal = (h.match(/veredicto mal/g) || []).length, neutro = (h.match(/veredicto neutro/g) || []).length;
+      const res = bien + mal + neutro ? '<p class="pest-res">Frente a su sector: ' + [bien ? '<span class="pos">' + bien + " mejor" + (bien > 1 ? "es" : "") + "</span>" : "", mal ? '<span class="neg">' + mal + " peor" + (mal > 1 ? "es" : "") + "</span>" : "", neutro ? neutro + " en línea o sin valorar" : ""].filter(Boolean).join(" · ") + "</p>" : "";
+      paneles.push([g.id, g.pestana || g.nombre, bien || mal ? (bien ? "✓" + bien : "") + (bien && mal ? " " : "") + (mal ? "✗" + mal : "") : String(items.length),
+        '<section class="grupo"><h2>' + esc(g.nombre) + "</h2>" + res + '<div class="ratios">' + h + "</div></section>"]);
+      h = h0;
     });
-    h += competidoresHTML(e, S);
+    const comp = competidoresHTML(e, S);
+    if (comp) paneles.push(["competidores", "Competidores", String((COMP[e.isin] || { lista: [] }).lista.length), comp]);
+    if (paneles.length) {
+      const guardada = (() => { try { return localStorage.getItem("pestRatios"); } catch (err) { return null; } })();
+      const act = paneles.some((p) => p[0] === guardada) ? guardada : paneles[0][0];
+      h += '<div class="ratios-pest" id="ratios-pest"><nav class="ag-pest" role="tablist">' + paneles.map(([id, t, n]) => '<button role="tab" data-p="' + id + '" aria-selected="' + (id === act) + '"' + (id === act ? ' class="on"' : "") + ">" + esc(t) +
+        (n ? ' <span class="n">' + esc(n) + "</span>" : "") + "</button>").join("") + "</nav>" +
+        paneles.map(([id, , , html]) => '<div class="ag-panel" role="tabpanel" data-p="' + id + '"' + (id === act ? "" : " hidden") + ">" + html + "</div>").join("") + "</div>";
+    }
 
     // Histórico (solo Finnhub)
     if (e.hist) {
@@ -612,6 +627,7 @@
     if (e.origen === "finnhub" || e.origen === "base_vivo") h = h.replace('<div class="acciones">', '<div class="acciones"><button type="button" class="btn sec" id="refrescar">Refrescar datos</button>');
 
     $("#empresa").innerHTML = h;
+    pestanas($("#ratios-pest"), (id) => { try { localStorage.setItem("pestRatios", id); } catch (err) {} });
     trasPintar(e);
   }
   /* ---------- Opinión de los analistas ---------- */
@@ -730,10 +746,13 @@
   /* ---------- Guía ---------- */
   function guia() {
     cargarDatos.then(() => {
-      $("#guia").innerHTML = RATIOS.grupos.map((g) => '<div class="guia-grupo"><h2>' + esc(g.nombre) + "</h2>" + g.ratios.map((k) => {
-        const r = RATIOS.ratios[k];
-        return '<div class="guia-item"><h3>' + esc(r.nombre) + "</h3><p>" + esc(r.que_es) + "</p><p>" + esc(r.como_leer) + "</p>" + (r.ojo ? '<p class="o"><b>Ojo:</b> ' + esc(r.ojo) + "</p>" : "") + "</div>";
-      }).join("") + "</div>").join("");
+      const gs = RATIOS.grupos;
+      $("#guia").innerHTML = '<div id="guia-pest"><nav class="ag-pest" role="tablist">' + gs.map((g, i) => '<button role="tab" data-p="' + g.id + '"' + (i ? "" : ' class="on"') + ">" + esc(g.pestana || g.nombre) + ' <span class="n">' + g.ratios.length + "</span></button>").join("") + "</nav>" +
+        gs.map((g, i) => '<div class="ag-panel" data-p="' + g.id + '"' + (i ? " hidden" : "") + '><div class="guia-grupo"><h2>' + esc(g.nombre) + '</h2><div class="guia-rej">' + g.ratios.map((k) => {
+          const r = RATIOS.ratios[k];
+          return '<div class="guia-item"><h3>' + esc(r.en || r.nombre) + '</h3><p class="guia-es">En español: ' + esc(r.nombre) + "</p><p>" + esc(r.que_es) + "</p><p>" + esc(r.como_leer) + "</p>" + (r.ojo ? '<p class="o"><b>Ojo:</b> ' + esc(r.ojo) + "</p>" : "") + "</div>";
+        }).join("") + "</div></div></div>").join("") + "</div>";
+      pestanas($("#guia-pest"));
     });
   }
 
@@ -761,6 +780,20 @@
       ev.push(Object.assign({ confirmado: true, bpa_est: prev.bpa_est, ingresos_est: prev.ingresos_est, moneda: prev.moneda || (ag.empresas[m.isin] || {}).moneda }, m, { nombre: m.nombre || (DB.empresas[m.isin] || {}).nombre || m.isin }));
     });
     return ev;
+  }
+  function pestanas(cont, alCambiar) {
+    if (!cont) return;
+    altoCab();
+    const nav = cont.querySelector(".ag-pest");
+    nav.onclick = (ev) => {
+      const b = ev.target.closest("button"); if (!b) return;
+      const act = b.dataset.p;
+      nav.querySelectorAll("button").forEach((x) => { const on = x.dataset.p === act; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+      cont.querySelectorAll(":scope > .ag-panel").forEach((x) => (x.hidden = x.dataset.p !== act));
+      const top = cont.getBoundingClientRect().top + window.scrollY - (parseInt(getComputedStyle(document.documentElement).getPropertyValue("--alto-cab")) || 57) - 8;
+      if (window.scrollY > top) window.scrollTo({ top, behavior: "smooth" });
+      if (alCambiar) alCambiar(act);
+    };
   }
   let GLOSARIO = null;
   const altoCab = () => { const t = document.querySelector(".top"); if (t) document.documentElement.style.setProperty("--alto-cab", t.offsetHeight + "px"); };

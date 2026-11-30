@@ -339,3 +339,17 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .ag-panel .grupo:first-child{margin-top:0}
 .vacio{padding:24px 0}
 .ag-panel .glosario{margin-top:20px}
+/* Ratios en pestañas */
+.ratios-pest{margin-top:26px}
+.pest-res{margin:-4px 0 14px;font-size:14px;color:var(--ink2)}
+.pest-res .pos{color:var(--pos);font-weight:600}.pest-res .neg{color:var(--neg);font-weight:600}
+.ratio{position:relative;overflow:hidden}
+.ratio::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line)}
+.ratio.es-bien::before{background:var(--pos)}
+.ratio.es-mal::before{background:var(--neg)}
+.ratio-nom{letter-spacing:.01em}
+/* Guía de ratios */
+.guia-rej{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.guia-rej .guia-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:0}
+.guia-rej .guia-item h3{margin:0 0 2px}
+.guia-es{margin:0 0 8px;font-size:12.5px;color:var(--ink2)}
