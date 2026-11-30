@@ -188,8 +188,11 @@
   const norm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9& ]+/g, " ").replace(/\s+/g, " ").trim();
   let IDX = null, IDXp = null;
   function cargarIndice() {
-    if (!IDXp) IDXp = fetch("data/buscador.json").then((r) => r.json()).then((j) => {
+    if (!IDXp) IDXp = Promise.all([fetch("data/buscador.json").then((r) => r.json()), cargarDatos.catch(() => {})]).then(([j]) => {
       IDX = j.filas.map((f) => ({ n: f[0], isin: f[1], s: f[2], t: f[3], c: f[4], w: norm(f[0]), sym: (f[2] || "").toLowerCase().split(".")[0] }));
+      // lo que esté en tu base aparece siempre, aunque el índice se rehaga solo los lunes (fondos recién añadidos, etc.)
+      const ya = new Set(IDX.map((x) => x.isin));
+      Object.entries((DB && DB.empresas) || {}).forEach(([isin, e]) => { if (!ya.has(isin)) IDX.push({ n: e.nombre, isin, s: e.yahoo || e.ticker || "", t: e.tipo === "fondo" ? "F" : e.tipo === "etf" ? "E" : "A", c: 3, w: norm(e.nombre), sym: String(e.yahoo || e.ticker || "").toLowerCase().split(".")[0] }); });
       IDX.fuente = j.fuente; return IDX;
     }).catch(() => (IDX = []));
     return IDXp;
@@ -232,7 +235,9 @@
     ul.innerHTML = lista.length ? lista.map((x, i) => '<li role="option" id="sug-' + i + '" data-i="' + i + '"><span class="s-nom">' + esc(x.n) + (base[x.isin] ? ' <span class="s-base">en tu base</span>' : "") +
       '</span><span class="s-meta">' + esc(TIPO_TXT[x.t] || "") + " · " + esc(x.s || "") + " · " + esc(x.isin) + "</span></li>").join("") +
       '<li class="s-pie">Índice: <a href="' + esc((IDX && IDX.fuente && IDX.fuente.url) || "#") + '" target="_blank" rel="noopener">FinanceDatabase ↗</a> · ¿No sale? Pega su ISIN.</li>'
-      : '<li class="s-pie">Sin coincidencias. Prueba con otra palabra del nombre o pega el ISIN.</li>';
+      : (/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(q.trim().toUpperCase()) && isinValido(q.trim().toUpperCase())
+        ? '<li data-isin="' + esc(q.trim().toUpperCase()) + '"><span class="s-nom">Abrir la ficha del ISIN ' + esc(q.trim().toUpperCase()) + '</span><span class="s-meta">No está en la lista de nombres (los fondos de inversión casi nunca lo están). Desde su ficha puedes guardarlo en tu base.</span></li>'
+        : '<li class="s-pie">Sin coincidencias. Prueba con otra palabra del nombre o pega el ISIN (los fondos de inversión solo se encuentran por ISIN).</li>');
     ul.hidden = false; inp.setAttribute("aria-expanded", "true");
   }
   function marcarSug(i) {
@@ -254,7 +259,7 @@
     else if (ev.key === "ArrowUp" && n) { ev.preventDefault(); marcarSug((selSug - 1 + n) % n); }
     else if (ev.key === "Escape") { $("#sugerencias").hidden = true; }
   });
-  $("#sugerencias").addEventListener("mousedown", (ev) => { const li = ev.target.closest("li[data-i]"); if (li) { ev.preventDefault(); irA(sugs[+li.dataset.i].isin); } });
+  $("#sugerencias").addEventListener("mousedown", (ev) => { const li = ev.target.closest("li[data-i],li[data-isin]"); if (li) { ev.preventDefault(); irA(li.dataset.isin || sugs[+li.dataset.i].isin); } });
   document.addEventListener("click", (ev) => { if (!ev.target.closest(".q-caja")) $("#sugerencias").hidden = true; });
   $("#buscador").addEventListener("submit", async (e) => {
     e.preventDefault();

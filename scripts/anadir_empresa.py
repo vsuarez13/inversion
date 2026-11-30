@@ -230,6 +230,16 @@ def ficha(isin, sym):
 
 
 def main():
+    # varios ISIN separados por comas en el lanzamiento manual: se procesan uno a uno
+    manual = [x.strip().upper() for x in os.environ.get("ISIN_MANUAL", "").split(",") if x.strip()]
+    if not os.environ.get("TITULO") and len(manual) > 1:
+        resultados = []
+        for i in manual:
+            os.environ["ISIN_MANUAL"] = i
+            main()
+            resultados.append(open(os.path.join(RAIZ, "resultado.txt")).read())
+        open(os.path.join(RAIZ, "resultado.txt"), "w").write("\n".join(resultados))
+        return
     titulo = os.environ.get("TITULO", "") or ("Añadir: " + os.environ.get("ISIN_MANUAL", ""))
     m = re.search(r"\b([A-Z]{2}[A-Z0-9]{9}[0-9])\b", titulo.upper())
     res = os.path.join(RAIZ, "resultado.txt")

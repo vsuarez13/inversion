@@ -271,12 +271,15 @@
     inp.oninput = () => A().cargarIndice().then(() => {
       const q = inp.value.trim(); sugs = q.length >= 2 ? A().buscarNombre(q).slice(0, 8) : [];
       const isin = q.toUpperCase().replace(/\s+/g, "");
-      if (/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(isin) && !sugs.some((x) => x.isin === isin)) sugs.unshift({ n: isin + " (por ISIN)", isin, t: "F", s: "" });
-      ul.innerHTML = sugs.map((x, i) => '<li data-i="' + i + '"><span class="s-nom">' + esc(x.n) + '</span><span class="s-meta">' + esc({ A: "Acción", E: "ETF", F: "Fondo u otro" }[x.t] || "") + " · " + esc(x.isin) + "</span></li>").join("");
-      ul.hidden = !sugs.length;
+      if (/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(isin) && !sugs.some((x) => x.isin === isin)) sugs.unshift({ n: isin, isin, t: "F", s: "", porIsin: true });
+      ul.innerHTML = sugs.map((x, i) => '<li data-i="' + i + '">' + (x.porIsin
+        ? '<span class="s-nom">➕ Añadir el ISIN ' + esc(x.isin) + '</span><span class="s-meta">No está en la lista de nombres (los fondos de inversión casi nunca lo están). Se añade como fondo y el nombre real se completa al guardar.</span>'
+        : '<span class="s-nom">' + esc(x.n) + '</span><span class="s-meta">' + esc({ A: "Acción", E: "ETF", F: "Fondo" }[x.t] || "") + " · " + esc(x.isin) + "</span>") + "</li>").join("") +
+        (q.length >= 3 && !sugs.length ? '<li class="s-pie">Sin coincidencias. Si es un fondo de inversión, pega su ISIN completo (12 caracteres).</li>' : "");
+      ul.hidden = !sugs.length && q.length < 3;
     });
     ul.onmousedown = (ev) => { const li = ev.target.closest("li[data-i]"); if (!li) return; ev.preventDefault(); const x = sugs[+li.dataset.i];
-      b.posiciones.push({ id: nuevoId(), isin: x.isin, nombre: x.n.replace(" (por ISIN)", ""), tipo: { A: "accion", E: "etf", F: "fondo" }[x.t] || "accion", movimientos: [] }); guardarLocal(); pintarEditor(); };
+      b.posiciones.push({ id: nuevoId(), isin: x.isin, nombre: x.n, tipo: { A: "accion", E: "etf", F: "fondo" }[x.t] || "accion", movimientos: [] }); guardarLocal(); pintarEditor(); };
     $("#ed-rf").onclick = () => { b.posiciones.push({ id: nuevoId(), nombre: "Depósito / renta fija", tipo: "rf", manual: { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) } }); guardarLocal(); pintarEditor(); };
     cont.oninput = cont.onchange = (ev) => {
       const t = ev.target, pd = t.closest(".ed-pos"); if (!pd || t === inp) return;

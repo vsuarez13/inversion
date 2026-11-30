@@ -108,6 +108,14 @@ def aplicar():
             print("alta ERROR", i, ex, file=sys.stderr)
     if nuevos:
         json.dump(auto, open(ruta_auto, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # posiciones añadidas solo con el ISIN: se les pone el nombre real de su ficha
+    cambio = False
+    for p in c["posiciones"]:
+        e = base.get(p.get("isin")) or auto["empresas"].get(p.get("isin"))
+        if e and (not p.get("nombre") or p["nombre"] == p.get("isin")):
+            p["nombre"] = e["nombre"]; cambio = True
+    if cambio:
+        json.dump(c, open(os.path.join(DATOS, "cartera.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(res, "w").write("Cartera guardada: %d posiciones%s." % (len(c["posiciones"]), (", %d activos nuevos dados de alta" % len(nuevos)) if nuevos else ""))
     print(open(res).read())
     return nuevos
