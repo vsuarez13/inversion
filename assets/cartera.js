@@ -434,7 +434,15 @@
     const b = borrador();
     const datos = { posiciones: b.posiciones.map((p) => { const q = Object.assign({}, p); ["movimientos", "periodicas"].forEach((k) => { if (q[k] && !q[k].length) delete q[k]; }); return q; }), ajustes: b.ajustes || {} };
     const json = JSON.stringify(datos);
-    const cuerpo = "Datos de mi cartera (los aplica el bot automáticamente; no edites este texto):\n\n```json\n" + json + "\n```";
+    // resumen legible de lo que cambia respecto a lo publicado (los datos siempre llevan la cartera entera)
+    const antes = {}; (C.posiciones || []).forEach((p) => (antes[p.id] = JSON.stringify(p)));
+    const ids = new Set(datos.posiciones.map((p) => p.id)), cambios = [];
+    datos.posiciones.forEach((p) => { if (!antes[p.id]) cambios.push("➕ Añadir " + p.nombre + (p.broker ? " (" + p.broker + ")" : "")); else if (antes[p.id] !== JSON.stringify(p)) cambios.push("✏️ Cambiar " + p.nombre); });
+    (C.posiciones || []).forEach((p) => { if (!ids.has(p.id)) cambios.push("➖ Quitar " + p.nombre); });
+    if (JSON.stringify((C.ajustes || {}).aportado || {}) !== JSON.stringify((datos.ajustes || {}).aportado || {})) cambios.push("✏️ Cambiar el aportado neto");
+    const resumen = (cambios.length ? "Cambios:\n" + cambios.map((x) => "- " + x).join("\n") : "Sin cambios respecto a lo publicado.") +
+      "\n\n(Abajo va la cartera completa, " + datos.posiciones.length + " activos: es normal que salgan también los que no cambias; los que no tocas se quedan igual.)\n\n";
+    const cuerpo = resumen + "Datos de mi cartera (los aplica el bot automáticamente; no edites este texto):\n\n```json\n" + json + "\n```";
     const base = "https://github.com/" + repo() + "/issues/new?title=" + encodeURIComponent("Cartera: actualizar");
     const url = base + "&body=" + encodeURIComponent(cuerpo);
     const msg = $("#ed-sin");
