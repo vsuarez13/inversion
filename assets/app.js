@@ -311,7 +311,7 @@
       origen: "finnhub", isin, nombre: perfil.name || sym, ticker: sym, bolsa: perfil.exchange || "", tv: tvDesdeSimbolo(sym), pais: perfil.country || isin.slice(0, 2),
       divisa: perfil.currency || "", sector: sectorDesdeIndustria(perfil.finnhubIndustry), industria: perfil.finnhubIndustry || "", web: perfil.weburl,
       descripcion: "", precio: cot && cot.c ? { v: cot.c, cambio: cot.d, cambio_pct: cot.dp, fecha: cot.t ? new Date(cot.t * 1000).toISOString() : hoy, fuente: "fhq" } : null,
-      ratios, fuenteRatios: "fh", analistas, notas: ["Ratios calculados por Finnhub, que usa su propio método: pueden diferir algo de Yahoo o Investing. Si la guardas en tu base, pasan a ser los de la tabla «Estadísticas» de Yahoo Finance, renovados cada día."], fuentes: Object.assign(f, { fhq: { nombre: "Finnhub · cotización", url: "https://finnhub.io/api/v1/quote?symbol=" + sym, fecha: hoy, vivo: true } }),
+      ratios, fuenteRatios: "fh", analistas, notas: ["Ratios calculados por Finnhub, que usa su propio método: pueden diferir algo de Yahoo o Investing. Si la guardas en tu base, pasan a ser los de la tabla «Statistics» de Yahoo Finance, renovados cada día."], fuentes: Object.assign(f, { fhq: { nombre: "Finnhub · cotización", url: "https://finnhub.io/api/v1/quote?symbol=" + sym, fecha: hoy, vivo: true } }),
       hist: (met && met.series && met.series.annual) || null
     };
   }
@@ -326,7 +326,7 @@
     if (base) {
       let e = Object.assign({ origen: "base", isin, fuenteRatios: base.precio && base.precio.fuente }, base);
       e.fuentes = Object.assign({}, base.fuentes);
-      // Fichas revisadas: ratios del día de la tabla «Estadísticas» de Yahoo; si Yahoo no da uno, se mantiene el de la revisión con su propia fuente
+      // Fichas revisadas: ratios del día de la tabla «Statistics» de Yahoo; si Yahoo no da uno, se mantiene el de la revisión con su propia fuente
       const ry = RY[isin];
       if (ry && !base.automatica) {
         const viejaFuente = Object.keys(base.fuentes || {})[0];
@@ -384,10 +384,10 @@
     const tv = tvDesdeSimbolo(r.symbol);
     $("#empresa").innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">' + esc(r.description) + "</h1>" +
       '<p class="e-meta"><span>ISIN <b>' + esc(isin) + "</b></span><span>Ticker <b>" + esc(r.symbol) + "</b></span></p>" +
-      '<div class="notas"><p><b>Ficha pendiente.</b> Esta empresa todavía no está en tu base y el plan gratuito de Finnhub no da ratios de empresas fuera de EE. UU. Pulsa «Guardar en mi base» en el recuadro del gráfico: en unos 3 minutos se crea su ficha con gráfico y ratios de Yahoo Finanzas.</p></div>' +
+      '<div class="notas"><p><b>Ficha pendiente.</b> Esta empresa todavía no está en tu base y el plan gratuito de Finnhub no da ratios de empresas fuera de EE. UU. Pulsa «Guardar en mi base» en el recuadro del gráfico: en unos 3 minutos se crea su ficha con gráfico y ratios de Yahoo Finance.</p></div>' +
       '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(tv, isin) + botonesGitHub(isin, r.description, "vivo") +
       '<div class="fuentes"><h2>Fuentes</h2><ul><li><a href="https://finnhub.io/" rel="noopener" target="_blank">Finnhub</a>: identificación por ISIN, consultado el ' + esc(ahoraES()) + '.</li><li><a href="https://www.tradingview.com/symbols/' + esc(tv.replace(":", "-")) + '/" rel="noopener" target="_blank">TradingView</a>: gráfico en vivo.</li></ul></div>';
-    $("#tv-emp").innerHTML = '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finanzas (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(isin, r.description) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>';
+    $("#tv-emp").innerHTML = '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finance (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(isin, r.description) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>';
   }
 
   function enlaceTV(tv, isin) {
@@ -481,7 +481,7 @@
     h += c.lista.map((x) => "<tr><td>" + '<a href="#/empresa/' + esc(x.isin) + '">' + esc(x.nombre) + "</a>" + (base[x.isin] ? ' <span class="s-base">en tu base</span>' : "") + "</td>" + cols.map(([k]) => celda(k, x.ratios[k])).join("") + "</tr>").join("");
     if (S) h += '<tr class="sector"><td>Su sector (' + esc(REG_ES[S.reg] || S.reg) + ")</td>" + cols.map(([k]) => { const r = refSector(S, k); return celda(k, r && !r.raro ? r.v : null); }).join("") + "</tr>";
     h += "</tbody></table></div>";
-    h += '<p class="meta">Las mayores empresas de su misma industria y región según Damodaran. Ratios de la tabla «Estadísticas» de Yahoo Finanzas de cada una, del ' + esc(fechaES(c.fecha)) + " (se renuevan cada semana). La fila «Su sector» son las cifras de Damodaran de enero.</p></section>";
+    h += '<p class="meta">Las mayores empresas de su misma industria y región según Damodaran. Ratios de la tabla «Statistics» de Yahoo Finance de cada una, del ' + esc(fechaES(c.fecha)) + " (se renuevan cada semana). La fila «Su sector» son las cifras de Damodaran de enero.</p></section>";
     return h;
   }
 
@@ -693,7 +693,7 @@
       sel.onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; store.set("fuentePrecio", b.dataset.f); marcarF(b.dataset.f); dibujar(b.dataset.f); };
     }).catch(() => dibujar("origen").then((ok) => {
       if (!ok) $("#tv-emp").innerHTML = e.origen === "finnhub"
-        ? '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finanzas (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
+        ? '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finance (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
         : '<p class="g-sin">El gráfico se genera en la próxima actualización de datos (cada 30 min).</p>';
     }));
     const rb = $("#refrescar"); if (rb) rb.onclick = () => empresa(e.isin);

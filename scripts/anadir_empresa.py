@@ -82,7 +82,7 @@ def ficha_etf(isin, sym, info, tipo="etf"):
                 "gestora": info.get("fundFamily") or "", "rent_ytd": num(info.get("ytdReturn"), 100 if (info.get("ytdReturn") or 0) < 1 else 1)},
         "ratios": {}, "analistas": None,
         "notas": ["Ficha automática de " + ("ETF" if tipo == "etf" else "fondo") + " con datos de Yahoo Finance."],
-        "fuentes": {"yf": {"nombre": "Yahoo Finance · ficha del " + ("ETF" if tipo == "etf" else "fondo") + " (automática)", "url": "https://es.finance.yahoo.com/quote/" + sym + "/", "fecha": hoy}},
+        "fuentes": {"yf": {"nombre": "Yahoo Finance · ficha del " + ("ETF" if tipo == "etf" else "fondo") + " (automática)", "url": "https://finance.yahoo.com/quote/" + sym + "/", "fecha": hoy}},
         "automatica": True,
     }
 
@@ -126,7 +126,7 @@ def pagina_yahoo(sym):
 
 
 def ratios_desde_pagina(pg):
-    """Ratios de la web a partir de la tabla «Estadísticas» de Yahoo (mismos valores que ve el usuario)."""
+    """Ratios de la web a partir de la tabla «Statistics» de Yahoo (mismos valores que ve el usuario)."""
     R = {k: pg.get(k) for k in ("per_ttm", "per_fwd", "peg", "ev_ebitda", "ev_ventas", "p_ventas", "p_vc", "margen_neto", "margen_operativo",
                                  "roe", "liquidez", "beta", "var_52s", "rent_dividendo", "payout")}
     R["deuda_patrimonio"] = round(pg["deuda_patrimonio"] / 100, 4) if pg.get("deuda_patrimonio") is not None else None
@@ -170,7 +170,7 @@ def ficha(isin, sym):
     objetivo = num(info.get("targetMeanPrice"))
     tv_ex = {"MC": "BME", "PA": "EURONEXT", "AS": "EURONEXT", "BR": "EURONEXT", "L": "LSE", "DE": "XETR", "MI": "MIL", "SW": "SIX"}
     p = sym.split(".")
-    url = "https://es.finance.yahoo.com/quote/" + sym + "/key-statistics/"
+    url = "https://finance.yahoo.com/quote/" + sym + "/key-statistics/"
     f = {
         "nombre": info.get("longName") or info.get("shortName") or sym, "ticker": p[0], "yahoo": sym,
         "bolsa": info.get("fullExchangeName") or info.get("exchange") or "", "tv": (tv_ex.get(p[1]) + ":" + p[0]) if len(p) > 1 and p[1] in tv_ex else p[0],
@@ -207,7 +207,7 @@ def ficha(isin, sym):
             f["control_per"] = control_per(pg, info)
         except Exception:
             f["control_per"] = None
-        # Mismos valores que la tabla «Estadísticas» de Yahoo; lo que no está en la tabla se calcula con sus propias cifras
+        # Mismos valores que la tabla «Statistics» de Yahoo; lo que no está en la tabla se calcula con sus propias cifras
         mapa = {"per_ttm": "per_ttm", "per_fwd": "per_fwd", "peg": "peg", "ev_ebitda": "ev_ebitda", "ev_ventas": "ev_ventas", "p_ventas": "p_ventas",
                 "p_vc": "p_vc", "margen_neto": "margen_neto", "margen_operativo": "margen_operativo", "roe": "roe", "deuda_patrimonio": "deuda_patrimonio",
                 "liquidez": "liquidez", "beta": "beta", "var_52s": "var_52s", "rent_dividendo": "rent_dividendo", "payout": "payout"}
@@ -224,7 +224,7 @@ def ficha(isin, sym):
         R["margen_fcf"] = round(pg["fcf"] / ing * 100, 3) if pg.get("fcf") is not None and ing else None
         f["calculados"] = ["margen_bruto", "margen_ebitda", "deuda_ebitda", "margen_fcf"]
         f["fuentes"]["yf"]["hora"] = datetime.now(timezone.utc).isoformat(timespec="minutes")
-        f["notas"] = ["Ficha automática: los ratios son los de la tabla «Estadísticas» de Yahoo Finance en la fecha indicada (cambian con la cotización). "
+        f["notas"] = ["Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). "
                       "Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."]
     return f
 

@@ -107,7 +107,7 @@ def descargar(simbolo):
         "control": control,
         "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior, "t_cierre_anterior": t_cierre_anterior,
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
-        "fuente": "Yahoo Finance", "url": "https://es.finance.yahoo.com/quote/" + simbolo,
+        "fuente": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/" + simbolo,
     }
 
 
@@ -235,7 +235,7 @@ def composicion(sym):
     if not top and not sect:
         return None
     return {"top": top, "sectores": dict(sorted(sect.items(), key=lambda x: -x[1])), "fecha": datetime.now(timezone.utc).date().isoformat(),
-            "fuente": {"nombre": "Yahoo Finance · composición (top 10)", "url": "https://es.finance.yahoo.com/quote/" + sym + "/holdings"}}
+            "fuente": {"nombre": "Yahoo Finance · composición (top 10)", "url": "https://finance.yahoo.com/quote/" + sym + "/holdings"}}
 
 
 # ---------- Opinión de analistas (Yahoo Finance: recuento por recomendación y precio objetivo) ----------
@@ -255,7 +255,7 @@ def analistas_yahoo(sym):
                          "mediana": info.get("targetMedianPrice"), "moneda": info.get("currency")},
             "precio": info.get("currentPrice") or info.get("regularMarketPrice"),
             "fecha": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-            "fuente": {"nombre": "Yahoo Finance · análisis de analistas", "url": "https://es.finance.yahoo.com/quote/" + sym + "/analysis"}}
+            "fuente": {"nombre": "Yahoo Finance · análisis de analistas", "url": "https://finance.yahoo.com/quote/" + sym + "/analysis"}}
 
 
 def refrescar_analistas():
@@ -349,7 +349,7 @@ def agenda_empresa(isin, e):
     info = t.info or {}
     moneda = info.get("financialCurrency") or info.get("currency")
     out = {"nombre": e["nombre"], "yahoo": e["yahoo"], "moneda": moneda, "proximos": [], "historico": [], "noticias": [],
-           "fuente": {"nombre": "Yahoo Finance · calendario", "url": "https://es.finance.yahoo.com/quote/" + e["yahoo"] + "/"}}
+           "fuente": {"nombre": "Yahoo Finance · calendario", "url": "https://finance.yahoo.com/quote/" + e["yahoo"] + "/"}}
     cal = {}
     try:
         cal = t.calendar or {}
@@ -456,7 +456,7 @@ def refrescar_competidores():
                 except Exception as ex:
                     print("competidor ERROR", sym, ex, file=sys.stderr)
             comp[isin] = {"industria": ind, "region": reg, "fecha": hoy.isoformat(), "lista": lista,
-                          "fuente": {"nombre": "Yahoo Finance · tabla «Estadísticas» de cada empresa", "url": "https://es.finance.yahoo.com/"}}
+                          "fuente": {"nombre": "Yahoo Finance · tabla «Statistics» de cada empresa", "url": "https://finance.yahoo.com/"}}
             print("competidores", isin, ind, reg, len(lista))
     with open(ruta, "w", encoding="utf-8") as f:
         json.dump(comp, f, ensure_ascii=False, indent=1)
@@ -545,7 +545,7 @@ def verificar(errores):
             dif = (d["ultimo"] / precios[id_[:-3]]["ultimo"] - 1) * 100
             if abs(dif) > 8:
                 av(id_[:-3], "El precio en LS Exchange se aleja un %s %% del de su bolsa: puede ser un movimiento fuera de horario o un error." % es(dif, True, 1))
-    # 8. ratios: leídos hoy de la tabla «Estadísticas» de Yahoo
+    # 8. ratios: leídos hoy de la tabla «Statistics» de Yahoo
     hoy = ahora.date().isoformat()
     ry = leer("ratios_yahoo.json", {})
     for archivo in ("empresas.json", "empresas_auto.json"):
@@ -557,7 +557,7 @@ def verificar(errores):
             if not fecha or fecha < hoy:
                 av(isin, "Hoy no se ha podido leer la tabla de ratios de Yahoo; se muestran los del %s." % (fes(fecha) if fecha else "último día disponible"))
             elif archivo == "empresas_auto.json" and not e.get("calculados"):
-                av(isin, "Los ratios de esta ficha no salen de la tabla «Estadísticas» de Yahoo: pide su actualización.")
+                av(isin, "Los ratios de esta ficha no salen de la tabla «Statistics» de Yahoo: pide su actualización.")
     # 9. PER de control: capitalización / beneficio neto de la misma tabla de Yahoo frente al PER que publica Yahoo
     for archivo in ("empresas.json", "empresas_auto.json"):
         for isin, e in leer(archivo, {"empresas": {}})["empresas"].items():

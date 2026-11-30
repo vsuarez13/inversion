@@ -56,7 +56,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/IDR.MC/analysis"
+   "url": "https://finance.yahoo.com/quote/IDR.MC/analysis"
   }
  },
  "FR0004186856": {
@@ -116,7 +116,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/VETO.PA/analysis"
+   "url": "https://finance.yahoo.com/quote/VETO.PA/analysis"
   }
  },
  "GB0002074580": {
@@ -176,7 +176,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/GNS.L/analysis"
+   "url": "https://finance.yahoo.com/quote/GNS.L/analysis"
   }
  },
  "FR0000124141": {
@@ -236,7 +236,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/VIE.PA/analysis"
+   "url": "https://finance.yahoo.com/quote/VIE.PA/analysis"
   }
  },
  "ES0173093024": {
@@ -296,7 +296,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/RED.MC/analysis"
+   "url": "https://finance.yahoo.com/quote/RED.MC/analysis"
   }
  },
  "FR0000120271": {
@@ -356,7 +356,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/TTE.PA/analysis"
+   "url": "https://finance.yahoo.com/quote/TTE.PA/analysis"
   }
  },
  "US67066G1040": {
@@ -416,7 +416,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/NVDA/analysis"
+   "url": "https://finance.yahoo.com/quote/NVDA/analysis"
   }
  },
  "ES0126962069": {
@@ -452,7 +452,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/NXT.MC/analysis"
+   "url": "https://finance.yahoo.com/quote/NXT.MC/analysis"
   }
  },
  "US80004C2008": {
@@ -512,7 +512,7 @@
   "fecha": "2026-11-29T23:53+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/SNDK/analysis"
+   "url": "https://finance.yahoo.com/quote/SNDK/analysis"
   }
  },
  "US5949181045": {
@@ -572,7 +572,7 @@
   "fecha": "2026-11-29T23:56+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
-   "url": "https://es.finance.yahoo.com/quote/MSFT/analysis"
+   "url": "https://finance.yahoo.com/quote/MSFT/analysis"
   }
  }
 }

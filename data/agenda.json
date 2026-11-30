@@ -64,7 +64,7 @@
    ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/IDR.MC/"
+    "url": "https://finance.yahoo.com/quote/IDR.MC/"
    }
   },
   "FR0004186856": {
@@ -90,7 +90,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/VETO.PA/"
+    "url": "https://finance.yahoo.com/quote/VETO.PA/"
    }
   },
   "GB0002074580": {
@@ -116,7 +116,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/GNS.L/"
+    "url": "https://finance.yahoo.com/quote/GNS.L/"
    }
   },
   "FR0000124141": {
@@ -170,7 +170,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/VIE.PA/"
+    "url": "https://finance.yahoo.com/quote/VIE.PA/"
    }
   },
   "ES0173093024": {
@@ -221,7 +221,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/RED.MC/"
+    "url": "https://finance.yahoo.com/quote/RED.MC/"
    }
   },
   "FR0000120271": {
@@ -275,7 +275,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/TTE.PA/"
+    "url": "https://finance.yahoo.com/quote/TTE.PA/"
    }
   },
   "US67066G1040": {
@@ -331,7 +331,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/NVDA/"
+    "url": "https://finance.yahoo.com/quote/NVDA/"
    }
   },
   "ES0126962069": {
@@ -368,7 +368,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/NXT.MC/"
+    "url": "https://finance.yahoo.com/quote/NXT.MC/"
    }
   },
   "US80004C2008": {
@@ -417,7 +417,7 @@
    "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
-    "url": "https://es.finance.yahoo.com/quote/SNDK/"
+    "url": "https://finance.yahoo.com/quote/SNDK/"
    }
   }
  }
