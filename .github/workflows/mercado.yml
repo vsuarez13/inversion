@@ -1,0 +1,41 @@
+name: Lo más importante del mercado
+
+on:
+  schedule:
+    - cron: "23 5,16 * * *"   # 06:23 y 17:23 en Madrid (invierno)
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Rehacer también el calendario de resultados"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mercado
+  cancel-in-progress: false
+
+jobs:
+  mercado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet yfinance
+      - run: python scripts/mercado_global.py
+        env:
+          FORZAR: ${{ github.event.inputs.forzar == 'true' && '1' || '0' }}
+      - run: |
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          git add data/mercado.json data/calendario_global.json
+          git diff --cached --quiet || git commit -m "Mercado y calendario global actualizados"
+          git pull --rebase -X theirs --quiet
+          git push
