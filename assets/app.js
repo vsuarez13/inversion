@@ -83,7 +83,6 @@
   function portada() {
     cargarDatos.then(() => {
       const emp = DB.empresas;
-      $("#base-lista").innerHTML = "<span>En tu base:</span>" + Object.keys(emp).map((k) => '<a class="chip" href="#/empresa/' + k + '">' + esc(emp[k].nombre) + "</a>").join("");
       const t = "Actualizar todo", b = "Renueva ya los ratios de todas las fichas automáticas, la opinión de los analistas y la composición de los ETF y fondos (sin esperar a la actualización semanal o diaria).";
       const urlTodo = "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b);
       $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 5 min en horario de mercado · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).<br><b class="act-aviso">Se abrirá GitHub con la petición ya escrita: pulsa el botón verde «Create» para confirmarla. Si cierras la pestaña sin pulsarlo, no se actualiza nada.</b></span><span class="act-horas" id="act-horas"></span>';
