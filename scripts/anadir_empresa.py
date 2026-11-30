@@ -56,6 +56,10 @@ def buscar_simbolo(isin):
     pais = isin[:2]
     suf = SUFIJO.get(pais)
     elegido = None
+    # si el ISIN tiene ficha de fondo (valor liquidativo), se usa esa y no una cotización en una bolsa alemana
+    fondos = [q for q in acciones if q.get("quoteType") == "MUTUALFUND"]
+    if fondos and all(q.get("quoteType") in ("MUTUALFUND", "ETF") for q in acciones) and not any(q.get("quoteType") == "ETF" and not re.search(r"\.(MU|DU|BE|HM|HA|SG|F|DE)$", q["symbol"]) for q in acciones):
+        return fondos[0]["symbol"], fondos[0]
     if pais == "US":
         elegido = next((q for q in acciones if "." not in q["symbol"]), None)
     elif suf:
