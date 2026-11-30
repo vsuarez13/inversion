@@ -761,9 +761,13 @@
     cont.innerHTML = '<p class="cargando">Cargando agenda…</p>';
     await cargarDatos; await cargarFX;
     const [ag, man] = await cargarAgenda();
+    const [mer, calg] = await Promise.all([
+      fetch("data/mercado.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null),
+      fetch("data/calendario_global.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null)
+    ]);
     const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
     const ev = eventosDe(ag, man).filter((x) => diaMes(x.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha));
-    let h = '<section class="grupo"><h2>Próximas citas</h2>';
+    let h = mercadoHTML(mer) + '<section class="grupo"><h2>Tus empresas: próximas citas</h2>';
     if (!ev.length) h += '<p class="meta">No hay citas próximas en las empresas de tu base.</p>';
     else h += '<ol class="ag-lista">' + ev.map((x) => {
       const f = diaMes(x.fecha), [tn, tc] = TIPO_EV[x.tipo] || TIPO_EV.evento;
@@ -780,6 +784,7 @@
         (fu.url ? ' · <a href="' + esc(fu.url) + '" target="_blank" rel="noopener">Fuente ↗</a>' : "") + "</div></div></li>";
     }).join("") + "</ol>";
     h += '<p class="meta">Las fechas de Yahoo pueden ser estimaciones hasta que la empresa las anuncia; en la revisión semanal las confirmo con la web de cada empresa y las marco como «Confirmado».</p></section>';
+    h += "<!--CALENDARIO-->";
     // Últimos resultados
     const res = [];
     const limite = Date.now() - 200 * 864e5, sinDatos = [];
@@ -808,7 +813,64 @@
       '</span></div><a class="ag-tit" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titulo) + " ↗</a>" + (n.resumen ? '<p class="ag-res">' + esc(n.resumen) + "</p>" : "") + "</li>").join("") + "</ul>";
     h += '<p class="meta">Solo medios de referencia (Reuters, Investing.com, Bloomberg, agencias y notas de prensa oficiales…) y solo noticias que mencionan a la empresa y hablan de resultados, objetivos o dividendos. Los titulares están en el idioma original.</p></section>';
     h += '<p class="meta">Agenda actualizada el ' + esc(ag.actualizado ? new Date(ag.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "—") + " · se renueva cada día. Incluye las acciones de tu base (no ETF ni fondos).</p>";
+    h = h.replace('<!--CALENDARIO-->', calendarioHTML(calg, ag));
     cont.innerHTML = h;
+    activarCalendario(calg);
+  }
+  /* ---------- Lo más importante del mercado (2.000 mayores empresas) ---------- */
+  const TIPO_NOT = { aviso: ["Aviso de beneficios", "t-mal"], operacion: ["Compra o fusión", "t-ev"], directivo: ["Cambio de directivos", "t-ev"], legal: ["Legal / regulatorio", "t-mal"],
+    previsiones: ["Previsiones", "t-res"], dividendo: ["Dividendo / recompra", "t-div"], resultados: ["Resultados", "t-res"], rating: ["Recomendación", "t-ev"], movimiento: ["Gran movimiento", "t-ev"] };
+  function cambioTxt(c) { return c == null ? "" : '<span class="' + (c >= 0 ? "pos" : "neg") + '">' + (c >= 0 ? "+" : "") + nf(c, 1) + " %</span>"; }
+  function mercadoHTML(m) {
+    if (!m) return "";
+    const cuando = new Date(m.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" });
+    let h = '<section class="grupo"><h2>Lo más importante hoy en los mercados</h2>';
+    if (!m.destacadas.length) h += '<p class="meta">Hoy no hay noticias destacadas de las grandes empresas.</p>';
+    else h += '<ul class="ag-noticias">' + m.destacadas.slice(0, 20).map((n) => {
+      const [tn, tc] = TIPO_NOT[n.tipo] || TIPO_NOT.movimiento;
+      return '<li><div class="ag-cab"><span class="ag-tipo ' + tc + '">' + tn + '</span><a class="chip peq" href="#/empresa/' + esc(n.isin) + '">' + esc(n.empresa) + "</a>" + (n.base ? ' <span class="s-base">en tu base</span>' : "") +
+        (n.cambio != null ? " " + cambioTxt(n.cambio) : "") + '<span class="meta">' + esc(n.medio) + " · " + esc(new Date(n.fecha).toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })) + "</span></div>" +
+        '<a class="ag-tit" href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titulo) + " ↗</a>" + (n.resumen ? '<p class="ag-res">' + esc(n.resumen) + "</p>" : "") + "</li>";
+    }).join("") + "</ul>";
+    h += '<p class="meta">Filtradas automáticamente entre las ' + esc(nf(m.universo, 0)) + " mayores empresas del mundo y las de tu base: solo medios de referencia, y solo hechos importantes (avisos de beneficios, compras y fusiones, cambios de directivos, asuntos legales, previsiones, dividendos, resultados o movimientos de más del 5 %). " +
+      "Ordenadas por importancia: tamaño de la empresa, gravedad del hecho y reacción de la bolsa. Actualizado el " + esc(cuando) + " (dos veces al día). Titulares en el idioma original.</p></section>";
+    if (m.movimientos && m.movimientos.length) h += '<section class="grupo"><h2>Grandes movimientos de la última sesión</h2><div class="movs">' + m.movimientos.map((x) =>
+      '<a class="mov" href="#/empresa/' + esc(x.isin) + '"><span>' + esc(x.empresa) + "</span>" + cambioTxt(x.cambio) + "</a>").join("") + '</div><p class="meta">Las mayores empresas del mundo (y las de tu base) que más se movieron en su última sesión, en su moneda.</p></section>';
+    if (m.generales && m.generales.length) h += '<section class="grupo"><h2>Mercados en general</h2><ul class="ag-gen">' + m.generales.map((n) =>
+      '<li><a href="' + esc(n.url) + '" target="_blank" rel="noopener">' + esc(n.titulo) + ' ↗</a> <span class="meta">' + esc(n.medio) + " · " + esc(new Date(n.fecha).toLocaleString("es-ES", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })) + "</span></li>").join("") + "</ul></section>";
+    return h;
+  }
+  const REGION_ISIN = (isin) => { const p = isin.slice(0, 2); if (p === "US") return "us"; if (/^(ES|FR|DE|IT|NL|BE|PT|IE|AT|FI|GB|CH|SE|DK|NO|LU|PL|GR|CZ|HU|JE|GG|IM)$/.test(p)) return "eu"; if (/^(JP|CN|HK|KR|TW|IN|SG|AU|NZ|ID|TH|MY|PH|KY|BM)$/.test(p)) return "asia"; return "otros"; };
+  function calendarioHTML(c) {
+    if (!c || !c.eventos) return "";
+    return '<section class="grupo" id="cal-global"><h2>Próximos resultados de grandes empresas</h2>' +
+      '<div class="cal-filtros"><div class="g-rangos" id="cal-reg"><button data-r="todas" class="on">Todas</button><button data-r="base">Tu base</button><button data-r="eu">Europa</button><button data-r="us">EE. UU.</button><button data-r="asia">Asia y Pacífico</button><button data-r="otros">Otras</button></div>' +
+      '<div class="g-rangos" id="cal-tam"><button data-t="6" class="on">Gigantes</button><button data-t="5">+ Grandes</button></div>' +
+      '<input id="cal-q" type="search" placeholder="Filtrar por nombre…"></div><div id="cal-lista"></div>' +
+      '<p class="meta">Próximos 90 días de las mayores empresas del mundo (unas 2.000) y las de tu base. «Gigantes»: las ~180 mayores; «+ Grandes»: todas. Fecha según Yahoo Finance: fuera de EE. UU. suele ser estimada hasta que la empresa la anuncia (en tus empresas la confirmo en la revisión semanal). Actualizado el ' +
+      esc(new Date(c.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })) + ".</p></section>";
+  }
+  function activarCalendario(c) {
+    const cont = $("#cal-lista"); if (!cont || !c) return;
+    let reg = "todas", tam = 6, q = "";
+    const pinta = () => {
+      const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+      const nq = norm(q);
+      const xs = c.eventos.filter((x) => (reg === "todas" || (reg === "base" ? x.base : REGION_ISIN(x.isin) === reg)) && (x.base || x.tam >= tam || reg === "base") && (!nq || norm(x.empresa).includes(nq)));
+      if (!xs.length) { cont.innerHTML = '<p class="meta">Ninguna empresa con resultados en los próximos 90 días con ese filtro.</p>'; return; }
+      let mesAnt = "";
+      cont.innerHTML = '<ol class="cal-lista">' + xs.slice(0, 250).map((x) => {
+        const f = new Date(x.fecha + "T12:00:00Z"), dias = Math.round((f - hoy) / 864e5);
+        const mes = f.toLocaleDateString("es-ES", { month: "long", year: "numeric" });
+        const cab = mes !== mesAnt ? '<li class="cal-mes">' + esc(mes) + "</li>" : ""; mesAnt = mes;
+        return cab + '<li class="cal-it' + (x.base ? " base" : "") + '"><span class="cal-f"><b>' + f.getDate() + "</b> " + esc(f.toLocaleDateString("es-ES", { weekday: "short" })) + '</span><a href="#/empresa/' + esc(x.isin) + '">' + esc(x.empresa) + "</a>" +
+          (x.base ? ' <span class="s-base">en tu base</span>' : "") + '<span class="cal-d">' + (dias === 0 ? "hoy" : dias === 1 ? "mañana" : "en " + dias + " días") + (x.rango ? " · fecha aproximada" : "") + "</span></li>";
+      }).join("") + "</ol>" + (xs.length > 250 ? '<p class="meta">Se muestran las 250 primeras; filtra por región o nombre para ver el resto.</p>' : "");
+    };
+    $("#cal-reg").onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; reg = b.dataset.r; marcar("#cal-reg", b); pinta(); };
+    $("#cal-tam").onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; tam = +b.dataset.t; marcar("#cal-tam", b); pinta(); };
+    $("#cal-q").oninput = (ev) => { q = ev.target.value; pinta(); };
+    pinta();
   }
   async function proximaCita(e) {
     const el = $("#proxima-cita"); if (!el) return;

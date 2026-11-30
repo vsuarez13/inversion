@@ -301,3 +301,20 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .control-per{font-size:12.5px;margin:8px 0 0;padding:7px 10px;border-radius:8px}
 .control-per.ok{color:var(--ink2)}
 .control-per.mal{color:#ecc48f;background:rgba(224,176,114,.10);border:1px solid rgba(224,176,114,.35)}
+/* Agenda: mercado global y calendario de resultados */
+.t-mal{background:rgba(239,138,128,.16);color:var(--neg)}
+.ag-cab .pos{color:var(--pos);font-size:13px;font-weight:600}.ag-cab .neg{color:var(--neg);font-size:13px;font-weight:600}
+.movs{display:flex;flex-wrap:wrap;gap:8px}
+.mov{display:inline-flex;gap:8px;align-items:center;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);text-decoration:none;font-size:14px}
+.mov .pos{color:var(--pos);font-weight:600}.mov .neg{color:var(--neg);font-weight:600}
+.ag-gen{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ag-gen a{color:var(--ink);font-weight:500}
+.cal-filtros{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.cal-filtros input{flex:1 1 180px;min-width:0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit;font-size:14px}
+.cal-lista{list-style:none;margin:0;padding:0}
+.cal-mes{margin:14px 0 6px;font-size:13px;color:var(--ink2);text-transform:uppercase;letter-spacing:.05em}
+.cal-it{display:flex;align-items:baseline;gap:12px;padding:7px 10px;border-bottom:1px solid var(--line);font-size:14px;flex-wrap:wrap}
+.cal-it.base{background:rgba(217,119,87,.08)}
+.cal-it a{color:var(--ink);font-weight:500}
+.cal-f{flex:0 0 64px;color:var(--ink2);font-size:13px}.cal-f b{color:var(--ink);font-size:16px}
+.cal-d{margin-left:auto;color:var(--ink2);font-size:12.5px}
