@@ -4,6 +4,11 @@ name: Mi cartera
 on:
   issues:
     types: [opened]
+  workflow_dispatch:           # para volver a aplicar una petición: número de la petición
+    inputs:
+      numero:
+        description: "Número de la petición «Cartera: …»"
+        required: true
 
 permissions:
   contents: write
@@ -15,7 +20,7 @@ concurrency:
 
 jobs:
   cartera:
-    if: startsWith(github.event.issue.title, 'Cartera') && github.event.issue.user.login == github.repository_owner   # solo peticiones tuyas
+    if: github.event_name == 'workflow_dispatch' || (startsWith(github.event.issue.title, 'Cartera') && github.event.issue.user.login == github.repository_owner)   # solo peticiones tuyas
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -28,8 +33,18 @@ jobs:
       - run: pip install --quiet yfinance
       - name: Guardar la cartera y dar de alta los activos nuevos
         env:
-          CUERPO: ${{ github.event.issue.body }}
-        run: python scripts/cartera.py aplicar
+          CUERPO_ISSUE: ${{ github.event.issue.body }}
+          NUMERO: ${{ github.event.inputs.numero }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -n "$NUMERO" ]; then
+            autor=$(gh api repos/${{ github.repository }}/issues/$NUMERO --jq .user.login)
+            [ "$autor" = "${{ github.repository_owner }}" ] || { echo "La petición no es del dueño"; exit 1; }
+            export CUERPO="$(gh api repos/${{ github.repository }}/issues/$NUMERO --jq .body)"
+          else
+            export CUERPO="$CUERPO_ISSUE"
+          fi
+          python scripts/cartera.py aplicar
       - name: Precios (para los activos nuevos) e histórico
         env:
           SOLO_PRECIOS: "1"
@@ -39,13 +54,14 @@ jobs:
       - name: Publicar
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NUM: ${{ github.event.issue.number }}
+          NUM: ${{ github.event.issue.number || github.event.inputs.numero }}
         run: |
           git config user.name "datos-bot"
           git config user.email "datos-bot@users.noreply.github.com"
           bash scripts/publicar_vivo.sh || true
           git add data/cartera.json data/cartera_calc.json data/empresas_auto.json
           git diff --cached --quiet || git commit -m "Cartera actualizada"
+          git checkout -q -- data   # los precios recién bajados ya van en la rama «vivo»; no se mezclan con main
           git pull --rebase -X theirs --quiet
           git push
           cat resultado.txt
