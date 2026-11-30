@@ -814,7 +814,8 @@
     h += '<p class="meta">Solo medios de referencia (Reuters, Investing.com, Bloomberg, agencias y notas de prensa oficiales…) y solo noticias que mencionan a la empresa y hablan de resultados, objetivos o dividendos. Los titulares están en el idioma original.</p></section>';
     h += '<p class="meta">Agenda actualizada el ' + esc(ag.actualizado ? new Date(ag.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) : "—") + " · se renueva cada día. Incluye las acciones de tu base (no ETF ni fondos).</p>";
     if (calg && calg.eventos) {   // tus empresas siempre, con su fecha de la agenda (confirmada si la hay)
-      const propias = ev.filter((x) => x.tipo === "resultados").map((x) => ({ empresa: x.nombre, isin: x.isin, base: true, tam: 6, fecha: x.fecha.slice(0, 10), rango: !x.confirmado, confirmado: !!x.confirmado }));
+      const limite = Date.now() + 120 * 864e5;
+      const propias = ev.filter((x) => x.tipo === "resultados" && new Date(x.fecha).getTime() <= limite).map((x) => ({ empresa: x.nombre, isin: x.isin, base: true, tam: 6, fecha: x.fecha.slice(0, 10), rango: !x.confirmado, confirmado: !!x.confirmado }));
       const ids = new Set(propias.map((x) => x.isin));
       calg.eventos = calg.eventos.filter((x) => !ids.has(x.isin)).concat(propias).sort((a, b) => a.fecha.localeCompare(b.fecha) || b.tam - a.tam);
     }

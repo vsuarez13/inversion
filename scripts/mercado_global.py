@@ -134,7 +134,7 @@ def noticias(uni, cambios):
     cand.sort(key=lambda x: -x["puntos"])
     out, vistas = [], {}
     for x in cand:   # sin repetir la misma historia: una por empresa y tipo, y titulares casi iguales fuera
-        k = (x["isin"], x["tipo"])
+        k = x["isin"]   # una noticia por empresa: la más importante
         if k in vistas:
             continue
         if any(len(set(x["titulo"].lower().split()) & set(o["titulo"].lower().split())) > 0.7 * len(set(x["titulo"].lower().split())) for o in out):
