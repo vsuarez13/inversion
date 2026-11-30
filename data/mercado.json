@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:25+00:00",
+ "actualizado": "2026-11-30T00:40+00:00",
  "universo": 2242,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-11-29T21:38+00:00",
    "tipo": "operacion",
    "cambio": 5.22,
-   "puntos": 13.88
+   "puntos": 13.87
   },
   {
    "empresa": "Microchip Technology Incorporated",
@@ -30,37 +30,7 @@
    "fecha": "2026-11-29T22:01+00:00",
    "tipo": "operacion",
    "cambio": 4.7,
-   "puntos": 10.4
-  },
-  {
-   "empresa": "Thales S.A.",
-   "isin": "FR0000121329",
-   "simbolo": "HO.PA",
-   "base": false,
-   "tam": 5,
-   "titulo": "Lumibird Shares Surge After Thales Targets Majority Stake in $483 Million Laser Deal",
-   "resumen": "Shares jumped after Thales said it planned to buy a 51.6% stake in the laser-technology company from its chief executive officer and majority shareholder, Marc Le Flohic.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-11-27T08:52+00:00",
-   "tipo": "operacion",
-   "cambio": null,
-   "puntos": 7.85
-  },
-  {
-   "empresa": "Meituan",
-   "isin": "KYG596691041",
-   "simbolo": "3690.HK",
-   "base": false,
-   "tam": 5,
-   "titulo": "Meituan swings to Q3 profit as revenue beats, adjusted profit misses",
-   "resumen": "Investing.com -- Meituan returned to profit in the third quarter as revenue beat expectations, though adjusted net profit fell short of estimates.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meituan-swings-q3-profit-revenue-115920831.html",
-   "fecha": "2026-11-27T11:59+00:00",
-   "tipo": "previsiones",
-   "cambio": 8.21,
-   "puntos": 6.98
+   "puntos": 10.39
   },
   {
    "empresa": "Meituan",
@@ -75,22 +45,7 @@
    "fecha": "2026-11-27T09:13+00:00",
    "tipo": "resultados",
    "cambio": 8.21,
-   "puntos": 6.87
-  },
-  {
-   "empresa": "Fresenius SE & Co. KGaA",
-   "isin": "DE0005785604",
-   "simbolo": "FRE.BE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Goldman Sachs upgrades Fresenius to Buy, sees 27% upside on biosimilars",
-   "resumen": "Investing.com -- Goldman Sachs upgraded Fresenius SE to \"buy\" from \"neutral\", citing improving visibility over its biopharmaceutical pipeline and the potential for biosimilar drugs to become a more significant driver of growth and profitability over the coming decade.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/healthcare/articles/goldman-sachs-upgrades-fresenius-buy-082133197.html",
-   "fecha": "2026-11-27T08:21+00:00",
-   "tipo": "operacion",
-   "cambio": null,
-   "puntos": 6.83
+   "puntos": 6.85
   },
   {
    "empresa": "Japan Tobacco Inc.",
@@ -104,8 +59,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-surge-report-025249524.html",
    "fecha": "2026-11-27T02:52+00:00",
    "tipo": "operacion",
-   "cambio": 1.99,
-   "puntos": 6.6
+   "cambio": 2.77,
+   "puntos": 6.59
   },
   {
    "empresa": "Salesforce, Inc.",
@@ -120,22 +75,7 @@
    "fecha": "2026-11-29T19:00+00:00",
    "tipo": "resultados",
    "cambio": 0.51,
-   "puntos": 6.27
-  },
-  {
-   "empresa": "Nippon Steel Corporation",
-   "isin": "JP3381000003",
-   "simbolo": "5401.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Inside the Oval Office meeting that U.S. Steel’s CEO says helped turn Trump around on Nippon deal",
-   "resumen": "U.S. Steel CEO David Burritt described the Oval Office meeting with President Trump that helped shift the administration’s stance on Nippon Steel’s acquisition of U.S. Steel in a conversation at the F500 Innovation Forum.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/video/inside-oval-office-meeting-u-100013513.html",
-   "fecha": "2026-11-27T10:00+00:00",
-   "tipo": "operacion",
-   "cambio": 1.56,
-   "puntos": 5.9
+   "puntos": 6.26
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -150,7 +90,7 @@
    "fecha": "2026-11-29T14:00+00:00",
    "tipo": "noticia",
    "cambio": 1.96,
-   "puntos": 5.56
+   "puntos": 5.55
   },
   {
    "empresa": "Palo Alto Networks, Inc.",
@@ -165,37 +105,37 @@
    "fecha": "2026-11-27T12:10+00:00",
    "tipo": "legal",
    "cambio": 2.98,
-   "puntos": 5.49
+   "puntos": 5.48
   },
   {
-   "empresa": "Stellantis N.V.",
-   "isin": "NL00150001Q9",
-   "simbolo": "8TI.DE",
+   "empresa": "Thales S.A.",
+   "isin": "FR0000121329",
+   "simbolo": "HO.PA",
    "base": false,
    "tam": 5,
-   "titulo": "Fitch rates Stellantis BBB with negative outlook",
-   "resumen": "Investing.com -- Fitch Ratings assigned Stellantis N.V. a Long-Term Issuer Default Rating (IDR) of 'BBB', with a Negative Outlook, along with senior unsecured and subordinated ratings of 'BBB' and 'BB+', respectively. The rating committee date was November 24, 2026.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-rates-stellantis-bbb-negative-165117099.html",
-   "fecha": "2026-11-27T16:51+00:00",
-   "tipo": "legal",
-   "cambio": null,
-   "puntos": 5.18
+   "titulo": "Lumibird Shares Surge After Thales Targets Majority Stake in $483 Million Laser Deal",
+   "resumen": "Shares jumped after Thales said it planned to buy a 51.6% stake in the laser-technology company from its chief executive officer and majority shareholder, Marc Le Flohic.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-11-27T08:52+00:00",
+   "tipo": "operacion",
+   "cambio": 2.31,
+   "puntos": 5.44
   },
   {
-   "empresa": "Mercedes-Benz Group AG",
-   "isin": "US2338252073",
-   "simbolo": "MBGYY",
+   "empresa": "Vertex Pharmaceuticals Incorporated",
+   "isin": "US92532F1003",
+   "simbolo": "VRTX",
    "base": false,
    "tam": 5,
-   "titulo": "Mercedes-Benz sets up China joint venture to centralize parts buying",
-   "resumen": "Investing.com -- Mercedes-Benz’s China arm and joint venture partner Beijing Benz are setting up a company to centrally purchase car parts for Beijing Benz, according to a filing by China’s antitrust regulator on Friday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/mercedes-benz-sets-china-joint-075239781.html",
-   "fecha": "2026-11-27T07:52+00:00",
-   "tipo": "legal",
-   "cambio": 2.02,
-   "puntos": 4.81
+   "titulo": "Vertex Pharma falls after FDA extends review of kidney disease drug",
+   "resumen": "Nov 27 (Reuters) - Vertex Pharmaceuticals shares slipped 6% on Friday after the US health regulator delayed its decision ‌on the company's experimental kidney disease drug until next year, pushing ‌back its entry into the increasingly competitive market. The US Food and Drug Administration late ​on Wednesday extended its review of povetacicept, dev",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/healthcare/articles/vertex-pharma-falls-fda-extends-163640700.html",
+   "fecha": "2026-11-27T16:36+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.24,
+   "puntos": 4.16
   },
   {
    "empresa": "N.V. Bekaert S.A.",
@@ -210,22 +150,52 @@
    "fecha": "2026-11-27T10:09+00:00",
    "tipo": "resultados",
    "cambio": 0.0,
-   "puntos": 3.9
+   "puntos": 3.89
   },
   {
-   "empresa": "Allwyn AG",
-   "isin": "GRS419003009",
-   "simbolo": "ALWN.AT",
+   "empresa": "Nippon Steel Corporation",
+   "isin": "JP3381000003",
+   "simbolo": "5401.T",
    "base": false,
    "tam": 5,
-   "titulo": "Jefferies initiates Allwyn at ’hold’, flags regulatory risks to growth outlook",
-   "resumen": "Investing.com -- Jefferies initiated coverage of Allwyn AG (LON:0FI1) with a \"hold\" rating, saying regulatory uncertainty surrounding its online gambling businesses in Brazil and the U.S. could constrain earnings growth despite a strong lottery business and an attractive dividend yield.",
+   "titulo": "Inside the Oval Office meeting that U.S. Steel’s CEO says helped turn Trump around on Nippon deal",
+   "resumen": "U.S. Steel CEO David Burritt described the Oval Office meeting with President Trump that helped shift the administration’s stance on Nippon Steel’s acquisition of U.S. Steel in a conversation at the F500 Innovation Forum.",
+   "medio": "Fortune",
+   "url": "https://finance.yahoo.com/video/inside-oval-office-meeting-u-100013513.html",
+   "fecha": "2026-11-27T10:00+00:00",
+   "tipo": "operacion",
+   "cambio": 2.42,
+   "puntos": 3.49
+  },
+  {
+   "empresa": "Mercedes-Benz Group AG",
+   "isin": "US2338252073",
+   "simbolo": "MBGYY",
+   "base": false,
+   "tam": 5,
+   "titulo": "Mercedes-Benz sets up China joint venture to centralize parts buying",
+   "resumen": "Investing.com -- Mercedes-Benz’s China arm and joint venture partner Beijing Benz are setting up a company to centrally purchase car parts for Beijing Benz, according to a filing by China’s antitrust regulator on Friday.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-initiates-allwyn-hold-flags-075407783.html",
-   "fecha": "2026-11-27T07:54+00:00",
-   "tipo": "dividendo",
-   "cambio": 3.07,
-   "puntos": 3.81
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mercedes-benz-sets-china-joint-075239781.html",
+   "fecha": "2026-11-27T07:52+00:00",
+   "tipo": "legal",
+   "cambio": 2.02,
+   "puntos": 3.2
+  },
+  {
+   "empresa": "Stellantis N.V.",
+   "isin": "NL00150001Q9",
+   "simbolo": "8TI.DE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Fitch rates Stellantis BBB with negative outlook",
+   "resumen": "Investing.com -- Fitch Ratings assigned Stellantis N.V. a Long-Term Issuer Default Rating (IDR) of 'BBB', with a Negative Outlook, along with senior unsecured and subordinated ratings of 'BBB' and 'BB+', respectively. The rating committee date was November 24, 2026.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-rates-stellantis-bbb-negative-165117099.html",
+   "fecha": "2026-11-27T16:51+00:00",
+   "tipo": "rating",
+   "cambio": 1.57,
+   "puntos": 3.17
   },
   {
    "empresa": "Bloom Energy Corporation",
@@ -240,7 +210,7 @@
    "fecha": "2026-11-27T14:56+00:00",
    "tipo": "movimiento",
    "cambio": 6.63,
-   "puntos": 3.1
+   "puntos": 3.09
   },
   {
    "empresa": "Snowflake, Inc.",
@@ -254,23 +224,38 @@
    "url": "https://www.investors.com/research/earnings-preview/salesforce-stock-snowflake-earnings-okta-earnings-rubrik-earnings/?src=A00220&yptr=yahoo",
    "fecha": "2026-11-27T13:00+00:00",
    "tipo": "resultados",
-   "cambio": null,
-   "puntos": 3.02
+   "cambio": 3.2,
+   "puntos": 3.01
   },
   {
-   "empresa": "adidas AG",
-   "isin": "DE000A1EWWW0",
-   "simbolo": "ADS.DE",
+   "empresa": "Fresenius SE & Co. KGaA",
+   "isin": "DE0005785604",
+   "simbolo": "FRE.BE",
    "base": false,
    "tam": 5,
-   "titulo": "J.P. Morgan’s 2027 outlook lifts Swatch, Pandora shares but weighs on Adidas, Puma",
-   "resumen": "Investing.com -- Shares in Swatch and Pandora rose on Friday while Adidas and Puma fell after J.P. Morgan upgraded the first two and downgraded the sportswear makers, as the broker forecast no growth in European luxury goods sales in 2027.",
+   "titulo": "Goldman Sachs upgrades Fresenius to Buy, sees 27% upside on biosimilars",
+   "resumen": "Investing.com -- Goldman Sachs upgraded Fresenius SE to \"buy\" from \"neutral\", citing improving visibility over its biopharmaceutical pipeline and the potential for biosimilar drugs to become a more significant driver of growth and profitability over the coming decade.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/j-p-morgan-sees-luxury-072816536.html",
-   "fecha": "2026-11-27T07:28+00:00",
+   "url": "https://finance.yahoo.com/healthcare/articles/goldman-sachs-upgrades-fresenius-buy-082133197.html",
+   "fecha": "2026-11-27T08:21+00:00",
    "tipo": "rating",
-   "cambio": 0.06,
-   "puntos": 2.79
+   "cambio": null,
+   "puntos": 2.82
+  },
+  {
+   "empresa": "Allwyn AG",
+   "isin": "GRS419003009",
+   "simbolo": "ALWN.AT",
+   "base": false,
+   "tam": 5,
+   "titulo": "Jefferies initiates Allwyn at ’hold’, flags regulatory risks to growth outlook",
+   "resumen": "Investing.com -- Jefferies initiated coverage of Allwyn AG (LON:0FI1) with a \"hold\" rating, saying regulatory uncertainty surrounding its online gambling businesses in Brazil and the U.S. could constrain earnings growth despite a strong lottery business and an attractive dividend yield.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-initiates-allwyn-hold-flags-075407783.html",
+   "fecha": "2026-11-27T07:54+00:00",
+   "tipo": "rating",
+   "cambio": 3.07,
+   "puntos": 2.8
   }
  ],
  "movimientos": [
@@ -281,6 +266,14 @@
    "base": false,
    "cambio": 7.6,
    "dia": "2026-11-27"
+  },
+  {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": 7.39,
+   "dia": "2026-11-30"
   },
   {
    "empresa": "Alibaba Group Holding Limited",
@@ -329,14 +322,6 @@
    "base": false,
    "cambio": 5.22,
    "dia": "2026-11-27"
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "cambio": 5.14,
-   "dia": "2026-11-30"
   },
   {
    "empresa": "Tencent Holdings Limited",
