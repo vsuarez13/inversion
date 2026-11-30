@@ -47,6 +47,15 @@
     C = c; CALC = k;
   }
 
+  /* ---------- Plataformas: logo y desplegables ---------- */
+  const LOGOS = [["myinvestor", "myinvestor.es"], ["trade republic", "traderepublic.com"], ["degiro", "degiro.es"], ["interactive", "interactivebrokers.com"], ["indexa", "indexacapital.com"], ["renta 4", "r4.com"], ["openbank", "openbank.es"]];
+  const LS_ABIERTOS = "carteraGruposAbiertos";
+  const abiertos = ls.get(LS_ABIERTOS, {}) || {};
+  function logoBroker(g) {
+    const d = (LOGOS.find(([k]) => g.toLowerCase().includes(k)) || [])[1], ini = esc((g.match(/\b\w/g) || ["?"]).slice(0, 2).join("").toUpperCase());
+    return '<span class="cg-logo">' + (d ? '<img src="https://www.google.com/s2/favicons?domain=' + d + '&sz=64" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode(\'' + ini + '\'))">' : ini) + "</span>";
+  }
+
   /* ---------- Precio actual de cada posición ---------- */
   async function cotizacion(p) {
     if (MANUAL(p.tipo)) {
@@ -115,8 +124,19 @@
     const varias = ordenG.length > 1 || ordenG[0] !== SIN_BROKER;
     h += ordenG.map((g) => {
       const fs = grupos[g], vt = fs.reduce((x, f) => x + (f.valor || 0), 0), ct = fs.reduce((x, f) => x + (f.cambioE || 0), 0), cp = vt - ct ? (ct / (vt - ct)) * 100 : null;
-      return (varias ? '<div class="cart-grupo"><h3>' + esc(g) + '</h3><span class="cg-tot">' + eur(vt) + (total ? " · " + nf((vt / total) * 100, 1) + " % de la cartera" : "") + ' · <span class="' + signoCls(ct) + '">' + pct(cp) + " hoy</span>" + (gruposApo[g] ? ' · ganancia <span class="' + signoCls(gruposApo[g].gan) + '">' + (gruposApo[g].gan >= 0 ? "+" : "−") + eur(Math.abs(gruposApo[g].gan)) + " (" + pct((gruposApo[g].gan / gruposApo[g].apo) * 100) + ")</span> sobre " + eur(gruposApo[g].apo) + " aportados" : "") + "</span></div>" : "") +
-        '<div class="cart-lista">' + fila(fs) + "</div>";
+      let gg = null, gb = null;   // ganancia del grupo y su base
+      if (gruposApo[g]) { gg = gruposApo[g].gan; gb = gruposApo[g].apo; }
+      else { const cc = fs.filter((f) => f.coste && f.valor != null); if (cc.length) { gb = cc.reduce((x, f) => x + f.coste, 0); gg = cc.reduce((x, f) => x + f.valor, 0) - gb; } }
+      if (!varias) return '<div class="cart-lista">' + fila(fs) + "</div>";
+      const nAct = fs.filter((f) => f.p.tipo !== "efectivo").length, hayEf = fs.some((f) => f.p.tipo === "efectivo");
+      const abiertoG = !!abiertos[g], n2 = (x) => (x >= 0 ? "+" : "−") + eur(Math.abs(x));
+      return '<div class="cart-bloque' + (abiertoG ? " abierto" : "") + '"><button class="cart-grupo" data-grupo="' + esc(g) + '" aria-expanded="' + abiertoG + '">' + logoBroker(g) +
+        '<span class="cg-nom"><b>' + esc(g) + '</b><span class="cg-sub">' + nAct + " " + (nAct === 1 ? "activo" : "activos") + (hayEf ? " + efectivo" : "") + (total ? " · " + nf((vt / total) * 100, 1) + " % del total" : "") + "</span></span>" +
+        '<span class="cg-datos"><span class="cg-dato"><span class="k">Valor</span><b>' + eur(vt) + "</b></span>" +
+        '<span class="cg-dato"><span class="k">Hoy</span><b class="' + signoCls(ct) + '">' + pct(cp) + '</b><span class="' + signoCls(ct) + '">' + n2(ct) + "</span></span>" +
+        '<span class="cg-dato"><span class="k">Ganancia total</span>' + (gg != null ? '<b class="' + signoCls(gg) + '">' + n2(gg) + '</b><span class="' + signoCls(gg) + '">' + pct((gg / gb) * 100) + "</span>" : "<b>—</b>") + "</span></span>" +
+        '<span class="cg-flecha" aria-hidden="true">▾</span></button>' +
+        '<div class="cart-lista"' + (abiertoG ? "" : " hidden") + ">" + fila(fs) + (gruposApo[g] ? '<p class="meta">Ganancia total sobre ' + eur(gruposApo[g].apo) + " aportados (dato de la plataforma); la de cada fondo cuenta desde su entrada en él.</p>" : "") + "</div></div>";
     }).join("");
     function fila(fs) { return fs.sort((a, b) => (b.valor || 0) - (a.valor || 0)).map((f) => {
       const p = f.p, c = f.c, q = f.q, peso = total && f.valor ? (f.valor / total) * 100 : null;
@@ -452,6 +472,11 @@
     A().pestanas($("#cart-pest"), (id) => { ls.set(LS_PEST, id); history.replaceState(null, "", "#/cartera/" + id); if (id === "historico") pintarHistorial(); });
     raiz.onclick = (ev) => {
       const b = ev.target.closest("[data-ir]"); if (b) { $('#cart-pest .ag-pest button[data-p="' + b.dataset.ir + '"]').click(); return; }
+      const gb = ev.target.closest("[data-grupo]");
+      if (gb) { const g = gb.dataset.grupo, bl = gb.parentNode, l = bl.querySelector(".cart-lista"), ab = l.hidden;
+        l.hidden = !ab; bl.classList.toggle("abierto", ab); gb.setAttribute("aria-expanded", ab);
+        if (ab) abiertos[g] = 1; else delete abiertos[g]; ls.set(LS_ABIERTOS, abiertos);
+        if (ab) setTimeout(() => l.scrollIntoView({ behavior: "smooth", block: "nearest" }), 30); return; }
       const q = ev.target.closest("[data-quitar]");
       if (q) { const p = (C.posiciones || []).find((x) => x.id === q.dataset.quitar); if (!p) return;
         q.parentNode.innerHTML = '¿Quitar «' + esc(p.nombre) + '»? <button class="cf-quitar si" data-si="' + esc(p.id) + '">Sí, quitar</button> <button class="cf-quitar" data-no="1">No</button>'; return; }

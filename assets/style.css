@@ -425,10 +425,22 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .ed-tot-lab td{font-size:12.5px;color:var(--ink2);padding-top:8px}
 .ed-tot td{background:rgba(217,119,87,.06)}
 /* Cartera por plataformas */
-.cart-grupo{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:20px 0 8px}
-.cart-grupo h3{margin:0;font-size:16px}
-.cg-tot{font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
-.cg-tot .pos{color:var(--pos)}.cg-tot .neg{color:var(--neg)}
+.cart-bloque{margin:14px 0;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden}
+.cart-grupo{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1.6fr) repeat(3,minmax(0,1fr)) auto;gap:6px 16px;align-items:center;padding:14px 16px}
+.cart-grupo:hover{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+.cart-grupo:focus-visible{outline:2px solid var(--acc,#2f6feb);outline-offset:-2px}
+.cg-logo{width:34px;height:34px;border-radius:9px;background:#fff;display:grid;place-items:center;overflow:hidden;font-weight:700;font-size:13px;color:#333}
+.cg-logo img{width:24px;height:24px}
+.cg-nom{display:flex;flex-direction:column;min-width:0}.cg-nom b{font-size:16px}
+.cg-sub,.cg-dato .k{font-size:12px;color:var(--ink2)}
+.cg-dato{display:flex;flex-direction:column;font-variant-numeric:tabular-nums;font-size:13px}
+.cg-dato b{font-size:16px}
+.cg-dato .pos{color:var(--pos)}.cg-dato .neg{color:var(--neg)}
+.cg-flecha{transition:transform .2s;color:var(--ink2);font-size:18px}
+.cart-bloque.abierto .cg-flecha{transform:rotate(180deg)}
+.cart-bloque .cart-lista{padding:0 12px 12px;border-top:1px solid var(--line)}
+.cg-datos{display:contents}
+@media (max-width:640px){.cart-grupo{grid-template-columns:auto 1fr auto}.cg-flecha{grid-column:3;grid-row:1}.cg-datos{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}}
 .ed-broker{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:-2px 0 10px;font-size:13px;color:var(--ink2)}
 .ed-broker label{display:flex;gap:8px;align-items:center}
 .ed-pegar{margin-top:10px;padding:10px;border:1px dashed var(--line);border-radius:10px}
