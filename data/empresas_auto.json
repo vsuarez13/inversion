@@ -464,6 +464,519 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "IE000N51F726": {
+   "tipo": "fondo",
+   "nombre": "iShares Dev Wld Scrn Idx (IE) D Acc €",
+   "ticker": "0P0001XF41",
+   "yahoo": "0P0001XF41.F",
+   "bolsa": "Frankfurt",
+   "tv": "0P0001XF41",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 11.914,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": 0.0015,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": 15.04
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de fondo con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P0001XF41.F/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "NVDA",
+      "nombre": "NVIDIA Corp",
+      "peso": 5.6
+     },
+     {
+      "simbolo": "AAPL",
+      "nombre": "Apple Inc",
+      "peso": 5.15
+     },
+     {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft Corp",
+      "peso": 3.19
+     },
+     {
+      "simbolo": "AMZN",
+      "nombre": "Amazon.com Inc",
+      "peso": 2.8
+     },
+     {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet Inc Class A",
+      "peso": 2.52
+     },
+     {
+      "simbolo": "AVGO",
+      "nombre": "Broadcom Inc",
+      "peso": 2.06
+     },
+     {
+      "simbolo": "GOOG",
+      "nombre": "Alphabet Inc Class C",
+      "peso": 1.98
+     },
+     {
+      "simbolo": "MU",
+      "nombre": "Micron Technology Inc",
+      "peso": 1.58
+     },
+     {
+      "simbolo": "META",
+      "nombre": "Meta Platforms Inc Class A",
+      "peso": 1.5
+     },
+     {
+      "simbolo": "TSLA",
+      "nombre": "Tesla Inc",
+      "peso": 1.43
+     }
+    ],
+    "sectores": {
+     "Tecnología": 33.37,
+     "Financiero": 16.91,
+     "Industria": 10.54,
+     "Salud": 9.74,
+     "Consumo cíclico": 9.2,
+     "Comunicaciones": 8.91,
+     "Materiales": 2.94,
+     "Consumo básico": 2.83,
+     "Energía": 1.96,
+     "Inmobiliario": 1.82,
+     "Utilities": 1.78
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P0001XF41.F/holdings"
+    }
+   }
+  },
+  "IE000QAZP7L2": {
+   "tipo": "fondo",
+   "nombre": "iShares EmergMkts Idx (IE) S Acc EUR",
+   "ticker": "0P0001XF3Z",
+   "yahoo": "0P0001XF3Z.F",
+   "bolsa": "Frankfurt",
+   "tv": "0P0001XF3Z",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 12.399,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": 0.0016,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": 20.0634
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de fondo con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "2330.TW",
+      "nombre": "Taiwan Semiconductor Manufacturing Co Ltd",
+      "peso": 15.83
+     },
+     {
+      "simbolo": "005930.KQ",
+      "nombre": "Samsung Electronics Co Ltd",
+      "peso": 6.97
+     },
+     {
+      "simbolo": "000660.KQ",
+      "nombre": "SK hynix Inc",
+      "peso": 5.19
+     },
+     {
+      "simbolo": "0700.HK",
+      "nombre": "Tencent Holdings Ltd",
+      "peso": 2.65
+     },
+     {
+      "simbolo": "9988.HK",
+      "nombre": "Alibaba Group Holding Ltd Ordinary Shares",
+      "peso": 1.83
+     },
+     {
+      "simbolo": "2454.TW",
+      "nombre": "MediaTek Inc",
+      "peso": 1.53
+     },
+     {
+      "simbolo": "00939",
+      "nombre": "China Construction Bank Corp Class H",
+      "peso": 0.97
+     },
+     {
+      "simbolo": "005935",
+      "nombre": "Samsung Electronics Co Ltd Pfd Registered Shs Non-Voting",
+      "peso": 0.92
+     },
+     {
+      "simbolo": "2317.TW",
+      "nombre": "Hon Hai Precision Industry Co Ltd",
+      "peso": 0.82
+     }
+    ],
+    "sectores": {
+     "Tecnología": 41.89,
+     "Financiero": 20.83,
+     "Consumo cíclico": 7.76,
+     "Comunicaciones": 6.02,
+     "Industria": 5.83,
+     "Materiales": 5.33,
+     "Energía": 3.84,
+     "Salud": 2.96,
+     "Consumo básico": 2.66,
+     "Utilities": 1.87,
+     "Inmobiliario": 1.02
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/holdings"
+    }
+   }
+  },
+  "IE00BYX5N771": {
+   "tipo": "fondo",
+   "nombre": "Fidelity MSCI Japan Index EUR P Acc",
+   "ticker": "0P0001CLDI",
+   "yahoo": "0P0001CLDI.F",
+   "bolsa": "Frankfurt",
+   "tv": "0P0001CLDI",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 9.928,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": 0.001,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": 23.5633
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de fondo con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "8306.T",
+      "nombre": "Mitsubishi UFJ Financial Group Inc",
+      "peso": 4.51
+     },
+     {
+      "simbolo": "7203.T",
+      "nombre": "Toyota Motor Corp",
+      "peso": 3.58
+     },
+     {
+      "simbolo": "6857.T",
+      "nombre": "Advantest Corp",
+      "peso": 3.13
+     },
+     {
+      "simbolo": "6098.T",
+      "nombre": "Recruit Holdings Co Ltd",
+      "peso": 3.12
+     },
+     {
+      "simbolo": "8316.T",
+      "nombre": "Sumitomo Mitsui Financial Group Inc",
+      "peso": 2.88
+     },
+     {
+      "simbolo": "6758.T",
+      "nombre": "Sony Group Corp",
+      "peso": 2.82
+     },
+     {
+      "simbolo": "6501.T",
+      "nombre": "Hitachi Ltd",
+      "peso": 2.76
+     },
+     {
+      "simbolo": "8035.T",
+      "nombre": "Tokyo Electron Ltd",
+      "peso": 2.59
+     },
+     {
+      "simbolo": "8411.T",
+      "nombre": "Mizuho Financial Group Inc",
+      "peso": 2.2
+     },
+     {
+      "simbolo": "9984.T",
+      "nombre": "SoftBank Group Corp",
+      "peso": 2.04
+     }
+    ],
+    "sectores": {
+     "Industria": 22.43,
+     "Tecnología": 20.69,
+     "Financiero": 19.05,
+     "Consumo cíclico": 11.96,
+     "Comunicaciones": 9.52,
+     "Salud": 5.87,
+     "Consumo básico": 3.72,
+     "Materiales": 2.86,
+     "Inmobiliario": 1.88,
+     "Energía": 1.03,
+     "Utilities": 0.99
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/holdings"
+    }
+   }
+  },
+  "IE00BYX5MD61": {
+   "tipo": "etf",
+   "nombre": "Fidelity Ucits II Icav - Fidelity Msci Europe Index Fund",
+   "ticker": "FEP3",
+   "yahoo": "FEP3.MU",
+   "bolsa": "Munich",
+   "tv": "FEP3",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 10.807,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": null,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": null
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de ETF con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del ETF (automática)",
+     "url": "https://finance.yahoo.com/quote/FEP3.MU/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": null
+  },
+  "IE00B1G3DH73": {
+   "tipo": "fondo",
+   "nombre": "Vanguard U.S. 500 Stk Idx € H Acc",
+   "ticker": "0P00006TV8",
+   "yahoo": "0P00006TV8.F",
+   "bolsa": "Frankfurt",
+   "tv": "0P00006TV8",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 49.094,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": null,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": 9.4503
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de fondo con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del fondo (automática)",
+     "url": "https://finance.yahoo.com/quote/0P00006TV8.F/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "AAPL",
+      "nombre": "Apple Inc",
+      "peso": 7.71
+     },
+     {
+      "simbolo": "NVDA",
+      "nombre": "NVIDIA Corp",
+      "peso": 7.59
+     },
+     {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft Corp",
+      "peso": 5.94
+     },
+     {
+      "simbolo": "AMZN",
+      "nombre": "Amazon.com Inc",
+      "peso": 3.62
+     },
+     {
+      "simbolo": "GOOGL",
+      "nombre": "Alphabet Inc Class A",
+      "peso": 2.52
+     },
+     {
+      "simbolo": "AVGO",
+      "nombre": "Broadcom Inc",
+      "peso": 2.38
+     },
+     {
+      "simbolo": "META",
+      "nombre": "Meta Platforms Inc Class A",
+      "peso": 2.08
+     },
+     {
+      "simbolo": "GOOG",
+      "nombre": "Alphabet Inc Class C",
+      "peso": 2.03
+     },
+     {
+      "simbolo": "LLY",
+      "nombre": "Eli Lilly and Co",
+      "peso": 1.74
+     },
+     {
+      "simbolo": "TSLA",
+      "nombre": "Tesla Inc",
+      "peso": 1.73
+     }
+    ],
+    "sectores": {
+     "Tecnología": 38.25,
+     "Financiero": 11.99,
+     "Salud": 10.25,
+     "Consumo cíclico": 9.2,
+     "Comunicaciones": 8.42,
+     "Industria": 7.61,
+     "Consumo básico": 4.88,
+     "Energía": 3.91,
+     "Utilities": 2.09,
+     "Inmobiliario": 1.8,
+     "Materiales": 1.59
+    },
+    "fecha": "2026-11-30",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/0P00006TV8.F/holdings"
+    }
+   }
+  },
+  "IE00BDZVHT63": {
+   "tipo": "etf",
+   "nombre": "Fidelity UCITS II ICAV - Fidelity MSCI Pacific Ex-Japan Index Fund",
+   "ticker": "FEP0",
+   "yahoo": "FEP0.MU",
+   "bolsa": "Munich",
+   "tv": "FEP0",
+   "pais": "IE",
+   "divisa": "EUR",
+   "sector": "general",
+   "descripcion": "",
+   "indice": null,
+   "precio": {
+    "v": 7.329,
+    "fecha": "2026-11-30",
+    "fuente": "yf"
+   },
+   "etf": {
+    "ter": null,
+    "patrimonio": null,
+    "categoria": "",
+    "gestora": "",
+    "rent_ytd": null
+   },
+   "ratios": {},
+   "analistas": null,
+   "notas": [
+    "Ficha automática de ETF con datos de Yahoo Finance."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · ficha del ETF (automática)",
+     "url": "https://finance.yahoo.com/quote/FEP0.MU/",
+     "fecha": "2026-11-30"
+    }
+   },
+   "automatica": true,
+   "composicion": null
   }
  }
 }
