@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-11-30T08:10:00+01:00",
+  "titular": "Las bolsas empiezan diciembre tras un fuerte rebote del viernes impulsado por la tecnología y los chips, con Nvidia en el foco y una semana cargada de datos y resultados.",
+  "claves": [
+    {
+      "titulo": "Rebote general de las bolsas al cierre de noviembre",
+      "texto": "En la última sesión (viernes) el S&P 500 subió un 1,6 %, el Nasdaq 100 un 2,6 %, el Ibex 35 un 1,7 %, el EuroStoxx 50 un 1,2 % y el DAX un 0,9 %, según los datos de precios de la web (en moneda local). Reuters informa de que el lunes Asia prolonga la subida porque vuelven los compradores tras un mes difícil. Para una cartera indexada global esto supone recuperar parte de lo perdido en noviembre; un solo día de subidas no indica por sí solo un cambio de tendencia.",
+      "empresas": [],
+      "fuentes": [
+        {"nombre": "Reuters (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-extend-rally-nvidia-005914080.html"},
+        {"nombre": "CNBC", "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Nvidia, «bajo el microscopio» esta semana",
+      "texto": "Reuters señala que el ánimo del mercado se pondrá a prueba por el «drama» en torno a Nvidia, y Barron's indica que su consejero delegado, Jensen Huang, testificará el jueves ante un comité del Congreso de EE. UU. sobre los controles a la exportación de chips de IA a China (límites legales a lo que puede vender allí). Te afecta directamente: tienes Nvidia en tu base y pesa mucho en los índices de EE. UU. de tu fondo indexado. Además, el 2 de diciembre es su fecha ex-dividendo (a partir de ese día quien compre ya no cobra el próximo dividendo), aunque es un dividendo muy pequeño.",
+      "empresas": [{"nombre": "NVIDIA Corporation", "isin": "US67066G1040"}],
+      "fuentes": [
+        {"nombre": "Reuters (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-shares-extend-rally-nvidia-005914080.html"},
+        {"nombre": "Barron's", "url": "https://www.barrons.com/articles/jobs-report-jensen-huang-congress-testimony-salesforce-earnings-what-to-watch-e2326a80?siteid=yhoof2&yptr=yahoo"}
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "Los chips de memoria lideran: Sandisk encabeza las subidas",
+      "texto": "Según Barron's, las acciones ligadas a la IA se dispararon el viernes con Sandisk (memorias) y Bloom Energy (energía para centros de datos) a la cabeza. El tirón sigue hoy en Asia: SK hynix sube un 8,2 %, MediaTek un 8,6 %, Samsung un 4,9 % y TSMC un 4,6 %, tras un +7,6 % de Micron el viernes (datos de la web). Sandisk está en tu base: es un valor muy volátil, que sube y baja con fuerza al ritmo de la demanda de memoria para IA.",
+      "empresas": [
+        {"nombre": "Sandisk Corporation", "isin": "US80004C2008"},
+        {"nombre": "SK hynix Inc.", "isin": "KR7000660001"},
+        {"nombre": "Micron Technology, Inc.", "isin": "US5951121038"}
+      ],
+      "fuentes": [
+        {"nombre": "Barron's", "url": "https://www.barrons.com/articles/stock-movers-ac5937bf?siteid=yhoof2&yptr=yahoo"}
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "SpaceX y Tesla negocian una fusión pagada en acciones",
+      "texto": "El Wall Street Journal publica, citando fuentes conocedoras, que SpaceX y Tesla negocian unirse mediante una operación «all-stock» (se paga con acciones, no con dinero) y que podrían cerrar un acuerdo antes de fin de año o poco después; el periódico la describe como la mayor operación de la historia. No está confirmado por las empresas. Tesla subió un 5,2 % el viernes y es uno de los grandes pesos del S&P 500, así que también afecta a los fondos indexados.",
+      "empresas": [
+        {"nombre": "Tesla, Inc.", "isin": "US88160R1014"},
+        {"nombre": "Space Exploration Technologies Corp.", "isin": "US84615Q1031"}
+      ],
+      "fuentes": [
+        {"nombre": "Investing.com (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-near-stock-merger-033230313.html"},
+        {"nombre": "The Wall Street Journal", "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?siteid=yhoof2&yptr=yahoo"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Microchip separará su negocio de centros de datos",
+      "texto": "Microchip Technology anunció el domingo que hará un «spin-off» de su unidad centrada en centros de datos: la convertirá en una empresa independiente que cotizará por separado y cuyas acciones recibirán los accionistas actuales. Es otra señal de que las empresas de chips quieren dar visibilidad propia a lo que crece con la IA. Aún no se conocen detalles como el calendario.",
+      "empresas": [{"nombre": "Microchip Technology Incorporated", "isin": "US5950171042"}],
+      "fuentes": [
+        {"nombre": "Bloomberg (vía Yahoo Finance)", "url": "https://finance.yahoo.com/technology/articles/microchip-technology-spin-off-list-220123155.html"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "El petróleo se encamina a su primer mes de caídas en cinco",
+      "texto": "Reuters informa de que el crudo va camino de cerrar noviembre con su primera pérdida mensual en cinco meses, por las exportaciones de Oriente Medio, y de que la OPEP+ (el grupo de grandes productores) no logró ponerse de acuerdo sobre cómo gestionar el mercado. Un petróleo más barato ayuda a contener la inflación, pero presiona los ingresos de las petroleras, como TotalEnergies, que está en tu base.",
+      "empresas": [{"nombre": "TotalEnergies", "isin": "FR0000120271"}],
+      "fuentes": [
+        {"nombre": "Reuters", "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Palo Alto Networks, acusada de fraude contable por un exdirectivo",
+      "texto": "Las acciones del gigante de ciberseguridad cayeron el viernes después de que un antiguo ejecutivo lo demandara alegando fraude contable (presentar las cuentas de forma engañosa). Es solo una acusación en una demanda, no un hecho probado. Este tipo de noticias suele pesar en la cotización hasta que se aclara.",
+      "empresas": [{"nombre": "Palo Alto Networks, Inc.", "isin": "US6974351057"}],
+      "fuentes": [
+        {"nombre": "Investor's Business Daily", "url": "https://www.investors.com/news/technology/palo-alto-networks-stock-falls-former-executive-claims-accounting-fraud/?src=A00220&yptr=yahoo"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Thales compra la mayoría de la francesa Lumibird",
+      "texto": "El grupo francés de defensa Thales comprará un 51,6 % de Lumibird, especialista en tecnología láser, a su consejero delegado y accionista mayoritario, en una operación de unos 483 millones de dólares según el WSJ; las acciones de Lumibird se dispararon. Refleja la consolidación (compras entre empresas) en la defensa europea, el mismo sector en el que opera Indra.",
+      "empresas": [{"nombre": "Thales S.A.", "isin": "FR0000121329"}],
+      "fuentes": [
+        {"nombre": "The Wall Street Journal", "url": "https://www.wsj.com/business/deals/lumibird-shares-surge-after-thales-targets-majority-stake-in-483-million-laser-deal-48d6e693?siteid=yhoof2&yptr=yahoo"}
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Fitch da a Stellantis un BBB con perspectiva negativa",
+      "texto": "La agencia Fitch ha asignado a Stellantis una calificación crediticia de «BBB» (la nota que mide la capacidad de devolver su deuda; BBB es el escalón más bajo del grado de inversión) con perspectiva negativa, lo que indica que podría bajarla más adelante. Afecta sobre todo al coste de su financiación y es una señal de las dificultades del sector del automóvil europeo.",
+      "empresas": [{"nombre": "Stellantis N.V.", "isin": "NL00150001Q9"}],
+      "fuentes": [
+        {"nombre": "Investing.com (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/fitch-rates-stellantis-bbb-negative-165117099.html"}
+      ],
+      "tuyo": false
+    }
+  ],
+  "proximos": "Semana con el informe de empleo de EE. UU. y resultados de Marvell, MongoDB y Okta (1 dic), Salesforce, Snowflake e Inditex (2 dic) y Royal Bank of Canada, TD, Kroger y DocuSign (3 dic), según el calendario de Yahoo (fuera de EE. UU. las fechas suelen ser estimadas). Ninguna empresa de tu base presenta resultados estos días; Nvidia tiene fecha ex-dividendo el 2 de diciembre."
+}
