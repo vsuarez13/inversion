@@ -318,3 +318,13 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .cal-it a{color:var(--ink);font-weight:500}
 .cal-f{flex:0 0 64px;color:var(--ink2);font-size:13px}.cal-f b{color:var(--ink);font-size:16px}
 .cal-d{margin-left:auto;color:var(--ink2);font-size:12.5px}
+/* Resumen diario */
+.resumen{background:linear-gradient(180deg,rgba(217,119,87,.08),transparent);border:1px solid rgba(217,119,87,.35);border-radius:14px;padding:18px 20px}
+.res-tit{font-size:17px;color:var(--ink);margin:0 0 10px;font-weight:600}
+.res-claves{margin:0;padding-left:20px;display:grid;gap:12px}
+.res-claves li p{margin:4px 0 0;color:var(--ink2);font-size:14.5px}
+.res-claves li.tuyo b{color:var(--acc)}
+.res-prox{font-size:14px;color:var(--ink2);margin:14px 0 6px}
+.resumen-portada{margin:10px 0 4px}
+.resumen-portada a{display:block;padding:10px 14px;border:1px solid rgba(217,119,87,.4);border-radius:10px;background:rgba(217,119,87,.08);color:var(--ink);text-decoration:none;font-size:14.5px}
+.resumen-portada a span{color:var(--acc);margin-left:6px}

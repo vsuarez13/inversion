@@ -98,6 +98,12 @@
       $("#modo").onmouseleave = () => { $("#hint-futuros").hidden = modoAct !== "futuro"; };
       pintarIndices();
       pintarComprobacion();
+      fetch("data/resumen_diario.json", { cache: "no-store" }).then((r) => r.json()).then((r) => {
+        const el = $("#resumen-portada"); if (!el || !r || !r.claves || !r.claves.length) return;
+        if (Date.now() - new Date(r.fecha).getTime() > 36 * 3600e3) return;
+        el.hidden = false;
+        el.innerHTML = '<a href="#/agenda">📰 <b>Resumen del día:</b> ' + esc(r.titular || r.claves[0].titulo) + " <span>Leer ↗</span></a>";
+      }).catch(() => {});
       fetch("data/precios/_estado.json", { cache: "no-store" }).then((r) => r.json()).then((e) => {
         $("#meta-indices").textContent = "Datos: Yahoo Finance · última actualización " + new Date(e.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + " (cada 30 min; retraso de unos 15 min según la bolsa)";
       }).catch(() => { $("#meta-indices").textContent = "Los datos se están generando: aparecerán en unos minutos."; });
@@ -767,7 +773,8 @@
     ]);
     const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
     const ev = eventosDe(ag, man).filter((x) => diaMes(x.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha));
-    let h = mercadoHTML(mer) + '<section class="grupo"><h2>Tus empresas: próximas citas</h2>';
+    const resu = await fetch("data/resumen_diario.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
+    let h = resumenHTML(resu) + mercadoHTML(mer) + '<section class="grupo"><h2>Tus empresas: próximas citas</h2>';
     if (!ev.length) h += '<p class="meta">No hay citas próximas en las empresas de tu base.</p>';
     else h += '<ol class="ag-lista">' + ev.map((x) => {
       const f = diaMes(x.fecha), [tn, tc] = TIPO_EV[x.tipo] || TIPO_EV.evento;
@@ -823,6 +830,21 @@
     cont.innerHTML = h;
     activarCalendario(calg);
   }
+  /* ---------- Resumen diario en español (lo escribe Claude cada mañana) ---------- */
+  function resumenHTML(r) {
+    if (!r || !r.claves || !r.claves.length) return "";
+    const f = new Date(r.fecha), viejo = Date.now() - f.getTime() > 36 * 3600e3;
+    const lnk = (u) => (/^https:\/\//.test(u || "") ? u : null);
+    return '<section class="grupo resumen" id="resumen"><h2>Resumen del día' + (viejo ? ' <span class="s-en">(del ' + esc(f.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" })) + ")</span>" : "") + "</h2>" +
+      (r.titular ? '<p class="res-tit">' + esc(r.titular) + "</p>" : "") +
+      '<ol class="res-claves">' + r.claves.map((c) => '<li' + (c.tuyo ? ' class="tuyo"' : "") + "><b>" + esc(c.titulo) + "</b>" + (c.tuyo ? ' <span class="s-base">te afecta</span>' : "") + "<p>" + esc(c.texto) + "</p>" +
+        '<p class="meta">' + (c.empresas || []).map((e) => (e.isin ? '<a class="chip peq" href="#/empresa/' + esc(e.isin) + '">' + esc(e.nombre) + "</a>" : '<span class="chip peq">' + esc(e.nombre) + "</span>")).join(" ") +
+        (c.fuentes || []).filter((x) => lnk(x.url)).map((x) => ' <a href="' + esc(x.url) + '" target="_blank" rel="noopener">' + esc(x.nombre) + " ↗</a>").join(" ·") + "</p></li>").join("") + "</ol>" +
+      (r.proximos ? '<p class="res-prox"><b>En los próximos días:</b> ' + esc(r.proximos) + "</p>" : "") +
+      '<p class="meta">Escrito por Claude a las ' + esc(f.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(f.toLocaleDateString("es-ES")) +
+      " a partir de las noticias filtradas de abajo y de sus fuentes. Es información, no una recomendación de inversión.</p></section>";
+  }
+
   /* ---------- Lo más importante del mercado (2.000 mayores empresas) ---------- */
   const TIPO_NOT = { aviso: ["Aviso de beneficios", "t-mal"], operacion: ["Compra o fusión", "t-ev"], directivo: ["Cambio de directivos", "t-ev"], legal: ["Legal / regulatorio", "t-mal"],
     previsiones: ["Previsiones", "t-res"], dividendo: ["Dividendo / recompra", "t-div"], resultados: ["Resultados", "t-res"], rating: ["Recomendación", "t-ev"], movimiento: ["Gran movimiento", "t-ev"], noticia: ["Noticia", "t-ev"] };
