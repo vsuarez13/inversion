@@ -13,7 +13,8 @@ FIABLES = {"reuters": 3, "bloomberg": 3, "the wall street journal": 3, "wsj": 3,
            "cnbc": 2, "associated press": 2, "ap": 2, "afp": 2, "dow jones": 2, "marketwatch": 2, "investing.com": 2, "mt newswires": 1,
            "business wire": 2, "globenewswire": 2, "pr newswire": 2, "nikkei": 2, "the telegraph": 1, "fortune": 1, "axios": 1, "euronews": 1,
            "europa press": 2, "efe": 2, "yahoo finance": 1, "investor's business daily": 1}
-EVENTOS = [  # (tipo, peso, expresión)
+EVENTOS = [  # (tipo, peso, expresión) · se comprueban en este orden
+    ("rating", 2, r"\b(upgrades?|downgrades?|upgraded|downgraded|initiates?|reiterates?|price target|rates .* (outlook|aaa|aa|bbb|bb)|fitch|moody'?s|s&p global ratings|overweight|underweight|outperform)\b"),
     ("aviso", 6, r"profit warning|cuts? (its )?(guidance|forecast|outlook)|lowers? (its )?(guidance|forecast|outlook)|slashes? (forecast|outlook)|warns? (on|of) (profit|earnings|sales)"),
     ("operacion", 6, r"\b(to (buy|acquire)|acquires?|acquisition of|merger|merge with|takeover|bid for|buyout|agrees to sell|spin[- ]?off|tender offer)\b"),
     ("directivo", 4, r"\b(ceo|chief executive|chairman|chairwoman|cfo)\b.*\b(steps? down|resigns?|ousted|replaced|to leave|appoint|names|successor)\b|\b(appoints?|names)\b.*\b(ceo|chief executive)\b"),
@@ -21,7 +22,6 @@ EVENTOS = [  # (tipo, peso, expresión)
     ("previsiones", 4, r"\b(raises?|boosts?|lifts?|hikes?) (its )?(guidance|forecast|outlook)|(beats?|tops?|misses?) (estimates|expectations|forecasts)|record (profit|revenue|sales)"),
     ("dividendo", 3, r"\b(dividend|buyback|share repurchase)\b"),
     ("resultados", 3, r"\b(earnings|quarterly (results|profit|revenue)|q[1-4] (results|profit|earnings|sales)|first-quarter|second-quarter|third-quarter|fourth-quarter|full-year results|annual results|half-year)\b"),
-    ("rating", 2, r"\b(downgrade[sd]?|upgrade[sd]?)\b"),
 ]
 ESTA_SEMANA = 72 * 3600   # últimos 3 días (cubre fines de semana)
 
@@ -83,10 +83,14 @@ def movimientos(uni):
     return cambios
 
 
-def evento(texto):
+def evento(titulo, resumen=""):
+    """Clasifica por el titular; si el titular no dice nada, mira el resumen (con menos peso)."""
     for tipo, peso, rx in EVENTOS:
-        if re.search(rx, texto, re.I):
+        if re.search(rx, titulo, re.I):
             return tipo, peso
+    for tipo, peso, rx in EVENTOS:
+        if tipo != "rating" and re.search(rx, resumen, re.I):
+            return tipo, round(peso * 0.6, 1)
     return None, 0
 
 
@@ -116,7 +120,7 @@ def noticias(uni, cambios):
             tn = " ".join(norm(tit))
             if not palabras or not all(p in tn.split() for p in palabras[:1]):
                 continue  # la noticia tiene que hablar de la empresa en el titular
-            tipo, peso_e = evento(tit + " " + res)
+            tipo, peso_e = evento(tit, res)
             mov = cambios.get(u["s"], (None, None))[0]
             if not tipo and (mov is None or abs(mov) < 5) and not (peso_m >= 3 and (u["tam"] == 6 or u["base"])):
                 continue   # sin hecho importante solo entran las gigantes (o tu base) en medios de máxima confianza
