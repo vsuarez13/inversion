@@ -83,10 +83,10 @@
     const pos = C.posiciones || [];
     if (!pos.length) { cont.innerHTML = '<div class="cart-vacia"><p>Todavía no has añadido nada a tu cartera.</p><button class="btn" data-ir="editar">Añadir mis activos</button></div>'; return; }
     const filas = await Promise.all(pos.map(async (p) => ({ p, q: calc[p.id], c: await cotizacion(p) })));
-    let total = 0, cambio = 0, coste = 0, conCoste = 0;
+    let total = 0, cambio = 0, coste = 0, conCoste = 0, efectivo = 0;
     filas.forEach((f) => {
       if (!f.c) return;
-      if (f.c.manual) { f.valor = f.c.valor; f.cambioE = f.c.cambio; f.coste = (f.p.manual || {}).valor; }
+      if (f.c.manual) { f.valor = f.c.valor; f.cambioE = f.c.cambio; f.coste = f.p.tipo === "efectivo" ? null : (f.p.manual || {}).valor; if (f.p.tipo === "efectivo") efectivo += f.valor || 0; }
       else if (f.q && f.q.participaciones) {
         f.valor = f.q.participaciones * f.c.precio;
         f.cambioE = f.c.previo ? f.q.participaciones * (f.c.precio - f.c.previo) : 0;
@@ -97,11 +97,12 @@
     const cambioPct = total - cambio ? (cambio / (total - cambio)) * 100 : null, gan = conCoste - coste, ganPct = coste ? (gan / coste) * 100 : null;
     const horas = filas.map((f) => f.c && f.c.hora).filter(Boolean), ultima = horas.length ? new Date(Math.max(...horas) * 1000) : null;
     let h = '<div class="cart-resumen">' +
-      '<div class="kpi grande"><div class="k">Valor de la cartera</div><div class="v">' + eur(total) + "</div></div>" +
+      '<div class="kpi grande"><div class="k">Valor de la cartera</div><div class="v">' + eur(total) + "</div>" + (efectivo ? '<div class="s">' + eur(total - efectivo) + " en activos + " + eur(efectivo) + " de efectivo</div>" : "") + "</div>" +
       '<div class="kpi"><div class="k">Hoy</div><div class="v ' + signoCls(cambio) + '">' + (cambio >= 0 ? "+" : "−") + eur(Math.abs(cambio)) + '</div><div class="s ' + signoCls(cambioPct) + '">' + pct(cambioPct) + "</div></div>" +
       '<div class="kpi"><div class="k">Ganancia total</div><div class="v ' + signoCls(gan) + '">' + (coste ? (gan >= 0 ? "+" : "−") + eur(Math.abs(gan)) : "—") + '</div><div class="s ' + signoCls(ganPct) + '">' + (coste ? pct(ganPct) : "") + "</div></div>" +
       '<div class="kpi"><div class="k">Invertido</div><div class="v">' + (coste ? eur(coste) : "—") + "</div></div></div>";
-    h += '<p class="meta cart-hora">' + (ultima ? "Precios hasta las " + esc(ultima.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(ultima.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) + ". " : "") +
+    const soloFondos = filas.every((f) => !f.c || f.c.manual || f.c.estado === "fondo");
+    h += '<p class="meta cart-hora">' + (ultima ? (soloFondos ? "Valor liquidativo del " + esc(ultima.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "short" })) + " (los fondos publican un precio al día, normalmente a la mañana siguiente). «Hoy» es la variación de ese último valor. " : "Precios hasta las " + esc(ultima.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(ultima.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) + ". ") : "") + (efectivo ? "La ganancia y lo invertido no cuentan el efectivo sin invertir. " : "") +
       "Se renuevan cada 5 minutos de 7:00 a 23:00 (lunes a viernes) y esta página se refresca sola cada minuto. Acciones y ETF: precio de LS Exchange (tiempo real) cuando lo hay; si no, el de su bolsa (Yahoo, hasta 15 min de retraso).</p>";
     const grupos = {};
     filas.forEach((f) => { const g = f.p.broker || SIN_BROKER; (grupos[g] = grupos[g] || []).push(f); });
