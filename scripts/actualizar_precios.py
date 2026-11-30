@@ -88,6 +88,14 @@ def descargar(simbolo):
         pass
     if cierre_anterior is None and previos:
         cierre_anterior = round(previos[-1], 4)
+    # si la vela diaria de ese día no recoge el cierre oficial (pasa en medias sesiones: Yahoo la deja a medias), se corrige con el oficial
+    if cierre_anterior and tz and not simbolo.endswith("=F"):
+        for p in reversed(diario):
+            if datetime.fromtimestamp(p[0], timezone.utc).astimezone(tz).date() < dia_sesion:
+                if abs(p[1] / cierre_anterior - 1) < 0.15:
+                    p[1] = cierre_anterior
+                break
+        previos = [v for ts, v in diario if datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() < dia_sesion]
     # momento de ese cierre anterior (para convertirlo a euros con el tipo de cambio de ese día)
     t_previos = [ts for ts, v in diario if datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() < dia_sesion] if tz else []
     t_cierre_anterior = t_previos[-1] if t_previos else None
