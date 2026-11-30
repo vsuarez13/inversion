@@ -1,0 +1,14 @@
+IE00BYX5MD61 => [('FEP3.MU', 'ETF', 'MUN', 'Fidelity Ucits II Icav - Fidelity Msci Europe Index Fund'), ('0P0001CJGN.F', 'MUTUALFUND', 'FRA', 'Fidelity MSCI Europe Indx EUR P Acc')]
+IE00BDZVHT63 => [('FEP0.MU', 'ETF', 'MUN', 'Fidelity UCITS II ICAV - Fidelity MSCI Pacific Ex-Japan Index Fund'), ('0P0001COSJ', 'MUTUALFUND', 'PNK', 'Fidelity MSCI Pac ex Jpn Idx USD P Acc')]
+Fidelity MSCI Europe Index Fund P Acc EUR => []
+Fidelity MSCI Pacific ex-Japan Index Fund P Acc => []
+Fidelity MSCI Europe Index => [('FEP3.MU', 'ETF', 'MUN', 'Fidelity Ucits II Icav - Fidelity Msci Europe Index Fund'), ('0P0001COSI', 'MUTUALFUND', 'PNK', 'Fidelity MSCI Europe Indx USD P Acc'), ('FEP5.MU', 'ETF', 'MUN', 'Fidelity Ucits II Icav - Fidelity Msci Europe Index Fund')]
+Fidelity MSCI Pacific ex-Japan Index => [('FEP0.MU', 'ETF', 'MUN', 'Fidelity UCITS II ICAV - Fidelity MSCI Pacific Ex-Japan Index Fund')]
+0P0001CLDH.F (None, None, None, None)
+0P0001CLDG.F (None, None, None, None)
+0P0001CLDF.F (None, None, None, None)
+0P0001CLDE.F ('H2O Multi Emerging Debt R EUR', 'MUTUALFUND', 'EUR', 152.84)
+0P0001CLDJ.F (None, None, None, None)
+0P0001CLDK.F ('Fidelity MSCI World Index EUR P Acc', 'MUTUALFUND', 'EUR', 13.9608)
+0P0001CLDC.F (None, None, None, None)
+0P0001CLDD.F (None, None, None, None)
