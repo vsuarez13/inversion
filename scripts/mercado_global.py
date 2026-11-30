@@ -23,7 +23,7 @@ EVENTOS = [  # (tipo, peso, expresión)
     ("resultados", 3, r"\b(earnings|quarterly (results|profit|revenue)|q[1-4] (results|profit|earnings|sales)|first-quarter|second-quarter|third-quarter|fourth-quarter|full-year results|annual results|half-year)\b"),
     ("rating", 2, r"\b(downgrade[sd]?|upgrade[sd]?)\b"),
 ]
-ESTA_SEMANA = 36 * 3600
+ESTA_SEMANA = 72 * 3600   # últimos 3 días (cubre fines de semana)
 
 
 def leer(n, defecto):
@@ -118,14 +118,14 @@ def noticias(uni, cambios):
                 continue  # la noticia tiene que hablar de la empresa en el titular
             tipo, peso_e = evento(tit + " " + res)
             mov = cambios.get(u["s"], (None, None))[0]
-            if not tipo and (mov is None or abs(mov) < 5):
-                continue
+            if not tipo and (mov is None or abs(mov) < 5) and not (peso_m >= 3 and (u["tam"] == 6 or u["base"])):
+                continue   # sin hecho importante solo entran las gigantes (o tu base) en medios de máxima confianza
             punt = peso_e + peso_m + (3 if u["tam"] == 6 else 1.5) + (4 if u["base"] else 0)
             if mov is not None:
                 punt += 4 if abs(mov) >= 10 else 2 if abs(mov) >= 5 else 0
             punt -= (ahora - fecha).total_seconds() / 3600 / 24   # pierde un punto por día
             cand.append({"empresa": u["nombre"], "isin": u["isin"], "simbolo": u["s"], "base": u["base"], "tam": u["tam"], "titulo": tit, "resumen": res[:350],
-                         "medio": medio, "url": url, "fecha": fecha.isoformat(timespec="minutes"), "tipo": tipo or "movimiento", "cambio": mov, "puntos": round(punt, 2)})
+                         "medio": medio, "url": url, "fecha": fecha.isoformat(timespec="minutes"), "tipo": tipo or ("movimiento" if mov is not None and abs(mov) >= 5 else "noticia"), "cambio": mov, "puntos": round(punt, 2)})
         time.sleep(0.05)
     cand.sort(key=lambda x: -x["puntos"])
     out, vistas = [], {}
@@ -171,7 +171,7 @@ def calendario(uni):
         if not fechas:
             continue
         f = fechas[0]
-        if not hasattr(f, "isoformat") or f < hoy or (f - hoy).days > 90:
+        if not hasattr(f, "isoformat") or f < hoy or (f - hoy).days > 120:
             continue
         out.append({"empresa": u["nombre"], "isin": u["isin"], "simbolo": u["s"], "base": u["base"], "tam": u["tam"], "fecha": f.isoformat(),
                     "rango": len(fechas) > 1, "bpa_est": cal.get("Earnings Average"), "ingresos_est": cal.get("Revenue Average")})
