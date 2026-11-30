@@ -53,8 +53,12 @@ jobs:
         run: |
           git config user.name "datos-bot"
           git config user.email "datos-bot@users.noreply.github.com"
+          GH_TOKEN=${{ secrets.GITHUB_TOKEN }} bash scripts/publicar_vivo.sh || true
           git add data
+          # los precios van a la rama «vivo»; en main solo se guarda una copia al día (y en las peticiones), para no hacer crecer el repositorio
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" != "21" ]; then git reset -q -- data/precios; fi
           git diff --cached --quiet || git commit -m "Datos actualizados"
+          git checkout -q -- data/precios 2>/dev/null || true
           git pull --rebase -X theirs --quiet   # si chocan dos ejecuciones, ganan los datos más nuevos
           git push
 

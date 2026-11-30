@@ -11,7 +11,7 @@
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
 
   let DB = null, RATIOS = null, SECT = null, UNI = null, ANA = {}, RY = {};
-  const cargarVer = fetch("data/verificacion.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
+  const cargarVer = window.datosVivo("data/verificacion.json").catch(() => null);
   let DAM = null, DMAP = null, COMP = {}, IND_ES = {};
   let cargarSectP = null;
   const cargarSect = () => cargarSectP || (cargarSectP = Promise.all([
@@ -32,7 +32,7 @@
 
   /* ---------- Conversión a euros ---------- */
   let FXR = { EUR: 1 };
-  const cargarFX = fetch("data/precios/_fx.json", { cache: "no-store" }).then((r) => r.json()).then((f) => { FXR = Object.assign({ EUR: 1 }, f.eur_a || {}); }).catch(() => {});
+  const cargarFX = window.datosVivo("data/precios/_fx.json").then((f) => { FXR = Object.assign({ EUR: 1 }, f.eur_a || {}); }).catch(() => {});
   function aEUR(v, divisa) {
     if (v == null || isNaN(v)) return null;
     let m = divisa || "EUR", k = 1;
@@ -87,7 +87,7 @@
       $("#base-lista").innerHTML = "<span>En tu base:</span>" + Object.keys(emp).map((k) => '<a class="chip" href="#/empresa/' + k + '">' + esc(emp[k].nombre) + "</a>").join("");
       const t = "Actualizar todo", b = "Renueva ya los ratios de todas las fichas automáticas, la opinión de los analistas y la composición de los ETF y fondos (sin esperar a la actualización semanal o diaria).";
       const urlTodo = "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent(t) + "&body=" + encodeURIComponent(b);
-      $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 10 min en horario de mercado · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).<br><b class="act-aviso">Se abrirá GitHub con la petición ya escrita: pulsa el botón verde «Create» para confirmarla. Si cierras la pestaña sin pulsarlo, no se actualiza nada.</b></span><span class="act-horas" id="act-horas"></span>';
+      $("#actualizar-todo").innerHTML = '<a class="btn sec peq-btn" href="' + urlTodo + '" target="_blank" rel="noopener">↻ Actualizar todo</a><span class="meta">Precios cada 5 min en horario de mercado · analistas cada día · ratios automáticos y composición de ETF cada semana · empresas de EE. UU.: ratios en vivo de Finnhub. Con el botón renuevas todo ahora (tarda unos 3 minutos).<br><b class="act-aviso">Se abrirá GitHub con la petición ya escrita: pulsa el botón verde «Create» para confirmarla. Si cierras la pestaña sin pulsarlo, no se actualiza nada.</b></span><span class="act-horas" id="act-horas"></span>';
       horasActualizacion();
       if (portadaLista) return;
       portadaLista = true;
@@ -104,8 +104,8 @@
         el.hidden = false;
         el.innerHTML = '<a href="#/agenda/resumen">📰 <b>Resumen del día:</b> ' + esc(r.titular || r.claves[0].titulo) + " <span>Leer ↗</span></a>";
       }).catch(() => {});
-      fetch("data/precios/_estado.json", { cache: "no-store" }).then((r) => r.json()).then((e) => {
-        $("#meta-indices").textContent = "Datos: Yahoo Finance · última actualización " + new Date(e.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + " (cada 10 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)";
+      window.datosVivo("data/precios/_estado.json").then((e) => {
+        $("#meta-indices").textContent = "Datos: Yahoo Finance · última actualización " + new Date(e.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + " (cada 5 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)";
       }).catch(() => { $("#meta-indices").textContent = "Los datos se están generando: aparecerán en unos minutos."; });
     });
   }
@@ -345,7 +345,7 @@
       try {
         const d = await Grafico.cargar(isin);
         e.precio = { v: d.ultimo_original, v_eur: d.ultimo, moneda: d.moneda_original, fecha: d.actualizado, fuente: "yfp", cambio_pct: d.cierre_anterior ? (d.ultimo / d.cierre_anterior - 1) * 100 : null };
-        e.fuentes.yfp = { nombre: "Yahoo Finance · cotización (cada 10 min en horario de mercado)", url: d.url, fecha: d.actualizado, vivo: true };
+        e.fuentes.yfp = { nombre: "Yahoo Finance · cotización (cada 5 min en horario de mercado)", url: d.url, fecha: d.actualizado, vivo: true };
       } catch (err) { /* sin precio actualizado: se usa el de la ficha */ }
       guardarReciente(isin, e.nombre);
       return pintar(e);
@@ -535,7 +535,7 @@
       const mon = p.moneda || e.divisa;
       if (!esEUR && pe != null) h += '<div class="peq">' + nf(p.v, 2) + " " + esc(mon === "GBp" ? "peniques (GBp)" : mon) + " en su bolsa · cambio EUR/" + esc(e.divisa === "GBp" ? "GBP" : e.divisa) + " " + nf(FXR[e.divisa === "GBp" ? "GBP" : e.divisa], 4) + " (Yahoo Finance)</div>";
       if (p.cambio_pct != null) h += '<div class="cambio ' + (p.cambio_pct >= 0 ? "pos" : "neg") + '">' + (p.cambio_pct >= 0 ? "+" : "") + nf(p.cambio_pct, 2) + " % hoy</div>";
-      h += '<div class="peq">' + (fp.vivo ? "Consultado el " + esc(new Date(p.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })) : "Precio del " + esc(fechaES(p.fecha)) + (p.nota ? " (" + esc(p.nota) + ")" : "") + ". El gráfico de abajo se actualiza cada 10 min en horario de mercado.") +
+      h += '<div class="peq">' + (fp.vivo ? "Consultado el " + esc(new Date(p.fecha).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })) : "Precio del " + esc(fechaES(p.fecha)) + (p.nota ? " (" + esc(p.nota) + ")" : "") + ". El gráfico de abajo se actualiza cada 5 min en horario de mercado.") +
         ' · <a href="' + esc(fp.url) + '" target="_blank" rel="noopener">Fuente ↗</a></div>';
       const mc = e.ratios.cap_bursatil != null ? aEUR(e.ratios.cap_bursatil, e.divisa === "GBp" ? "GBP" : e.divisa) : null, ev = e.ratios.ev != null ? aEUR(e.ratios.ev, e.divisa === "GBp" ? "GBP" : e.divisa) : null;
       if (mc) h += '<div class="peq">Capitalización: ' + nf(mc / 1000, 2) + " mil millones €" + (ev ? " · Valor de empresa (EV): " + nf(ev / 1000, 2) + " mil millones €" : "") + "</div>";
@@ -716,7 +716,7 @@
     }).catch(() => dibujar("origen").then((ok) => {
       if (!ok) $("#tv-emp").innerHTML = e.origen === "finnhub"
         ? '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finance (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
-        : '<p class="g-sin">El gráfico se genera en la próxima actualización de datos (cada 10 min en horario de mercado).</p>';
+        : '<p class="g-sin">El gráfico se genera en la próxima actualización de datos (cada 5 min en horario de mercado).</p>';
     }));
     const rb = $("#refrescar"); if (rb) rb.onclick = () => empresa(e.isin);
     document.querySelectorAll(".hist-svg").forEach((s) => dibujarHist(s, e.hist[s.dataset.serie], s.dataset.pct === "1"));

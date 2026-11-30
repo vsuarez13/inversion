@@ -12,8 +12,17 @@
   const TZ = -new Date().getTimezoneOffset() * 60; // el gráfico pinta en UTC: desplazamos a la hora local
   const cache = {};
 
-  function cargar(id) {
-    if (!cache[id]) cache[id] = fetch("data/precios/" + encodeURIComponent(id) + ".json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("sin datos"); return r.json(); });
+  // Datos en vivo: rama «vivo» del repositorio (se actualiza cada 5 min); si falla, la copia de la web
+  function datosVivo(ruta) {
+    const repo = (window.CONFIG && CONFIG.repo) || "";
+    const url = "https://raw.githubusercontent.com/" + repo + "/vivo/" + ruta + "?t=" + Math.floor(Date.now() / 60000);
+    const local = () => fetch(ruta, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("sin datos"); return r.json(); });
+    if (!repo) return local();
+    return fetch(url, { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("sin vivo"); return r.json(); }).catch(local);
+  }
+  window.datosVivo = datosVivo;
+  function cargar(id, fresco) {
+    if (!cache[id] || fresco) cache[id] = datosVivo("data/precios/" + encodeURIComponent(id) + ".json");
     return cache[id];
   }
 
@@ -208,7 +217,7 @@
         });
         const esLS = d.fuente === "LS Exchange";
         el.querySelector(".g-fuente").innerHTML = 'Precios: <a href="' + d.url + '" target="_blank" rel="noopener">' + (esLS ? "LS Exchange (ls-tc.de)" : "Yahoo Finance") + ' ↗</a> · datos actualizados el ' +
-          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 10 min de 7:00 a 23:00; horario de LS: 7:30–23:00, como Trade Republic)" : " (cada 10 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)") +
+          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 5 min de 7:00 a 23:00; horario de LS: 7:30–23:00, como Trade Republic)" : " (cada 5 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)") +
           (d.tipo_cambio ? " · convertido a euros con el tipo " + d.tipo_cambio.par + " de Yahoo Finance en cada fecha" : "");
         return true;
       }).catch(() => false);
