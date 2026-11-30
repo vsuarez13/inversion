@@ -11,6 +11,8 @@
   const PAISES = { "united states": "us", spain: "es", france: "fr", germany: "de", "united kingdom": "gb", italy: "it", netherlands: "nl", switzerland: "ch", japan: "jp", china: "cn",
     "hong kong": "hk", ireland: "ie", luxembourg: "lu", canada: "ca", australia: "au", sweden: "se", denmark: "dk", norway: "no", finland: "fi", belgium: "be", portugal: "pt", austria: "at",
     "south korea": "kr", taiwan: "tw", india: "in", brazil: "br", mexico: "mx" };
+  const BROKERS = ["MyInvestor", "MyInvestor · Cartera Metal", "Trade Republic"];
+  const SIN_BROKER = "Sin plataforma";
   let C = null, CALC = null, temporizador = null, grafHist = null;
 
   const ls = { get: (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
@@ -99,14 +101,23 @@
       '<div class="kpi"><div class="k">Invertido</div><div class="v">' + (coste ? eur(coste) : "—") + "</div></div></div>";
     h += '<p class="meta cart-hora">' + (ultima ? "Precios hasta las " + esc(ultima.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(ultima.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) + ". " : "") +
       "Se renuevan cada 5 minutos de 7:00 a 23:00 (lunes a viernes) y esta página se refresca sola cada minuto. Acciones y ETF: precio de LS Exchange (tiempo real) cuando lo hay; si no, el de su bolsa (Yahoo, hasta 15 min de retraso).</p>";
-    h += '<div class="cart-lista">' + filas.sort((a, b) => (b.valor || 0) - (a.valor || 0)).map((f) => {
+    const grupos = {};
+    filas.forEach((f) => { const g = f.p.broker || SIN_BROKER; (grupos[g] = grupos[g] || []).push(f); });
+    const ordenG = Object.keys(grupos).sort((a, b) => grupos[b].reduce((x, f) => x + (f.valor || 0), 0) - grupos[a].reduce((x, f) => x + (f.valor || 0), 0));
+    const varias = ordenG.length > 1 || ordenG[0] !== SIN_BROKER;
+    h += ordenG.map((g) => {
+      const fs = grupos[g], vt = fs.reduce((x, f) => x + (f.valor || 0), 0), ct = fs.reduce((x, f) => x + (f.cambioE || 0), 0), cp = vt - ct ? (ct / (vt - ct)) * 100 : null;
+      return (varias ? '<div class="cart-grupo"><h3>' + esc(g) + '</h3><span class="cg-tot">' + eur(vt) + (total ? " · " + nf((vt / total) * 100, 1) + " % de la cartera" : "") + ' · <span class="' + signoCls(ct) + '">' + pct(cp) + " hoy</span></span></div>" : "") +
+        '<div class="cart-lista">' + fila(fs) + "</div>";
+    }).join("");
+    function fila(fs) { return fs.sort((a, b) => (b.valor || 0) - (a.valor || 0)).map((f) => {
       const p = f.p, c = f.c, q = f.q, peso = total && f.valor ? (f.valor / total) * 100 : null;
       const varDia = c && !c.manual && c.previo ? (c.precio / c.previo - 1) * 100 : c && c.manual && f.valor ? (f.cambioE / (f.valor - f.cambioE)) * 100 : null;
       const ganP = f.coste && f.valor != null ? f.valor - f.coste : null;
       const apagado = c && (c.estado === "cerrado" || c.estado === "fondo") ? " apagado" : "";
       const enlace = p.isin && A().DB && A().DB.empresas[p.isin] ? '<a href="#/empresa/' + esc(p.isin) + '">' + esc(p.nombre) + "</a>" : esc(p.nombre);
       const pendiente = !c ? (q && q.sin_precio ? "Dando de alta su cotización: en unos minutos aparecerá su precio." : "Sin cotización todavía (se calcula en la próxima actualización).") : "";
-      const avisoDCA = q && q.periodicas_sin_precio && q.periodicas_sin_precio.length ? '<div class="cart-aviso">⚠ ' + q.periodicas_sin_precio.length + " aportaciones periódicas anteriores al primer precio disponible (" + esc(A().fechaES(q.periodicas_sin_precio[0])) + "…) no se han podido calcular. Añádelas a mano en «Editar» con sus participaciones.</div>" : "";
+      const avisoDCA = q && q.periodicas_sin_precio && q.periodicas_sin_precio.length ? '<div class="cart-aviso">⚠ ' + q.periodicas_sin_precio.length + " aportaciones sin precio disponible en su fecha (" + esc(A().fechaES(q.periodicas_sin_precio[0])) + "…) no se han podido calcular. Añádelas en «Editar» con sus participaciones.</div>" : "";
       return '<div class="cart-fila' + apagado + (c && c.estado === "retraso" ? " retraso" : "") + '">' +
         '<div class="cf-nom">' + bandera(p) + '<div><div class="cf-t">' + enlace + ' <span class="tipo-b">' + esc(TIPO[p.tipo] || p.tipo) + "</span></div>" +
         '<div class="cf-s">' + (p.isin ? esc(p.isin) : "") + (q && q.participaciones ? " · " + nf(q.participaciones, q.participaciones % 1 ? 3 : 0) + " part." + (q.precio_medio ? " a " + eur(q.precio_medio) + " de media" : "") : "") + "</div>" +
@@ -115,7 +126,7 @@
         '<div class="cf-num"><div class="cf-v ' + signoCls(varDia) + '">' + pct(varDia) + '</div><div class="cf-s ' + signoCls(f.cambioE) + '">' + (f.cambioE != null ? (f.cambioE >= 0 ? "+" : "−") + eur(Math.abs(f.cambioE)) + (c && c.estado === "fondo" ? " último VL" : " hoy") : "") + "</div></div>" +
         '<div class="cf-num"><div class="cf-v ' + signoCls(ganP) + '">' + (ganP != null ? (ganP >= 0 ? "+" : "−") + eur(Math.abs(ganP)) : "—") + '</div><div class="cf-s ' + signoCls(ganP) + '">' + (ganP != null && f.coste ? pct((ganP / f.coste) * 100) + " total" : "") + "</div></div>" +
         avisoDCA + "</div>";
-    }).join("") + "</div>";
+    }).join(""); }
     h += '<p class="meta">Más apagadas: las que ahora no cotizan (mercado cerrado) y los fondos, que solo tienen un precio al día. Ganancia = valor actual − lo invertido (sin contar comisiones ni impuestos).</p>';
     cont.innerHTML = h;
   }
@@ -162,6 +173,20 @@
     if ($("#hist-todo")) $("#hist-todo").onclick = () => { ls.set(LS_HIST, null); if (C.ajustes) C.ajustes.historial_desde = null; pintarHistorial(); };
   }
 
+  function numES(t) {
+    if (t == null || t === "") return null;
+    let x = String(t).replace(/[€\s]/g, "");
+    if (/,\d+$/.test(x)) x = x.replace(/\./g, "").replace(",", ".");   // formato español: 1.229,46
+    const v = parseFloat(x); return isNaN(v) ? null : v;
+  }
+  function fechaDe(t) {
+    const m = String(t || "").match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{2,4})$/) , iso = String(t || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    if (iso) return t;
+    if (!m) return null;
+    const a = m[3].length === 2 ? "20" + m[3] : m[3];
+    return a + "-" + m[2].padStart(2, "0") + "-" + m[1].padStart(2, "0");
+  }
+
   /* ---------- Pestaña «Editar» ---------- */
   let B = null; // borrador
   const nuevoId = () => "p" + Date.now().toString(36) + Math.floor(Math.random() * 1e3);
@@ -184,7 +209,10 @@
     const manual = p.tipo === "rf" || p.tipo === "liquidez";
     let h = '<div class="ed-pos" data-i="' + i + '"><div class="ed-cab">' + bandera(p) + '<input class="ed-nom" data-f="nombre" value="' + esc(p.nombre) + '" aria-label="Nombre">' +
       '<select data-f="tipo">' + Object.entries(TIPO).map(([k, t]) => '<option value="' + k + '"' + (p.tipo === k ? " selected" : "") + ">" + t + "</option>").join("") + "</select>" +
-      (p.isin ? '<span class="cf-s">' + esc(p.isin) + "</span>" : "") + '<button class="ed-x" data-acc="quitar" title="Quitar de la cartera">✕</button></div>';
+      (p.isin ? '<span class="cf-s">' + esc(p.isin) + "</span>" : "") + '<button class="ed-x" data-acc="quitar" title="Quitar de la cartera">✕</button></div>' +
+      '<div class="ed-broker"><label>Plataforma <select data-f="broker"><option value="">— Elige —</option>' + BROKERS.map((x) => '<option' + (p.broker === x ? " selected" : "") + ">" + esc(x) + "</option>").join("") +
+      '<option value="__otra"' + (p.broker && !BROKERS.includes(p.broker) ? " selected" : "") + ">Otra…</option></select></label>" +
+      (p.broker && !BROKERS.includes(p.broker) ? '<input data-f="broker" class="ed-broker-otra" value="' + esc(p.broker) + '" placeholder="Nombre de la plataforma">' : "") + "</div>";
     if (manual) {
       const m = p.manual || {};
       h += '<div class="ed-man"><label>Valor (€) <input type="number" step="0.01" data-m="valor" value="' + esc(m.valor ?? "") + '"></label><label>TAE (%) <input type="number" step="0.01" data-m="tae" value="' + esc(m.tae ?? "") + '"></label>' +
@@ -197,32 +225,42 @@
         const total = m.nota === "total";
         return (total ? '<tr class="ed-tot-lab"><td colspan="6">📌 Posición actual: participaciones totales y coste medio (o lo invertido). La fecha marca desde cuándo empieza el histórico: lo más fiel es la de hoy.</td></tr>' : "") +
           '<tr data-j="' + j + '"' + (total ? ' class="ed-tot"' : "") + '><td><input type="date" data-v="fecha" value="' + esc(m.fecha) + '"></td><td><select data-v="tipo"><option value="compra">' + (total ? "Posición" : "Compra") + '</option><option value="venta"' + (m.tipo === "venta" ? " selected" : "") + ">Venta</option></select></td>" +
-          '<td><input type="number" step="any" data-v="participaciones" value="' + esc(m.participaciones ?? "") + '" placeholder="' + (total ? "Ej.: 103,92" : "") + '"></td>' +
+          '<td><input type="number" step="any" data-v="participaciones" value="' + esc(m.participaciones ?? "") + '" placeholder="' + (total ? "Ej.: 103,92" : m.importe ? "se calculan" : "") + '"></td>' +
           '<td><input type="number" step="any" data-v="precio" value="' + esc(fmtN(m.precio, 6)) + '" placeholder="' + (total ? "Coste medio" : "") + '"></td>' +
-          '<td><input type="number" step="any" data-v="importe" value="' + esc(m.precio != null && m.participaciones ? fmtN(m.precio * m.participaciones, 2) : "") + '" placeholder="' + (total ? "Invertido" : "") + '"></td>' +
+          '<td><input type="number" step="any" data-v="importe" value="' + esc(m.precio != null && m.participaciones ? fmtN(m.precio * m.participaciones, 2) : m.importe ?? "") + '" placeholder="' + (total ? "Invertido" : "") + '"></td>' +
           '<td><button class="ed-x" data-acc="quitar-mov" title="Quitar">✕</button></td></tr>';
       }).join("") + "</tbody></table>";
     h += '<div class="ed-prev" data-isin="' + esc(p.isin || "") + '"></div>';
     h += (p.periodicas || []).map((r, j) => '<div class="ed-per" data-j="' + j + '">🔁 Aportación periódica: <label><input type="number" step="0.01" data-p="importe" value="' + esc(r.importe) + '"> €</label> el día <label><input type="number" min="1" max="28" data-p="dia" value="' + esc(r.dia) + '"></label> de cada mes, desde <input type="date" data-p="desde" value="' + esc(r.desde) + '"> hasta <input type="date" data-p="hasta" value="' + esc(r.hasta || "") + '"> <span class="cf-s">(vacío = hoy)</span> <button class="ed-x" data-acc="quitar-per" title="Quitar">✕</button></div>').join("");
-    h += '<div class="ed-botones"><button class="btn sec peq-btn" data-acc="mov">+ Compra o venta</button><button class="btn sec peq-btn" data-acc="medio">+ Total y precio medio</button><button class="btn sec peq-btn" data-acc="per">+ Aportación periódica (DCA)</button></div>';
+    h += '<div class="ed-botones"><button class="btn sec peq-btn" data-acc="mov">+ Compra o venta</button><button class="btn sec peq-btn" data-acc="medio">+ Total y precio medio</button><button class="btn sec peq-btn" data-acc="per">+ Aportación periódica (DCA)</button><button class="btn sec peq-btn" data-acc="pegar">📋 Pegar varias compras</button></div>' +
+      '<div class="ed-pegar" hidden><p class="cf-s">Una compra por línea: <b>fecha; importe en €</b> y, si la tienes, <b>; participaciones</b>. Ejemplos:<br>05/03/2025; 150<br>07/04/2025; 200; 16,53<br>Si no pones participaciones, se calculan con el precio (valor liquidativo) de ese día. Para una venta, empieza la línea con «V».</p>' +
+      '<textarea rows="6" placeholder="05/03/2025; 150"></textarea><div><button class="btn peq-btn" data-acc="pegar-ok">Añadir estas compras</button> <span class="ed-pegar-res cf-s"></span></div></div>';
     return h + "</div>";
   }
   // Comprobación al momento: lo que suman los movimientos y lo que vale hoy, para cotejarlo con el bróker
   async function previa(pd, p) {
     const el = pd && pd.querySelector(".ed-prev"); if (!el || !p || p.tipo === "rf" || p.tipo === "liquidez") return;
-    let n = 0, coste = 0;
+    let n = 0, coste = 0, porImporte = 0;
+    const dd = p.isin ? await window.datosVivo("data/precios/" + p.isin + ".json").catch(() => null) : null;
+    const serie = {};
+    if (dd && dd.diario) dd.diario.forEach(([t, v]) => (serie[new Date((t + 43200) * 1000).toISOString().slice(0, 10)] = v));
+    const precioDia = (f) => { const ks = Object.keys(serie).filter((k) => k >= f).sort(); return ks.length && (new Date(ks[0]) - new Date(f)) / 864e5 <= 7 ? serie[ks[0]] : null; };
     (p.movimientos || []).slice().sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))).forEach((m) => {
-      const q = +m.participaciones || 0; if (!q) return;
+      let q = +m.participaciones || 0;
+      let precio = +m.precio || 0;
+      if (!q && m.importe) { const pr = precioDia(m.fecha); if (pr) { q = m.importe / pr; precio = pr; porImporte++; } }
+      if (!q) return;
+      m = Object.assign({}, m, { precio });
       if (m.tipo === "venta") { if (n) coste -= coste * Math.min(1, q / n); n -= q; } else { n += q; coste += q * (+m.precio || 0); }
     });
     const per = (p.periodicas || []).length;
     if (!n && !per) { el.innerHTML = ""; return; }
-    let d = null;
-    if (p.isin) d = await window.datosVivo("data/precios/" + p.isin + ".json").catch(() => null);
+    const d = dd;
     const pr = d && d.ultimo, valor = pr ? n * pr : null, g = valor != null && coste ? (valor / coste - 1) * 100 : null;
     const fecha = d && d.ultima_hora ? new Date(d.ultima_hora * 1000).toLocaleDateString("es-ES", { day: "numeric", month: "short" }) : "";
     el.innerHTML = n ? "✓ Con estos datos: <b>" + nf(n, 4) + " participaciones</b> · invertido <b>" + eur(coste) + "</b>" + (n ? " (coste medio " + nf(coste / n, 4) + " €)" : "") +
       (valor != null ? " · valor con el último precio (" + eur(pr, 4) + ", " + esc(fecha) + "): <b>" + eur(valor) + '</b> <span class="' + signoCls(g) + '">' + pct(g) + "</span>" : p.isin ? " · el valor aparecerá cuando su cotización esté dada de alta" : "") +
+      (porImporte ? '<br><span class="cf-s">' + porImporte + " movimiento(s) por importe: participaciones calculadas con el valor liquidativo de su fecha (pueden diferir un poco de las de tu bróker por comisiones o por la fecha exacta de ejecución).</span>" : "") +
       (per ? '<br><span class="cf-s">Más las aportaciones periódicas, que el bot calcula con el precio de cada fecha.</span>' : "")
       : '<span class="cf-s">Las aportaciones periódicas las calcula el bot con el precio de cada fecha al guardar.</span>';
   }
@@ -243,12 +281,14 @@
     cont.oninput = cont.onchange = (ev) => {
       const t = ev.target, pd = t.closest(".ed-pos"); if (!pd || t === inp) return;
       const p = b.posiciones[+pd.dataset.i];
+      if (t.dataset.f === "broker" && t.value === "__otra") { p.broker = "Otra plataforma"; guardarLocal(); pintarEditor(); return; }
       if (t.dataset.f) { p[t.dataset.f] = t.value; if (t.dataset.f === "tipo" && ev.type === "change") { if ((t.value === "rf" || t.value === "liquidez") && !p.manual) p.manual = { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) }; guardarLocal(); pintarEditor(); return; } }
       if (t.dataset.m) { p.manual = p.manual || {}; p.manual[t.dataset.m] = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value; }
       if (t.dataset.v) {
         const tr = t.closest("tr"), m = p.movimientos[+tr.dataset.j], val = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value;
         if (t.dataset.v === "importe") {   // importe total -> precio por participación con todos los decimales
-          if (val != null && m.participaciones) m.precio = Math.round((val / m.participaciones) * 1e6) / 1e6;
+          if (val != null && m.participaciones) { m.precio = Math.round((val / m.participaciones) * 1e6) / 1e6; delete m.importe; }
+          else m.importe = val;   // sin participaciones: se calculan con el precio de ese día
           const ip = tr.querySelector('[data-v="precio"]'); if (ip && m.precio != null) ip.value = String(m.precio);
         } else {
           m[t.dataset.v] = val;
@@ -268,6 +308,24 @@
       else if (a === "mov") (p.movimientos = p.movimientos || []).push({ fecha: hoy, tipo: "compra", participaciones: null, precio: null });
       else if (a === "medio") (p.movimientos = p.movimientos || []).push({ fecha: hoy, tipo: "compra", participaciones: null, precio: null, nota: "total" });
       else if (a === "per") (p.periodicas = p.periodicas || []).push({ importe: 100, dia: 5, desde: hoy.slice(0, 8) + "01", hasta: null });
+      else if (a === "pegar") { const z = pd.querySelector(".ed-pegar"); z.hidden = !z.hidden; if (!z.hidden) z.querySelector("textarea").focus(); return; }
+      else if (a === "pegar-ok") {
+        const z = pd.querySelector(".ed-pegar"), res = z.querySelector(".ed-pegar-res"), nuevos = [], malas = [];
+        z.querySelector("textarea").value.split(/\n+/).map((l) => l.trim()).filter(Boolean).forEach((l) => {
+          const venta = /^v\b|^v[;\s]/i.test(l), partes = l.replace(/^v[;\s]*/i, "").split(/[;\t|]+/).map((x) => x.trim());
+          const f = fechaDe(partes[0]), imp = numES(partes[1]), part = numES(partes[2]);
+          if (!f || (imp == null && part == null)) { malas.push(l); return; }
+          const m = { fecha: f, tipo: venta ? "venta" : "compra" };
+          if (part) { m.participaciones = part; if (imp != null) m.precio = Math.round((imp / part) * 1e6) / 1e6; } else m.importe = imp;
+          nuevos.push(m);
+        });
+        if (!nuevos.length) { res.textContent = "No he entendido ninguna línea. Formato: 05/03/2025; 150"; return; }
+        (p.movimientos = p.movimientos || []).push(...nuevos);
+        p.movimientos.sort((x, y) => String(x.fecha).localeCompare(String(y.fecha)));
+        guardarLocal(); pintarEditor();
+        if (malas.length) setTimeout(() => { const r = $('.ed-pos[data-i="' + pd.dataset.i + '"] .ed-prev'); if (r) r.insertAdjacentHTML("beforebegin", '<p class="cart-aviso">No he entendido ' + malas.length + " línea(s): " + malas.slice(0, 3).map(esc).join(" · ") + "</p>"); }, 50);
+        return;
+      }
       else if (a === "quitar-mov") p.movimientos.splice(+bt.closest("tr").dataset.j, 1);
       else if (a === "quitar-per") p.periodicas.splice(+bt.closest(".ed-per").dataset.j, 1);
       guardarLocal(); pintarEditor();

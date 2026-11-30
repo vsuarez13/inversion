@@ -424,3 +424,12 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .ed-prev b{color:var(--ink)}.ed-prev .pos{color:var(--pos)}.ed-prev .neg{color:var(--neg)}
 .ed-tot-lab td{font-size:12.5px;color:var(--ink2);padding-top:8px}
 .ed-tot td{background:rgba(217,119,87,.06)}
+/* Cartera por plataformas */
+.cart-grupo{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:20px 0 8px}
+.cart-grupo h3{margin:0;font-size:16px}
+.cg-tot{font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.cg-tot .pos{color:var(--pos)}.cg-tot .neg{color:var(--neg)}
+.ed-broker{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:-2px 0 10px;font-size:13px;color:var(--ink2)}
+.ed-broker label{display:flex;gap:8px;align-items:center}
+.ed-pegar{margin-top:10px;padding:10px;border:1px dashed var(--line);border-radius:10px}
+.ed-pegar textarea{width:100%;box-sizing:border-box;margin:6px 0;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:13px/1.5 ui-monospace,monospace}

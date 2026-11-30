@@ -50,9 +50,12 @@ def validar(c):
             q["broker"] = str(p["broker"])[:40]
         movs = []
         for m in (p.get("movimientos") or [])[:2000]:
-            f, n, pr = fecha_ok(m.get("fecha")), num(m.get("participaciones"), 0), num(m.get("precio"), 0)
+            f, n, pr, imp = fecha_ok(m.get("fecha")), num(m.get("participaciones"), 0), num(m.get("precio"), 0), num(m.get("importe"), 0)
+            tipo_m = "venta" if m.get("tipo") == "venta" else "compra"
             if f and n:
-                movs.append({"fecha": f, "participaciones": n, "precio": pr, "tipo": "venta" if m.get("tipo") == "venta" else "compra"})
+                movs.append({"fecha": f, "participaciones": n, "precio": pr, "tipo": tipo_m})
+            elif f and imp:   # solo importe: las participaciones se calculan con el precio de ese día
+                movs.append({"fecha": f, "importe": imp, "tipo": tipo_m})
         q["movimientos"] = sorted(movs, key=lambda m: m["fecha"])
         per = []
         for r in (p.get("periodicas") or [])[:10]:
@@ -129,8 +132,19 @@ def precio_en(serie, dia):
 
 def expandir(p, serie):
     """Aportaciones periódicas -> movimientos (participaciones = importe / precio de ese día)."""
-    movs = [dict(m, origen="manual") for m in p.get("movimientos", [])]
-    sin = []
+    movs, sin = [], []
+    for m in p.get("movimientos", []):
+        if m.get("participaciones"):
+            movs.append(dict(m, origen="manual"))
+        elif m.get("importe") and serie:
+            dias = sorted(k for k in serie if k >= m["fecha"])
+            if dias and (date.fromisoformat(dias[0]) - date.fromisoformat(m["fecha"])).days <= 7:
+                pr = serie[dias[0]]
+                movs.append({"fecha": dias[0], "participaciones": round(m["importe"] / pr, 6), "precio": pr, "tipo": m["tipo"], "origen": "importe"})
+            else:
+                sin.append(m["fecha"])
+        elif m.get("importe"):
+            sin.append(m["fecha"])
     hoy = date.today()
     for r in p.get("periodicas", []):
         d0 = date.fromisoformat(r["desde"])
