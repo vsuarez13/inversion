@@ -1,0 +1,10 @@
+name: Prueba LS (temporal)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for q in bid mid ask; do
+            curl -s -m 20 -A "Mozilla/5.0 (uso personal)" -H "X-Requested-With: XMLHttpRequest" -H "Accept: application/json" "https://www.ls-tc.de/_rpc/json/instrument/chart/dataForInstrument?instrumentId=93150&marketId=1&quotetype=$q&series=intraday,history&localeId=2" | python3 -c "import json,sys;d=json.load(sys.stdin);s=d['series'];print('$q', s['intraday']['data'][-2:] if s.get('intraday') else None, s['history']['data'][-2:])"
+          done
