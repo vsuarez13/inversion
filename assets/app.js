@@ -102,7 +102,7 @@
         const el = $("#resumen-portada"); if (!el || !r || !r.claves || !r.claves.length) return;
         if (Date.now() - new Date(r.fecha).getTime() > 36 * 3600e3) return;
         el.hidden = false;
-        el.innerHTML = '<a href="#/agenda">📰 <b>Resumen del día:</b> ' + esc(r.titular || r.claves[0].titulo) + " <span>Leer ↗</span></a>";
+        el.innerHTML = '<a href="#/agenda/resumen">📰 <b>Resumen del día:</b> ' + esc(r.titular || r.claves[0].titulo) + " <span>Leer ↗</span></a>";
       }).catch(() => {});
       fetch("data/precios/_estado.json", { cache: "no-store" }).then((r) => r.json()).then((e) => {
         $("#meta-indices").textContent = "Datos: Yahoo Finance · última actualización " + new Date(e.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + " (cada 30 min; retraso de unos 15 min según la bolsa)";
@@ -762,7 +762,12 @@
     });
     return ev;
   }
+  let GLOSARIO = null;
+  const altoCab = () => { const t = document.querySelector(".top"); if (t) document.documentElement.style.setProperty("--alto-cab", t.offsetHeight + "px"); };
+  window.addEventListener("resize", altoCab); window.addEventListener("load", altoCab);
   async function agenda() {
+    altoCab();
+    if (GLOSARIO === null) { const g = document.querySelector("#v-agenda .glosario"); GLOSARIO = g ? g.outerHTML : ""; if (g) g.remove(); }
     const cont = $("#agenda");
     cont.innerHTML = '<p class="cargando">Cargando agenda…</p>';
     await cargarDatos; await cargarFX;
@@ -774,7 +779,8 @@
     const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
     const ev = eventosDe(ag, man).filter((x) => diaMes(x.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha));
     const resu = await fetch("data/resumen_diario.json", { cache: "no-store" }).then((r) => r.json()).catch(() => null);
-    let h = resumenHTML(resu) + mercadoHTML(mer) + '<section class="grupo"><h2>Tus empresas: próximas citas</h2>';
+    const pResumen = resumenHTML(resu), pNoticias = mercadoHTML(mer);
+    let h = '<section class="grupo"><h2>Próximas citas</h2>';
     if (!ev.length) h += '<p class="meta">No hay citas próximas en las empresas de tu base.</p>';
     else h += '<ol class="ag-lista">' + ev.map((x) => {
       const f = diaMes(x.fecha), [tn, tc] = TIPO_EV[x.tipo] || TIPO_EV.evento;
@@ -791,7 +797,6 @@
         (fu.url ? ' · <a href="' + esc(fu.url) + '" target="_blank" rel="noopener">Fuente ↗</a>' : "") + "</div></div></li>";
     }).join("") + "</ol>";
     h += '<p class="meta">Las fechas de Yahoo pueden ser estimaciones hasta que la empresa las anuncia; en la revisión semanal las confirmo con la web de cada empresa y las marco como «Confirmado».</p></section>';
-    h += "<!--CALENDARIO-->";
     // Últimos resultados
     const res = [];
     const limite = Date.now() - 200 * 864e5, sinDatos = [];
@@ -826,9 +831,27 @@
       const ids = new Set(propias.map((x) => x.isin));
       calg.eventos = calg.eventos.filter((x) => !ids.has(x.isin)).concat(propias).sort((a, b) => a.fecha.localeCompare(b.fecha) || b.tam - a.tam);
     }
-    h = h.replace('<!--CALENDARIO-->', calendarioHTML(calg, ag));
-    cont.innerHTML = h;
+    // Pestañas: cada tema en su panel, sin tener que bajar por toda la página
+    const nCal = calg && calg.eventos ? calg.eventos.length : 0, nNot = mer && mer.destacadas ? Math.min(20, mer.destacadas.length) : 0;
+    const PEST = [
+      ["resumen", "Resumen del día", "", pResumen || '<p class="meta vacio">El resumen se publica de lunes a viernes hacia las 8:00. Todavía no hay ninguno.</p>'],
+      ["noticias", "Noticias", nNot ? String(nNot) : "", pNoticias || '<p class="meta vacio">Sin noticias destacadas todavía.</p>'],
+      ["resultados", "Calendario de resultados", nCal ? nf(nCal, 0) : "", (calendarioHTML(calg, ag) || '<p class="meta vacio">Calendario no disponible.</p>') + GLOSARIO],
+      ["tuyas", "Tus empresas", ev.length ? String(ev.length) : "", h + GLOSARIO]
+    ];
+    const pedida = (location.hash.split("/")[2] || "").toLowerCase();
+    let act = PEST.some((p) => p[0] === pedida) ? pedida : "resumen";
+    cont.innerHTML = '<nav class="ag-pest" role="tablist">' + PEST.map(([id, t, n]) => '<button role="tab" data-p="' + id + '" aria-selected="' + (id === act) + '"' + (id === act ? ' class="on"' : "") + ">" + esc(t) + (n ? ' <span class="n">' + esc(n) + "</span>" : "") + "</button>").join("") + "</nav>" +
+      PEST.map(([id, , , html]) => '<div class="ag-panel" role="tabpanel" data-p="' + id + '"' + (id === act ? "" : " hidden") + ">" + html + "</div>").join("");
     activarCalendario(calg);
+    cont.querySelector(".ag-pest").onclick = (ev2) => {
+      const b = ev2.target.closest("button"); if (!b) return;
+      act = b.dataset.p;
+      cont.querySelectorAll(".ag-pest button").forEach((x) => { const on = x.dataset.p === act; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+      cont.querySelectorAll(".ag-panel").forEach((x) => (x.hidden = x.dataset.p !== act));
+      history.replaceState(null, "", "#/agenda/" + act);
+      const top = cont.getBoundingClientRect().top + window.scrollY - 70; if (window.scrollY > top) window.scrollTo({ top, behavior: "smooth" });
+    };
   }
   /* ---------- Resumen diario en español (lo escribe Claude cada mañana) ---------- */
   function resumenHTML(r) {
@@ -907,7 +930,7 @@
     const x = eventosDe(ag, man).filter((v) => v.isin === e.isin && diaMes(v.fecha).obj >= hoy).sort((a, b) => a.fecha.localeCompare(b.fecha))[0];
     if (!x) return;
     el.hidden = false;
-    el.innerHTML = "Próxima cita: <b>" + esc((TIPO_EV[x.tipo] || TIPO_EV.evento)[0]) + "</b> el " + esc(fechaLarga(x.fecha)) + (x.confirmado ? " (confirmado)" : x.tipo === "resultados" ? " (fecha según Yahoo)" : "") + ' · <a href="#/agenda">Ver agenda ↗</a>';
+    el.innerHTML = "Próxima cita: <b>" + esc((TIPO_EV[x.tipo] || TIPO_EV.evento)[0]) + "</b> el " + esc(fechaLarga(x.fecha)) + (x.confirmado ? " (confirmado)" : x.tipo === "resultados" ? " (fecha según Yahoo)" : "") + ' · <a href="#/agenda/tuyas">Ver agenda ↗</a>';
   }
 
   /* ---------- Rutas ---------- */

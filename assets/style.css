@@ -328,3 +328,14 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .resumen-portada{margin:10px 0 4px}
 .resumen-portada a{display:block;padding:10px 14px;border:1px solid rgba(217,119,87,.4);border-radius:10px;background:rgba(217,119,87,.08);color:var(--ink);text-decoration:none;font-size:14.5px}
 .resumen-portada a span{color:var(--acc);margin-left:6px}
+/* Agenda en pestañas */
+.ag-pest{position:sticky;top:var(--alto-cab,57px);z-index:5;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 18px;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+.ag-pest::-webkit-scrollbar{display:none}
+.ag-pest button{flex:0 0 auto;font:inherit;font-size:14.5px;color:var(--ink2);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.ag-pest button:hover{color:var(--ink);border-color:var(--ink2)}
+.ag-pest button.on{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.ag-pest .n{display:inline-block;margin-left:4px;font-size:12px;padding:0 6px;border-radius:999px;background:rgba(127,127,127,.22);font-weight:500}
+.ag-pest button.on .n{background:rgba(0,0,0,.15)}
+.ag-panel .grupo:first-child{margin-top:0}
+.vacio{padding:24px 0}
+.ag-panel .glosario{margin-top:20px}
