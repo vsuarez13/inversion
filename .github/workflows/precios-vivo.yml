@@ -44,7 +44,6 @@ jobs:
           fin=$((SECONDS + 340*60))
           while abierto && [ $SECONDS -lt $fin ]; do
             t0=$SECONDS
-            git pull --rebase -X theirs --quiet || true
             # siempre desde la última versión de main (lista de activos, scripts…); los precios van a «vivo», nunca a main
             git fetch -q origin main && git reset -q --hard origin/main || echo "no se pudo actualizar el repositorio"
             python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
