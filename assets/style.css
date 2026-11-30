@@ -419,3 +419,8 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .ed-acc{margin:18px 0 6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .ed-acc .cart-aviso{flex:1 1 100%}
 @media (max-width:560px){.ed-movs thead{display:none}.ed-movs tr{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px 0;border-bottom:1px solid var(--line)}}
+.ed-prev{font-size:13.5px;color:var(--ink2);margin:6px 0 4px;padding:8px 10px;border-radius:8px;background:rgba(127,199,154,.07)}
+.ed-prev:empty{display:none}
+.ed-prev b{color:var(--ink)}.ed-prev .pos{color:var(--pos)}.ed-prev .neg{color:var(--neg)}
+.ed-tot-lab td{font-size:12.5px;color:var(--ink2);padding-top:8px}
+.ed-tot td{background:rgba(217,119,87,.06)}

@@ -191,12 +191,40 @@
         '<label>Desde <input type="date" data-m="desde" value="' + esc(m.desde || "") + '"></label><label>Vence <input type="date" data-m="vencimiento" value="' + esc(m.vencimiento || "") + '"></label></div>';
       return h + "</div>";
     }
-    h += '<table class="ed-movs"><thead><tr><th>Fecha</th><th>Tipo</th><th>Participaciones</th><th>Precio (€)</th><th></th></tr></thead><tbody>' +
-      (p.movimientos || []).map((m, j) => '<tr data-j="' + j + '"><td><input type="date" data-v="fecha" value="' + esc(m.fecha) + '"></td><td><select data-v="tipo"><option value="compra">Compra</option><option value="venta"' + (m.tipo === "venta" ? " selected" : "") + '>Venta</option></select></td>' +
-        '<td><input type="number" step="any" data-v="participaciones" value="' + esc(m.participaciones) + '"></td><td><input type="number" step="any" data-v="precio" value="' + esc(m.precio ?? "") + '"></td><td><button class="ed-x" data-acc="quitar-mov" title="Quitar">✕</button></td></tr>').join("") + "</tbody></table>";
+    const fmtN = (v, d) => (v == null || v === "" ? "" : String(Math.round(v * Math.pow(10, d)) / Math.pow(10, d)));
+    h += '<table class="ed-movs"><thead><tr><th>Fecha</th><th>Tipo</th><th>Participaciones</th><th>Precio por participación (€)</th><th>o importe total (€)</th><th></th></tr></thead><tbody>' +
+      (p.movimientos || []).map((m, j) => {
+        const total = m.nota === "total";
+        return (total ? '<tr class="ed-tot-lab"><td colspan="6">📌 Posición actual: participaciones totales y coste medio (o lo invertido). La fecha marca desde cuándo empieza el histórico: lo más fiel es la de hoy.</td></tr>' : "") +
+          '<tr data-j="' + j + '"' + (total ? ' class="ed-tot"' : "") + '><td><input type="date" data-v="fecha" value="' + esc(m.fecha) + '"></td><td><select data-v="tipo"><option value="compra">' + (total ? "Posición" : "Compra") + '</option><option value="venta"' + (m.tipo === "venta" ? " selected" : "") + ">Venta</option></select></td>" +
+          '<td><input type="number" step="any" data-v="participaciones" value="' + esc(m.participaciones ?? "") + '" placeholder="' + (total ? "Ej.: 103,92" : "") + '"></td>' +
+          '<td><input type="number" step="any" data-v="precio" value="' + esc(fmtN(m.precio, 6)) + '" placeholder="' + (total ? "Coste medio" : "") + '"></td>' +
+          '<td><input type="number" step="any" data-v="importe" value="' + esc(m.precio != null && m.participaciones ? fmtN(m.precio * m.participaciones, 2) : "") + '" placeholder="' + (total ? "Invertido" : "") + '"></td>' +
+          '<td><button class="ed-x" data-acc="quitar-mov" title="Quitar">✕</button></td></tr>';
+      }).join("") + "</tbody></table>";
+    h += '<div class="ed-prev" data-isin="' + esc(p.isin || "") + '"></div>';
     h += (p.periodicas || []).map((r, j) => '<div class="ed-per" data-j="' + j + '">🔁 Aportación periódica: <label><input type="number" step="0.01" data-p="importe" value="' + esc(r.importe) + '"> €</label> el día <label><input type="number" min="1" max="28" data-p="dia" value="' + esc(r.dia) + '"></label> de cada mes, desde <input type="date" data-p="desde" value="' + esc(r.desde) + '"> hasta <input type="date" data-p="hasta" value="' + esc(r.hasta || "") + '"> <span class="cf-s">(vacío = hoy)</span> <button class="ed-x" data-acc="quitar-per" title="Quitar">✕</button></div>').join("");
     h += '<div class="ed-botones"><button class="btn sec peq-btn" data-acc="mov">+ Compra o venta</button><button class="btn sec peq-btn" data-acc="medio">+ Total y precio medio</button><button class="btn sec peq-btn" data-acc="per">+ Aportación periódica (DCA)</button></div>';
     return h + "</div>";
+  }
+  // Comprobación al momento: lo que suman los movimientos y lo que vale hoy, para cotejarlo con el bróker
+  async function previa(pd, p) {
+    const el = pd && pd.querySelector(".ed-prev"); if (!el || !p || p.tipo === "rf" || p.tipo === "liquidez") return;
+    let n = 0, coste = 0;
+    (p.movimientos || []).slice().sort((a, b) => String(a.fecha).localeCompare(String(b.fecha))).forEach((m) => {
+      const q = +m.participaciones || 0; if (!q) return;
+      if (m.tipo === "venta") { if (n) coste -= coste * Math.min(1, q / n); n -= q; } else { n += q; coste += q * (+m.precio || 0); }
+    });
+    const per = (p.periodicas || []).length;
+    if (!n && !per) { el.innerHTML = ""; return; }
+    let d = null;
+    if (p.isin) d = await window.datosVivo("data/precios/" + p.isin + ".json").catch(() => null);
+    const pr = d && d.ultimo, valor = pr ? n * pr : null, g = valor != null && coste ? (valor / coste - 1) * 100 : null;
+    const fecha = d && d.ultima_hora ? new Date(d.ultima_hora * 1000).toLocaleDateString("es-ES", { day: "numeric", month: "short" }) : "";
+    el.innerHTML = n ? "✓ Con estos datos: <b>" + nf(n, 4) + " participaciones</b> · invertido <b>" + eur(coste) + "</b>" + (n ? " (coste medio " + nf(coste / n, 4) + " €)" : "") +
+      (valor != null ? " · valor con el último precio (" + eur(pr, 4) + ", " + esc(fecha) + "): <b>" + eur(valor) + '</b> <span class="' + signoCls(g) + '">' + pct(g) + "</span>" : p.isin ? " · el valor aparecerá cuando su cotización esté dada de alta" : "") +
+      (per ? '<br><span class="cf-s">Más las aportaciones periódicas, que el bot calcula con el precio de cada fecha.</span>' : "")
+      : '<span class="cf-s">Las aportaciones periódicas las calcula el bot con el precio de cada fecha al guardar.</span>';
   }
   function activarEditor() {
     const cont = $("#cart-ed"), b = borrador();
@@ -217,7 +245,18 @@
       const p = b.posiciones[+pd.dataset.i];
       if (t.dataset.f) { p[t.dataset.f] = t.value; if (t.dataset.f === "tipo" && ev.type === "change") { if ((t.value === "rf" || t.value === "liquidez") && !p.manual) p.manual = { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) }; guardarLocal(); pintarEditor(); return; } }
       if (t.dataset.m) { p.manual = p.manual || {}; p.manual[t.dataset.m] = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value; }
-      if (t.dataset.v) { const m = p.movimientos[+t.closest("tr").dataset.j]; m[t.dataset.v] = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value; }
+      if (t.dataset.v) {
+        const tr = t.closest("tr"), m = p.movimientos[+tr.dataset.j], val = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value;
+        if (t.dataset.v === "importe") {   // importe total -> precio por participación con todos los decimales
+          if (val != null && m.participaciones) m.precio = Math.round((val / m.participaciones) * 1e6) / 1e6;
+          const ip = tr.querySelector('[data-v="precio"]'); if (ip && m.precio != null) ip.value = String(m.precio);
+        } else {
+          m[t.dataset.v] = val;
+          const ii = tr.querySelector('[data-v="importe"]');
+          if (ii && document.activeElement !== ii && m.precio != null && m.participaciones) ii.value = String(Math.round(m.precio * m.participaciones * 100) / 100);
+        }
+        previa(pd, p);
+      }
       if (t.dataset.p) { const r = p.periodicas[+t.closest(".ed-per").dataset.j]; r[t.dataset.p] = t.type === "number" ? (t.value === "" ? null : +t.value) : t.value || null; }
       guardarLocal();
     };
@@ -233,6 +272,7 @@
       else if (a === "quitar-per") p.periodicas.splice(+bt.closest(".ed-per").dataset.j, 1);
       guardarLocal(); pintarEditor();
     };
+    cont.querySelectorAll(".ed-pos").forEach((pd) => previa(pd, b.posiciones[+pd.dataset.i]));
     $("#ed-guardar").onclick = guardarWeb;
     $("#ed-descartar").onclick = () => { ls.set(LS_BORR, null); B = null; pintarEditor(); };
   }
