@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T23:37+00:00",
+ "actualizado": "2026-11-30T23:52+00:00",
  "posiciones": [
   {
    "id": "pmx3upc4k554",
@@ -119,6 +119,21 @@
     "desde": "2026-11-30",
     "vencimiento": null
    }
+  },
+  {
+   "id": "pmx3x7jui343",
+   "tipo": "accion",
+   "nombre": "Indra Sistemas",
+   "isin": "ES0118594417",
+   "broker": "Trade Republic",
+   "movimientos": [
+    {
+     "fecha": "2026-11-30",
+     "participaciones": 17.685758,
+     "precio": 51.84,
+     "tipo": "compra"
+    }
+   ]
   }
  ],
  "ajustes": {
