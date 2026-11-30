@@ -119,7 +119,7 @@
       const pendiente = !c ? (q && q.sin_precio ? "Dando de alta su cotización: en unos minutos aparecerá su precio." : "Sin cotización todavía (se calcula en la próxima actualización).") : "";
       const avisoDCA = q && q.periodicas_sin_precio && q.periodicas_sin_precio.length ? '<div class="cart-aviso">⚠ ' + q.periodicas_sin_precio.length + " aportaciones sin precio disponible en su fecha (" + esc(A().fechaES(q.periodicas_sin_precio[0])) + "…) no se han podido calcular. Añádelas en «Editar» con sus participaciones.</div>" : "";
       return '<div class="cart-fila' + apagado + (c && c.estado === "retraso" ? " retraso" : "") + '">' +
-        '<div class="cf-nom">' + bandera(p) + '<div><div class="cf-t">' + enlace + ' <span class="tipo-b">' + esc(TIPO[p.tipo] || p.tipo) + "</span></div>" +
+        '<div class="cf-nom">' + bandera(p) + '<div><div class="cf-t">' + enlace + ' <span class="tipo-b">' + esc(TIPO[p.tipo] || p.tipo) + '</span><span class="cf-q"><button class="cf-quitar" data-quitar="' + esc(p.id) + '" title="Quitar de la cartera">✕ Quitar</button></span></div>' +
         '<div class="cf-s">' + (p.isin ? esc(p.isin) : "") + (q && q.participaciones ? " · " + nf(q.participaciones, q.participaciones % 1 ? 3 : 0) + " part." + (q.precio_medio ? " a " + eur(q.precio_medio) + " de media" : "") : "") + "</div>" +
         '<div class="cf-est est-' + esc(c ? c.estado : "pend") + '"><i></i>' + esc(c ? c.texto : pendiente) + "</div></div></div>" +
         '<div class="cf-num"><div class="cf-v">' + (f.valor != null ? eur(f.valor) : "—") + '</div><div class="cf-s">' + (c && !c.manual ? eur(c.precio) + " / part." : "") + (peso != null ? " · " + nf(peso, 1) + " %" : "") + "</div></div>" +
@@ -192,7 +192,11 @@
   let abierta = null, ultimoAlta = 0, avisoAlta = "";
   const LS_BROKER = "carteraBrokerDefecto";
   const nuevoId = () => "p" + Date.now().toString(36) + Math.floor(Math.random() * 1e3);
-  function borrador() { if (!B) B = ls.get(LS_BORR, null) || JSON.parse(JSON.stringify({ posiciones: C.posiciones || [], ajustes: C.ajustes || {} })); return B; }
+  function borrador() {
+    if (!B) { const g = ls.get(LS_BORR, null);   // un borrador hecho sobre una versión anterior de la cartera ya no vale
+      B = g && g._base === (C.actualizado || "") ? g : JSON.parse(JSON.stringify({ _base: C.actualizado || "", posiciones: C.posiciones || [], ajustes: C.ajustes || {} })); }
+    return B;
+  }
   function guardarLocal() { ls.set(LS_BORR, B); const n = $("#ed-sin"); if (n) n.hidden = false; }
   function pintarEditor() {
     const cont = $("#cart-ed"); if (!cont) return;
@@ -206,7 +210,7 @@
     const orden = b.posiciones.map((p, i) => i).reverse();   // lo último que añades, arriba
     h += '<div class="ed-lista">' + (b.posiciones.length ? orden.map((i) => editorPos(b.posiciones[i], i)).join("") : '<p class="meta vacio">Aún no hay activos. Búscalos arriba.</p>') + "</div>";
     h += '<div class="ed-acc"><p id="ed-sin" class="cart-aviso"' + (ls.get(LS_BORR, null) ? "" : " hidden") + ">Tienes cambios sin guardar en la web (" + b.posiciones.length + " activos).</p>" +
-      '<button class="btn" id="ed-guardar">Guardar en la web</button> <button class="btn sec" id="ed-descartar">Descartar cambios</button></div>' +
+      '<button class="btn" id="ed-guardar">Guardar en la web</button> <button class="btn sec" id="ed-descartar">Descartar cambios</button> <button class="btn sec" id="ed-vaciar">🗑 Vaciar cartera</button></div>' +
       '<p class="meta">Al guardar se abrirá GitHub con los datos ya escritos: solo tienes que pulsar «Create». Recuerda que la cartera queda a la vista en la web, como elegiste.</p>';
     cont.innerHTML = h;
     activarEditor();
@@ -370,6 +374,9 @@
     cont.querySelectorAll(".ed-pos").forEach((pd) => previa(pd, b.posiciones[+pd.dataset.i]));
     $("#ed-guardar").onclick = guardarWeb;
     $("#ed-descartar").onclick = () => { ls.set(LS_BORR, null); B = null; pintarEditor(); };
+    $("#ed-vaciar").onclick = (ev) => { const bt = ev.currentTarget;
+      if (!bt.dataset.ok) { bt.dataset.ok = 1; bt.textContent = "Pulsa otra vez para quitar los " + b.posiciones.length + " activos"; setTimeout(() => { if (bt.isConnected) { delete bt.dataset.ok; bt.textContent = "🗑 Vaciar cartera"; } }, 4000); return; }
+      b.posiciones = []; abierta = null; avisoAlta = "Cartera vaciada en este dispositivo. Pulsa «Guardar en la web» para aplicarlo (o «Descartar cambios» para deshacer)."; guardarLocal(); pintarEditor(); };
   }
   function enfocar() {
     setTimeout(() => {
@@ -421,7 +428,17 @@
       '<div class="ag-panel" data-p="editar"' + (act === "editar" ? "" : " hidden") + '><div id="cart-ed"></div></div>' +
       '<div class="ag-panel" data-p="correlacion"' + (act === "correlacion" ? "" : " hidden") + ">" + ($("#cartera-corr") ? $("#cartera-corr").innerHTML : "") + "</div></div>";
     A().pestanas($("#cart-pest"), (id) => { ls.set(LS_PEST, id); history.replaceState(null, "", "#/cartera/" + id); if (id === "historico") pintarHistorial(); });
-    raiz.onclick = (ev) => { const b = ev.target.closest("[data-ir]"); if (b) $('#cart-pest .ag-pest button[data-p="' + b.dataset.ir + '"]').click(); };
+    raiz.onclick = (ev) => {
+      const b = ev.target.closest("[data-ir]"); if (b) { $('#cart-pest .ag-pest button[data-p="' + b.dataset.ir + '"]').click(); return; }
+      const q = ev.target.closest("[data-quitar]");
+      if (q) { const p = (C.posiciones || []).find((x) => x.id === q.dataset.quitar); if (!p) return;
+        q.parentNode.innerHTML = '¿Quitar «' + esc(p.nombre) + '»? <button class="cf-quitar si" data-si="' + esc(p.id) + '">Sí, quitar</button> <button class="cf-quitar" data-no="1">No</button>'; return; }
+      if (ev.target.closest("[data-no]")) { pintarPosiciones(); return; }
+      const si = ev.target.closest("[data-si]");
+      if (si) { const bb = borrador(); bb.posiciones = bb.posiciones.filter((x) => x.id !== si.dataset.si); guardarLocal(); guardarWeb(); pintarEditor();
+        const fila = si.closest(".cart-fila"); fila.classList.add("apagado");
+        si.parentNode.innerHTML = '<b>Petición abierta en GitHub: pulsa «Create».</b> En 2–3 min desaparece (recarga la página).'; }
+    };
     await pintarPosiciones();
     pintarHistorial();
     pintarEditor();
