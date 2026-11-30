@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T21:22+00:00",
+ "actualizado": "2026-11-30T21:24+00:00",
  "posiciones": [
   {
-   "id": "pmx3rw7bq242",
+   "id": "pmx3rydyy301",
    "tipo": "fondo",
-   "nombre": "iShares EmergMkts Idx (IE) S Acc EUR",
-   "isin": "IE000QAZP7L2",
+   "nombre": "Fidelity MSCI Japan Index EUR P Acc",
+   "isin": "IE00BYX5N771",
    "broker": "MyInvestor · Cartera Metal",
    "movimientos": [
     {
-     "fecha": "2026-11-27",
-     "participaciones": 35.25,
-     "precio": 13.24,
+     "fecha": "2026-11-30",
+     "participaciones": 37.905,
+     "precio": 10.03,
      "tipo": "compra"
     }
    ]
