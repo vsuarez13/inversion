@@ -1,18 +1,18 @@
 {
  "version": 1,
- "actualizado": "2026-11-30T21:21+00:00",
+ "actualizado": "2026-11-30T21:22+00:00",
  "posiciones": [
   {
-   "id": "pmx3rul82443",
+   "id": "pmx3rw7bq242",
    "tipo": "fondo",
-   "nombre": "iShares Dev Wld Scrn Idx (IE) D Acc €",
-   "isin": "IE000N51F726",
+   "nombre": "iShares EmergMkts Idx (IE) S Acc EUR",
+   "isin": "IE000QAZP7L2",
    "broker": "MyInvestor · Cartera Metal",
    "movimientos": [
     {
      "fecha": "2026-11-27",
-     "participaciones": 51.3,
-     "precio": 11.89,
+     "participaciones": 35.25,
+     "precio": 13.24,
      "tipo": "compra"
     }
    ]
