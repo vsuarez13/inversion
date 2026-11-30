@@ -7,7 +7,8 @@ from datetime import date, datetime, timedelta, timezone
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATOS = os.path.join(RAIZ, "data")
-TIPOS = {"accion", "etf", "fondo", "rf", "liquidez"}
+TIPOS = {"accion", "etf", "fondo", "rf", "liquidez", "efectivo"}
+MANUALES = ("rf", "liquidez", "efectivo")   # valor puesto a mano, sin cotización
 ISIN = re.compile(r"^[A-Z]{2}[A-Z0-9]{9}[0-9]$")
 
 
@@ -64,12 +65,14 @@ def validar(c):
                 per.append({"importe": imp, "dia": min(28, max(1, dia)), "desde": desde, "hasta": fecha_ok(r.get("hasta"))})
         if per:
             q["periodicas"] = per
-        if tipo in ("rf", "liquidez") or p.get("manual"):
+        if tipo in MANUALES or p.get("manual"):
             m = p.get("manual") or {}
             v, tae, desde = num(m.get("valor"), 0), num(m.get("tae")) or 0.0, fecha_ok(m.get("desde")) or date.today().isoformat()
+            if tipo == "efectivo":
+                tae = 0.0   # el efectivo no rinde
             if v is not None:
                 q["manual"] = {"valor": v, "tae": tae, "desde": desde, "vencimiento": fecha_ok(m.get("vencimiento"))}
-        if tipo not in ("rf", "liquidez") and not q.get("isin"):
+        if tipo not in MANUALES and not q.get("isin"):
             continue   # sin ISIN no hay cotización: solo se admite como renta fija o liquidez (valor manual)
         out["posiciones"].append(q)
     return out
@@ -97,7 +100,7 @@ def aplicar():
     nuevos = []
     for p in c["posiciones"]:
         i = p.get("isin")
-        if not i or p["tipo"] in ("rf", "liquidez") or i in base or i in auto["empresas"]:
+        if not i or p["tipo"] in MANUALES or i in base or i in auto["empresas"]:
             continue
         try:
             sym, _ = ae.buscar_simbolo(i)
@@ -186,7 +189,7 @@ def calcular(dir_precios):
     hoy = date.today().isoformat()
     pos_out, series, flujos, primeras = [], {}, {}, []
     for p in c["posiciones"]:
-        s = serie_eur(dir_precios, p["isin"]) if p.get("isin") and p["tipo"] not in ("rf", "liquidez") else None
+        s = serie_eur(dir_precios, p["isin"]) if p.get("isin") and p["tipo"] not in MANUALES else None
         movs, sin = expandir(p, s)
         n = coste = 0.0
         for m in movs:
@@ -199,7 +202,7 @@ def calcular(dir_precios):
             flujos[m["fecha"]] = flujos.get(m["fecha"], 0) + signo * m["participaciones"] * (m["precio"] or (precio_en(s, m["fecha"]) if s else 0) or 0)
         q = {"id": p["id"], "isin": p.get("isin"), "nombre": p["nombre"], "tipo": p["tipo"], "participaciones": round(n, 6),
              "coste": round(coste, 2), "precio_medio": round(coste / n, 4) if n else None, "n_movimientos": len(movs),
-             "n_periodicas": sum(1 for m in movs if m.get("origen") == "periodica"), "periodicas_sin_precio": sin[:60], "sin_precio": bool(p.get("isin") and p["tipo"] not in ("rf", "liquidez") and not s)}
+             "n_periodicas": sum(1 for m in movs if m.get("origen") == "periodica"), "periodicas_sin_precio": sin[:60], "sin_precio": bool(p.get("isin") and p["tipo"] not in MANUALES and not s)}
         if p.get("manual"):
             q["manual"] = p["manual"]
             flujos[p["manual"]["desde"]] = flujos.get(p["manual"]["desde"], 0) + p["manual"]["valor"]

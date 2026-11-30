@@ -7,7 +7,8 @@
   const A = () => window.APP;
   const esc = (s) => A().esc(s), nf = (v, d) => A().nf(v, d);
   const LS_BORR = "carteraBorrador", LS_HIST = "carteraHistDesde", LS_PEST = "pestCartera", LS_RANGO = "carteraRango";
-  const TIPO = { accion: "Acción", etf: "ETF", fondo: "Fondo", rf: "Renta fija", liquidez: "Liquidez" };
+  const TIPO = { accion: "Acción", etf: "ETF", fondo: "Fondo", rf: "Renta fija", liquidez: "Liquidez", efectivo: "Efectivo en la cartera" };
+  const MANUAL = (t) => t === "rf" || t === "liquidez" || t === "efectivo";
   const PAISES = { "united states": "us", spain: "es", france: "fr", germany: "de", "united kingdom": "gb", italy: "it", netherlands: "nl", switzerland: "ch", japan: "jp", china: "cn",
     "hong kong": "hk", ireland: "ie", luxembourg: "lu", canada: "ca", australia: "au", sweden: "se", denmark: "dk", norway: "no", finland: "fi", belgium: "be", portugal: "pt", austria: "at",
     "south korea": "kr", taiwan: "tw", india: "in", brazil: "br", mexico: "mx" };
@@ -26,7 +27,7 @@
     const e = (A().DB && A().DB.empresas[p.isin]) || {};
     let cc = PAISES[String(e.pais || "").toLowerCase()] || (String(e.pais || "").length === 2 ? e.pais.toLowerCase() : null);
     if (!cc && p.isin) cc = p.isin.slice(0, 2).toLowerCase();
-    if (p.tipo === "rf" || p.tipo === "liquidez") return '<span class="bandera glob" title="' + esc(TIPO[p.tipo]) + '">' + (p.tipo === "rf" ? "🏦" : "💶") + "</span>";
+    if (MANUAL(p.tipo)) return '<span class="bandera glob" title="' + esc(TIPO[p.tipo]) + '">' + (p.tipo === "rf" ? "🏦" : p.tipo === "efectivo" ? "🪙" : "💶") + "</span>";
     if (!cc || cc === "xs" || cc === "eu") return '<span class="bandera glob" title="Internacional">🌐</span>';
     return '<img class="bandera" src="https://flagcdn.com/20x15/' + esc(cc) + '.png" width="20" height="15" alt="' + esc(cc.toUpperCase()) + '" title="País: ' + esc(cc.toUpperCase()) + '" loading="lazy">';
   }
@@ -48,8 +49,9 @@
 
   /* ---------- Precio actual de cada posición ---------- */
   async function cotizacion(p) {
-    if (p.tipo === "rf" || p.tipo === "liquidez") {
+    if (MANUAL(p.tipo)) {
       const m = p.manual || {}; if (m.valor == null) return null;
+      if (p.tipo === "efectivo") return { manual: true, valor: m.valor, cambio: 0, estado: "manual", texto: "Efectivo sin invertir" + (m.desde ? " · saldo a " + A().fechaES(m.desde) : "") };
       const hoy = new Date(), desde = new Date(m.desde + "T12:00:00"), fin = m.vencimiento && new Date(m.vencimiento + "T12:00:00") < hoy ? new Date(m.vencimiento + "T12:00:00") : hoy;
       const v = m.valor * Math.pow(1 + (m.tae || 0) / 100, Math.max(0, (fin - desde) / 864e5) / 365);
       const ayer = m.valor * Math.pow(1 + (m.tae || 0) / 100, Math.max(0, (fin - desde) / 864e5 - 1) / 365);
@@ -205,6 +207,7 @@
     h += '<div class="ed-add"><label class="ed-def">Plataforma de lo que añadas <select id="ed-broker-def"><option value="">— Sin plataforma —</option>' +
       BROKERS.map((x) => "<option" + (bd === x ? " selected" : "") + ">" + esc(x) + "</option>").join("") + "</select></label>" +
       '<div class="q-caja"><input id="ed-q" type="search" placeholder="➕ Añadir acción, ETF o fondo: nombre, ticker o ISIN" autocomplete="off"><ul id="ed-sug" class="sugerencias" hidden></ul></div>' +
+      '<button class="btn sec" id="ed-ef" title="Dinero sin invertir dentro de la plataforma">🪙 + Efectivo en la cartera</button>' +
       '<button class="btn sec" id="ed-rf">+ Renta fija, depósito o liquidez</button></div>';
     if (avisoAlta) { h += '<p class="ed-ok">' + avisoAlta + "</p>"; avisoAlta = ""; }
     const orden = b.posiciones.map((p, i) => i).reverse();   // lo último que añades, arriba
@@ -216,7 +219,7 @@
     activarEditor();
   }
   function resumenPos(p) {
-    if (p.tipo === "rf" || p.tipo === "liquidez") { const m = p.manual || {}; return m.valor != null ? eur(m.valor) + (m.tae ? " al " + nf(m.tae, 2) + " %" : "") : "Sin valor todavía"; }
+    if (MANUAL(p.tipo)) { const m = p.manual || {}; return m.valor != null ? eur(m.valor) + (m.tae ? " al " + nf(m.tae, 2) + " %" : "") : "Sin valor todavía"; }
     let n = 0, c = 0, imp = 0;
     (p.movimientos || []).forEach((m) => { const q = +m.participaciones || 0; if (q) { if (m.tipo === "venta") n -= q; else { n += q; c += q * (+m.precio || 0); } } else if (m.importe) imp++; });
     const per = (p.periodicas || []).length;
@@ -224,7 +227,7 @@
     return (n ? nf(n, n % 1 ? 4 : 0) + " part." + (c ? " · invertido " + eur(c) : "") : "") + (imp ? (n ? " · " : "") + imp + " compra(s) por importe" : "") + (per ? (n || imp ? " · " : "") + per + " aportación(es) periódica(s)" : "");
   }
   function editorPos(p, i) {
-    const manual = p.tipo === "rf" || p.tipo === "liquidez";
+    const manual = MANUAL(p.tipo);
     const abiertaEsta = abierta === p.id;
     if (!abiertaEsta) return '<div class="ed-pos plegada" data-i="' + i + '"><div class="ed-cab">' + bandera(p) + '<div class="ed-res"><b>' + esc(p.nombre) + "</b>" +
       (p.broker ? ' <span class="tipo-b">' + esc(p.broker) + "</span>" : "") + '<div class="cf-s">' + (p.isin ? esc(p.isin) + " · " : "") + resumenPos(p) + "</div></div>" +
@@ -237,6 +240,8 @@
       (p.broker && !BROKERS.includes(p.broker) ? '<input data-f="broker" class="ed-broker-otra" value="' + esc(p.broker) + '" placeholder="Nombre de la plataforma">' : "") + "</div>";
     if (manual) {
       const m = p.manual || {};
+      if (p.tipo === "efectivo") return h + '<div class="ed-man"><label>Saldo (€) <input type="text" inputmode="decimal" class="num" data-m="valor" value="' + esc(m.valor ?? "") + '" placeholder="Ej.: 23,45"></label>' +
+        '<label>A fecha de <input type="date" data-m="desde" value="' + esc(m.desde || "") + '"></label></div><p class="meta">Dinero que queda dentro de la plataforma sin invertir (para la próxima aportación o las comisiones). Cuenta en el valor de la cartera y en el total de su plataforma, pero no da rentabilidad; cuando cambie, pon el saldo nuevo.</p></div>';
       h += '<div class="ed-man"><label>Valor (€) <input type="text" inputmode="decimal" class="num" data-m="valor" value="' + esc(m.valor ?? "") + '"></label><label>TAE (%) <input type="text" inputmode="decimal" class="num" data-m="tae" value="' + esc(m.tae ?? "") + '"></label>' +
         '<label>Desde <input type="date" data-m="desde" value="' + esc(m.desde || "") + '"></label><label>Vence <input type="date" data-m="vencimiento" value="' + esc(m.vencimiento || "") + '"></label></div>';
       return h + "</div>";
@@ -261,7 +266,7 @@
   }
   // Comprobación al momento: lo que suman los movimientos y lo que vale hoy, para cotejarlo con el bróker
   async function previa(pd, p) {
-    const el = pd && pd.querySelector(".ed-prev"); if (!el || !p || p.tipo === "rf" || p.tipo === "liquidez") return;
+    const el = pd && pd.querySelector(".ed-prev"); if (!el || !p || MANUAL(p.tipo)) return;
     let n = 0, coste = 0, porImporte = 0;
     const dd = p.isin ? await window.datosVivo("data/precios/" + p.isin + ".json").catch(() => null) : null;
     const serie = {};
@@ -313,13 +318,18 @@
       avisoAlta = "✓ Añadido «" + esc(x.n) + "»" + (bd ? " en " + esc(bd) : "") + ". Pon sus participaciones y lo invertido, y busca el siguiente arriba.";
       guardarLocal(); pintarEditor(); enfocar();
     };
+    $("#ed-ef").onclick = () => { const bd = ls.get(LS_BROKER, "");
+      const ya = b.posiciones.find((p) => p.tipo === "efectivo" && (p.broker || "") === bd);
+      if (ya) { abierta = ya.id; avisoAlta = "Ya tienes el efectivo de " + esc(bd || "esta cartera") + ": actualiza su saldo."; pintarEditor(); enfocar(); return; }
+      const n = { id: nuevoId(), nombre: "Efectivo sin invertir", tipo: "efectivo", manual: { valor: null, tae: 0, desde: new Date().toISOString().slice(0, 10) } };
+      if (bd) n.broker = bd; b.posiciones.push(n); abierta = n.id; avisoAlta = bd ? "" : "Elige su plataforma abajo (p. ej. MyInvestor · Cartera Metal)."; guardarLocal(); pintarEditor(); enfocar(); };
     $("#ed-broker-def").onchange = (ev) => ls.set(LS_BROKER, ev.target.value || "");
     $("#ed-rf").onclick = () => { const n = { id: nuevoId(), nombre: "Depósito / renta fija", tipo: "rf", manual: { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) } }; const bd = ls.get(LS_BROKER, ""); if (bd) n.broker = bd; b.posiciones.push(n); abierta = n.id; guardarLocal(); pintarEditor(); enfocar(); };
     cont.oninput = cont.onchange = (ev) => {
       const t = ev.target, pd = t.closest(".ed-pos"); if (!pd || t === inp) return;
       const p = b.posiciones[+pd.dataset.i];
       if (t.dataset.f === "broker" && t.value === "__otra") { p.broker = "Otra plataforma"; guardarLocal(); pintarEditor(); return; }
-      if (t.dataset.f) { p[t.dataset.f] = t.value; if (t.dataset.f === "tipo" && ev.type === "change") { if ((t.value === "rf" || t.value === "liquidez") && !p.manual) p.manual = { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) }; guardarLocal(); pintarEditor(); return; } }
+      if (t.dataset.f) { p[t.dataset.f] = t.value; if (t.dataset.f === "tipo" && ev.type === "change") { if (MANUAL(t.value) && !p.manual) p.manual = { valor: null, tae: null, desde: new Date().toISOString().slice(0, 10) }; guardarLocal(); pintarEditor(); return; } }
       if (t.dataset.m) { p.manual = p.manual || {}; p.manual[t.dataset.m] = t.classList.contains("num") ? numES(t.value) : t.value; }
       if (t.dataset.v) {
         const tr = t.closest("tr"), m = p.movimientos[+tr.dataset.j], val = t.classList.contains("num") ? numES(t.value) : t.value;
