@@ -1,0 +1,56 @@
+name: Precios en vivo
+
+# GitHub retrasa o se salta las tareas programadas muy frecuentes (las de cada 30 minutos se quedaban en ~3 al día).
+# Este bot se queda en marcha durante la jornada (lunes a viernes, 07:00–23:00 de Madrid) y actualiza los precios cada 10 minutos.
+# Cada ejecución dura como máximo ~5 h 45 min y antes de terminar lanza la siguiente; las programadas de abajo solo lo reinician si la cadena se corta.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3 6,9,12,15,18,21 * * 1-5"   # reinicio de seguridad (en UTC); si ya hay una en marcha, esta espera y sale
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: precios-vivo
+  cancel-in-progress: false
+
+jobs:
+  vivo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet yfinance
+      - name: Actualizar precios cada 10 minutos durante la jornada
+        env:
+          SOLO_PRECIOS: "1"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "datos-bot"
+          git config user.email "datos-bot@users.noreply.github.com"
+          abierto() {   # lunes a viernes, de 07:00 a 23:00 en Madrid
+            d=$(TZ=Europe/Madrid date +%u); h=$(TZ=Europe/Madrid date +%H%M)
+            [ "$d" -le 5 ] && [ "$h" -ge 0700 ] && [ "$h" -lt 2300 ]
+          }
+          fin=$((SECONDS + 340*60))
+          while abierto && [ $SECONDS -lt $fin ]; do
+            t0=$SECONDS
+            git pull --rebase -X theirs --quiet || true
+            python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
+            git add data/precios data/verificacion.json
+            if ! git diff --cached --quiet; then
+              git commit -m "Precios en vivo" --quiet
+              git pull --rebase -X theirs --quiet && git push --quiet || echo "push falló, se reintenta en la siguiente vuelta"
+            fi
+            espera=$((600 - (SECONDS - t0))); [ $espera -gt 30 ] && sleep $espera
+          done
+          # la jornada sigue: se lanza la siguiente ejecución para no dejar huecos
+          if abierto; then gh api -X POST repos/${{ github.repository }}/actions/workflows/precios-vivo.yml/dispatches -f ref=main && echo "siguiente lanzada"; fi

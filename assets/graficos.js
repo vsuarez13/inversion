@@ -61,15 +61,28 @@
   function hoyMadrid() { const a = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Madrid" })); return a; }
   function iso(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
   // Aviso visible: festivo de hoy, media sesión o datos de una sesión anterior
-  function avisoMercado(bolsa, futuro, ultimoT) {
+  function abiertoAhora(bolsa, futuro) {
+    const a = hoyMadrid(), dia = a.getDay(), min = a.getHours() * 60 + a.getMinutes();
+    if (futuro) return dia >= 1 && dia <= 5 && min >= 60 && min < 1380;
+    const h = HORARIO[bolsa]; if (!h || dia < 1 || dia > 5) return false;
+    if (FESTIVOS[bolsa] && FESTIVOS[bolsa][iso(a)]) return false;
+    return min >= h[0][0] * 60 + h[0][1] + 20 && min < h[1][0] * 60 + h[1][1];
+  }
+  function avisoMercado(bolsa, futuro, ultimoT, actualizado) {
     const a = hoyMadrid(), hoy = iso(a), dia = a.getDay();
+    // mercado abierto pero el último precio es viejo: la actualización automática va con retraso
+    const botViejo = actualizado && Date.now() - new Date(actualizado).getTime() > 45 * 60e3;
+    if (ultimoT && abiertoAhora(bolsa, futuro) && Date.now() / 1000 - ultimoT > 45 * 60 && (botViejo || !futuro)) {
+      const hh = new Date(ultimoT * 1000).toLocaleString("es-ES", { timeZone: "Europe/Madrid", weekday: "short", hour: "2-digit", minute: "2-digit" });
+      if (botViejo) return "⚠ Con retraso: el mercado está abierto, pero el último precio que tengo es del " + hh + ". La actualización automática no se ha ejecutado a tiempo.";
+    }
     if (!futuro && FESTIVOS[bolsa] && FESTIVOS[bolsa][hoy]) return "Bolsa cerrada hoy (" + FESTIVOS[bolsa][hoy] + "): se muestra la última sesión";
     if (!futuro && MEDIA_SESION[bolsa] && MEDIA_SESION[bolsa][hoy]) return "Hoy media sesión: cierra a las " + MEDIA_SESION[bolsa][hoy] + " (hora de Madrid)";
     const h = HORARIO[bolsa];
     if (!futuro && h && dia >= 1 && dia <= 5 && ultimoT) {
       const min = a.getHours() * 60 + a.getMinutes(), ab = h[0][0] * 60 + h[0][1] + 60;
       const dUlt = iso(new Date(new Date(ultimoT * 1000).toLocaleString("en-US", { timeZone: "Europe/Madrid" })));
-      if (min > ab && dUlt < hoy && !(bolsa === "jp" || bolsa === "hk")) return "Sin datos de hoy: puede ser festivo en esa bolsa";
+      if (min > ab && dUlt < hoy && !(bolsa === "jp" || bolsa === "hk") && !botViejo) return "Sin datos de hoy: puede ser festivo en esa bolsa";
     }
     if (dia === 0 || dia === 6) return futuro ? "" : "Fin de semana: se muestra la última sesión";
     return "";
@@ -139,7 +152,7 @@
     const tUlt = r.puntos[r.puntos.length - 1][0];
     f.textContent = fechaTxt(tUlt, r.intradia);
     const av = tarjeta.querySelector(".g-aviso");
-    if (av) { const t = avisoMercado(ctx.bolsa, ctx.futuro, datos.ultima_hora || tUlt); av.textContent = t; av.hidden = !t; }
+    if (av) { const t = avisoMercado(ctx.bolsa, ctx.futuro, datos.ultima_hora || tUlt, datos.actualizado); av.textContent = t; av.hidden = !t; }
     const viejo = (Date.now() / 1000 - tUlt) > 20 * 3600;
     f.classList.toggle("viejo", viejo);
     f.title = viejo ? "Último dato de una sesión anterior" : "";
@@ -195,7 +208,7 @@
         });
         const esLS = d.fuente === "LS Exchange";
         el.querySelector(".g-fuente").innerHTML = 'Precios: <a href="' + d.url + '" target="_blank" rel="noopener">' + (esLS ? "LS Exchange (ls-tc.de)" : "Yahoo Finance") + ' ↗</a> · datos actualizados el ' +
-          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 30 min; horario de LS: 7:30–23:00, como Trade Republic)" : " (cada 30 min, retraso de unos 15 min según la bolsa)") +
+          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 10 min de 7:00 a 23:00; horario de LS: 7:30–23:00, como Trade Republic)" : " (cada 10 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)") +
           (d.tipo_cambio ? " · convertido a euros con el tipo " + d.tipo_cambio.par + " de Yahoo Finance en cada fecha" : "");
         return true;
       }).catch(() => false);

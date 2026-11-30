@@ -610,14 +610,16 @@ def main():
             time.sleep(1)
     with open(os.path.join(SALIDA, "_ls_ids.json"), "w", encoding="utf-8") as f:
         json.dump(ids, f, ensure_ascii=False, indent=1)
-    renovadas = refrescar_fichas()
-    refrescar_composiciones()
-    refrescar_analistas()
-    refrescar_agenda()
-    try:
-        refrescar_competidores()
-    except Exception as ex:
-        print("competidores ERROR", ex, file=sys.stderr)
+    renovadas = []
+    if os.environ.get("SOLO_PRECIOS") != "1":   # el bot «en vivo» solo refresca precios; lo pesado va en la ejecución programada
+        renovadas = refrescar_fichas()
+        refrescar_composiciones()
+        refrescar_analistas()
+        refrescar_agenda()
+        try:
+            refrescar_competidores()
+        except Exception as ex:
+            print("competidores ERROR", ex, file=sys.stderr)
     try:
         verificar(errores)
     except Exception as ex:
