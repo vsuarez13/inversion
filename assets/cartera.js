@@ -79,8 +79,8 @@
     const horaTxt = hora.toLocaleString("es-ES", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
     let estado, texto;
     if (esFondo) { estado = "fondo"; texto = "Valor liquidativo del " + hora.toLocaleDateString("es-ES", { day: "numeric", month: "short" }) + " (los fondos dan un precio al día)"; }
-    else if (abierto && edad > 30 * 60) { estado = "retraso"; texto = "Abierto, pero el último precio es del " + horaTxt; }
-    else if (abierto) { estado = "abierto"; texto = (usarLS ? "LS Exchange" : "Su bolsa") + " · " + hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }); }
+    else if (abierto && edad > 20 * 60) { estado = "retraso"; texto = "Mercado abierto, pero el último precio es de hace " + Math.round(edad / 60) + " min (" + horaTxt + ")"; }
+    else if (abierto) { estado = "abierto"; texto = "En mercado · " + (usarLS ? "LS Exchange" : "su bolsa") + " · " + hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + (edad >= 60 ? " (hace " + Math.round(edad / 60) + " min)" : " (ahora)"); }
     else { estado = "cerrado"; texto = "Cerrado · último precio: " + horaTxt; }
     return { precio: d.ultimo, previo: d.cierre_anterior, fuente: usarLS ? "LS Exchange" : esFondo ? "Valor liquidativo" : "Yahoo Finance", estado, texto, hora: d.ultima_hora };
   }
@@ -129,9 +129,10 @@
       else { const cc = fs.filter((f) => f.coste && f.valor != null); if (cc.length) { gb = cc.reduce((x, f) => x + f.coste, 0); gg = cc.reduce((x, f) => x + f.valor, 0) - gb; } }
       if (!varias) return '<div class="cart-lista">' + fila(fs) + "</div>";
       const nAct = fs.filter((f) => f.p.tipo !== "efectivo").length, hayEf = fs.some((f) => f.p.tipo === "efectivo");
+      const enMercado = fs.some((f) => f.c && f.c.estado === "abierto");
       const abiertoG = !!abiertos[g], n2 = (x) => (x >= 0 ? "+" : "−") + eur(Math.abs(x));
       return '<div class="cart-bloque' + (abiertoG ? " abierto" : "") + '"><button class="cart-grupo" data-grupo="' + esc(g) + '" aria-expanded="' + abiertoG + '">' + logoBroker(g) +
-        '<span class="cg-nom"><b>' + esc(g) + '</b><span class="cg-sub">' + nAct + " " + (nAct === 1 ? "activo" : "activos") + (hayEf ? " + efectivo" : "") + (total ? " · " + nf((vt / total) * 100, 1) + " % del total" : "") + "</span></span>" +
+        '<span class="cg-nom"><b>' + esc(g) + (enMercado ? ' <span class="cg-vivo" title="Hay activos cotizando ahora"><i></i>En mercado</span>' : "") + '</b><span class="cg-sub">' + nAct + " " + (nAct === 1 ? "activo" : "activos") + (hayEf ? " + efectivo" : "") + (total ? " · " + nf((vt / total) * 100, 1) + " % del total" : "") + "</span></span>" +
         '<span class="cg-datos"><span class="cg-dato"><span class="k">Valor</span><b>' + eur(vt) + "</b></span>" +
         '<span class="cg-dato"><span class="k">Hoy</span><b class="' + signoCls(ct) + '">' + pct(cp) + '</b><span class="' + signoCls(ct) + '">' + n2(ct) + "</span></span>" +
         '<span class="cg-dato"><span class="k">Ganancia total</span>' + (gg != null ? '<b class="' + signoCls(gg) + '">' + n2(gg) + '</b><span class="' + signoCls(gg) + '">' + pct((gg / gb) * 100) + "</span>" : "<b>—</b>") + "</span></span>" +
