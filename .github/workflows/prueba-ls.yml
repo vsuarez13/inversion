@@ -1,0 +1,12 @@
+name: Prueba fondos (temporal)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for id in 0P0001XF42 0P0001XF41 0P0001XF3Z 0P0001CLDI 0P0001CJGN 0P00006TV8 0P0001COSJ; do
+            echo "== $id"
+            curl -s -m 20 -A "Mozilla/5.0" "https://tools.morningstar.es/api/rest.svc/timeseries_price/2nhcdckzon?id=$id&currencyId=EUR&idtype=Morningstar&frequency=daily&startDate=2026-11-24&outputType=JSON" | head -c 600; echo
+            curl -s -m 20 -A "Mozilla/5.0" "https://query2.finance.yahoo.com/v8/finance/chart/$id.F?range=5d&interval=1d" | head -c 300; echo
+          done
