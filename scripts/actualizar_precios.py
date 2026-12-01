@@ -111,12 +111,39 @@ def descargar(simbolo):
                "hueco_dias": max(huecos) if huecos else 0, "hueco_hasta": diario[-1][0] if diario else None,
                "salto_diario": round((diario[-1][1] / diario[-2][1] - 1) * 100, 2) if len(diario) > 1 and diario[-2][1] else None,
                "futuro": simbolo.endswith("=F"), "fondo": (cot.get("quoteType") or "").upper() == "MUTUALFUND"}
+    fuente = "Yahoo Finance"
+    if control["fondo"] and simbolo.startswith("0P") and tz is not None:
+        # Yahoo tarda a veces un día entero en publicar el valor liquidativo; Morningstar (el código 0P… es su identificador) lo da antes
+        try:
+            nuevos = valor_liquidativo_ms(simbolo.split(".")[0], divisa or "EUR")
+            dias = {datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() for ts, v in diario}
+            import pandas as pd
+            add = [[int(pd.Timestamp(d).tz_localize(tz).timestamp()), v] for d, v in nuevos if d not in dias and (not diario or pd.Timestamp(d).tz_localize(tz).timestamp() > diario[-1][0])]
+            if add:
+                diario.extend(add); diario.sort(key=lambda x: x[0])
+                ultimo, ultima_hora = diario[-1][1], diario[-1][0]
+                cierre_anterior, t_cierre_anterior = diario[-2][1], diario[-2][0]
+                fuente = "Morningstar / Yahoo Finance"
+                print("  valor liquidativo de Morningstar", simbolo, [(str(d), v) for d, v in nuevos][-2:])
+        except Exception as ex:
+            print("  sin Morningstar", simbolo, ex)
     return {
         "control": control,
         "simbolo": simbolo, "divisa": divisa, "ultimo": ultimo, "cierre_anterior": cierre_anterior, "t_cierre_anterior": t_cierre_anterior,
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
-        "fuente": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/" + simbolo,
+        "fuente": fuente, "url": "https://finance.yahoo.com/quote/" + simbolo,
     }
+
+
+def valor_liquidativo_ms(secid, moneda):
+    """Últimos valores liquidativos diarios de Morningstar [(fecha, valor)] en la moneda del fondo."""
+    import urllib.request, json as _j
+    desde = (datetime.now(timezone.utc) - timedelta(days=12)).date().isoformat()
+    url = ("https://lt.morningstar.com/api/rest.svc/timeseries_price/9vehuxllxs?id=%s%%5D2%%5D0%%5DFOESP%%24%%24ALL&currencyId=%s"
+           "&idtype=Morningstar&frequency=daily&startDate=%s&outputType=COMPACTJSON") % (secid, moneda, desde)
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (uso personal)"}), timeout=20)
+    datos = _j.loads(r.read().decode("utf-8") or "[]")
+    return [(datetime.fromtimestamp(t / 1000, timezone.utc).date(), round(float(v), 4)) for t, v in datos if v is not None]
 
 
 FX = {}  # caché de tipos de cambio: moneda -> (diario, intradia, semana) como listas [t, unidades por 1 EUR]
