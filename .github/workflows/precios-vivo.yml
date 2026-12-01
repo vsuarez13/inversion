@@ -3,12 +3,13 @@ name: Precios en vivo
 # GitHub retrasa o se salta las tareas programadas muy frecuentes (las de cada 30 minutos se quedaban en ~3 al día).
 # Este bot se queda en marcha durante la jornada (lunes a viernes, 07:00–23:00 de Madrid) y actualiza los precios cada 5 minutos.
 # Los publica en la rama «vivo» (un único commit que se sobrescribe), así el repositorio no crece.
-# Cada ejecución dura como máximo ~5 h 45 min y antes de terminar lanza la siguiente; las programadas de abajo solo lo reinician si la cadena se corta.
+# Cada ejecución dura como máximo ~5 h 45 min y antes de terminar lanza la siguiente, también de noche y en fin de semana (solo espera),
+# porque las tareas programadas de GitHub a veces no se lanzan (el 1/12 no arrancó ninguna). Las de abajo solo lo reinician si la cadena se corta.
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "3 6,9,12,15,18,21 * * 1-5"   # reinicio de seguridad (en UTC); si ya hay una en marcha, esta espera y sale
+    - cron: "3 5,6,9,12,15,18,21 * * *"   # reinicio de seguridad (en UTC); si ya hay una en marcha, esta espera y sale
 
 permissions:
   contents: write
@@ -42,14 +43,16 @@ jobs:
             [ "$d" -le 5 ] && [ "$h" -ge 0700 ] && [ "$h" -lt 2300 ]
           }
           fin=$((SECONDS + 340*60))
-          while abierto && [ $SECONDS -lt $fin ]; do
+          while [ $SECONDS -lt $fin ]; do
             t0=$SECONDS
-            # siempre desde la última versión de main (lista de activos, scripts…); los precios van a «vivo», nunca a main
-            git fetch -q origin main && git reset -q --hard origin/main || echo "no se pudo actualizar el repositorio"
-            python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
-            python scripts/cartera.py calcular >> registro.txt 2>&1 || true
-            bash scripts/publicar_vivo.sh || echo "no se pudo publicar, se reintenta en la siguiente vuelta"
+            if abierto; then
+              # siempre desde la última versión de main (lista de activos, scripts…); los precios van a «vivo», nunca a main
+              git fetch -q origin main && git reset -q --hard origin/main || echo "no se pudo actualizar el repositorio"
+              python scripts/actualizar_precios.py > registro.txt 2>&1 || tail -20 registro.txt
+              python scripts/cartera.py calcular >> registro.txt 2>&1 || true
+              bash scripts/publicar_vivo.sh || echo "no se pudo publicar, se reintenta en la siguiente vuelta"
+            fi
             espera=$((300 - (SECONDS - t0))); [ $espera -gt 20 ] && sleep $espera
           done
-          # la jornada sigue: se lanza la siguiente ejecución para no dejar huecos
-          if abierto; then gh api -X POST repos/${{ github.repository }}/actions/workflows/precios-vivo.yml/dispatches -f ref=main && echo "siguiente lanzada"; fi
+          # la cadena no se corta nunca (de noche y en fin de semana solo espera): así no depende de las tareas programadas de GitHub, que fallan
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/precios-vivo.yml/dispatches -f ref=main && echo "siguiente lanzada"
