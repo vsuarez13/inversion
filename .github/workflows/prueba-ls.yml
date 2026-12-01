@@ -5,8 +5,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for id in 0P0001XF42 0P0001XF41 0P0001XF3Z 0P0001CLDI 0P0001CJGN 0P00006TV8 0P0001COSJ; do
-            echo "== $id"
-            curl -s -m 20 -A "Mozilla/5.0" "https://tools.morningstar.es/api/rest.svc/timeseries_price/2nhcdckzon?id=$id&currencyId=EUR&idtype=Morningstar&frequency=daily&startDate=2026-11-24&outputType=JSON" | head -c 600; echo
-            curl -s -m 20 -A "Mozilla/5.0" "https://query2.finance.yahoo.com/v8/finance/chart/$id.F?range=5d&interval=1d" | head -c 300; echo
+          set +e
+          id=0P0001CLDI
+          for u in "https://lt.morningstar.com/api/rest.svc/timeseries_price/9vehuxllxs?id=$id%5D2%5D0%5DFOESP%24%24ALL&currencyId=EUR&idtype=Morningstar&frequency=daily&startDate=2026-11-24&outputType=COMPACTJSON" \
+                   "https://tools.morningstar.es/api/rest.svc/timeseries_price/2nhcdckzon?id=$id%5D2%5D0%5D&currencyId=EUR&idtype=Morningstar&frequency=daily&startDate=2026-11-24&outputType=COMPACTJSON"; do
+            echo "== MS"; curl -s -m 20 -A "Mozilla/5.0" "$u" | head -c 500; echo
+          done
+          for isin in IE000N4ZYX28 IE000N51F726 IE000QAZP7L2 IE00BYX5N771 IE00BYX5MD61 IE00B1G3DH73 IE00BDZVHT63; do
+            for c in EUR USD; do
+              echo "== FT $isin:$c"
+              curl -s -m 20 -A "Mozilla/5.0" "https://markets.ft.com/data/funds/tearsheet/summary?s=$isin:$c" | grep -o -E 'mod-ui-data-list__value">[^<]*|as of [^<]{0,60}' | head -3
+            done
           done
