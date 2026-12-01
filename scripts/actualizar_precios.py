@@ -32,7 +32,7 @@ def serie(df):
     return out
 
 
-def descargar(simbolo):
+def descargar(simbolo, isin=None):
     t = yf.Ticker(simbolo)
     df_d = t.history(period="10y", interval="1d", auto_adjust=False)
     diario = serie(df_d)
@@ -116,6 +116,13 @@ def descargar(simbolo):
         # Yahoo tarda a veces un día entero en publicar el valor liquidativo; Morningstar (el código 0P… es su identificador) lo da antes
         try:
             nuevos = valor_liquidativo_ms(simbolo.split(".")[0], divisa or "EUR")
+            if isin:   # la ficha del ISIN en Morningstar puede ir por delante (otro identificador de la misma clase): se usa si es más reciente
+                try:
+                    u = ultimo_ms_isin(isin, divisa or "EUR")
+                    if u and (not nuevos or u[0] > nuevos[-1][0]):
+                        nuevos.append(u)
+                except Exception as ex:
+                    print("  sin ficha Morningstar", isin, ex)
             dias = {datetime.fromtimestamp(ts, timezone.utc).astimezone(tz).date() for ts, v in diario}
             import pandas as pd
             add = [[int(pd.Timestamp(d).tz_localize(tz).timestamp()), v] for d, v in nuevos if d not in dias and (not diario or pd.Timestamp(d).tz_localize(tz).timestamp() > diario[-1][0])]
@@ -133,6 +140,18 @@ def descargar(simbolo):
         "ultima_hora": ultima_hora, "intradia": intradia, "semana": semana, "diario": diario,
         "fuente": fuente, "url": "https://finance.yahoo.com/quote/" + simbolo,
     }
+
+
+def ultimo_ms_isin(isin, moneda):
+    """(fecha, valor) del último valor liquidativo de la ficha de Morningstar de ese ISIN, si está en la moneda del fondo."""
+    import json as _j
+    url = ("https://lt.morningstar.com/api/rest.svc/9vehuxllxs/security/screener?page=1&pageSize=5&outputType=json"
+           "&securityDataPoints=SecId%%7CIsin%%7CClosePrice%%7CClosePriceDate%%7CCurrency&term=%s&universeIds=FOESP%%24%%24ALL") % isin
+    r = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (uso personal)"}), timeout=20)
+    for f in _j.loads(r.read().decode("utf-8")).get("rows", []):
+        if f.get("Isin") == isin and f.get("ClosePrice") and f.get("ClosePriceDate") and (f.get("Currency") or moneda) == moneda:
+            return (datetime.strptime(f["ClosePriceDate"][:10], "%Y-%m-%d").date(), round(float(f["ClosePrice"]), 4))
+    return None
 
 
 def valor_liquidativo_ms(secid, moneda):
@@ -624,7 +643,7 @@ def main():
     errores = []
     for id_, sim in trabajos:
         try:
-            guardar(id_, convertir(descargar(sim)))
+            guardar(id_, convertir(descargar(sim, id_ if len(id_) == 12 and id_[:2].isalpha() else None)))
             print("ok", id_, sim)
         except Exception as ex:  # un fallo no detiene el resto
             errores.append(f"{id_} ({sim}): {ex}")
