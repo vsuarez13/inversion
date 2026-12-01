@@ -1,5 +1,5 @@
 {
- "fecha": "2026-11-30T20:53+00:00",
+ "fecha": "2026-12-01T09:59+00:00",
  "comprobados": {
   "series": 28,
   "fichas": 10
@@ -7,7 +7,7 @@
  "errores": [],
  "avisos": {
   "ES0118594417": [
-   "Yahoo publica un PER de 16,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 20,1x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 17,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 20,1x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ]
  }
 }

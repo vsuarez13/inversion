@@ -12,18 +12,18 @@
    "industria": "Semiconductors",
    "descripcion": "",
    "precio": {
-    "v": 150.49,
-    "fecha": "2026-11-30",
+    "v": 152.55,
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "ratios": {
     "cap_bursatil": 3630000.0,
-    "ev": 3570000.0,
+    "ev": 3620000.0,
     "per_ttm": 16.04,
-    "per_fwd": 9.01,
+    "per_fwd": 9.03,
     "peg": 0.17,
-    "ev_ebitda": 13.0,
-    "ev_ventas": 9.88,
+    "ev_ebitda": 13.18,
+    "ev_ventas": 10.02,
     "p_ventas": 10.04,
     "p_vc": 13.52,
     "deuda_ebitda": 0.16,
@@ -39,13 +39,13 @@
     "rent_dividendo": 0.35,
     "payout": 3.54,
     "beta": 2.25,
-    "var_52s": -16.36
+    "var_52s": -15.21
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 59,
-    "objetivo": 242.4278,
-    "potencial": 61.09,
+    "objetivo": 242.2583,
+    "potencial": 58.81,
     "fuente": "yf"
    },
    "notas": [
@@ -55,8 +55,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/",
-     "fecha": "2026-11-30",
-     "hora": "2026-11-30T01:52+00:00"
+     "fecha": "2026-12-01",
+     "hora": "2026-12-01T09:59+00:00"
     }
    },
    "automatica": true,
@@ -64,7 +64,7 @@
     "per": 16.04,
     "cap": 3630000000000.0,
     "beneficio": 226260000000.0,
-    "bpa": 9.38,
+    "bpa": 9.31,
     "moneda": "USD"
    },
    "calculados": [
@@ -87,8 +87,8 @@
    "descripcion": "",
    "indice": "ibex35",
    "precio": {
-    "v": 503.9,
-    "fecha": "2026-11-30",
+    "v": 507.5,
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -107,7 +107,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -177,7 +177,7 @@
      "Salud": 0.67,
      "Consumo básico": 0.35
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/holdings"
@@ -198,7 +198,7 @@
    "indice": null,
    "precio": {
     "v": 12.039,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -217,7 +217,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -236,7 +236,7 @@
      "Inmobiliario": 1.88,
      "Materiales": 1.62
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/holdings"
@@ -255,20 +255,20 @@
    "industria": "Apparel Manufacturing",
    "descripcion": "",
    "precio": {
-    "v": 0.924,
-    "fecha": "2026-11-30",
+    "v": 0.945,
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "ratios": {
     "cap_bursatil": 427.05,
     "ev": 450.61,
-    "per_ttm": 71.1,
+    "per_ttm": 73.81,
     "per_fwd": null,
-    "peg": 7.39,
+    "peg": 7.67,
     "ev_ebitda": 34.37,
     "ev_ventas": 10.91,
-    "p_ventas": 9.35,
-    "p_vc": 37.77,
+    "p_ventas": 9.71,
+    "p_vc": 39.21,
     "deuda_ebitda": 3.62,
     "deuda_patrimonio": 2.2802,
     "liquidez": 1.06,
@@ -288,7 +288,7 @@
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 1.45,
-    "potencial": 56.93,
+    "potencial": 53.44,
     "fuente": "yf"
    },
    "notas": [
@@ -298,8 +298,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/",
-     "fecha": "2026-11-30",
-     "hora": "2026-11-30T01:52+00:00"
+     "fecha": "2026-12-01",
+     "hora": "2026-12-01T09:59+00:00"
     }
    },
    "automatica": true,
@@ -329,8 +329,8 @@
    "industria": "Computer Hardware",
    "descripcion": "",
    "precio": {
-    "v": 85.36,
-    "fecha": "2026-11-30",
+    "v": 89.83,
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "ratios": {
@@ -361,8 +361,8 @@
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 24,
-    "objetivo": 244.9583,
-    "potencial": 186.97,
+    "objetivo": 238.9167,
+    "potencial": 165.97,
     "fuente": "yf"
    },
    "notas": [
@@ -372,8 +372,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
-     "fecha": "2026-11-30",
-     "hora": "2026-11-30T01:52+00:00"
+     "fecha": "2026-12-01",
+     "hora": "2026-12-01T09:59+00:00"
     }
    },
    "automatica": true,
@@ -403,18 +403,18 @@
    "industria": "Software - Infrastructure",
    "descripcion": "",
    "precio": {
-    "v": 492.85,
-    "fecha": "2026-11-30",
+    "v": 487.2,
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 3660000.0,
-    "ev": 3650000.0,
+    "cap_bursatil": 3620000.0,
+    "ev": 3610000.0,
     "per_ttm": 25.57,
-    "per_fwd": 24.42,
+    "per_fwd": 24.14,
     "peg": 1.55,
-    "ev_ebitda": 16.61,
-    "ev_ventas": 10.54,
+    "ev_ebitda": 16.42,
+    "ev_ventas": 10.42,
     "p_ventas": 10.53,
     "p_vc": 7.73,
     "deuda_ebitda": 0.65,
@@ -427,16 +427,16 @@
     "margen_fcf": 0.863,
     "roe": 34.22,
     "roic": null,
-    "rent_dividendo": 0.76,
+    "rent_dividendo": 0.75,
     "payout": 19.0,
     "beta": 1.04,
-    "var_52s": 1.26
+    "var_52s": 0.09
    },
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 54,
-    "objetivo": 637.3617,
-    "potencial": 29.32,
+    "objetivo": 636.1765,
+    "potencial": 30.58,
     "fuente": "yf"
    },
    "notas": [
@@ -446,14 +446,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/",
-     "fecha": "2026-11-30",
-     "hora": "2026-11-30T01:52+00:00"
+     "fecha": "2026-12-01",
+     "hora": "2026-12-01T09:59+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 25.66,
-    "cap": 3660000000000.0,
+    "per": 25.38,
+    "cap": 3620000000000.0,
     "beneficio": 142630000000.0,
     "bpa": 19.16,
     "moneda": "USD"
@@ -479,7 +479,7 @@
    "indice": null,
    "precio": {
     "v": 11.914,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -498,7 +498,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -568,7 +568,7 @@
      "Inmobiliario": 1.82,
      "Utilities": 1.78
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/holdings"
@@ -589,7 +589,7 @@
    "indice": null,
    "precio": {
     "v": 12.399,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -608,7 +608,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -673,7 +673,7 @@
      "Utilities": 1.87,
      "Inmobiliario": 1.02
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/holdings"
@@ -694,7 +694,7 @@
    "indice": null,
    "precio": {
     "v": 9.928,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -713,7 +713,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -783,7 +783,7 @@
      "Energía": 1.03,
      "Utilities": 0.99
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/holdings"
@@ -804,7 +804,7 @@
    "indice": null,
    "precio": {
     "v": 10.7549,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -823,7 +823,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -893,7 +893,7 @@
      "Comunicaciones": 3.36,
      "Inmobiliario": 0.64
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/holdings"
@@ -914,7 +914,7 @@
    "indice": null,
    "precio": {
     "v": 49.094,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -933,7 +933,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -1003,7 +1003,7 @@
      "Inmobiliario": 1.8,
      "Materiales": 1.59
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/holdings"
@@ -1024,7 +1024,7 @@
    "indice": null,
    "precio": {
     "v": 7.9225,
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": "yf"
    },
    "etf": {
@@ -1043,7 +1043,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/",
-     "fecha": "2026-11-30"
+     "fecha": "2026-12-01"
     }
    },
    "automatica": true,
@@ -1113,7 +1113,7 @@
      "Comunicaciones": 2.16,
      "Tecnología": 0.85
     },
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/holdings"
