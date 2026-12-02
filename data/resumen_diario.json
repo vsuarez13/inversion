@@ -1,155 +1,128 @@
 {
- "fecha": "2026-12-01T08:10:00+01:00",
- "titular": "Wall Street arranca la semana al alza tirada por los chips, la ciberseguridad y la posible fusión Tesla–SpaceX, mientras Europa queda plana.",
+ "fecha": "2026-12-02T08:25:00+01:00",
+ "titular": "Los chips vuelven a tirar de Wall Street mientras el petróleo sube por ataques en Ormuz; NVIDIA, bajo presión política en Washington, y hoy publican Inditex y Salesforce.",
  "claves": [
   {
-   "titulo": "Wall Street sube con fuerza gracias a la tecnología; Europa, plana",
-   "texto": "En la sesión del lunes 30 el Nasdaq 100 subió un 1,6 % y el S&P 500 un 1,0 %, mientras el EuroStoxx 50 (+0,05 %) y el Ibex 35 (+0,04 %) quedaron casi planos y el DAX cayó un 0,3 % (datos de precios de la web, en moneda local). En Asia el Nikkei japonés ganó un 2,3 % y el Hang Seng un 0,9 %; este martes SoftBank sube cerca de un 4,7 %. Para una cartera indexada global, el peso de EE. UU. y de la tecnología hace que estos días importen más que el tono de Europa.",
+   "titulo": "NVIDIA intenta tranquilizar a los inversores en plena polémica política",
+   "texto": "Según Reuters, congresistas de EE. UU. dijeron el martes que siguen sin convencerse de las explicaciones de su consejero delegado, Jensen Huang, sobre su relación con una presunta espía china, mientras la empresa aseguraba que los controles a la exportación más estrictos y la reciente agitación en su cúpula no frenarán su crecimiento. Barron's añade que la acción subió tras una información de que el presidente Trump se plantea en serio que el Gobierno de EE. UU. entre en su capital. Para ti es doble exposición: la tienes como acción y pesa mucho en tus fondos de EE. UU. y del mundo desarrollado. No hemos podido abrir los artículos, así que no damos cifras de la subida.",
+   "empresas": [
+    {
+     "nombre": "NVIDIA",
+     "isin": "US67066G1040"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-cfo-says-everything-intact-181825881.html"
+    },
+    {
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/stock-movers-e0a41580?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Veolia compra la mayoría de la china N-Tech",
+   "texto": "Veolia ha adquirido una participación mayoritaria en la china N-Tech en una operación de 218 millones de dólares, según The Wall Street Journal, para ampliar su negocio de tecnología del agua en Asia. Es una compra pequeña para el tamaño de Veolia, así que no cambia el caso de la empresa, pero confirma su apuesta por el agua como motor de crecimiento. La acción apenas se movió (+0,3 %).",
+   "empresas": [
+    {
+     "nombre": "Veolia Environnement",
+     "isin": "FR0000124141"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "El petróleo sigue subiendo por ataques a barcos en el estrecho de Ormuz",
+   "texto": "Reuters informa de que el crudo amplía sus subidas tras ataques a buques en el estrecho de Ormuz, el paso por el que sale buena parte del petróleo del Golfo Pérsico. Un petróleo más caro suele favorecer a las petroleras como TotalEnergies (de tu base) y perjudicar a aerolíneas, químicas y consumo, además de presionar la inflación. Solo hemos podido leer el titular, sin precios concretos.",
+   "empresas": [
+    {
+     "nombre": "TotalEnergies",
+     "isin": "FR0000120271"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters (vía Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcEVoM21IS29VaHgzLVJ1Z1VtWUdrOE5RcnVCN21JMkw3bUxESmwtdVZzYzNuYnladW1icDZjQlhCVWVSQjdSYndoNkQ3RUxYX0tCOGZnZnAwSWRHN1NabF9tQXNfTnluNWFPXzVfdnk5STlKcW5VcEQzRHE1WmNHT1F5NUVMZ2pPa3djcEhtcEZ1Z0k3QV9CaGZCeDg2NHd4dURQRlpHQXBsZw?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "El BCE avisa: la banca europea quizá no haya visto lo peor del choque del petróleo",
+   "texto": "Según un titular de Reuters, el Banco Central Europeo advierte de que los bancos de la zona euro podrían no haber notado aún todo el efecto del encarecimiento del petróleo (por ejemplo, más impagos de empresas y familias). Los bancos pesan mucho en el Ibex 35 y el EuroStoxx 50, así que es un riesgo a vigilar para tu ETF del Ibex y tu fondo europeo. Solo disponemos del titular.",
    "empresas": [],
    "fuentes": [
     {
-     "nombre": "Barron's",
-     "url": "https://www.barrons.com/articles/stock-movers-25c333ef?siteid=yhoof2&yptr=yahoo"
+     "nombre": "Reuters (vía Google News)",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcnpuYmMxdTdKc2xFcnlIbDRMT3l4NHpfSDVTYk5YWmNCWEhwVHRMeFlMMm9CUm9GcnZyMHplaWdVWkduaXZFTWNud2xTTy0wUmszZWYwa1poNjFMQWs4d1hacFZaYzJaSjVkcVhYUElsWGhfaGhfeFlERFdVRXd5Vm1WUXZRazQxMTlORl9UbGd5UC1BYUI3c0NHR1lTV3YyOXJKcGlZMXNaeHB2OXlZ?oc=5"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Los chips de memoria tiran del sector; Nvidia vuelve a positivo",
-   "texto": "Micron subió un 6,7 % y Broadcom un 3,8 %, y según Yahoo Finance las acciones de chips se animaron cuando Nvidia pasó a terreno positivo, a la espera de las comparecencias de su consejero delegado, Jensen Huang. NVIDIA está en tu base: es además uno de los mayores pesos de los fondos indexados de EE. UU. y del mundo. No hemos podido abrir el artículo, así que no tenemos más detalle sobre esas comparecencias.",
+   "titulo": "Fuerte subida de los fabricantes de chips en EE. UU.",
+   "texto": "El lunes 1 de diciembre los semiconductores lideraron Wall Street: AMD subió un 8,4 %, Arista un 7,5 %, Micron un 6,0 %, Intel un 5,6 %, Broadcom un 5,4 % y Applied Materials un 4,2 % (datos de precios de la web). Este sector tiene mucho peso en el Nasdaq y el S&P 500, por lo que mueve tus fondos indexados de EE. UU. y también afecta a NVIDIA y Sandisk, de tu base.",
    "empresas": [
     {
-     "nombre": "NVIDIA Corporation",
-     "isin": "US67066G1040"
+     "nombre": "AMD",
+     "isin": "US0079031078"
     },
     {
-     "nombre": "Micron Technology, Inc.",
+     "nombre": "Micron Technology",
      "isin": "US5951121038"
     },
     {
-     "nombre": "Broadcom Inc.",
+     "nombre": "Broadcom",
      "isin": "US11135F1012"
-    }
-   ],
-   "fuentes": [
+    },
     {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Sandisk sube un 5,2 % en el rebote de la memoria",
-   "texto": "Sandisk, que está en tu base, ganó un 5,2 % el lunes y aparece entre los valores que explican el día según Barron's, dentro de la subida de los fabricantes de memoria (Micron, SK Hynix). Las memorias son clave para los centros de datos de inteligencia artificial, por eso estas acciones se mueven mucho con el sentimiento sobre la IA. No hemos podido verificar el motivo concreto más allá del titular.",
-   "empresas": [
-    {
-     "nombre": "Sandisk Corporation",
-     "isin": "US80004C2008"
+     "nombre": "Intel",
+     "isin": "US4581401001"
     }
    ],
    "fuentes": [
     {
      "nombre": "Barron's",
-     "url": "https://www.barrons.com/articles/stock-movers-25c333ef?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-sandisk-stocks-extend-gains-while-broadcom-bumps-nvidia-off-analyst-top-pick-list-144919765.html"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Tesla y SpaceX, cerca de fusionarse según el WSJ",
-   "texto": "Tesla subió un 3,4 % y SpaceX bajó tras publicar The Wall Street Journal que ambas empresas de Elon Musk están cerca de un acuerdo de fusión (unirse en una sola compañía). En paralelo, Bloom Energy se disparó más de un 18 % porque, según Bloomberg, SpaceX usará sus pilas de combustible para alimentar un gran centro de datos de IA en Texas. La fusión no está confirmada por las empresas.",
-   "empresas": [
-    {
-     "nombre": "Tesla, Inc.",
-     "isin": "US88160R1014"
-    },
-    {
-     "nombre": "Bloom Energy Corporation",
-     "isin": "US0937121079"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg",
-     "url": "https://finance.yahoo.com/video/tesla-spacex-merger-talks-novartis-155729993.html"
-    },
-    {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/energy/articles/bloom-energy-soars-18-spacex-213446380.html"
+     "url": "https://www.barrons.com/articles/stock-movers-e0a41580?siteid=yhoof2&yptr=yahoo"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "ASML, expuesta a nuevas restricciones de EE. UU. a China",
-   "texto": "Según Bloomberg, los ingresos de 2028 de ASML podrían ser alrededor de un 10 % menores de lo previsto si salen adelante las restricciones propuestas por EE. UU. a la exportación de maquinaria para fabricar chips. ASML es una de las mayores empresas de Europa, así que pesa en los fondos de Europa y del mundo. Son restricciones propuestas, no aprobadas.",
+   "titulo": "Marvell crece con los centros de datos y Microchip separa su negocio de centros de datos",
+   "texto": "Marvell publicó ventas un 52 % mayores que hace un año, con la división de centros de datos creciendo un 75 %, pero la atención está en su compra de Lumentum (Barron's habla de una apuesta de 115.000 millones de dólares; no hemos podido verificar los términos). Microchip, por su parte, sacará a bolsa como empresa independiente su negocio de centros de datos (un «spin-off», o escisión) y ha elevado su previsión de ingresos del trimestre. Ambas noticias muestran que el gasto en inteligencia artificial sigue tirando del sector.",
    "empresas": [
     {
-     "nombre": "ASML Holding"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg",
-     "url": "https://finance.yahoo.com/video/tesla-spacex-merger-talks-novartis-155729993.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Fuerte subida de la ciberseguridad y de Alphabet",
-   "texto": "Palo Alto Networks ganó un 10,1 %, CrowdStrike un 8,3 % y Alphabet (Google) un 7,4 % el lunes, entre los mayores movimientos de las grandes empresas. CNBC dedicó su análisis de la tarde a la subida de la ciberseguridad, pero no hemos podido abrirlo, así que el motivo no está verificado. Okta, del mismo sector, presenta resultados este martes.",
-   "empresas": [
-    {
-     "nombre": "Palo Alto Networks, Inc.",
-     "isin": "US6974351057"
+     "nombre": "Marvell Technology",
+     "isin": "US5738741041"
     },
     {
-     "nombre": "CrowdStrike Holdings, Inc.",
-     "isin": "US22788C1053"
+     "nombre": "Lumentum",
+     "isin": "US55024U1097"
     },
     {
-     "nombre": "Alphabet Inc.",
-     "isin": "US02079K3059"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Lunes de grandes operaciones: Targa, Sanofi y Microchip",
-   "texto": "Targa Resources comprará la empresa de oleoductos Kinetik por 13.300 millones de dólares en efectivo y acciones (sube un 3,3 %). Sanofi acumula una subida de un 13 % desde que anunció la compra de Insmed por 41.000 millones, y Citi la ha mejorado a «comprar» porque la operación compensa la futura pérdida de patente de su gran fármaco Dupixent. Microchip separará su negocio de centros de datos en una empresa independiente (escisión o «spin-off») y ha elevado su previsión de ingresos del trimestre.",
-   "empresas": [
-    {
-     "nombre": "Targa Resources Corp.",
-     "isin": "US87612G1013"
-    },
-    {
-     "nombre": "Sanofi"
-    },
-    {
-     "nombre": "Microchip Technology Incorporated",
+     "nombre": "Microchip Technology",
      "isin": "US5950171042"
     }
    ],
    "fuentes": [
     {
-     "nombre": "MT Newswires",
-     "url": "https://finance.yahoo.com/energy/articles/targa-resources-acquire-kinetik-13-143528794.html"
+     "nombre": "The Wall Street Journal",
+     "url": "https://www.wsj.com/business/earnings/marvell-reports-higher-third-quarter-revenue-on-strong-data-center-demand-d8f06ef4?siteid=yhoof2&yptr=yahoo"
     },
     {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/healthcare/articles/citi-upgrades-sanofi-insmed-deal-124152322.html"
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/marvell-earnings-stock-price-6ec14806?siteid=yhoof2&yptr=yahoo"
     },
     {
      "nombre": "The Wall Street Journal",
@@ -159,33 +132,101 @@
    "tuyo": false
   },
   {
-   "titulo": "Lagarde rechaza ayudar a Francia con un plan de bonos",
-   "texto": "Según un titular de Reuters, la presidenta del BCE, Christine Lagarde, se ha opuesto a la idea de ayudar a Francia mediante un esquema de compra o apoyo a sus bonos (la deuda que emite el Estado). Importa porque la deuda francesa es una fuente de tensión en la zona euro y afecta a los tipos de interés y a los bancos europeos. Solo disponemos del titular; los detalles no están verificados.",
-   "empresas": [],
+   "titulo": "ASML, expuesta a nuevas restricciones de EE. UU.; los chips asiáticos caen",
+   "texto": "Según Bloomberg, los ingresos de ASML en 2028 podrían ser alrededor de un 10 % menores de lo previsto si salen adelante las restricciones propuestas por EE. UU. a la exportación de maquinaria para fabricar chips. ASML es una de las mayores empresas europeas, así que pesa en tu fondo europeo y en el EuroStoxx 50. Hoy en Asia MediaTek cae un 5,7 % y SoftBank un 3,1 % (datos de precios de la web).",
+   "empresas": [
+    {
+     "nombre": "ASML Holding",
+     "isin": "NL0010273215"
+    },
+    {
+     "nombre": "MediaTek",
+     "isin": "TW0002454006"
+    },
+    {
+     "nombre": "SoftBank Group",
+     "isin": "JP3436100006"
+    }
+   ],
    "fuentes": [
     {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hiMFFRRUVvc2lNUkhObkFmRWJGNzR6WnMzdjVRM2RzWGIzRmg1NmhUS01IbDJrYm9QRVhEbEk2UTgwS2IxdTZyZUk3dEpvMWZMTDc1dnp6VG9pSkc3UnR4eXJsQ1ZTSFpLVUZRcDVVeTJyUld5Rm9mVHJGelE3blZQQ3NQLXJxcm1ScElaU2ZtRGVwWWdRZjFuUG1xWVdQczJQYTNQdUh5WUhhdWc?oc=5"
+     "nombre": "Bloomberg (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/video/tesla-spacex-merger-talks-novartis-155729993.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Aranceles y petróleo, los otros focos",
-   "texto": "El bufete que tumbó en los tribunales los aranceles del «día de la liberación» estudia demandar los nuevos aranceles propuestos por Trump, según CNBC; los aranceles son impuestos a las importaciones y afectan a empresas exportadoras europeas. Por otro lado, Reuters informa de que el petróleo sube ligeramente porque las interrupciones en Oriente Medio compensan el temor a un exceso de oferta, algo relevante para petroleras como TotalEnergies, de tu base.",
-   "empresas": [],
+   "titulo": "Tesla toca máximos de cinco meses por la posible fusión con SpaceX",
+   "texto": "Tesla cerró en su nivel más alto desde julio (+2,6 %) tras informaciones de The Wall Street Journal de que la compañía y SpaceX están cerca de fusionarse. Tesla es una de las mayores empresas de EE. UU., así que su evolución se nota en tus fondos indexados de ese país.",
+   "empresas": [
+    {
+     "nombre": "Tesla",
+     "isin": "US88160R1014"
+    }
+   ],
    "fuentes": [
     {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html"
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-closes-at-a-5-month-high-fueled-by-spacex-merger-talk-213246037.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Grandes farmacéuticas: Sanofi prepara una macroemisión de deuda y J&J recorta previsiones",
+   "texto": "Sanofi estudia emitir unos 35.000 millones de dólares en bonos para refinanciar el «préstamo puente» (un crédito temporal) con el que pagó la compra de Insmed, según Bloomberg; podría salir al mercado ya en el primer trimestre. Johnson & Johnson rebaja su previsión de beneficio por acción ajustado del año a entre 10,15 y 10,25 dólares (90 centavos menos) por los costes de la compra de Ollin Biosciences, no por un peor negocio. La acción de J&J cayó un 1,9 %.",
+   "empresas": [
+    {
+     "nombre": "Sanofi",
+     "isin": "FR0000120578"
     },
     {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5"
+     "nombre": "Insmed",
+     "isin": "US4576693075"
+    },
+    {
+     "nombre": "Johnson & Johnson",
+     "isin": "US4781601046"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investing.com (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/sanofi-weighs-35-billion-bond-175315365.html"
+    },
+    {
+     "nombre": "The Wall Street Journal",
+     "url": "https://www.wsj.com/health/pharma/johnson-johnson-lowers-full-year-guidance-to-account-for-ollin-biosciences-acquisition-0464d815?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Hoy publican resultados Inditex y Salesforce",
+   "texto": "Inditex, la mayor empresa del Ibex 35, presenta hoy sus cuentas del tercer trimestre según el calendario de resultados (fecha de Yahoo Finance, no confirmada por nosotros), y su reacción moverá tu ETF del Ibex. Por la tarde llega Salesforce, que el mercado ve como termómetro del software, un sector castigado por el temor a que la IA le quite negocio; según CNBC, las opciones anticipan un movimiento inusualmente grande de la acción.",
+   "empresas": [
+    {
+     "nombre": "Inditex",
+     "isin": "ES0148396007"
+    },
+    {
+     "nombre": "Salesforce",
+     "isin": "US79466L3024"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investing.com (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strong-software-earnings-could-lift-203804234.html"
+    },
+    {
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html"
     }
    ],
    "tuyo": false
   }
  ],
- "proximos": "Hoy martes 1 presentan Marvell, Okta, MongoDB y Credo; el miércoles 2 Salesforce, Snowflake e Inditex; el jueves 3 Royal Bank of Canada, Toronto-Dominion, Kroger y Dollar General; y el martes 8 Synopsys, Lululemon y AutoZone (fechas del calendario automático, pueden cambiar). De tu base no hay resultados esta semana, aunque NVIDIA cotiza ex-dividendo el 2 de diciembre según la agenda automática (quien compre desde ese día ya no cobra ese dividendo)."
+ "proximos": "Hoy miércoles publican Inditex, Salesforce, Snowflake, Bank of Montreal y Scotiabank; el jueves 3, Royal Bank of Canada, Toronto-Dominion, Kroger y Dollar General; y el miércoles 9, Broadcom y Adobe (fechas de Yahoo Finance; las de fuera de EE. UU. suelen ser estimadas). Ninguna empresa de tu base presenta resultados en los próximos 7 días."
 }
