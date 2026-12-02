@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T20:47+00:00",
+ "actualizado": "2026-12-02T10:58+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -7,12 +7,15 @@
    "moneda": "EUR",
    "proximos": [
     {
-     "fecha": "2027-02-24T16:00+00:00",
+     "fecha": "2027-02-24T10:00+00:00",
      "bpa_est": 1.01,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": true
+     "hora_estimada": false,
+     "ingresos_est": 2392783650,
+     "bpa_alto": 1.15,
+     "bpa_bajo": 0.89391
     },
     {
      "tipo": "ex_dividendo",
@@ -73,12 +76,15 @@
    "moneda": "EUR",
    "proximos": [
     {
-     "fecha": "2027-03-25T16:00+00:00",
+     "fecha": "2027-03-25T10:00+00:00",
      "bpa_est": null,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": false
+     "hora_estimada": false,
+     "ingresos_est": null,
+     "bpa_alto": null,
+     "bpa_bajo": null
     },
     {
      "tipo": "ex_dividendo",
@@ -99,12 +105,15 @@
    "moneda": "GBP",
    "proximos": [
     {
-     "fecha": "2027-02-25T16:00+00:00",
+     "fecha": "2027-02-25T10:00+00:00",
      "bpa_est": null,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": true
+     "hora_estimada": false,
+     "ingresos_est": null,
+     "bpa_alto": null,
+     "bpa_bajo": null
     },
     {
      "tipo": "ex_dividendo",
@@ -125,12 +134,12 @@
    "moneda": "EUR",
    "proximos": [
     {
-     "fecha": "2027-02-17T16:00+00:00",
+     "fecha": "2027-02-17T10:00+00:00",
      "bpa_est": null,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": true,
+     "hora_estimada": false,
      "ingresos_est": 12791176000,
      "bpa_alto": null,
      "bpa_bajo": null
@@ -179,12 +188,15 @@
    "moneda": "EUR",
    "proximos": [
     {
-     "fecha": "2027-02-25T16:00+00:00",
+     "fecha": "2027-02-25T10:00+00:00",
      "bpa_est": 0.19,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": true
+     "hora_estimada": false,
+     "ingresos_est": 423348320,
+     "bpa_alto": 0.18507,
+     "bpa_bajo": 0.18507
     },
     {
      "tipo": "ex_dividendo",
@@ -230,12 +242,12 @@
    "moneda": "USD",
    "proximos": [
     {
-     "fecha": "2027-02-10T16:00+00:00",
+     "fecha": "2027-02-10T10:00+00:00",
      "bpa_est": 3.85,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": true,
+     "hora_estimada": false,
      "ingresos_est": 62714588000,
      "bpa_alto": 4.71,
      "bpa_bajo": 3.16201
@@ -289,7 +301,10 @@
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
-     "hora_estimada": false
+     "hora_estimada": false,
+     "ingresos_est": 130826074070,
+     "bpa_alto": 3.11,
+     "bpa_bajo": 2.8
     },
     {
      "tipo": "ex_dividendo",
@@ -328,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
+     "resumen": "The Kissel Group CEO Mary Kissel joins Deirdre Bosa for a conversation about why Nvidia (NVDA) may not have had various measures in place to enforce export controls and indirect chip sales to China.\n\nKissel was the senior adviser to the Secretary of State under President Trump's first term.",
+     "fecha": "2026-12-01T22:08:26Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -383,7 +406,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 12489783110,
+     "ingresos_est": 12486089980,
      "bpa_alto": 7.51,
      "bpa_bajo": 7.0
     }

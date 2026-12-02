@@ -1,13 +1,16 @@
 {
- "fecha": "2026-12-01T09:59+00:00",
+ "fecha": "2026-12-02T10:58+00:00",
  "comprobados": {
   "series": 28,
   "fichas": 10
  },
  "errores": [],
  "avisos": {
+  "hangseng": [
+   "El % del día no coincide con Yahoo: aquí -1,04 %, en Yahoo -0,60 %."
+  ],
   "ES0118594417": [
-   "Yahoo publica un PER de 17,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 20,1x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 17,9x, pero con su propia capitalización y su beneficio neto de 12 meses sale 21,0x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ]
  }
 }
