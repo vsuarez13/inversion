@@ -56,7 +56,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/",
      "fecha": "2026-12-03",
-     "hora": "2026-12-03T10:36+00:00"
+     "hora": "2026-12-03T10:52+00:00"
     }
    },
    "automatica": true,
@@ -87,7 +87,7 @@
    "descripcion": "",
    "indice": "ibex35",
    "precio": {
-    "v": 509.2,
+    "v": 509.8,
     "fecha": "2026-12-03",
     "fuente": "yf"
    },
@@ -255,7 +255,7 @@
    "industria": "Apparel Manufacturing",
    "descripcion": "",
    "precio": {
-    "v": 0.95,
+    "v": 0.945,
     "fecha": "2026-12-03",
     "fuente": "yf"
    },
@@ -288,7 +288,7 @@
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 1.45,
-    "potencial": 52.63,
+    "potencial": 53.44,
     "fuente": "yf"
    },
    "notas": [
@@ -299,7 +299,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/",
      "fecha": "2026-12-03",
-     "hora": "2026-12-03T10:36+00:00"
+     "hora": "2026-12-03T10:52+00:00"
     }
    },
    "automatica": true,
@@ -373,7 +373,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
      "fecha": "2026-12-03",
-     "hora": "2026-12-03T10:36+00:00"
+     "hora": "2026-12-03T10:52+00:00"
     }
    },
    "automatica": true,
@@ -447,7 +447,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/",
      "fecha": "2026-12-03",
-     "hora": "2026-12-03T10:36+00:00"
+     "hora": "2026-12-03T10:52+00:00"
     }
    },
    "automatica": true,
