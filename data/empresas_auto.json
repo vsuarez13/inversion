@@ -1261,6 +1261,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "ES0109260531": {
+   "nombre": "Amper, S.A.",
+   "ticker": "AMP",
+   "yahoo": "AMP.MC",
+   "bolsa": "MCE",
+   "tv": "BME:AMP",
+   "pais": "Spain",
+   "divisa": "EUR",
+   "sector": "tecnologia",
+   "industria": "Information Technology Services",
+   "descripcion": "",
+   "precio": {
+    "v": 4.67,
+    "fecha": "2026-12-03",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 497.18,
+    "ev": 610.92,
+    "per_ttm": 189.75,
+    "per_fwd": 36.12,
+    "peg": 16.89,
+    "ev_ebitda": 12.82,
+    "ev_ventas": 2.54,
+    "p_ventas": 1.7,
+    "p_vc": 2.94,
+    "deuda_ebitda": 3.54,
+    "deuda_patrimonio": 1.6976,
+    "liquidez": 1.48,
+    "margen_bruto": 77.819,
+    "margen_operativo": 21.36,
+    "margen_ebitda": 29.16,
+    "margen_neto": -0.46,
+    "margen_fcf": -23.043,
+    "roe": 1.01,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": 0.73,
+    "var_52s": 28.88
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 3,
+    "objetivo": 6.3233,
+    "potencial": 35.4,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/",
+     "fecha": "2026-12-03",
+     "hora": "2026-12-03T20:16+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 235.63,
+    "cap": 497180000.0,
+    "beneficio": 2110000.0,
+    "bpa": 0.02,
+    "moneda": "EUR"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
