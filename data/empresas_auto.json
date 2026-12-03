@@ -1187,6 +1187,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "ES0171996087": {
+   "nombre": "Grifols, S.A.",
+   "ticker": "GRF",
+   "yahoo": "GRF.MC",
+   "bolsa": "MCE",
+   "tv": "BME:GRF",
+   "pais": "Spain",
+   "divisa": "EUR",
+   "sector": "salud",
+   "industria": "Drug Manufacturers - General",
+   "descripcion": "",
+   "precio": {
+    "v": 9.686,
+    "fecha": "2026-12-03",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 6510.0,
+    "ev": 17510.0,
+    "per_ttm": 16.08,
+    "per_fwd": 12.44,
+    "peg": 0.54,
+    "ev_ebitda": 10.9,
+    "ev_ventas": 2.31,
+    "p_ventas": 1.04,
+    "p_vc": 1.35,
+    "deuda_ebitda": 5.31,
+    "deuda_patrimonio": 1.1209,
+    "liquidez": 2.33,
+    "margen_bruto": 38.158,
+    "margen_operativo": 18.85,
+    "margen_ebitda": 22.895,
+    "margen_neto": 6.44,
+    "margen_fcf": 2.559,
+    "roe": 7.33,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 11.57,
+    "beta": 1.13,
+    "var_52s": 4.25
+   },
+   "analistas": {
+    "consenso": "Comprar",
+    "n": 11,
+    "objetivo": 15.0273,
+    "potencial": 55.14,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/",
+     "fecha": "2026-12-03",
+     "hora": "2026-12-03T11:05+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 13.31,
+    "cap": 6510000000.0,
+    "beneficio": 489000000.0,
+    "bpa": 0.71,
+    "moneda": "EUR"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }

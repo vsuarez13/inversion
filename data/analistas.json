@@ -542,5 +542,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/MSFT/analysis"
   }
+ },
+ "ES0171996087": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 2,
+   "buy": 5,
+   "hold": 2,
+   "sell": 1,
+   "strongSell": 1
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 2,
+    "buy": 5,
+    "hold": 2,
+    "sell": 1,
+    "strongSell": 1
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 2,
+    "buy": 6,
+    "hold": 2,
+    "sell": 1,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 2,
+    "buy": 6,
+    "hold": 2,
+    "sell": 1,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 2,
+    "buy": 6,
+    "hold": 3,
+    "sell": 1,
+    "strongSell": 0
+   }
+  ],
+  "n": 11,
+  "media": 2.18182,
+  "clave": "buy",
+  "objetivo": {
+   "media": 15.02727,
+   "alto": 23.7,
+   "bajo": 9.0,
+   "mediana": 14.5,
+   "moneda": "EUR"
+  },
+  "precio": 9.68,
+  "fecha": "2026-12-03T11:06+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/GRF.MC/analysis"
+  }
  }
 }
