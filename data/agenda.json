@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T10:58+00:00",
+ "actualizado": "2026-12-03T10:37+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,15 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
-     "resumen": "The Kissel Group CEO Mary Kissel joins Deirdre Bosa for a conversation about why Nvidia (NVDA) may not have had various measures in place to enforce export controls and indirect chip sales to China.\n\nKissel was the senior adviser to the Secretary of State under President Trump's first term.",
-     "fecha": "2026-12-01T22:08:26Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -455,9 +447,9 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 96700125050,
+     "ingresos_est": 96677730320,
      "bpa_alto": 4.97073,
-     "bpa_bajo": 4.82
+     "bpa_bajo": 4.78
     },
     {
      "tipo": "ex_dividendo",
@@ -496,7 +488,15 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
+     "resumen": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft.",
+     "fecha": "2026-12-02T22:00:11Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
