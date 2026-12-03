@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T10:52+00:00",
+ "actualizado": "2026-12-03T15:31+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -500,6 +500,83 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
+   }
+  },
+  "US3984382008": {
+   "nombre": "Grifols, S.A.",
+   "yahoo": "GIKLY",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-12-03",
+     "dividendo": 0.05
+    },
+    {
+     "tipo": "pago_dividendo",
+     "fecha": "2026-07-09",
+     "dividendo": 0.05
+    }
+   ],
+   "historico": [],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/GIKLY/"
+   }
+  },
+  "ES0171996087": {
+   "nombre": "Grifols, S.A.",
+   "yahoo": "GRF.MC",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-02-25T10:00+00:00",
+     "bpa_est": null,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 2080111000,
+     "bpa_alto": 0.2788,
+     "bpa_bajo": 0.2788
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-12-02",
+     "dividendo": 0.23
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-07-28T00:00+00:00",
+     "bpa_est": 0.24,
+     "bpa_real": 0.15,
+     "sorpresa": -38.05
+    },
+    {
+     "fecha": "2025-07-28T22:00+00:00",
+     "bpa_est": 0.24,
+     "bpa_real": 0.19,
+     "sorpresa": -18.9
+    },
+    {
+     "fecha": "2024-07-30T18:00+00:00",
+     "bpa_est": 0.14,
+     "bpa_real": 0.14,
+     "sorpresa": -1.9
+    },
+    {
+     "fecha": "2023-07-27T12:00+00:00",
+     "bpa_est": 0.13,
+     "bpa_real": 0.09,
+     "sorpresa": -29.0
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/GRF.MC/"
    }
   }
  }
