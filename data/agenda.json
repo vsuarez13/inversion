@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T15:31+00:00",
+ "actualizado": "2026-12-03T22:14+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -577,6 +577,49 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/GRF.MC/"
+   }
+  },
+  "ES0109260531": {
+   "nombre": "Amper, S.A.",
+   "yahoo": "AMP.MC",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2009-07-01",
+     "dividendo": 2.145146
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2011-03-23T00:00+00:00",
+     "bpa_est": 7.27,
+     "bpa_real": -4.75,
+     "sorpresa": -165.31
+    },
+    {
+     "fecha": "2010-11-15T13:00+00:00",
+     "bpa_est": -2.95,
+     "bpa_real": -4.32,
+     "sorpresa": -46.16
+    },
+    {
+     "fecha": "2010-07-30T17:00+00:00",
+     "bpa_est": 0.45,
+     "bpa_real": -0.66,
+     "sorpresa": -245.01
+    },
+    {
+     "fecha": "2009-11-12T08:00+00:00",
+     "bpa_est": -1.14,
+     "bpa_real": -2.95,
+     "sorpresa": -160.0
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/AMP.MC/"
    }
   }
  }
