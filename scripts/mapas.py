@@ -11,7 +11,7 @@ INDICES = {   # id de la portada -> lista de constituyentes de TradingView
     "sp500": "SYML:SP;SPX", "nasdaq100": "SYML:NASDAQ;NDX", "eurostoxx50": "SYML:TVC;SX5E", "ibex35": "SYML:BME;IBC",
     "dax": "SYML:XETR;DAX", "nikkei225": "SYML:TVC;NI225", "hangseng": "SYML:HSI;HSI",
 }
-COLS = ["name", "description", "change", "market_cap_basic", "sector", "isin", "update_mode", "close", "currency"]
+COLS = ["name", "description", "change", "market_cap_basic", "sector", "isin", "update_mode", "close", "currency", "logoid"]
 SECTORES = {
     "Electronic Technology": "Tecnología electrónica", "Technology Services": "Servicios tecnológicos", "Finance": "Finanzas",
     "Retail Trade": "Comercio minorista", "Health Technology": "Tecnologías sanitarias", "Consumer Non-Durables": "Consumo no duradero",
@@ -35,8 +35,8 @@ def pedir(lista):
         if v["change"] is None or not v["market_cap_basic"]:
             continue
         modos[v["update_mode"] or ""] = modos.get(v["update_mode"] or "", 0) + 1
-        # [ticker, nombre, variación %, capitalización (USD), sector, ISIN, símbolo TradingView]
-        filas.append([v["name"], v["description"], round(v["change"], 2), round(v["market_cap_basic"]), SECTORES.get(v["sector"], v["sector"] or "Otros"), v["isin"] or "", x["s"]])
+        # [ticker, nombre, variación %, capitalización (USD), sector, ISIN, símbolo TradingView, logo de TradingView]
+        filas.append([v["name"], v["description"], round(v["change"], 2), round(v["market_cap_basic"]), SECTORES.get(v["sector"], v["sector"] or "Otros"), v["isin"] or "", x["s"], v["logoid"] or ""])
     modo = max(modos, key=modos.get) if modos else ""
     retraso = int(modo.rsplit("_", 1)[1]) // 60 if modo.startswith("delayed") and modo.rsplit("_", 1)[1].isdigit() else 0
     return filas, retraso

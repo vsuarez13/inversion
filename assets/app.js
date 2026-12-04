@@ -208,29 +208,49 @@
     const fin = t >= 0 ? pos : neg, k = Math.abs(t) ** 0.8;
     return "rgb(" + base.map((b, n) => Math.round(b + (fin[n] - b) * k)).join(",") + ")";
   }
+  let mapaModo = (store.get("mapaModo", "legible") === "real") ? "real" : "legible", mapaZoom = 1;
   function dibujarMapa(cont, emp) {
-    const W = cont.clientWidth, H = W < 640 ? 520 : 600; cont.style.height = H + "px";
+    // «legible»: superficie según capitalización^0,6 (mismo orden, pero las pequeñas se pueden leer) y lienzo con desplazamiento;
+    // «real»: superficie proporcional a la capitalización, como TradingView; con + / − se amplía y se recorre con las barras o arrastrando.
+    const caja = cont.clientWidth || 800, movil = caja < 640, ex = mapaModo === "real" ? 1 : 0.6;
+    const pesos = emp.map((e) => Math.pow(e[3], ex)), tot = pesos.reduce((a, b) => a + b, 0), minF = Math.min(...pesos) / tot;
+    const ratio = movil ? 1.1 : 1.7, baseH = movil ? 520 : 620;
+    let area = caja * baseH;
+    if (mapaModo === "legible") area = Math.max(area, (2300 / minF) * 1.35);
+    area *= mapaZoom * mapaZoom;
+    let W = Math.max(caja, Math.sqrt(area * ratio)), H = area / W;
+    W = Math.round(W); H = Math.round(Math.max(H, 300));
     const porSector = {};
-    emp.forEach((e) => { (porSector[e[4]] = porSector[e[4]] || []).push(e); });
-    const sect = Object.entries(porSector).map(([n, l]) => [n, l.sort((a, b) => b[3] - a[3]), l.reduce((a, e) => a + e[3], 0)]).sort((a, b) => b[2] - a[2]);
+    emp.forEach((e, n) => { (porSector[e[4]] = porSector[e[4]] || []).push([e, pesos[n]]); });
+    const sect = Object.entries(porSector).map(([nom, l]) => [nom, l.sort((a, b) => b[1] - a[1]), l.reduce((a, x) => a + x[1], 0)]).sort((a, b) => b[2] - a[2]);
     const rs = squarify(sect.map((x) => x[2]), 0, 0, W, H);
-    let h = "";
+    let h = '<div class="mc-lienzo" style="width:' + W + "px;height:" + H + 'px">';
     sect.forEach(([nom, lista], k) => {
       const [x, y, w, hh] = rs[k]; if (w < 2 || hh < 2) return;
-      const cab = w > 70 && hh > 40 ? 16 : 0;
-      h += '<div class="mc-sec" style="left:' + x + "px;top:" + y + "px;width:" + w + "px;height:" + hh + 'px">' + (cab ? '<div class="mc-sec-n">' + esc(nom) + "</div>" : "");
-      const rc = squarify(lista.map((e) => e[3]), 0, cab, w, hh - cab);
-      lista.forEach((e, n) => {
-        const [ex, ey, ew, eh] = rc[n]; if (ew < 1 || eh < 1) return;
-        const area = ew * eh, fs = Math.max(9, Math.min(26, Math.sqrt(area) / 4.2));
-        const txt = ew > 34 && eh > 22 ? '<span class="t" style="font-size:' + fs.toFixed(0) + 'px">' + esc(e[0]) + "</span>" + (eh > 34 ? '<span class="c" style="font-size:' + Math.max(9, fs * 0.72).toFixed(0) + 'px">' + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " %</span>" : "") : "";
+      const cab = w > 36 && hh > 34 ? 17 : 0;
+      h += '<div class="mc-sec" style="left:' + x + "px;top:" + y + "px;width:" + w + "px;height:" + hh + 'px">' + (cab ? '<div class="mc-sec-n" title="' + esc(nom) + '">' + esc(nom) + "</div>" : "");
+      const rc = squarify(lista.map((z) => z[1]), 0, cab, w, hh - cab);
+      lista.forEach(([e], n) => {
+        const [ex_, ey, ew, eh] = rc[n]; if (ew < 1 || eh < 1) return;
+        const lado = Math.min(ew, eh), fs = Math.max(9, Math.min(30, Math.min(ew / Math.max(3, e[0].length) * 1.25, Math.sqrt(ew * eh) / 4.2)));
+        const logo = e[7] && ew >= 46 && eh >= 62 ? '<img class="lg" alt="" loading="lazy" src="https://s3-symbol-logo.tradingview.com/' + esc(e[7]) + '.svg" style="width:' + Math.round(Math.max(16, Math.min(56, lado * 0.32))) + 'px" onerror="this.remove()">' : "";
+        const tk = ew >= 22 && eh >= 13 ? '<span class="t" style="font-size:' + fs.toFixed(0) + 'px">' + esc(e[0]) + "</span>" : "";
+        const pc = ew >= 30 && eh >= 26 ? '<span class="c" style="font-size:' + Math.max(8.5, fs * 0.74).toFixed(1) + 'px">' + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " %</span>" : "";
         const enl = e[5] ? "#/empresa/" + e[5] : "https://www.tradingview.com/symbols/" + String(e[6]).replace(":", "-") + "/";
-        h += '<a class="mc-e" href="' + esc(enl) + '"' + (e[5] ? "" : ' target="_blank" rel="noopener"') + ' style="left:' + ex + "px;top:" + ey + "px;width:" + ew + "px;height:" + eh + "px;background:" + colorCambio(e[2]) +
-          '" title="' + esc(e[1] + " (" + e[0] + ") · " + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " % · " + nom) + '">' + txt + "</a>";
+        h += '<a class="mc-e" href="' + esc(enl) + '"' + (e[5] ? "" : ' target="_blank" rel="noopener"') + ' style="left:' + ex_ + "px;top:" + ey + "px;width:" + ew + "px;height:" + eh + "px;background:" + colorCambio(e[2]) +
+          '" title="' + esc(e[1] + " (" + e[0] + ") · " + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " % · " + nom) + '">' + logo + tk + pc + "</a>";
       });
       h += "</div>";
     });
-    cont.innerHTML = h;
+    cont.innerHTML = h + "</div>";
+  }
+  function arrastrable(el) {   // arrastrar con el ratón para recorrer el mapa (en móvil ya se desplaza con el dedo)
+    let x0 = 0, y0 = 0, sx = 0, sy = 0, abajo = false, movido = false;
+    el.onpointerdown = (ev) => { if (ev.pointerType !== "mouse" || ev.button !== 0) return; abajo = true; movido = false; x0 = ev.clientX; y0 = ev.clientY; sx = el.scrollLeft; sy = el.scrollTop; };
+    el.onpointermove = (ev) => { if (!abajo) return; const dx = ev.clientX - x0, dy = ev.clientY - y0; if (Math.abs(dx) + Math.abs(dy) > 5) { movido = true; el.classList.add("arrastrando"); } el.scrollLeft = sx - dx; el.scrollTop = sy - dy; };
+    const fin = () => { abajo = false; el.classList.remove("arrastrando"); };
+    el.onpointerup = fin; el.onpointerleave = fin;
+    el.addEventListener("click", (ev) => { if (movido) { ev.preventDefault(); ev.stopPropagation(); movido = false; } }, true);
   }
   function abrirMapa(id, desplazar) {
     const panel = $("#mc-panel"); if (!panel) return;
@@ -238,14 +258,25 @@
     mapaAct = id; pintarMapaChips();
     const ind = UNI.indices.find((i) => i.id === id) || {};
     panel.hidden = false;
-    panel.innerHTML = '<div class="mc-tit"><b>' + esc(ind.nombre || id) + '</b> · tamaño = capitalización · color = variación de hoy · agrupado por sectores. Pulsa una empresa para abrir su ficha.</div><div class="mc-mapa" id="mc-mapa"><p class="meta">Cargando…</p></div>' +
-      '<div class="mc-leyenda">' + [-3, -2, -1, 0, 1, 2, 3].map((v) => '<span style="background:' + colorCambio(v) + '">' + (v > 0 ? "+" : "") + v + " %</span>").join("") + '</div><p class="meta" id="mc-hora"></p>';
+    panel.innerHTML = '<div class="mc-tit"><b>' + esc(ind.nombre || id) + '</b> · color = variación de hoy · agrupado por sectores. Pulsa una empresa para abrir su ficha.</div><div class="mc-ctl"><div class="g-rangos" id="mc-modo"><button data-m="legible">Todas legibles</button><button data-m="real">Tamaño real</button></div><div class="g-rangos"><button data-z="-1" title="Alejar">−</button><button data-z="0" title="Tamaño inicial">' + "100 %" + '</button><button data-z="1" title="Acercar">+</button></div><span class="meta">Arrastra o usa las barras para recorrerlo.</span></div><div class="mc-mapa" id="mc-mapa"><p class="meta">Cargando…</p></div>' +
+      '<div class="mc-leyenda">' + [-3, -2, -1, 0, 1, 2, 3].map((v) => '<span style="background:' + colorCambio(v) + '">' + (v > 0 ? "+" : "") + v + " %</span>").join("") + '</div><p class="meta" id="mc-hora"></p><p class="meta">«Todas legibles»: cuanto más grande la empresa, más grande el recuadro, pero sin ser proporcional, para que se lean también las pequeñas. «Tamaño real»: proporcional a la capitalización, como en TradingView (acerca con + para leer las pequeñas).</p>';
     if (desplazar) setTimeout(() => $("#mapa-calor").scrollIntoView({ behavior: "smooth", block: "start" }), 50);
     datosMapas().then((d) => {
       const x = d && d.indices && d.indices[id], cont = $("#mc-mapa");
       if (!cont || mapaAct !== id) return;
       if (!x || !x.empresas || !x.empresas.length) { cont.innerHTML = '<p class="meta">Aún no hay datos de este índice.</p>'; return; }
-      dibujarMapa(cont, x.empresas);
+      const redibujar = () => {
+        dibujarMapa(cont, x.empresas);
+        document.querySelectorAll("#mc-modo button").forEach((b) => b.classList.toggle("on", b.dataset.m === mapaModo));
+        const z = $('.mc-ctl [data-z="0"]'); if (z) z.textContent = Math.round(mapaZoom * 100) + " %";
+      };
+      $(".mc-ctl").onclick = (ev) => {
+        const b = ev.target.closest("button"); if (!b) return;
+        if (b.dataset.m) { mapaModo = b.dataset.m; store.set("mapaModo", mapaModo); mapaZoom = 1; }
+        if (b.dataset.z) mapaZoom = b.dataset.z === "0" ? 1 : Math.max(1, Math.min(4, mapaZoom * (b.dataset.z === "1" ? 1.5 : 1 / 1.5)));
+        redibujar();
+      };
+      arrastrable(cont); redibujar();
       const hora = new Date(x.hora), min = Math.round((Date.now() - hora) / 60000);
       $("#mc-hora").innerHTML = x.empresas.length + " empresas · datos de las " + esc(hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(hora.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) +
         (x.retraso_min ? " (la bolsa los da con " + x.retraso_min + " min de retraso)" : "") + (min > 30 ? ' · <span class="neg">⚠ hace ' + min + " min: fuera del horario de actualización o la actualización va con retraso</span>" : "") +
@@ -253,7 +284,7 @@
     }).catch(() => { const c = $("#mc-mapa"); if (c) c.innerHTML = '<p class="meta">No se han podido cargar los datos del mapa.</p>'; });
   }
   let mcRedim = 0;
-  window.addEventListener("resize", () => { clearTimeout(mcRedim); mcRedim = setTimeout(() => { const c = $("#mc-mapa"); if (c && mapaAct && MAPAD && MAPAD.indices[mapaAct]) dibujarMapa(c, MAPAD.indices[mapaAct].empresas); }, 200); });
+  window.addEventListener("resize", () => { clearTimeout(mcRedim); mcRedim = setTimeout(() => { const c = $("#mc-mapa"); if (c && mapaAct && MAPAD && MAPAD.indices[mapaAct] && Math.abs((c._w || 0) - c.clientWidth) > 40) { c._w = c.clientWidth; dibujarMapa(c, MAPAD.indices[mapaAct].empresas); } }, 250); });
   function recientes() {
     const r = store.get("recientes", []);
     const el = $("#recientes");
