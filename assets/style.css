@@ -487,3 +487,17 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .tesis-lado li{margin:10px 0}.tesis-lado li p{margin:4px 0}
 .tesis-fuente{font-size:12.5px;margin-right:10px}
 .btn-tesis{padding:4px 10px;font-size:13px;margin-left:6px}
+/* Mapa de calor de los índices */
+.mapa-calor{margin-top:18px}
+.mc-cab{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.mc-cab h3{margin:0;font-size:16px}
+.mc-chips{display:flex;flex-wrap:wrap;gap:6px}
+.mc-chips button,.g-mapa{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.mc-chips button:hover,.g-mapa:hover{border-color:var(--ink2)}
+.mc-chips button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.g-mapa{margin:8px 0 2px;font-size:12.5px}
+.mc-panel{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 12px 4px}
+.mc-tit{font-size:13px;color:var(--ink2);margin-bottom:8px}.mc-tit b{color:var(--ink);font-size:15px}
+.mc-widget{height:560px}
+.mc-widget .tradingview-widget-container__widget{height:100%}
+@media (max-width:640px){.mc-widget{height:460px}}

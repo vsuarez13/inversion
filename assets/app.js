@@ -162,14 +162,37 @@
   function pintarIndices() {
     const cont = $("#indices");
     cont.innerHTML = UNI.indices.map((i, n) => '<article class="indice g-tarjeta" id="g-' + n + '"></article>').join("");
+    cont.onclick = (ev) => { const b = ev.target.closest("[data-mapa-ind]"); if (b) abrirMapa(b.dataset.mapaInd, true); };
+    pintarMapaChips();
     tarjetas = UNI.indices.map((i, n) => {
       const fut = modoAct === "futuro" && i.futuro;
       const etiqueta = bandera(i.pais) + " " + esc(i.nombre) + (fut ? ' <span class="fut">futuro</span>' : "");
       const idS = fut ? i.id + "_fut" : i.id;
       const g = Grafico.tarjeta($("#g-" + n), { id: idS, etiqueta, rango: rangoAct, bolsa: i.bolsa, futuro: !!fut, oficial: fut ? (i.oficial_fut || i.oficial) : i.oficial });
       Promise.all([g, avisosDe(idS)]).then(([, xs]) => { if (xs.length) $("#g-" + n).insertAdjacentHTML("beforeend", '<p class="aviso-dato peq">⚠ ' + xs.map(esc).join(" ") + "</p>"); }).catch(() => {});
+      if (MAPAS[i.id]) g.then(() => { const el = $("#g-" + n); if (el && !el.querySelector(".g-mapa")) el.insertAdjacentHTML("beforeend", '<button class="g-mapa" data-mapa-ind="' + esc(i.id) + '">▦ Mapa de calor de sus acciones</button>'); }).catch(() => {});
       return g;
     });
+  }
+  /* ---------- Mapa de calor de cada índice (widget de TradingView) ---------- */
+  // dataSource del widget «Stock Heatmap» de TradingView para cada índice de la portada
+  const MAPAS = { sp500: "SPX500", nasdaq100: "NASDAQ100", eurostoxx50: "SX5E", ibex35: "IBEX35", dax: "DAX", nikkei225: "NI225", hangseng: "HSI" };
+  let mapaAct = null;
+  function pintarMapaChips() {
+    const cont = $("#mc-chips"); if (!cont) return;
+    cont.innerHTML = UNI.indices.filter((i) => MAPAS[i.id]).map((i) => '<button data-mapa="' + esc(i.id) + '"' + (mapaAct === i.id ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" + bandera(i.pais) + " " + esc(i.nombre) + "</button>").join("");
+    cont.onclick = (ev) => { const b = ev.target.closest("[data-mapa]"); if (b) abrirMapa(b.dataset.mapa); };
+  }
+  function abrirMapa(id, desplazar) {
+    const panel = $("#mc-panel"); if (!panel) return;
+    if (mapaAct === id && !panel.hidden) { panel.hidden = true; panel.innerHTML = ""; mapaAct = null; pintarMapaChips(); return; }
+    mapaAct = id; pintarMapaChips();
+    const ind = UNI.indices.find((i) => i.id === id) || {};
+    panel.hidden = false;
+    panel.innerHTML = '<div class="mc-tit"><b>' + esc(ind.nombre || id) + '</b> · tamaño = capitalización · color = variación de hoy (%) · agrupado por sectores. Pulsa una empresa para verla en TradingView; rueda o pellizco para acercar.</div><div class="mc-widget" id="mc-widget"></div>' +
+      '<p class="meta">Datos de <a href="https://www.tradingview.com/heatmap/stock/" target="_blank" rel="noopener">TradingView</a>, con el retraso que fija cada bolsa (en Europa, normalmente 15 minutos). Variaciones en la moneda de cada bolsa: el % es el mismo en euros.</p>';
+    widget($("#mc-widget"), "embed-widget-stock-heatmap.js", { exchanges: [], dataSource: MAPAS[id], grouping: "sector", blockSize: "market_cap_basic", blockColor: "change", symbolUrl: "", hasTopBar: false, isDataSetEnabled: false, isZoomEnabled: true, hasSymbolTooltip: true, isMonoSize: false, width: "100%", height: "100%" });
+    if (desplazar) setTimeout(() => $("#mapa-calor").scrollIntoView({ behavior: "smooth", block: "start" }), 50);
   }
   function recientes() {
     const r = store.get("recientes", []);
