@@ -499,5 +499,7 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .mc-panel{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 12px 4px}
 .mc-tit{font-size:13px;color:var(--ink2);margin-bottom:8px}.mc-tit b{color:var(--ink);font-size:15px}
 .mc-widget{height:560px}
-.mc-widget .tradingview-widget-container__widget{height:100%}
+.mc-widget .tradingview-widget-container__widget{height:0}
+.mc-chips .bandera{width:18px;height:12px;vertical-align:-1px;border-radius:2px}
+.mc-chips button{display:inline-flex;align-items:center;gap:6px}
 @media (max-width:640px){.mc-widget{height:460px}}
