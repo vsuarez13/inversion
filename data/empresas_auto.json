@@ -1448,6 +1448,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US9264001028": {
+   "nombre": "Victorias Secret & Co.",
+   "ticker": "VSXY",
+   "yahoo": "VSXY",
+   "bolsa": "NYSE",
+   "tv": "VSXY",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "consumo",
+   "industria": "Apparel Retail",
+   "descripcion": "",
+   "precio": {
+    "v": 76.25,
+    "fecha": "2026-12-04",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 5530.0,
+    "ev": 8250.0,
+    "per_ttm": 14.19,
+    "per_fwd": null,
+    "peg": 0.23,
+    "ev_ebitda": 13.12,
+    "ev_ventas": 1.47,
+    "p_ventas": 0.83,
+    "p_vc": 5.6,
+    "deuda_ebitda": 3.95,
+    "deuda_patrimonio": 2.7583,
+    "liquidez": 1.36,
+    "margen_bruto": 37.771,
+    "margen_operativo": 7.48,
+    "margen_ebitda": 10.637,
+    "margen_neto": 5.47,
+    "margen_fcf": 4.87,
+    "roe": 46.9,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": 2.13,
+    "var_52s": 41.2
+   },
+   "analistas": {
+    "consenso": "Comprar",
+    "n": 11,
+    "objetivo": 96.0,
+    "potencial": 25.9,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/",
+     "fecha": "2026-12-04",
+     "hora": "2026-12-04T15:03+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 14.63,
+    "cap": 5530000000.0,
+    "beneficio": 378000000.0,
+    "bpa": 4.88,
+    "moneda": "USD"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }

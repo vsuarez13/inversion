@@ -730,5 +730,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/TSLA/analysis"
   }
+ },
+ "US9264001028": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 4,
+   "buy": 2,
+   "hold": 7,
+   "sell": 0,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 4,
+    "buy": 2,
+    "hold": 7,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 4,
+    "buy": 2,
+    "hold": 7,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 4,
+    "buy": 3,
+    "hold": 6,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 3,
+    "buy": 3,
+    "hold": 6,
+    "sell": 0,
+    "strongSell": 0
+   }
+  ],
+  "n": 11,
+  "media": 2.38462,
+  "clave": "buy",
+  "objetivo": {
+   "media": 96.0,
+   "alto": 110.0,
+   "bajo": 73.0,
+   "mediana": 100.0,
+   "moneda": "USD"
+  },
+  "precio": 76.8,
+  "fecha": "2026-12-04T15:05+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/VSXY/analysis"
+  }
  }
 }
