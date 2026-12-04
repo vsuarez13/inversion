@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:30+01:00",
+ "actualizado": "2026-12-04T16:21+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -142,6 +142,1618 @@
     "El flujo de caja libre sin anticipos: si no mejora, la caja récord es prestada.",
     "Las decisiones del nuevo Gobierno sobre gasto en defensa y los programas especiales de modernización.",
     "Cuánto crecen las ventas sin contar adquisiciones (crecimiento orgánico)."
+   ]
+  },
+  "ES0109260531": {
+   "nombre": "Amper, S.A.",
+   "fecha": "2026-12-04",
+   "resumen": "Amper está dejando de ser un grupo pequeño de energía e ingeniería para convertirse en una empresa de defensa, seguridad y comunicaciones críticas, a base de compras (Teltronic, ART) y de un plan que promete casi triplicar el EBITDA hasta 2028. El debate es si ese giro hacia un negocio más rentable compensa que hoy apenas gana dinero, quema caja, se endeuda y tiene un historial de planes estratégicos que no se cumplieron.",
+   "alcista": [
+    {
+     "titulo": "La defensa ya es el motor del beneficio operativo",
+     "texto": "En el primer semestre de 2026 la división de Defensa, Seguridad y Comunicaciones vendió 58 M€ (+27 %) con un margen EBITDA del 26 % (EBITDA es el beneficio antes de intereses, impuestos y amortizaciones; el margen es ese beneficio dividido entre las ventas), y ya aporta el 60 % del EBITDA del grupo. Su cartera de pedidos (contratos firmados pendientes de ejecutar) subió a 409 M€ desde 201,4 M€ a cierre de 2025. Además, en septiembre de 2026 ganó un contrato de 9,2 M€ con Navantia para un buque de la Armada.",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      },
+      {
+       "nombre": "Forbes España (30/09/2026)",
+       "url": "https://forbes.es/ultima-hora/1032772/amper-se-adjudica-un-contrato-con-navantia-por-92-millones-para-el-nuevo-buque-de-la-armada/"
+      }
+     ]
+    },
+    {
+     "titulo": "Márgenes al alza y guía de 2026 reiterada",
+     "texto": "En el 1S26 el EBITDA creció un 53 % hasta 24,8 M€ y el margen subió 9,9 puntos hasta el 19,6 %, aunque las ventas cayeron un 25 % por la venta de Servicios Industriales (a perímetro comparable, +25 %). La empresa mantuvo en julio su guía para 2026: ventas orgánicas de 335 M€ (+19 %), EBITDA orgánico de 55 M€ y cartera por encima de 800 M€.",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      }
+     ]
+    },
+    {
+     "titulo": "Compras a precios razonables y con socios que ponen dinero",
+     "texto": "Teltronic (radiocomunicaciones de misión crítica, EBITDA de más de 20 M€ en 2025) se cerró el 30/10/2026 por un valor de empresa inferior a 9 veces su EBITDA, y ART (radares y antidrones) se acordó el 03/12/2026 a menos de 10 veces. El EV/EBITDA (valor de empresa —capitalización más deuda neta— dividido entre EBITDA) de esas compras es inferior al de los grupos de defensa cotizados. COFIDES aportó 50 M€ por el 32 % de la filial que compra Teltronic, y los vendedores (Nazca) cobraron 44 M€ en acciones a 5,75 €, por encima de la cotización actual de 4,67 €.",
+     "fuentes": [
+      {
+       "nombre": "Press Digital (30/10/2026)",
+       "url": "https://www.pressdigital.es/articulo/politica/2026-10-30/6072470-amper-cierra-compra-teltronic-hasta-225-millones-cede-775-capital-nazca"
+      },
+      {
+       "nombre": "Presentación Junta Extraordinaria (01/10/2026)",
+       "url": "https://www.grupoamper.com/wp-content/uploads/2026/10/Presentacion_JGE-Amper_01.10.26.pdf"
+      },
+      {
+       "nombre": "Lighthouse (IEAF) · informe ART, 03/12/2026 (análisis encargado por la propia Amper)",
+       "url": "https://institutodeanalistas.com/wp-content/uploads//amp_20261203_1.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Barata frente al sector de defensa si cumple el plan 2028",
+     "texto": "El plan presentado el 26/06/2026 apunta a más de 820 M€ de ventas, más de 130 M€ de EBITDA y una cartera superior a 1.300 M€ en 2028, con la deuda por debajo de 3 veces el EBITDA. Hoy cotiza a un EV/EBITDA de 12,2 veces, frente a 21,6 veces de media de las empresas europeas de aeroespacial y defensa según Damodaran; Lighthouse sitúa el múltiplo en 10,4 veces el EBITDA recurrente de 2028 y cita a los comparables de defensa en 14–15 veces.",
+     "fuentes": [
+      {
+       "nombre": "Quartr · resumen Capital Markets Day (26/06/2026)",
+       "url": "https://quartr.com/events/amper-s-a-amp-cmd-2026_F1H0Riar"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · múltiplos por industria, Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Lighthouse (IEAF) · informe ART, 03/12/2026 (análisis encargado por la propia Amper)",
+       "url": "https://institutodeanalistas.com/wp-content/uploads//amp_20261203_1.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Los pocos analistas que la cubren ven recorrido",
+     "texto": "Los 3 analistas recogidos por Yahoo recomiendan comprar (1 compra fuerte y 2 compra) y su precio objetivo medio es de 6,32 € (entre 6,07 € y 6,50 €), un 35 % por encima de los 4,67 €. Renta 4 fijó en julio un objetivo de 6,00 €. Ojo: son muy pocos analistas y uno de los informes (Lighthouse) está pagado por la empresa.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMP.MC/analysis"
+      },
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Hoy apenas gana dinero: múltiplos de beneficio muy altos",
+     "texto": "El PER (precio dividido entre el beneficio por acción) de los últimos 12 meses es de 191 veces y el esperado de 36 veces, frente a 19,4 veces de media en la industria europea de equipos de telecomunicaciones de Damodaran, donde la ficha la encuadra. El beneficio neto del 1S26 fue de solo 1,0 M€ (4,3 M€ un año antes), y el margen neto de los últimos 12 meses es negativo (−0,46 %). Pagar 2,4 veces las ventas (EV/ventas) cuando el sector europeo cotiza a 1,4 veces exige que el plan se cumpla.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/"
+      },
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · múltiplos por industria, Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Quema caja y la deuda sube",
+     "texto": "El flujo de caja libre (dinero que queda tras inversiones y circulante) es negativo: un −23 % de las ventas en los últimos 12 meses. La deuda neta pasó de 82,1 M€ en diciembre de 2025 a 135,2 M€ en junio de 2026, y Lighthouse prevé flujo de caja libre recurrente de −43,1 M€ en 2026 y −54,7 M€ en 2027, con la deuda neta en 3,6 veces el EBITDA recurrente en 2027, por encima del límite de 3 veces que se fija la propia empresa. Yahoo ya da una deuda/EBITDA de 3,5 veces.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/"
+      },
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      },
+      {
+       "nombre": "Lighthouse (IEAF) · informe ART, 03/12/2026 (análisis encargado por la propia Amper)",
+       "url": "https://institutodeanalistas.com/wp-content/uploads//amp_20261203_1.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Calidad del EBITDA y beneficio repartido con socios",
+     "texto": "Parte del EBITDA son «activaciones» (gastos de desarrollo que se contabilizan como inversión en lugar de como gasto): Lighthouse estima 54,6 M€ de EBITDA total en 2026 pero solo 40,6 M€ recurrente, con un margen del 12,1 %. Además, COFIDES tiene el 32 % de la filial dueña de Teltronic y entra con un 30 % en Windwaves, y Hyperion tendrá casi el 30 % de ART: una parte creciente del beneficio no será de los accionistas de Amper.",
+     "fuentes": [
+      {
+       "nombre": "Lighthouse (IEAF) · informe ART, 03/12/2026 (análisis encargado por la propia Amper)",
+       "url": "https://institutodeanalistas.com/wp-content/uploads//amp_20261203_1.pdf"
+      },
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      },
+      {
+       "nombre": "Merca2 (28/10/2026)",
+       "url": "https://www.merca2.es/2026/10/28/amper-cofides-teltronic-50-millones-2486319/"
+      }
+     ]
+    },
+    {
+     "titulo": "Historial de planes incumplidos y dilución",
+     "texto": "En mayo de 2023 Amper prometió más de 1.000 M€ de ventas y 123 M€ de EBITDA para 2026; su guía actual para 2026 es de 335 M€ y 55 M€. Antes, en 2020, había proyectado 700 M€ de ventas en 2024. Entretanto ha ampliado capital (77,2 M€ en julio de 2025), emitido 7,65 millones de acciones para pagar Teltronic y aprobado un plan de incentivos de hasta 1,88 millones de acciones para directivos, lo que reparte el beneficio entre más títulos.",
+     "fuentes": [
+      {
+       "nombre": "El Español (10/05/2023)",
+       "url": "https://www.elespanol.com/invertia/empresas/tecnologia/20230510/amper-invertira-millones-proximos-espera-superar-ingresos/762673783_0.html"
+      },
+      {
+       "nombre": "El Español · ficha de Amper (noticias)",
+       "url": "https://www.elespanol.com/invertia/mercados/indices/mercado-continuo/amper/"
+      },
+      {
+       "nombre": "Rankia (resultados 2025, 05/03/2026)",
+       "url": "https://www.rankia.com/foros/bolsa/temas/2063802-amper-amp-seguimiento-accion?page=284"
+      },
+      {
+       "nombre": "Presentación Junta Extraordinaria (01/10/2026)",
+       "url": "https://www.grupoamper.com/wp-content/uploads/2026/10/Presentacion_JGE-Amper_01.10.26.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "La energía se encoge y todo depende del gasto público",
+     "texto": "Las ventas de Energía cayeron un 52 % en 2025 (de 335 M€ a 161 M€) por retrasos y cancelaciones en eólica marina, y su cartera bajó de 494 M€ en diciembre de 2025 a 267 M€ en junio de 2026, hasta el punto de que la cartera total retrocedió a 676 M€ (695 M€ a cierre de 2025). El negocio que crece, defensa y seguridad, depende sobre todo de contratos del Estado (Ministerio de Defensa, Navantia, gobiernos autonómicos), sujetos a presupuestos y decisiones políticas.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (05/03/2026)",
+       "url": "https://www.merca2.es/2026/03/05/amper-peor-energia-margenes-2357454/"
+      },
+      {
+       "nombre": "Renta 4 · análisis resultados 1S26 (31/07/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/grupo-amper-buena-evolucion-operativa-en-1s26-anuncios-de-operaciones-inorganicas-y-acuerdos-recogidos-en-el-plan-estrategico-26-28"
+      },
+      {
+       "nombre": "Grupo Amper · sala de prensa (sept.–dic. 2026)",
+       "url": "https://www.grupoamper.com/sala-de-prensa/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de 2026 (previsiblemente a finales de febrero o principios de marzo de 2027, Amper solo publica cuentas semestrales): si alcanza los 335 M€ de ventas orgánicas, 55 M€ de EBITDA orgánico y más de 800 M€ de cartera que prometió.",
+    "Deuda neta/EBITDA al cierre de 2026 con Teltronic ya consolidada: la guía es 3,0 veces y el plan pide no superarla; por encima confirmaría el riesgo financiero.",
+    "Flujo de caja libre: si deja de ser negativo o si la empresa necesita otra ampliación de capital para financiar las compras pendientes (quedan entre 0 y 1 operaciones de las 3–5 previstas, más el earn-out de hasta 45 M€ de Teltronic).",
+    "Cierre de la compra de ART tras las autorizaciones administrativas pendientes y primeros resultados de Teltronic dentro del grupo (EBITDA de más de 20 M€ en 2025).",
+    "Evolución de la cartera de Energía (267 M€ en junio de 2026) y de nuevos contratos de defensa vinculados a los programas de modernización del Ministerio."
+   ]
+  },
+  "US88160R1014": {
+   "nombre": "Tesla, Inc.",
+   "fecha": "2026-12-04",
+   "resumen": "Tesla vende hoy coches y baterías con beneficios menguantes, pero la bolsa la valora como si ya fuera una empresa de robotaxis, robots humanoides e inteligencia artificial. El debate es si esas apuestas (y una posible fusión con SpaceX) llegarán a tiempo y a escala suficiente para justificar un precio de más de 170 veces el beneficio esperado, o si el negocio actual, con margen y caja a la baja, pesa más.",
+   "alcista": [
+    {
+     "titulo": "El software de conducción empieza a ser un negocio propio",
+     "texto": "En el tercer trimestre de 2026 Tesla tenía 1,74 millones de suscripciones activas a FSD (su sistema de conducción asistida), un 67 % más que un año antes, y más del 75 % de los coches nuevos entregados en Norteamérica lo llevaban. Desde el 3 de septiembre el Cybercab (su taxi sin volante) da viajes en Austin, y el 9 de noviembre el servicio Robotaxi sin conductor llegó a San Antonio, su octava ciudad, con una zona de unas 274 millas cuadradas (unos 710 km²). Son ingresos recurrentes de software, con mucho más margen que vender coches.",
+     "fuentes": [
+      {
+       "nombre": "Drive Tesla Canada (resultados 3T 2026)",
+       "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+      },
+      {
+       "nombre": "Electrek (Robotaxi en San Antonio, 09/11/2026)",
+       "url": "https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/"
+      }
+     ]
+    },
+    {
+     "titulo": "Los márgenes del coche se recuperan y Europa vuelve a crecer",
+     "texto": "El margen bruto (lo que queda de cada dólar vendido tras pagar el coste de fabricar) subió al 19,6 % en el 3T 2026, frente al 18,0 % un año antes y el 16,8 % del trimestre anterior; en automoción sin créditos regulatorios pasó del 15,4 % al 18,1 %. Los servicios crecieron un 33 % hasta 4.610 M$. En Europa, tras un 2025 muy malo, las matriculaciones de octubre subieron un 76,6 % (12.116 coches) y en lo que va de año un 51,1 %. Tesla dice que lo que limita sus ventas es la falta de baterías, no la demanda.",
+     "fuentes": [
+      {
+       "nombre": "Electrek (resultados 3T 2026, 21/10/2026)",
+       "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+      },
+      {
+       "nombre": "Drive Tesla Canada (matriculaciones ACEA octubre 2026)",
+       "url": "https://driveteslacanada.ca/news/tesla-acea-october-2026-registrations/"
+      }
+     ]
+    },
+    {
+     "titulo": "Un balance con mucha caja para financiar las apuestas",
+     "texto": "A 30/09/2026 tenía 45.447 M$ en caja e inversiones a corto plazo frente a 9.523 M$ de deuda y arrendamientos financieros. Su deuda/EBITDA (años de beneficio operativo antes de amortizaciones que harían falta para pagar la deuda) es de 1,61 veces, frente a 8,79 veces de media en el sector del automóvil en EE. UU. según Damodaran. Aun invirtiendo 4.730 M$ en el trimestre, generó 1.530 M$ de flujo de caja libre (caja que queda tras pagar operaciones e inversiones).",
+     "fuentes": [
+      {
+       "nombre": "SEC · Formulario 10-Q de Tesla, 3T 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por industria (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Electrek (resultados 3T 2026, 21/10/2026)",
+       "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+      }
+     ]
+    },
+    {
+     "titulo": "Más negocios que coches: energía, robots y camiones",
+     "texto": "La división de energía (baterías Megapack) tuvo un margen bruto del 33 % en el 3T 2026 y fue el 22 % del beneficio bruto de 2025; su nueva Megafactory de Texas, con 50 GWh de capacidad prevista, ya produce. En octubre empezó la producción del robot Optimus en una línea de Fremont pensada para 1 millón de unidades al año, y el camión Semi ya está en producción en volumen en Nevada. Si alguno escala, el valor de Tesla dejaría de depender solo de vender coches.",
+     "fuentes": [
+      {
+       "nombre": "Drive Tesla Canada (resultados 3T 2026)",
+       "url": "https://driveteslacanada.ca/news/tesla-q3-2026-earnings-results/"
+      },
+      {
+       "nombre": "Not a Tesla App (Optimus, 22/10/2026)",
+       "url": "https://notateslaapp.com/news/4866/tesla-officially-begins-optimus-robot-production"
+      },
+      {
+       "nombre": "TIKR (05/11/2026)",
+       "url": "https://www.tikr.com/blog/tesla-sinks-12-spacex-down-9-as-midterm-sweep-puts-merger-on-a-much-tougher-regulatory-roadmap"
+      }
+     ]
+    },
+    {
+     "titulo": "Una posible fusión con SpaceX y analistas mayoritariamente positivos",
+     "texto": "Según CNBC (03/12/2026), los comités especiales de Tesla y SpaceX quieren cerrar un acuerdo de fusión antes de Navidad, probablemente pagado en acciones. SpaceX, que cotiza desde junio, aumentó sus ingresos un 161 % en el 3T hasta 14.600 M$, y los accionistas de Tesla ganarían exposición a ese crecimiento (lanzadores, satélites, IA). De 45 recomendaciones de analistas en Yahoo, 22 son de compra o compra fuerte y solo 1 de venta; el precio objetivo mediano es de 443,50 $, un 4 % sobre los 424,76 $ actuales.",
+     "fuentes": [
+      {
+       "nombre": "TeslaNorth (informe de CNBC, 03/12/2026)",
+       "url": "https://teslanorth.com/2026/12/03/tesla-spacex-merger-christmas-report/"
+      },
+      {
+       "nombre": "TIKR (23/11/2026)",
+       "url": "https://www.tikr.com/blog/tesla-bulls-banking-on-spacex-dont-get-the-dilution-math-says-gary-black-tesla-trades-at-3-4x-spacexs-2027-multiple"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TSLA/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Una valoración muy por encima del sector",
+     "texto": "Cotiza a un PER (precio entre beneficio por acción) de 466,6 veces el beneficio de los últimos 12 meses y 178,4 veces el esperado, y a un EV/EBITDA (valor de empresa entre beneficio operativo antes de amortizaciones) de 173,4 veces. La media de los fabricantes de coches de EE. UU. según Damodaran es de 49 veces de PER esperado y 47,8 veces de EV/EBITDA. Su PEG (PER dividido entre el crecimiento esperado del beneficio) es de 41,85: se paga muchísimo por cada punto de crecimiento. El precio objetivo medio de los analistas (421,98 $) ya está por debajo de la cotización (424,76 $).",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por industria (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TSLA/analysis"
+      }
+     ]
+    },
+    {
+     "titulo": "El negocio actual gana cada vez menos",
+     "texto": "En el 3T 2026 los ingresos se quedaron planos (28.046 M$), el beneficio operativo cayó un 56 % hasta 718 M$ (margen operativo del 2,6 %, frente al 5,8 % un año antes) y el beneficio neto un 43 %, hasta 787 M$. Los gastos operativos subieron un 39 % (I+D +69 %) y la remuneración en acciones casi se duplicó hasta 1.170 M$. Las entregas bajaron un 2,1 % y la energía facturó un 16 % menos. En 2025 los ingresos ya cayeron por segundo año seguido (94.800 M$) y el beneficio neto un 46 %.",
+     "fuentes": [
+      {
+       "nombre": "Electrek (resultados 3T 2026, 21/10/2026)",
+       "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+      },
+      {
+       "nombre": "SEC · Formulario 10-Q de Tesla, 3T 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm"
+      },
+      {
+       "nombre": "Electrek (proxy de la junta 2026, 19/10/2026)",
+       "url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/"
+      }
+     ]
+    },
+    {
+     "titulo": "Inversión disparada y caja que se estrecha; adiós a los créditos regulatorios",
+     "texto": "Tesla invirtió 13.010 M$ en los nueve primeros meses de 2026 y su previsión de más de 25.000 M$ en el año implica unos 12.000 M$ solo en el cuarto trimestre. Su flujo de caja libre del 3T (1.530 M$) fue un 62 % menor que un año antes, y en el 2T fue negativo (−1.090 M$). Además, los créditos regulatorios (derechos de emisión que vendía a otros fabricantes, casi puro beneficio) cayeron a 113 M$ desde 417 M$, y el 10-Q advierte de que cambios regulatorios han restringido esos programas.",
+     "fuentes": [
+      {
+       "nombre": "Electrek (resultados 3T 2026, 21/10/2026)",
+       "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+      },
+      {
+       "nombre": "SEC · Formulario 10-Q de Tesla, 3T 2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "La autonomía y los robots llegan más tarde y bajo lupa",
+     "texto": "El FSD sin supervisión para clientes se ha retrasado al 2T 2027 y limitado a zonas de Robotaxi. En noviembre un rastreador independiente contaba 666 robotaxis de Tesla frente a más de 4.000 coches sin conductor de Waymo. El regulador de tráfico de EE. UU. (NHTSA) elevó en marzo de 2026 a análisis de ingeniería —el último paso antes de pedir una revisión obligatoria (recall)— su investigación del FSD con poca visibilidad, que afecta a unos 3,2 millones de coches. Y Optimus no llegará a clientes externos hasta finales de 2027, según Musk.",
+     "fuentes": [
+      {
+       "nombre": "Electrek (resultados 3T 2026, 21/10/2026)",
+       "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/"
+      },
+      {
+       "nombre": "Electrek (Robotaxi en San Antonio, 09/11/2026)",
+       "url": "https://electrek.co/2026/11/09/tesla-robotaxi-san-antonio-launch-geofence/"
+      },
+      {
+       "nombre": "Electrek (investigación NHTSA, 19/03/2026)",
+       "url": "https://electrek.co/2026/03/19/nhtsa-upgrades-tesla-fsd-visibility-investigation-3-2-million-vehicles/"
+      },
+      {
+       "nombre": "Not a Tesla App (Optimus, 22/10/2026)",
+       "url": "https://notateslaapp.com/news/4866/tesla-officially-begins-optimus-robot-production"
+      }
+     ]
+    },
+    {
+     "titulo": "Fusión con SpaceX: dilución, conflictos de interés y competencia china",
+     "texto": "Tesla cotiza a unas 160 veces el beneficio esperado de 2027 frente a unas 47 veces de SpaceX; en una fusión en acciones el accionista de Tesla cambiaría una acción cara por otra más barata, lo que puede diluir (repartir entre más acciones) su parte del beneficio. Musk tiene un 20 % de Tesla y controla el 85 % del voto de SpaceX, y 3 de los 9 consejeros de Tesla tienen vínculos con SpaceX. Mientras, en el coche, BYD matriculó en Europa en octubre más del triple que Tesla (38.755 frente a 12.116 unidades).",
+     "fuentes": [
+      {
+       "nombre": "TIKR (23/11/2026)",
+       "url": "https://www.tikr.com/blog/tesla-bulls-banking-on-spacex-dont-get-the-dilution-math-says-gary-black-tesla-trades-at-3-4x-spacexs-2027-multiple"
+      },
+      {
+       "nombre": "Electrek (proxy de la junta 2026, 19/10/2026)",
+       "url": "https://electrek.co/2026/10/19/tesla-tsla-proxy-annual-meeting-spacex-merger/"
+      },
+      {
+       "nombre": "Drive Tesla Canada (matriculaciones ACEA octubre 2026)",
+       "url": "https://driveteslacanada.ca/news/tesla-acea-october-2026-registrations/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Si antes de Navidad de 2026 se anuncia la fusión con SpaceX: la ecuación de canje (cuántas acciones de SpaceX por cada una de Tesla), si la votan los accionistas y qué opina el comité independiente.",
+    "Entregas del cuarto trimestre (a primeros de enero de 2027) y resultados anuales (finales de enero): si el margen operativo se aleja del 2,6 % y si la caja libre aguanta la inversión de más de 25.000 M$ prevista para 2026.",
+    "Crecimiento real de la flota Robotaxi (número de coches sin conductor frente a Waymo) y si el FSD sin supervisión llega a clientes en el 2T 2027 como se ha prometido.",
+    "Desenlace de la investigación de la NHTSA sobre el FSD con poca visibilidad: cierre o revisión obligatoria (recall) de unos 3,2 millones de coches.",
+    "Ritmo de producción de Optimus y llegada del chip AI5 (previsto hacia abril de 2027), clave para los robots y la conducción autónoma."
+   ]
+  },
+  "IE000W8WMSL2": {
+   "nombre": "WisdomTree Quantum Computing UCITS ETF",
+   "fecha": "2026-12-04",
+   "resumen": "Este ETF replica el índice WisdomTree Classiq Quantum Computing: unas 48 empresas de computación cuántica, desde especialistas puras (IonQ, D-Wave, Quantinuum, Rigetti) hasta gigantes que tienen un área cuántica (IBM, Fujitsu, Intel, Alphabet). El debate es si los ingresos del sector, que empiezan a crecer de verdad, y los avances técnicos justifican unas valoraciones todavía muy altas, en una tecnología cuya utilidad comercial amplia probablemente no llegue antes de 2029–2030.",
+   "alcista": [
+    {
+     "titulo": "Los ingresos de las empresas líderes ya crecen con fuerza",
+     "texto": "IonQ, primera posición del ETF (6,23 %), facturó 173,8 M$ en el tercer trimestre de 2026 (+336 % interanual), subió su previsión anual a 505–515 M$ y tiene una cartera de pedidos contratados de 1.200 M$. Quantinuum (5,07 %) creció un 233 % en el mismo trimestre, elevó su previsión de 2026 a 31–34 M$ y aspira a más que duplicar ingresos en 2027. Para un sector que hace dos años vivía casi solo de subvenciones, son cifras de negocio real.",
+     "fuentes": [
+      {
+       "nombre": "IonQ · resultados 3T 2026 (05/11/2026)",
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"
+      },
+      {
+       "nombre": "Quantum Computing Report · resultados 3T 2026 de Quantinuum (07/11/2026)",
+       "url": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/"
+      },
+      {
+       "nombre": "WisdomTree · ficha del ETF (03/12/2026)",
+       "url": "https://www.wisdomtree.com/gb/products/equities/wisdomtree-quantum-computing-ucits-etf---usd-acc"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucho dinero entrando y un mercado que se prevé enorme",
+     "texto": "Según McKinsey, las start-ups cuánticas captaron 12.600 M$ en 2025 (6,3 veces más que en 2024) y los ingresos de las empresas de computación cuántica superaron los 1.000 M$, con potencial de llegar a 4.400 M$ en 2028 y a 43.000–71.000 M$ en 2035. Gartner afirma que «ha llegado la era de la ventaja cuántica temprana» (cuando un ordenador cuántico resuelve algo mejor que uno clásico) y prevé que el mercado supere los 1.000 M$ en 2027.",
+     "fuentes": [
+      {
+       "nombre": "McKinsey · Quantum Technology Monitor 2026 (28/04/2026)",
+       "url": "https://www.mckinsey.com/capabilities/mckinsey-technology/our-insights/mckinsey-quantum-technology-monitor-2026-a-commercial-tipping-point"
+      },
+      {
+       "nombre": "Gartner · previsión de ingresos (08/10/2026)",
+       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-08-gartner-says-global-quantum-computing-revenue-will-reach-over-us-dollars-1-billion-in-2027"
+      }
+     ]
+    },
+    {
+     "titulo": "La tecnología avanza con hojas de ruta y fechas concretas",
+     "texto": "Un cúbit es la unidad básica de información cuántica; un «cúbit lógico» agrupa muchos cúbits físicos para corregir errores, y es lo que hace falta para cálculos útiles. El 11/11/2026 IBM presentó Nighthawk r3, de 520 cúbits, planea un sistema de 1.040 cúbits en 2027 y mantiene para 2029 Starling, su primer ordenador tolerante a fallos (capaz de corregir sus propios errores). Quantinuum logró en octubre una fidelidad lógica del 99,9995 % y prevé entregar Sol, con 100 cúbits lógicos, en el segundo semestre de 2027.",
+     "fuentes": [
+      {
+       "nombre": "American Bazaar · hoja de ruta de IBM (12/11/2026)",
+       "url": "https://americanbazaaronline.com/2026/11/12/ibm-expands-quantum-roadmap-with-520-qubit-nighthawk-processor-492207/"
+      },
+      {
+       "nombre": "Quantum Computing Report · resultados 3T 2026 de Quantinuum (07/11/2026)",
+       "url": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/"
+      }
+     ]
+    },
+    {
+     "titulo": "Un índice diversificado que amortigua los batacazos",
+     "texto": "El índice puntúa a cada empresa según su «relevancia cuántica» y la clasifica como pura o diversificada, lo que reparte el peso entre unas 48 compañías (las 10 mayores suman alrededor del 42–47 %). Junto a las puras incluye a IBM, Fujitsu, Intel o Alphabet, con negocios rentables. Por eso, mientras IonQ cae un 44 % en 2026 y D-Wave llegó a caer un 66 %, el ETF sube un 17,6 % en el año, según justETF.",
+     "fuentes": [
+      {
+       "nombre": "WisdomTree · nota de lanzamiento (02/09/2025)",
+       "url": "https://www.wisdomtree.com/gb/press-room/wisdomtree-launches-quantum-computing-ucits-etf"
+      },
+      {
+       "nombre": "justETF · ficha del ETF (consulta 04/12/2026)",
+       "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000W8WMSL2"
+      },
+      {
+       "nombre": "TIKR · IonQ en 2026 (29/11/2026)",
+       "url": "https://www.tikr.com/blog/ionq-is-down-50-in-2026-but-2027-superion-capacity-is-sold-out-dead-money-or-due-for-a-bounce"
+      },
+      {
+       "nombre": "Webull News · resultados de D-Wave (16/11/2026)",
+       "url": "https://www.webull.com/news/15934762619880448"
+      }
+     ]
+    },
+    {
+     "titulo": "Valoraciones más bajas tras la corrección y mucha caja para aguantar",
+     "texto": "Tras la caída, IonQ cotizaba el 23/11/2026 a unas 12 veces sus ventas previstas para los próximos 12 meses (precio/ventas: cuánto paga el mercado por cada dólar de ventas), frente a una media de 112 veces en cinco años. Además, las líderes tienen colchón: IonQ, 3.700 M$ de caja tras su ampliación de octubre; Quantinuum, 1.940 M$; D-Wave, 503 M$. Eso les permite financiar años de investigación sin depender del mercado. Y NVIDIA se ha implicado: Infleqtion instala un ordenador cuántico en su centro de investigación.",
+     "fuentes": [
+      {
+       "nombre": "TIKR · IonQ en 2026 (29/11/2026)",
+       "url": "https://www.tikr.com/blog/ionq-is-down-50-in-2026-but-2027-superion-capacity-is-sold-out-dead-money-or-due-for-a-bounce"
+      },
+      {
+       "nombre": "IonQ · resultados 3T 2026 (05/11/2026)",
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"
+      },
+      {
+       "nombre": "Quantum Computing Report · resultados 3T 2026 de Quantinuum (07/11/2026)",
+       "url": "https://quantumcomputingreport.com/quantinuum-reports-q3-2026-results-revenue-soars-233-to-9-1m-full-year-outlook-raised-and-back-to-back-logical-fidelity-records/"
+      },
+      {
+       "nombre": "Webull News · resultados de D-Wave (16/11/2026)",
+       "url": "https://www.webull.com/news/15934762619880448"
+      },
+      {
+       "nombre": "TIKR · rebote del sector (01/12/2026)",
+       "url": "https://www.tikr.com/blog/rigetti-soars-11-d-wave-up-9-as-quantum-stocks-extend-rebound-in-tech-rally"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Las especialistas puras siguen carísimas",
+     "texto": "Quantinuum valía unos 10.800 M$ en noviembre de 2026: restando su caja, unas 260–285 veces sus ventas previstas para 2026. Finimize sitúa a IonQ cerca de 40 veces sus ventas pasadas y a D-Wave cerca de 667 veces. Con esos múltiplos el precio descuenta años de crecimiento perfecto; cualquier retraso técnico o comercial puede provocar caídas fuertes.",
+     "fuentes": [
+      {
+       "nombre": "Finimize · valoración de Quantinuum (11/11/2026)",
+       "url": "https://finimize.com/content/qnt-asset-snapshot"
+      }
+     ]
+    },
+    {
+     "titulo": "Ingresos pequeños, de menor calidad de lo que parece, y grandes pérdidas",
+     "texto": "Casi la mitad de los ingresos trimestrales de IonQ (83,5 M$ de 173,8 M$) procede de la fundición de chips SkyWater, comprada este año, no de la computación cuántica; su pérdida operativa fue de 433 M$, y el beneficio neto que publicó se debe a una ganancia contable de unos 896 M$ por warrants (derechos para comprar acciones). Rigetti ingresó solo 1,41 M$ (−27,5 %), y D-Wave vio caer sus pedidos un 19 % y su margen bruto del 71,4 % al 52,9 %.",
+     "fuentes": [
+      {
+       "nombre": "IonQ · resultados 3T 2026 (05/11/2026)",
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"
+      },
+      {
+       "nombre": "Webull News · resultados de D-Wave (16/11/2026)",
+       "url": "https://www.webull.com/news/15934762619880448"
+      }
+     ]
+    },
+    {
+     "titulo": "La utilidad práctica todavía está lejos",
+     "texto": "Gartner prevé que todo el mercado mundial de computación cuántica facture solo 869,9 M$ en 2026, y avisa de que la computación tolerante a fallos seguirá en fase de I+D para IA hasta 2030. Ninguna prueba revisada por expertos muestra ventaja cuántica en un trabajo real de IA. Rigetti reconoce una fidelidad del 99,1 % en sus puertas de dos cúbits frente al 99,9 % que necesita, una meta que se pone a tres años.",
+     "fuentes": [
+      {
+       "nombre": "Gartner · previsión de ingresos (08/10/2026)",
+       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-08-gartner-says-global-quantum-computing-revenue-will-reach-over-us-dollars-1-billion-in-2027"
+      },
+      {
+       "nombre": "Gartner · cuántica e IA (04/08/2026)",
+       "url": "https://gartner.com/en/newsroom/press-releases/2026-08-04-gartner-predicts-enterprise-ai-workloads-at-scale-will-not-run-on-quantum-hardware-through-2028"
+      },
+      {
+       "nombre": "The Motley Fool · Rigetti (07/11/2026)",
+       "url": "https://www.fool.com/investing/2026/11/07/where-will-rigetti-computing-stock-be-in-3-years/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dilución y criba: muchas empresas no sobrevivirán",
+     "texto": "Para financiarse, el sector emite acciones, lo que reduce la parte de cada accionista (dilución): IonQ hizo una ampliación de 2.000 M$ en octubre de 2026 y el posible apoyo de 100 M$ del Departamento de Comercio de EE. UU. a Rigetti implicaría darle una participación. Gartner calcula que más de la mitad de las 200–300 start-ups cuánticas cerrarán antes de 2030, y que el mercado rechazará las tecnologías de cúbit que no lleguen a la tolerancia a fallos: el ETF puede llevar en cartera a perdedores de esa carrera.",
+     "fuentes": [
+      {
+       "nombre": "IonQ · resultados 3T 2026 (05/11/2026)",
+       "url": "https://investors.ionq.com/news/news-details/2026/IonQ-Announces-Record-3Q26-Revenues-and-Raises-FY2026-Guidance-to-505---515-Million-as-Backlog-Grows-to-1-2-Billion/"
+      },
+      {
+       "nombre": "The Motley Fool · Rigetti (07/11/2026)",
+       "url": "https://www.fool.com/investing/2026/11/07/where-will-rigetti-computing-stock-be-in-3-years/"
+      },
+      {
+       "nombre": "Gartner · previsión de ingresos (08/10/2026)",
+       "url": "https://www.gartner.com/en/newsroom/press-releases/2026-10-08-gartner-says-global-quantum-computing-revenue-will-reach-over-us-dollars-1-billion-in-2027"
+      },
+      {
+       "nombre": "The Register (08/10/2026)",
+       "url": "https://theregister.com/systems/2026/10/08/too-many-quantum-startups-too-little-money-to-keep-them-alive/5302025"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucha volatilidad, dependencia del sentimiento y riesgo de divisa",
+     "texto": "La volatilidad del ETF a un año es del 40,6 % y su máxima caída desde el lanzamiento llega al −43,7 %. Las acciones se mueven por noticias ajenas: el 23/11/2026 Rigetti, IonQ y D-Wave subieron un 12–13 % solo por la vuelta de Jensen Huang a NVIDIA. Un 61 % está en EE. UU. y el fondo es en dólares sin cubrir, así que la cotización en euros también depende del tipo de cambio. Su TER (coste anual) es del 0,50 % y su patrimonio, unos 330 M$, es modesto.",
+     "fuentes": [
+      {
+       "nombre": "justETF · ficha del ETF (consulta 04/12/2026)",
+       "url": "https://www.justetf.com/en/etf-profile.html?isin=IE000W8WMSL2"
+      },
+      {
+       "nombre": "eWeek · subidas tras la vuelta de Jensen Huang (nov. 2026)",
+       "url": "https://www.eweek.com/news/quantum-stocks-jensen-huang-nvidia-return/"
+      },
+      {
+       "nombre": "WisdomTree · ficha del ETF (03/12/2026)",
+       "url": "https://www.wisdomtree.com/gb/products/equities/wisdomtree-quantum-computing-ucits-etf---usd-acc"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de IonQ (previstos para febrero de 2027): si cumple la guía de 505–515 M$ y cuánto crece la parte cuántica sin contar SkyWater.",
+    "Quantinuum: integración de Sol en el primer trimestre de 2027, entrega en el segundo semestre y si cumple su objetivo de duplicar ingresos en 2027.",
+    "IBM: el sistema de 1.040 cúbits previsto para 2027 y los avances hacia Starling (2029); medir el progreso en cúbits lógicos con baja tasa de error, no en cúbits físicos.",
+    "Pedidos (bookings) de D-Wave y Rigetti en los próximos trimestres, y nuevas ampliaciones de capital que diluyan a los accionistas.",
+    "Si el mercado total alcanza los 1.100 M$ que Gartner prevé para 2027 y cómo evolucionan el patrimonio del ETF (unos 330 M$ a 03/12/2026) y el tipo de cambio euro/dólar."
+   ]
+  },
+  "ES0171996087": {
+   "nombre": "Grifols, S.A.",
+   "fecha": "2026-12-04",
+   "resumen": "Grifols, líder mundial en medicamentos derivados del plasma sanguíneo, crece en inmunoglobulinas, ha recuperado beneficios y lleva dos años reduciendo deuda, pero cotiza cerca de mínimos tras la crisis de 2024. El debate es si el descuento frente al sector y la posible salida a bolsa de su negocio en EE. UU. compensan una deuda todavía alta, la salida por sorpresa de su consejero delegado y varios riesgos operativos (albúmina en China, Canadá, ensayo SPARTA).",
+   "alcista": [
+    {
+     "titulo": "Tercer trimestre mejor de lo esperado gracias a las inmunoglobulinas",
+     "texto": "En el 3T 2026 ingresó 2.040 M€ (+8,4 % a tipo de cambio constante), por encima de los 1.980 M€ que esperaba el consenso de analistas. Las inmunoglobulinas (anticuerpos extraídos del plasma, su producto principal) crecieron un 12,3 % en nueve meses y las de vía subcutánea un 40,3 % en el trimestre. El margen EBITDA ajustado (beneficio operativo antes de amortizaciones sobre ventas) subió al 26,4 % y el beneficio neto de nueve meses llegó a 390 M€ (+28,4 %).",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Finviz · Grifols supera previsiones del 3T (03/11/2026)",
+       "url": "https://finviz.com/news/413981/grifols-beats-q3-revenue-forecasts-as-immunoglobulin-demand-supports-profit-growth"
+      }
+     ]
+    },
+    {
+     "titulo": "La deuda baja y no hay vencimientos hasta finales de 2028",
+     "texto": "El apalancamiento (deuda neta dividida entre EBITDA, es decir, cuántos años de beneficio operativo harían falta para pagarla) bajó a 3,98 veces en septiembre de 2026, desde 5,5 en junio de 2024: es la primera vez desde entonces que queda por debajo de 4. Tras refinanciar los vencimientos de 2027 no tiene vencimientos relevantes hasta el 4T 2028 y cuenta con 2.140 M€ de liquidez. Su objetivo es llegar a 3,5 veces o menos a cierre de 2027.",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Más caja libre y vuelta del dividendo",
+     "texto": "El flujo de caja libre (el dinero que queda tras pagar la operativa y las inversiones) antes de adquisiciones fue de 298 M€ en nueve meses, 110 M€ más que un año antes, y la guía para 2026 es de 500–575 M€. Con esa mejora ha vuelto a repartir un dividendo a cuenta de 0,15 € brutos por acción, pagado el 4 de diciembre de 2026 (unos 102 M€ en total).",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      },
+      {
+       "nombre": "El Demócrata (02/12/2026)",
+       "url": "https://www.democrata.es/economia/grifols-se-desploma-un-9-en-bolsa-tras-la-salida-de-su-consejero-delegado-jose-ignacio-abia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Múltiplos bajos frente al sector y amplio potencial según analistas",
+     "texto": "Cotiza a un PER esperado (precio entre beneficio previsto por acción) de 10,7 veces y a un EV/EBITDA (valor de empresa, incluida la deuda, entre EBITDA) de 10,5 veces, por debajo de las medias europeas que recoge Damodaran para farmacéuticas (11,96 veces) y biotecnológicas (16,2 veces). Su precio/valor contable es de solo 1,15 veces. De 11 analistas, 7 recomiendan comprar, con un precio objetivo medio de 14,85 €, un 54 % por encima de los 9,62 € actuales.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/analysis"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Posible salida a bolsa de Biopharma EE. UU. y más plasma propio",
+     "texto": "El consejo aprobó el 24/03/2026 estudiar la venta en bolsa de una parte minoritaria de su negocio de Biopharma en EE. UU.; según Bloomberg (citado por Ara) podría ser cerca del 20 % y captar hasta 5.000 M$, lo que pondría precio de mercado a ese negocio y reduciría deuda. A la vez amplía su suministro de plasma: Egipto prevé 1 millón de litros en 2026, y la compra por 220 M€ de 47 centros de Biotest elevará su red europea a 97 (cierre previsto el 31/12/2026). Un estudio presentado en ISPOR Europa (noviembre de 2026) prevé que la demanda europea de inmunoglobulinas crezca un 59 % hasta 2030, frente a un 28 % de la oferta local.",
+     "fuentes": [
+      {
+       "nombre": "El Español (24/03/2026)",
+       "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20260324/grifols-sacara-parte-minoritaria-negocio-biopharma-bolsa-eeuu/1003744182728_0.html"
+      },
+      {
+       "nombre": "Ara (18/06/2026)",
+       "url": "https://es.ara.cat/economia/farmaceuticas/grifols-justifica-salida-bolsa-ee-uu-argumento-mercado-reconozca_1_5773342.html"
+      },
+      {
+       "nombre": "Economía 3 (02/12/2026)",
+       "url": "https://economia3.com/2026/12/02/766016-grifols-cae-en-bolsa-un-56-tras-alcanzar-maximos-anuales/"
+      },
+      {
+       "nombre": "ISPOR Europe 2026",
+       "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-growing-immunoglobulin-supply-demand-gap-in-europe-assessing-self-sufficiency-targets-and-therapeutic-alternatives"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "La deuda sigue pesando más que las acciones",
+     "texto": "Su valor de empresa es de 16.830 M€ frente a una capitalización de 5.830 M€: la deuda vale casi el doble que todas las acciones juntas, así que pequeñas variaciones en el negocio se amplifican en la cotización. Con la deuda total de la tabla de Yahoo, la ratio deuda/EBITDA es de 5,3 veces (frente a 3,98 de deuda neta según el contrato de crédito), y las agencias la califican como bono basura (BB- S&P, B+ Fitch, B1 Moody's). El margen de flujo de caja libre de los últimos 12 meses es de solo un 2,6 % de las ventas.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      },
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Salida inesperada del consejero delegado y dudas de gobierno",
+     "texto": "El 1 de diciembre de 2026 anunció la salida de su consejero delegado, José Ignacio Abia (en el cargo desde febrero de 2024), al que el mercado atribuía la mejora de gobierno y el recorte de deuda; la acción cayó un 9,17 % al día siguiente y aún no hay sustituto (Abia sigue hasta el 31 de marzo). El mercado critica desde hace tiempo la concentración de poder en el entorno de la familia Grifols, y la compañía arrastra la crisis de confianza del informe de Gotham City de enero de 2024.",
+     "fuentes": [
+      {
+       "nombre": "El Demócrata (02/12/2026)",
+       "url": "https://www.democrata.es/economia/grifols-se-desploma-un-9-en-bolsa-tras-la-salida-de-su-consejero-delegado-jose-ignacio-abia/"
+      },
+      {
+       "nombre": "Ara (18/06/2026)",
+       "url": "https://es.ara.cat/economia/farmaceuticas/grifols-justifica-salida-bolsa-ee-uu-argumento-mercado-reconozca_1_5773342.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Albúmina en China y diagnóstico lastran, y los márgenes son bajos para una farmacéutica",
+     "texto": "Las ventas de albúmina cayeron un 13,9 % en nueve meses por exceso de inventarios y cambios regulatorios en China, y la dirección admite que la estabilización llegará en 2027. Diagnóstico cae un 7 %. Su margen bruto (ventas menos coste de fabricación, sobre ventas) es del 38 %, muy lejos del 71,8 % medio de las farmacéuticas europeas según Damodaran, y su rentabilidad sobre fondos propios (ROE) es del 7,3 % frente al 20,7 % del sector: el descuento en múltiplos refleja en parte un negocio menos rentable.",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgos regulatorios en la obtención de plasma",
+     "texto": "Tras la muerte de dos donantes en Winnipeg (octubre de 2025 y enero de 2026), Grifols suspendió en agosto de 2026 la recogida en sus 17 centros de Canadá y Health Canada confirmó el 23 de septiembre la suspensión de uno de ellos por fallos en su sistema de calidad; la reapertura es gradual y hubo un cargo contable en el 3T. Además, la dirección mencionó una revisión de la EMA y la FDA sobre efectos adversos de las inmunoglobulinas, que describe como un tema de toda la industria.",
+     "fuentes": [
+      {
+       "nombre": "CP24 (23/09/2026)",
+       "url": "https://www.cp24.com/news/canada/2026/09/23/health-canada-suspends-collection-at-manitoba-donation-site/"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      }
+     ]
+    },
+    {
+     "titulo": "Nuevos fármacos pueden frenar la demanda de inmunoglobulinas, y SPARTA es una incógnita",
+     "texto": "Fármacos como Vyvgart (argenx), de la familia de inhibidores FcRn, compiten en enfermedades como la miastenia y la CIDP, que suponen el 27 % del uso de inmunoglobulinas en Europa; el estudio de ISPOR calcula que podrían restar 16 puntos al crecimiento de la demanda hasta 2030, y el consenso prevé que las ventas de argenx pasen de 6.200 M$ en 2026 a 11.700 M$ en 2030. Por otro lado, a finales del 4T 2026 se esperan los primeros resultados de SPARTA, el ensayo de fase 3 con 345 pacientes de Prolastin-C (su tratamiento para el déficit de alfa-1), un resultado binario que puede mover la acción en ambos sentidos.",
+     "fuentes": [
+      {
+       "nombre": "ISPOR Europe 2026",
+       "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-growing-immunoglobulin-supply-demand-gap-in-europe-assessing-self-sufficiency-targets-and-therapeutic-alternatives"
+      },
+      {
+       "nombre": "S&P Global Market Intelligence (24/09/2026)",
+       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/vyvgart-s-expanding-pipeline-supports-argenx-s-long-term-sales-potential"
+      },
+      {
+       "nombre": "Grifols (10/08/2026)",
+       "url": "https://www.grifols.com/en/view-news/-/news/grifols-announces-last-patient-last-visit-in-sparta-its-phase-3-outcomes-study-of-prolastin-c-in-patients-with-emphysema-due-to-alpha-1-antitrypsin-deficiency"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados preliminares del ensayo SPARTA (previstos a finales del 4T 2026, con presentación en el 1T 2027): si muestran que Prolastin-C frena la pérdida de pulmón, reforzarían el negocio de alfa-1.",
+    "Nombramiento del nuevo consejero delegado antes del 31 de marzo de 2027: un perfil externo e independiente de la familia reforzaría la tesis de mejor gobierno.",
+    "Resultados de 2026 (hacia finales de febrero de 2027): comprobar si cumple la guía de flujo de caja libre de 500–575 M€ y margen EBITDA ajustado de al menos el 25 %, y si la deuda avanza hacia 3,5 veces o menos a cierre de 2027.",
+    "Novedades sobre la salida a bolsa de Biopharma en EE. UU. (la dirección no espera noticias hasta 2027): precio y uso del dinero para reducir deuda.",
+    "Estabilización de la albúmina en China, cierre de la compra de los centros de Biotest (previsto el 31/12/2026) y reapertura completa de los centros de Canadá."
+   ]
+  },
+  "IE000N51F726": {
+   "nombre": "iShares Developed World Screened Index Fund (IE) D Acc EUR",
+   "fecha": "2026-12-04",
+   "resumen": "Es un fondo indexado que replica el MSCI World Screened: unas 1.145 empresas grandes y medianas de países desarrollados, sin las que fabrican armas controvertidas o civiles, tabaco o carbón, ni las que incumplen el Pacto Mundial de la ONU. El debate es si los fuertes beneficios esperados justifican un índice muy dependiente de EE. UU. (73,6 %) y de unas pocas tecnológicas justo cuando la bolsa duda del negocio de la inteligencia artificial y el euro puede recuperarse frente al dólar.",
+   "alcista": [
+    {
+     "titulo": "La valoración se ha abaratado porque los beneficios suben más que las cotizaciones",
+     "texto": "El PER esperado (precio dividido entre el beneficio previsto para los próximos 12 meses: cuántos años de beneficio pagas) del MSCI World Screened era de 16,76 veces a 30/11/2026, frente a un PER de 21,61 sobre beneficios pasados. En el S&P 500, que es casi tres cuartas partes del índice, el PER esperado bajó de 22,0 a finales de 2025 a 17,7 el 5/11/2026, por debajo de sus medias de 5 años (19,8) y 10 años (19,1). FactSet lo atribuye a que las previsiones de beneficio subieron un 33,6 % en el año mientras el precio solo subió un 7,4 %.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
+      },
+      {
+       "nombre": "FactSet Insight (09/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      }
+     ]
+    },
+    {
+     "titulo": "Crecimiento de beneficios muy fuerte y con buenas sorpresas",
+     "texto": "Con el 91 % del S&P 500 publicado, los beneficios del tercer trimestre de 2026 crecían un 31,9 % interanual, más del doble de la media de 10 años (12,6 %), y el 84 % de las empresas superó lo previsto. Los analistas esperan un +33,3 % para todo 2026 y un +16,2 % para 2027: si se cumple, el precio actual quedaría respaldado por beneficios reales y no solo por expectativas.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (13/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Diversificación amplia a un coste bajo",
+     "texto": "Con una sola participación se tienen 1.147 empresas de países desarrollados. La clase D cobra un TER (gastos corrientes anuales que se restan del valor del fondo) del 0,15 %, en línea con los indexados globales más baratos que se comparan en España (Fidelity desde 0,12 %, Amundi desde 0,16 %, Vanguard desde 0,18 %). El fondo gestiona 4.782 millones de dólares (166 M€ en esta clase, a 02/12/2026), un tamaño que reduce el riesgo de cierre y abarata la operativa.",
+     "fuentes": [
+      {
+       "nombre": "BlackRock · ficha de la clase D EUR (02/12/2026)",
+       "url": "https://www.blackrock.com/lu/individual/products/345270/ishares-developed-world-screened-index-fund-ie"
+      },
+      {
+       "nombre": "Finect (datos a 05/11/2026)",
+       "url": "https://www.finect.com/usuario/davidcarmona/articulos/3-fondos-como-el-fidelity-msci-world-que-ganan-hasta-un-12-a-5-anos"
+      }
+     ]
+    },
+    {
+     "titulo": "Las exclusiones no han restado rentabilidad a largo plazo",
+     "texto": "Desde mayo de 2012 el MSCI World Screened ha rendido un 12,28 % anual frente al 11,93 % del MSCI World normal, y a 10 años un 12,75 % frente a 12,42 % (rentabilidad neta en dólares a 30/11/2026). Su tracking error (cuánto se desvía de media respecto al índice general) es solo del 0,75 %: excluir unas 100 empresas, sobre todo de energía, tabaco y armas, apenas cambia el comportamiento, y el fondo está clasificado como artículo 8 SFDR (promueve criterios ESG: ambientales, sociales y de buen gobierno).",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
+      },
+      {
+       "nombre": "iShares · ficha del fondo (Reino Unido)",
+       "url": "https://www.ishares.com/uk/professional/en/products/345270/ishares-developed-world-screened-index-fund-ie"
+      }
+     ]
+    },
+    {
+     "titulo": "El dólar suele hacer de colchón en las crisis",
+     "texto": "Esta clase está en euros pero no cubre la divisa: casi todo lo que posee cotiza en dólares y otras monedas. En los sustos el dólar tiende a subir por ser refugio; en noviembre de 2026, con caídas en bolsa y tensión en Oriente Medio, el euro bajó a unos 1,09 dólares, un 6 % menos que a principios de septiembre. Esa subida del dólar amortigua parte de las caídas de las acciones para quien invierte en euros.",
+     "fuentes": [
+      {
+       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
+      },
+      {
+       "nombre": "investingLive (26/11/2026)",
+       "url": "https://investinglive.com/es/forex/eur-usd-podria-estar-tocando-fondo-en-medio-del-pico-de-la-postura-restrictiva-de-la-fed-y-riesgos-de-una-revaloracion-a-la-baja/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Mucha concentración en EE. UU. y en un puñado de tecnológicas",
+     "texto": "EE. UU. pesa el 73,6 % del índice y sus 10 mayores empresas (Apple, NVIDIA, Microsoft, Amazon, Alphabet, Broadcom, Meta, Tesla, Eli Lilly) suman el 28,7 %, más que en el MSCI World normal (26,4 %). La tecnología supone el 30,2 % frente al 27,8 % del índice general. Es «diversificado» en número de empresas, pero en la práctica depende mucho de lo que hagan unas pocas compañías ligadas a la inteligencia artificial.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb"
+      }
+     ]
+    },
+    {
+     "titulo": "El mercado empieza a dudar del negocio de la IA",
+     "texto": "En noviembre de 2026 el sector tecnológico del S&P 500 cayó un 9,7 % y NVIDIA un 25,5 %; fue el peor noviembre del Nasdaq desde 2008. En la semana previa al 23/11 el Nasdaq perdió cerca de un 10 % por dudas sobre las valoraciones, la rentabilidad de las enormes inversiones en IA y la deuda de estas empresas. El índice Screened cedió un 5,45 % en tres meses (hasta el 30/11); si la corrección sigue, su sobrepeso en tecnología lo haría caer más.",
+     "fuentes": [
+      {
+       "nombre": "investingLive (30/11/2026)",
+       "url": "https://investinglive.com/es/acciones/bolsas-de-eeuu-noviembre-fue-brutal-para-el-sector-tecnologico-menos-para-el-resto-de-wall-street/"
+      },
+      {
+       "nombre": "OCU (23/11/2026)",
+       "url": "https://www.ocu.org/inversiones/invertir/acciones/articulos/caidas-bolsas-inteligencia-artificial-nvidia"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
+      }
+     ]
+    },
+    {
+     "titulo": "Las exclusiones quitan sectores defensivos y a veces penalizan",
+     "texto": "Al excluir tabaco, carbón, petróleo no convencional y armas, el índice tiene un 2,05 % en energía y un 3,14 % en consumo básico, frente al 4,19 % y 5,61 % del MSCI World. Eso lo hace más dependiente del crecimiento: en 2022, cuando subió la energía, cayó un 19,61 % frente al 18,14 % del índice general, y en los últimos 12 meses gana un 7,51 % frente a un 8,28 %.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · metodología de los índices Screened (feb. 2025)",
+       "url": "https://www.msci.com/documents/10199/495d4283-2076-394e-865b-aa7d0b01c668"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb"
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgo divisa: el euro está bajo y podría rebotar",
+     "texto": "La clase no está cubierta, así que si el dólar se debilita el inversor en euros pierde aunque las acciones no se muevan. El euro ha pasado de superar 1,20 dólares en enero a unos 1,09 a finales de noviembre de 2026; BBVA Research ve posible una recuperación gradual en 2027, sobre todo en la segunda mitad, si baja la inflación en EE. UU. y la Reserva Federal (Fed) deja de subir tipos. Parte de lo ganado en 2026 se debe a ese dólar fuerte y podría deshacerse.",
+     "fuentes": [
+      {
+       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tipos al alza y previsiones de beneficio exigentes",
+     "texto": "La Fed subió tipos al 3,75 %-4 % en septiembre y el mercado descuenta tres subidas más hasta mediados de 2027; un gobernador habló incluso de subir medio punto en diciembre. Tipos más altos suelen bajar el PER que se paga por las acciones. Además, el PER esperado del S&P 500 (17,7) sigue por encima de sus medias de 20 y 25 años (16,5 y 16,4), y descansa en previsiones de beneficio que han subido un 33,6 % en un año: si la inversión en IA se frena, esas previsiones podrían recortarse.",
+     "fuentes": [
+      {
+       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
+      },
+      {
+       "nombre": "OCU (23/11/2026)",
+       "url": "https://www.ocu.org/inversiones/invertir/acciones/articulos/caidas-bolsas-inteligencia-artificial-nvidia"
+      },
+      {
+       "nombre": "FactSet Insight (09/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reuniones de diciembre de 2026 de la Fed y del BCE: una subida de medio punto en EE. UU. presionaría las valoraciones; una Fed más suave podría debilitar el dólar (malo para la parte divisa del fondo en euros).",
+    "Resultados del cuarto trimestre de 2026 (enero-febrero de 2027): el consenso espera +28,3 % de beneficio en el S&P 500 y +16,2 % para 2027; recortes de previsiones, sobre todo en semiconductores, debilitarían el argumento de valoración.",
+    "Cotización euro/dólar: por debajo de 1,08 seguiría sumando en euros; una vuelta hacia 1,15-1,20 restaría varios puntos de rentabilidad.",
+    "NVIDIA y el resto de grandes tecnológicas: si la corrección de noviembre se extiende, el índice Screened (30,2 % en tecnología) sufrirá más que el MSCI World.",
+    "Diferencia de rentabilidad entre el MSCI World Screened y el MSCI World en los próximos factsheets mensuales de MSCI, especialmente si la energía o el consumo básico se comportan mejor que la tecnología."
+   ]
+  },
+  "US9264001028": {
+   "nombre": "Victoria's Secret & Co.",
+   "fecha": "2026-12-04",
+   "resumen": "Victoria's Secret lleva seis trimestres seguidos vendiendo más en tiendas comparables y ha subido su previsión anual tres veces en 2026, con un margen que mejora poco a poco. El 3 de diciembre de 2026 la acción cayó un 22 % porque el beneficio del trimestre y la guía del cuarto trimestre quedaron algo por debajo de lo que esperaba el mercado. El debate es si la recuperación de la marca se traducirá en márgenes de doble dígito o si los costes de transporte, los aranceles, una deuda ligada a alquileres y una acción muy volátil pesarán más.",
+   "alcista": [
+    {
+     "titulo": "Las ventas crecen con fuerza y por encima de lo prometido",
+     "texto": "En el tercer trimestre (agosto–octubre de 2026) las ventas subieron un 11 %, hasta 1.637 millones de dólares, por encima del rango que había dado la propia empresa (1.570–1.600 M$). Las ventas comparables, que miden solo tiendas y canales que ya existían hace un año para aislar el efecto de abrir tiendas nuevas, crecieron un 10 %; es el sexto trimestre seguido en positivo. La empresa ha subido su previsión de ventas para 2026 a 7.197–7.237 M$, frente a 6.553 M$ en 2025 (un +10 %).",
+     "fuentes": [
+      {
+       "nombre": "Victoria's Secret · nota de resultados 3T 2026 en la SEC (03/12/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "El beneficio operativo sube un 40–45 % en 2026 y el objetivo es margen de doble dígito",
+     "texto": "La guía de beneficio operativo ajustado (lo que gana el negocio antes de intereses e impuestos, sin partidas extraordinarias) para 2026 es de 566–587 M$, frente a 403 M$ en 2025. El margen bruto ajustado (lo que queda de cada dólar vendido tras pagar el producto y las tiendas) subió 1,8 puntos en el trimestre, hasta el 38,3 %, y para el cuarto trimestre esperan alrededor del 40 %. La dirección mantiene el objetivo de llegar «con el tiempo» a un margen operativo de doble dígito, frente al 7,48 % actual.",
+     "fuentes": [
+      {
+       "nombre": "Victoria's Secret · nota de resultados 3T 2026 en la SEC",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+      },
+      {
+       "nombre": "The Motley Fool · transcripción de la conferencia 3T 2026 (03/12/2026)",
+       "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/victorias-secret-vsxy-q3-2026-earnings-call-transcript/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Tras la caída, cotiza a un PER moderado para su crecimiento",
+     "texto": "Con 76,25 $ por acción y la guía de beneficio por acción ajustado de 4,55–4,70 $ para 2026, el PER (precio dividido entre el beneficio por acción: cuántos años de beneficio pagas) sale en torno a 16–17 veces. La media de las tiendas especializadas de EE. UU. que calcula Damodaran es de 24,9 veces sobre beneficio pasado y 21,5 veces sobre beneficio esperado. Yahoo da un PEG (PER dividido entre el crecimiento esperado del beneficio) de 0,23 y un precio/ventas de 0,83, frente a 1,43 de media del sector.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · Retail (Special Lines), EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Fuera lo que no funciona: cierre de Adore Me y deuda bancaria a cero",
+     "texto": "La empresa cerrará Adore Me, la marca online que compró por 400 M$ en 2023 y que ya obligó a apuntar un deterioro (rebaja contable de su valor) de 119,6 M$ a principios de 2026. El cierre, que costará 28–38 M$ antes de impuestos, debería mejorar el margen operativo en 2027 según la dirección. Además, en el trimestre devolvió casi toda su línea de crédito bancaria (30 M$ frente a 375 M$ un año antes) y después la dejó a cero.",
+     "fuentes": [
+      {
+       "nombre": "Victoria's Secret · nota de resultados 3T 2026 en la SEC",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+      },
+      {
+       "nombre": "The Motley Fool · transcripción 3T 2026",
+       "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/victorias-secret-vsxy-q3-2026-earnings-call-transcript/"
+      },
+      {
+       "nombre": "Retail Dive (05/03/2026)",
+       "url": "https://www.retaildive.com/news/victorias-secret-ends-adore-me-subscription-strategic-review-daily-look/813902/"
+      },
+      {
+       "nombre": "Nasdaq / Motley Fool (05/03/2026)",
+       "url": "https://www.nasdaq.com/articles/why-shares-victorias-secret-were-pulling-back-today"
+      }
+     ]
+    },
+    {
+     "titulo": "Belleza e internacional tiran del negocio, y la mayoría de analistas ve recorrido",
+     "texto": "Las ventas internacionales crecieron un 22 % en el trimestre (322 M$), con China y la venta online en Europa a la cabeza, y la categoría de belleza (perfumes y brumas) suma 13 trimestres seguidos creciendo. La dirección dijo que el fin de semana del Black Friday fue el mejor de su historia. Según la ficha de Yahoo del 04/12/2026, 6 analistas recomiendan comprar y 7 mantener, ninguno vender, con un precio objetivo medio de 96 $ (un 26 % por encima de la cotización), aunque buena parte de esos objetivos puede ser anterior a la caída.",
+     "fuentes": [
+      {
+       "nombre": "The Motley Fool · transcripción 3T 2026",
+       "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/victorias-secret-vsxy-q3-2026-earnings-call-transcript/"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "La guía del cuarto trimestre se quedó corta y la acción cayó un 22 %",
+     "texto": "El beneficio por acción ajustado del tercer trimestre fue de 0,00 $, 5 centavos por debajo del consenso, y la acción cayó un 22 % el 03/12/2026. La guía para el cuarto trimestre (3,00–3,15 $ por acción) y para el año (4,55–4,70 $) queda por debajo de lo que Yahoo mostraba como estimación media de los analistas (3,26 $ y 4,84 $). En un negocio que gana casi todo su beneficio anual en la campaña de Navidad, cualquier tropiezo en el cuarto trimestre pesa mucho.",
+     "fuentes": [
+      {
+       "nombre": "GuruFocus (03/12/2026)",
+       "url": "https://www.gurufocus.com/news/9238047/victorias-secret-stock-plunges-22-after-q3-report-and-adore-me-winddown-vsxy"
+      },
+      {
+       "nombre": "Victoria's Secret · nota de resultados 3T 2026 en la SEC",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas",
+       "url": "https://finance.yahoo.com/quote/VSXY/analysis"
+      }
+     ]
+    },
+    {
+     "titulo": "El beneficio contable de 2026 está inflado por partidas que no se repiten",
+     "texto": "El PER de 14,19 veces que da Yahoo usa un beneficio que incluye una devolución única de aranceles de 140 M$ antes de impuestos cobrada en el segundo trimestre. Por eso la empresa espera un beneficio por acción contable de 6,78–7,20 $ en 2026 pero solo 4,55–4,70 $ ajustado. El margen operativo de los últimos 12 meses (7,48 %) es prácticamente la media del sector según Damodaran (7,73 %), así que la mejora todavía no la distingue de sus competidores.",
+     "fuentes": [
+      {
+       "nombre": "Just Style (resultados 2T 2026)",
+       "url": "https://www.just-style.com/news/victoria-secret-q2-fy26/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · Retail (Special Lines), EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucha deuda por alquileres y un EV/EBITDA por encima del sector",
+     "texto": "Yahoo calcula una deuda total de 2.900 M$ (incluye los alquileres de tiendas, que en contabilidad cuentan como deuda) frente a 522 M$ de caja. Por eso el valor de empresa o EV (capitalización más deuda menos caja: lo que costaría comprar el negocio entero) es de 8.250 M$, frente a solo 5.530 M$ de capitalización. Medida así, la empresa cotiza a 13,1 veces su EBITDA (beneficio antes de intereses, impuestos y amortizaciones), por encima de las 11,5 veces de media del sector. Su deuda equivale a 3,95 años de EBITDA, frente a 2,88 de media.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · Retail (Special Lines), EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Aranceles, transporte y materias primas: 2027 tiene viento en contra",
+     "texto": "El director financiero llamó a los aranceles «el comodín» de 2027. Una ventaja de unos 40 M$ en 2026, ligada a zonas francas (áreas donde se aplazan aranceles), se convertirá en un coste de unos 20 M$ si los tipos actuales se mantienen, o de unos 40 M$ si suben al 20 %. Ya en 2026 el transporte y el combustible le cuestan 110–120 M$, y además espera que suba el coste de las materias primas en 2027. Los inventarios crecieron un 10 % y cerrarán el año con una subida de alrededor del 15 %, más rápido que las ventas, lo que puede obligar a hacer rebajas.",
+     "fuentes": [
+      {
+       "nombre": "The Motley Fool · transcripción 3T 2026",
+       "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/victorias-secret-vsxy-q3-2026-earnings-call-transcript/"
+      }
+     ]
+    },
+    {
+     "titulo": "Competencia dura, acción muy volátil y ventas de directivos",
+     "texto": "Marcas como Skims compiten directamente por la clienta joven, y la propia empresa detecta una reducción de tallas de alrededor del 3 % en sus clientas que relaciona con los fármacos para adelgazar (GLP-1). La acción tiene una beta de 2,13, es decir, tiende a moverse el doble que el mercado. En 52 semanas ha oscilado entre 40,78 $ y 116,32 $, y un 16,17 % de las acciones en circulación está vendido en corto (apuestas a que baje). En los últimos 12 meses, los directivos vendieron acciones por 213,7 M$ y compraron solo por 0,4 M$.",
+     "fuentes": [
+      {
+       "nombre": "Stocktwits (05/03/2026)",
+       "url": "https://stocktwits.com/news-articles/markets/equity/victorias-secret-wants-a-comeback-kim-kardashian-s-skims-is-the-biggest-disruptor/cLIrUGLREZo"
+      },
+      {
+       "nombre": "The Motley Fool · transcripción 3T 2026",
+       "url": "https://www.fool.com/earnings/call-transcripts/2026/12/03/victorias-secret-vsxy-q3-2026-earnings-call-transcript/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/"
+      },
+      {
+       "nombre": "GuruFocus (03/12/2026)",
+       "url": "https://www.gurufocus.com/news/9238047/victorias-secret-stock-plunges-22-after-q3-report-and-adore-me-winddown-vsxy"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados del cuarto trimestre y del año 2026 (previsiblemente en marzo de 2027): si cumple las ventas de 2.390–2.430 M$, el beneficio operativo ajustado de 345–365 M$ y un margen bruto cercano al 40 %.",
+    "La primera guía para 2027: si mantiene el plan de margen operativo de doble dígito pese a los aranceles (20–40 M$ de coste), las materias primas y el transporte.",
+    "Inventarios a cierre de año (previsión de +15 %): si crecen más que las ventas y obligan a hacer más rebajas en el primer semestre de 2027.",
+    "Cierre de Adore Me (previsto a mediados de 2027) y decisión sobre DailyLook, que sigue en revisión estratégica: coste final y mejora real del margen.",
+    "Relación con el accionista activista BBRC de Brett Blundy (alrededor del 13 % del capital), que en junio de 2026 no logró sus objetivos en la votación de la junta: cualquier nuevo movimiento suyo (más presión, venta o subida de su participación) afectaría al consejo y a la acción."
+   ]
+  },
+  "IE00B1G3DH73": {
+   "nombre": "Vanguard U.S. 500 Stock Index Fund EUR Hedged Acc",
+   "fecha": "2026-12-04",
+   "resumen": "Este fondo copia el S&P 500 (las 500 mayores empresas de EE. UU.) con un coste muy bajo y cubriendo el riesgo dólar-euro. El debate es si el índice está ahora barato porque los beneficios han crecido más que el precio, o si el frenazo de la inversión en IA, la gran concentración en unas pocas tecnológicas y las subidas de tipos de la Fed pesarán más; a eso se suma que la cobertura a euros cuesta alrededor de un 1,4 % al año.",
+   "alcista": [
+    {
+     "titulo": "El índice cotiza más barato que su media de 5 y 10 años",
+     "texto": "El PER esperado (precio dividido entre el beneficio que se espera para los próximos 12 meses; cuanto más bajo, más «barato») del S&P 500 era de 17,1 veces el 20/11/2026, frente a una media de 19,8 en 5 años y de 19,1 en 10 años. FactSet explica que empezó 2026 en 22,0 y que ha bajado porque el beneficio esperado subió un 33,6 % mientras el precio solo un 7,4 %: el abaratamiento viene de que las empresas ganan más, no de un desplome. El sector tecnológico cotizaba a 17,3 veces, su nivel más bajo desde marzo de 2020.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      },
+      {
+       "nombre": "FactSet Insight (9/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      }
+     ]
+    },
+    {
+     "titulo": "Beneficios creciendo con mucha fuerza en 2026 y 2027",
+     "texto": "Con casi toda la temporada del tercer trimestre publicada, los beneficios del S&P 500 crecían un 32,9 % interanual y el 84 % de las empresas superaron lo esperado. Para el conjunto de 2026 los analistas esperan +33,7 % en beneficios y +13,5 % en ventas, y para 2027 +16,4 % en beneficios y +10,0 % en ventas, un ritmo todavía muy superior al histórico.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "El crecimiento ya no depende solo de las «7 magníficas»",
+     "texto": "En el tercer trimestre las «7 magníficas» (Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta y Tesla) aumentaron beneficios un 27,0 %, mientras las otras 493 empresas lo hicieron un 32,6 %; para el cuarto trimestre se espera un 22,6 % frente a un 30,8 %. Que el resto del índice tire con más fuerza reduce la dependencia de unas pocas tecnológicas. En noviembre, de hecho, el Russell 2000 (pequeñas empresas) cayó un 2,2 % frente al −4,7 % del Nasdaq 100.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      },
+      {
+       "nombre": "Axios (1/12/2026)",
+       "url": "https://axios.com/2026/12/01/ai-stocks-nvidia-november"
+      }
+     ]
+    },
+    {
+     "titulo": "Fondo muy barato, grande y fiel a su índice",
+     "texto": "La comisión anual (TER u OCF: lo que el fondo cobra cada año sobre lo invertido, ya descontado del valor liquidativo) es del 0,10 %. El fondo gestiona unos 18.616 M€ (2.309 M€ en esta clase en euros cubierta) y su error de seguimiento (cuánto se separa del índice) fue del 0,07 % a un año. En 2026 hasta octubre ganaba un 9,45 % frente al 9,48 % de su índice de referencia cubierto, y un 20,41 % anual en 3 años.",
+     "fuentes": [
+      {
+       "nombre": "Vanguard · ficha de la clase (datos a 31/10/2026)",
+       "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EN_SW_INT.pdf"
+      },
+      {
+       "nombre": "Vanguard · página del fondo",
+       "url": "https://www.vanguard.co.uk/professional/product/fund/equity/9117/IE00B1G3DH73"
+      }
+     ]
+    },
+    {
+     "titulo": "La cobertura protege si el dólar se debilita desde mínimos del euro",
+     "texto": "La cobertura de divisa (el fondo firma contratos a plazo para fijar el cambio euro-dólar) hace que el resultado dependa casi solo de las acciones y no de lo que haga el dólar. El euro ha caído desde 1,2067 $, su máximo de 2026, hasta unos 1,08 $ a comienzos de diciembre, su nivel más débil desde marzo de 2025. Si el dólar retrocediera desde ahí, un fondo sin cubrir perdería valor en euros, y esta clase quedaría protegida. Además, los analistas ven el índice en 9.099 puntos en 12 meses (un 26,8 % sobre el cierre de 7.175,83).",
+     "fuentes": [
+      {
+       "nombre": "Trading Economics (euro, 13/11 y 4/12/2026)",
+       "url": "https://tradingeconomics.com/euro-area/currency/news/601110"
+      },
+      {
+       "nombre": "TradingNews (11/11/2026)",
+       "url": "https://www.tradingnews.com/news/euro-slides-11091-lowest-since-may-2025-as-fed-out-hikes-ecb"
+      },
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Dudas sobre el retorno de la inversión en IA",
+     "texto": "Tras el tercer trimestre, Amazon, Alphabet, Microsoft, Meta y Oracle no llevaron a los analistas a subir sus previsiones de inversión (capex) en centros de datos, algo inédito en este ciclo. En la encuesta de BofA de noviembre, los gestores recortaron su apuesta por la tecnología al mayor ritmo desde junio de 2006 y el 52 % espera que algún gran inversor en IA recorte su gasto en seis meses. En noviembre Nvidia cayó un 25,5 % y el índice de semiconductores un 11,7 %.",
+     "fuentes": [
+      {
+       "nombre": "Axios (23/11/2026)",
+       "url": "https://axios.com/2026/11/23/ai-spending-slowdown"
+      },
+      {
+       "nombre": "Fortune (17/11/2026)",
+       "url": "https://fortune.com/2026/11/17/ai-bubble-popping-bofa-fund-manager-survey-largest-cut-since-2006/?intcid=CNR-01-0623"
+      },
+      {
+       "nombre": "Axios (1/12/2026)",
+       "url": "https://axios.com/2026/12/01/ai-stocks-nvidia-november"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucha concentración: 10 empresas son casi el 39 % del fondo",
+     "texto": "A 31/10/2026 las 10 mayores posiciones pesaban el 38,9 % del fondo (Apple 7,7 %, Nvidia 7,6 %, Microsoft 5,9 %…) y la tecnología el 37,4 %. S&P Dow Jones Indices señala que una concentración cercana al 40 % no se veía desde mediados de los años sesenta. Aunque compres «500 empresas», el resultado depende en gran parte de unas pocas muy ligadas a la IA.",
+     "fuentes": [
+      {
+       "nombre": "Vanguard · ficha de la clase (31/10/2026)",
+       "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EN_SW_INT.pdf"
+      },
+      {
+       "nombre": "S&P Dow Jones Indices, «In the Shadows of Giants» (13/5/2026)",
+       "url": "https://www.spglobal.com/spdji/en/research/article/in-the-shadows-of-giants/"
+      }
+     ]
+    },
+    {
+     "titulo": "La Fed vuelve a subir tipos",
+     "texto": "La Fed subió tipos en septiembre hasta el 3,75–4,00 % y el mercado da por hecha otra subida el 9 de diciembre, con la inflación subyacente PCE en el 3,3 % y el bono a 10 años cerca del 5 %. Tipos más altos hacen menos atractivas las acciones caras de crecimiento. El S&P 500 cerró noviembre con un −3,1 %, su peor noviembre desde 2008, y está un 6,1 % por debajo de su máximo del 6 de octubre.",
+     "fuentes": [
+      {
+       "nombre": "24/7 Wall St. (1/12/2026)",
+       "url": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/"
+      },
+      {
+       "nombre": "StockAnalysis (28/10/2026)",
+       "url": "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "La cobertura a euros cuesta en torno a un 1,4 % al año",
+     "texto": "El coste de cubrir dólares a euros depende sobre todo de la diferencia de tipos entre la Fed y el BCE. Con la Fed en el 3,75–4,00 % (punto medio 3,875 %) y la facilidad de depósito del BCE en el 2,50 %, la diferencia es de 137,5 puntos básicos: la clase cubierta renuncia a aproximadamente un 1,4 % anual frente al índice en dólares, más de diez veces su comisión. Además, desde el máximo del euro en 2026 (1,2067 $) hasta los cerca de 1,08 $ actuales el dólar se ha revalorizado con fuerza, y esta clase no recoge esa ganancia.",
+     "fuentes": [
+      {
+       "nombre": "UBS Asset Management, «Understanding currency hedging» (23/1/2026)",
+       "url": "https://www.ubs.com/ch/en/assetmanagement/insights/asset-class-perspectives/etf/articles/understanding-currency-hedging.html"
+      },
+      {
+       "nombre": "BCE · decisiones de política monetaria (29/10/2026)",
+       "url": "https://ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html"
+      },
+      {
+       "nombre": "TradingNews (11/11/2026)",
+       "url": "https://www.tradingnews.com/news/euro-slides-11091-lowest-since-may-2025-as-fed-out-hikes-ecb"
+      }
+     ]
+    },
+    {
+     "titulo": "El crecimiento se frena a la mitad y el PER no es barato en perspectiva larga",
+     "texto": "El crecimiento esperado de beneficios cae del 33,7 % en 2026 al 16,4 % en 2027, y el de las «7 magníficas» ya decepcionó en el tercer trimestre (27,0 % frente al 33,6 % esperado a finales de septiembre). Aunque el PER esperado está por debajo de su media de 5 y 10 años, sigue por encima de la de 15 años (17,6), 20 años (16,5) y 25 años (16,4): si los beneficios no cumplen, hay margen de caída.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      },
+      {
+       "nombre": "FactSet Insight (9/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reunión de la Fed del 9/12/2026: tamaño de la subida (0,25 o 0,50 puntos) y lo que anticipe para 2027; junto con la reunión de diciembre del BCE, marcará el coste de la cobertura a euros.",
+    "Temporada de resultados del cuarto trimestre (enero–febrero de 2027): si los grandes inversores en IA (Microsoft, Alphabet, Amazon, Meta) mantienen o recortan su inversión en centros de datos.",
+    "Revisiones del beneficio esperado para 2027 en los informes semanales de FactSet: si el +16,4 % aguanta o baja, y si el PER esperado se mantiene cerca de 17 veces.",
+    "Peso de las 10 mayores posiciones en la ficha mensual de Vanguard (38,9 % a 31/10/2026) y si las otras 493 empresas siguen creciendo más que las «7 magníficas».",
+    "Cambio euro-dólar (en torno a 1,08 $ a principios de diciembre): un rebote del euro favorecería a esta clase cubierta frente a una sin cubrir; una nueva caída, al revés."
+   ]
+  },
+  "IE000N4ZYX28": {
+   "nombre": "iShares US Index Fund (IE) S Acc EUR",
+   "fecha": "2026-12-04",
+   "resumen": "Fondo indexado de BlackRock que replica el S&P 500 (las 500 mayores empresas de EE. UU.) en euros y sin cubrir la divisa, con un coste del 0,05 % anual. El debate es si el índice, que tras la caída de noviembre cotiza a unas 17 veces beneficios (lo más barato desde 2023), está realmente barato o si esos beneficios están inflados por el ciclo de inversión en inteligencia artificial, todo ello con una concentración récord en unos pocos valores, la Fed subiendo tipos y la exposición al dólar.",
+   "alcista": [
+    {
+     "titulo": "El índice está más barato que su media porque los beneficios han crecido mucho",
+     "texto": "El PER esperado a 12 meses (precio dividido entre el beneficio que se espera para el próximo año) del S&P 500 era de 17,1 veces el 20/11/2026, por debajo de su media de 5 años (19,8) y de 10 años (19,1). Empezó 2026 en 22,0: desde entonces el precio subió un 7,4 % pero el beneficio esperado un 33,6 % (datos a 5/11), así que el abaratamiento viene de que suben los beneficios, no de que se hunda el precio. El sector tecnológico cotiza a 17,3 veces, lo más bajo desde marzo de 2020.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      },
+      {
+       "nombre": "FactSet Insight (9/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      }
+     ]
+    },
+    {
+     "titulo": "Beneficios creciendo con fuerza en 2026 y previsión de dos dígitos en 2027",
+     "texto": "Con el 93 % de las empresas publicadas, los beneficios del tercer trimestre de 2026 crecieron un 32,9 % y el 84 % superó lo previsto por los analistas. El consenso espera un aumento del beneficio del 33,7 % en 2026 y del 16,4 % en 2027, con ventas creciendo un 13,5 % y un 10,0 %. El precio objetivo agregado de los analistas (9.099,54 puntos) queda un 26,8 % por encima del cierre del 19/11.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "El crecimiento no depende solo de las 7 grandes tecnológicas",
+     "texto": "En el tercer trimestre las «7 Magníficas» (Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta y Tesla) aumentaron sus beneficios un 27,0 %, menos que el 32,6 % del resto de las 493 empresas, y para el cuarto trimestre se espera un 22,6 % frente a un 30,8 %. Que la mejora se reparta por el resto del índice reduce la dependencia de unos pocos valores y es lo que un fondo indexado, que compra todo el mercado, aprovecha.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Coste mínimo y fondo grande",
+     "texto": "Los gastos corrientes (TER, el porcentaje del patrimonio que se cobra cada año por gestionar el fondo) son del 0,05 %, es decir, 5 € al año por cada 10.000 € invertidos, de los que 0,04 % es comisión de gestión. El fondo existe desde 1998 y gestiona unos 3.764 millones de dólares; la clase S en euros, lanzada el 21/08/2025, ya suma unos 528 millones de euros (3/12/2026), lo que reduce el riesgo de cierre por falta de tamaño.",
+     "fuentes": [
+      {
+       "nombre": "BlackRock · ficha de la clase S Acc EUR (dic. 2026)",
+       "url": "https://www.blackrock.com/lu/individual/products/345272/ishares-us-index-fund-ie"
+      },
+      {
+       "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
+       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+      }
+     ]
+    },
+    {
+     "titulo": "Sin cobertura de divisa, la subida del dólar ha sumado",
+     "texto": "El índice de referencia de esta clase es el «S&P 500 Net TR Index (EUR)», es decir, el índice convertido a euros sin cubrir, y la ficha advierte de que la rentabilidad puede variar por los tipos de cambio. Eso ha jugado a favor: el euro cayó un 2,5 % en noviembre y un 6,28 % en 12 meses frente al dólar, hasta unos 1,08 dólares el 3/12/2026, su nivel más bajo desde marzo de 2025, lo que aumenta el valor en euros de las acciones estadounidenses.",
+     "fuentes": [
+      {
+       "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
+       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+      },
+      {
+       "nombre": "Trading Economics · euro (3/12/2026)",
+       "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Concentración récord: 10 empresas pesan casi el 40 %",
+     "texto": "A 30/10/2026 las diez mayores posiciones del fondo (Apple 7,70 %, Nvidia 7,58 %, Microsoft 5,93 %, Amazon 3,61 %, Alphabet, Broadcom, Meta, Eli Lilly y Tesla) suman alrededor del 37 %. El 6/10/2026 Nvidia, Apple y Microsoft llegaron a superar juntas el 21 % del índice, el máximo histórico (el récord anterior, en los años 80, era del 13,4 %). Comprar «500 empresas» es en la práctica una apuesta muy cargada a un puñado de tecnológicas.",
+     "fuentes": [
+      {
+       "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
+       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+      },
+      {
+       "nombre": "24/7 Wall St. (7/10/2026)",
+       "url": "https://247wallst.com/investing/2026/10/07/three-stocks-are-now-21-of-the-sp-500-the-most-ever/"
+      }
+     ]
+    },
+    {
+     "titulo": "El índice depende de la inversión en IA, y su financiación preocupa",
+     "texto": "Según J.P. Morgan (citado el 29/11/2026), las cinco grandes «hiperescaladoras» (Alphabet, Amazon, Meta, Microsoft y Oracle) gastarían 1,27 billones de dólares en inversión (capex, gasto en centros de datos y chips) en 2027, un 58 % más, con un hueco de financiación de 595.000 millones en 2027-2028; Moody's avisa de que ese gasto se está comiendo su flujo de caja y elevando su deuda. Si esa inversión no rinde, caerían a la vez los beneficios de quien gasta y de quien vende (Nvidia, Broadcom), que son los mayores pesos del fondo.",
+     "fuentes": [
+      {
+       "nombre": "FourWeekMBA sobre informe de J.P. Morgan (29/11/2026)",
+       "url": "https://fourweekmba.com/ai-jpmorgan-sees-big-tech-capex-up-58-to-1-27t-in-2027/"
+      },
+      {
+       "nombre": "DatacenterDynamics sobre Moody's",
+       "url": "https://datacenterdynamics.com/en/news/moodys-hyperscaler-capex-forecasts-marked-up-by-85bn-to-close-in-on-1trn-by-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "El PER bajo puede ser un espejismo de beneficios en máximos de ciclo",
+     "texto": "Un crecimiento de beneficios del 33,7 % en un año es excepcional y descansa en buena parte en la tecnología, cuyo beneficio subió un 72,7 % en el tercer trimestre. Si esos beneficios son cíclicos, el PER de 17 veces estaría calculado sobre un pico. El mercado ya ha dudado: el 20/11/2026 el S&P 500 cayó un 3,7 % en un día, entró en corrección (más de un 10 % desde el máximo del 6/10) y Nvidia acumulaba caídas de más del 25 % tras el escándalo de su cofundador Jensen Huang; el 2/12 seguía un 34 % por debajo de su máximo.",
+     "fuentes": [
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
+      },
+      {
+       "nombre": "AP vía KUOW/NPR (20/11/2026)",
+       "url": "https://www.kuow.org/npr-news/2026-11-20/s-p-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year"
+      },
+      {
+       "nombre": "Reuters vía Devdiscourse (2/12/2026)",
+       "url": "https://www.devdiscourse.com/article/international/4014877-us-stocks-wall-st-ends-higher-as-bruised-ai-trade-steadies"
+      }
+     ]
+    },
+    {
+     "titulo": "Tipos de interés al alza y bonos que compiten con las acciones",
+     "texto": "Con la inflación repuntando, los mercados descuentan casi por completo una subida de tipos de la Reserva Federal en su reunión de diciembre, y el bono a 10 años de EE. UU. rondaba el 4,93 % el 20/11. La inversa del PER (rentabilidad por beneficios) de 17,1 veces es de aproximadamente un 5,8 %, apenas un punto más que un bono sin riesgo: el colchón que compensa el riesgo de tener acciones es estrecho.",
+     "fuentes": [
+      {
+       "nombre": "Reuters vía Devdiscourse (2/12/2026)",
+       "url": "https://www.devdiscourse.com/article/international/4014877-us-stocks-wall-st-ends-higher-as-bruised-ai-trade-steadies"
+      },
+      {
+       "nombre": "AP vía KUOW/NPR (20/11/2026)",
+       "url": "https://www.kuow.org/npr-news/2026-11-20/s-p-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year"
+      },
+      {
+       "nombre": "Bloomberg Government (13/11/2026)",
+       "url": "https://news.bgov.com/banking-law/fed-on-track-for-december-rate-hike-as-debate-moves-to-january"
+      }
+     ]
+    },
+    {
+     "titulo": "El dólar puede girarse en contra",
+     "texto": "Al no estar cubierta, la clase en euros sufre si el euro se recupera. Tras caer a unos 1,08 dólares, el euro tiene apoyos: se espera que el BCE suba tipos 25 puntos básicos en diciembre (la tercera subida del año) con una inflación del 3,7 % en noviembre. Una vuelta del euro hacia los niveles de hace un año (algo más de un 6 % arriba) restaría esa diferencia a la rentabilidad en euros aunque el S&P 500 no se moviera.",
+     "fuentes": [
+      {
+       "nombre": "Trading Economics · euro (3/12/2026)",
+       "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
+      },
+      {
+       "nombre": "BlackRock · ficha de la clase S Acc EUR (dic. 2026)",
+       "url": "https://www.blackrock.com/lu/individual/products/345272/ishares-us-index-fund-ie"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reunión de la Reserva Federal de mediados de diciembre de 2026: si confirma la subida y anuncia más para enero, presión sobre el PER; si se frena, alivio.",
+    "Previsiones de capex 2027 que den Alphabet, Microsoft, Amazon y Meta con sus resultados de enero-febrero de 2027, y los resultados de Nvidia de finales de febrero: confirmarán o no que la inversión en IA sigue y se rentabiliza.",
+    "Evolución del PER esperado del S&P 500 en el informe semanal de FactSet (17,1 el 20/11/2026 frente a una media de 10 años de 19,1) y de la previsión de crecimiento de beneficios de 2027 (16,4 %): recortes de esta última indicarían beneficios en pico.",
+    "Cambio euro/dólar (unos 1,08 el 3/12/2026) y la reunión del BCE de diciembre: una recuperación del euro restaría rentabilidad a esta clase no cubierta.",
+    "Peso de las 10 mayores posiciones en la ficha mensual de iShares (alrededor del 37 % a 30/10/2026): si sigue subiendo, el fondo depende aún más de pocas empresas."
+   ]
+  },
+  "US3984382008": {
+   "nombre": "Grifols, S.A.",
+   "fecha": "2026-12-04",
+   "resumen": "Grifols, líder mundial en medicamentos derivados del plasma sanguíneo, crece en inmunoglobulinas, ha recuperado beneficios y lleva dos años reduciendo deuda, pero cotiza cerca de mínimos tras la crisis de 2024. El debate es si el descuento frente al sector y la posible salida a bolsa de su negocio en EE. UU. compensan una deuda todavía alta, la salida por sorpresa de su consejero delegado y varios riesgos operativos (albúmina en China, Canadá, ensayo SPARTA).",
+   "alcista": [
+    {
+     "titulo": "Tercer trimestre mejor de lo esperado gracias a las inmunoglobulinas",
+     "texto": "En el 3T 2026 ingresó 2.040 M€ (+8,4 % a tipo de cambio constante), por encima de los 1.980 M€ que esperaba el consenso de analistas. Las inmunoglobulinas (anticuerpos extraídos del plasma, su producto principal) crecieron un 12,3 % en nueve meses y las de vía subcutánea un 40,3 % en el trimestre. El margen EBITDA ajustado (beneficio operativo antes de amortizaciones sobre ventas) subió al 26,4 % y el beneficio neto de nueve meses llegó a 390 M€ (+28,4 %).",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Finviz · Grifols supera previsiones del 3T (03/11/2026)",
+       "url": "https://finviz.com/news/413981/grifols-beats-q3-revenue-forecasts-as-immunoglobulin-demand-supports-profit-growth"
+      }
+     ]
+    },
+    {
+     "titulo": "La deuda baja y no hay vencimientos hasta finales de 2028",
+     "texto": "El apalancamiento (deuda neta dividida entre EBITDA, es decir, cuántos años de beneficio operativo harían falta para pagarla) bajó a 3,98 veces en septiembre de 2026, desde 5,5 en junio de 2024: es la primera vez desde entonces que queda por debajo de 4. Tras refinanciar los vencimientos de 2027 no tiene vencimientos relevantes hasta el 4T 2028 y cuenta con 2.140 M€ de liquidez. Su objetivo es llegar a 3,5 veces o menos a cierre de 2027.",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Más caja libre y vuelta del dividendo",
+     "texto": "El flujo de caja libre (el dinero que queda tras pagar la operativa y las inversiones) antes de adquisiciones fue de 298 M€ en nueve meses, 110 M€ más que un año antes, y la guía para 2026 es de 500–575 M€. Con esa mejora ha vuelto a repartir un dividendo a cuenta de 0,15 € brutos por acción, pagado el 4 de diciembre de 2026 (unos 102 M€ en total).",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      },
+      {
+       "nombre": "El Demócrata (02/12/2026)",
+       "url": "https://www.democrata.es/economia/grifols-se-desploma-un-9-en-bolsa-tras-la-salida-de-su-consejero-delegado-jose-ignacio-abia/"
+      }
+     ]
+    },
+    {
+     "titulo": "Múltiplos bajos frente al sector y amplio potencial según analistas",
+     "texto": "Cotiza a un PER esperado (precio entre beneficio previsto por acción) de 10,7 veces y a un EV/EBITDA (valor de empresa, incluida la deuda, entre EBITDA) de 10,5 veces, por debajo de las medias europeas que recoge Damodaran para farmacéuticas (11,96 veces) y biotecnológicas (16,2 veces). Su precio/valor contable es de solo 1,15 veces. De 11 analistas, 7 recomiendan comprar, con un precio objetivo medio de 14,85 €, un 54 % por encima de los 9,62 € actuales.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/analysis"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Posible salida a bolsa de Biopharma EE. UU. y más plasma propio",
+     "texto": "El consejo aprobó el 24/03/2026 estudiar la venta en bolsa de una parte minoritaria de su negocio de Biopharma en EE. UU.; según Bloomberg (citado por Ara) podría ser cerca del 20 % y captar hasta 5.000 M$, lo que pondría precio de mercado a ese negocio y reduciría deuda. A la vez amplía su suministro de plasma: Egipto prevé 1 millón de litros en 2026, y la compra por 220 M€ de 47 centros de Biotest elevará su red europea a 97 (cierre previsto el 31/12/2026). Un estudio presentado en ISPOR Europa (noviembre de 2026) prevé que la demanda europea de inmunoglobulinas crezca un 59 % hasta 2030, frente a un 28 % de la oferta local.",
+     "fuentes": [
+      {
+       "nombre": "El Español (24/03/2026)",
+       "url": "https://www.elespanol.com/invertia/observatorios/sanidad/20260324/grifols-sacara-parte-minoritaria-negocio-biopharma-bolsa-eeuu/1003744182728_0.html"
+      },
+      {
+       "nombre": "Ara (18/06/2026)",
+       "url": "https://es.ara.cat/economia/farmaceuticas/grifols-justifica-salida-bolsa-ee-uu-argumento-mercado-reconozca_1_5773342.html"
+      },
+      {
+       "nombre": "Economía 3 (02/12/2026)",
+       "url": "https://economia3.com/2026/12/02/766016-grifols-cae-en-bolsa-un-56-tras-alcanzar-maximos-anuales/"
+      },
+      {
+       "nombre": "ISPOR Europe 2026",
+       "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-growing-immunoglobulin-supply-demand-gap-in-europe-assessing-self-sufficiency-targets-and-therapeutic-alternatives"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "La deuda sigue pesando más que las acciones",
+     "texto": "Su valor de empresa es de 16.830 M€ frente a una capitalización de 5.830 M€: la deuda vale casi el doble que todas las acciones juntas, así que pequeñas variaciones en el negocio se amplifican en la cotización. Con la deuda total de la tabla de Yahoo, la ratio deuda/EBITDA es de 5,3 veces (frente a 3,98 de deuda neta según el contrato de crédito), y las agencias la califican como bono basura (BB- S&P, B+ Fitch, B1 Moody's). El margen de flujo de caja libre de los últimos 12 meses es de solo un 2,6 % de las ventas.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Grifols · resultados 2025 y guía 2026 (Form 6-K, SEC, 26/02/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/1438569/000110465926020526/tm267368d1_6k.htm"
+      },
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Salida inesperada del consejero delegado y dudas de gobierno",
+     "texto": "El 1 de diciembre de 2026 anunció la salida de su consejero delegado, José Ignacio Abia (en el cargo desde febrero de 2024), al que el mercado atribuía la mejora de gobierno y el recorte de deuda; la acción cayó un 9,17 % al día siguiente y aún no hay sustituto (Abia sigue hasta el 31 de marzo). El mercado critica desde hace tiempo la concentración de poder en el entorno de la familia Grifols, y la compañía arrastra la crisis de confianza del informe de Gotham City de enero de 2024.",
+     "fuentes": [
+      {
+       "nombre": "El Demócrata (02/12/2026)",
+       "url": "https://www.democrata.es/economia/grifols-se-desploma-un-9-en-bolsa-tras-la-salida-de-su-consejero-delegado-jose-ignacio-abia/"
+      },
+      {
+       "nombre": "Ara (18/06/2026)",
+       "url": "https://es.ara.cat/economia/farmaceuticas/grifols-justifica-salida-bolsa-ee-uu-argumento-mercado-reconozca_1_5773342.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Albúmina en China y diagnóstico lastran, y los márgenes son bajos para una farmacéutica",
+     "texto": "Las ventas de albúmina cayeron un 13,9 % en nueve meses por exceso de inventarios y cambios regulatorios en China, y la dirección admite que la estabilización llegará en 2027. Diagnóstico cae un 7 %. Su margen bruto (ventas menos coste de fabricación, sobre ventas) es del 38 %, muy lejos del 71,8 % medio de las farmacéuticas europeas según Damodaran, y su rentabilidad sobre fondos propios (ROE) es del 7,3 % frente al 20,7 % del sector: el descuento en múltiplos refleja en parte un negocio menos rentable.",
+     "fuentes": [
+      {
+       "nombre": "Grifols · resultados 3T 2026 (Form 6-K, SEC, 02/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001438569/000110465926121154/tm2628724d1_6k.htm"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgos regulatorios en la obtención de plasma",
+     "texto": "Tras la muerte de dos donantes en Winnipeg (octubre de 2025 y enero de 2026), Grifols suspendió en agosto de 2026 la recogida en sus 17 centros de Canadá y Health Canada confirmó el 23 de septiembre la suspensión de uno de ellos por fallos en su sistema de calidad; la reapertura es gradual y hubo un cargo contable en el 3T. Además, la dirección mencionó una revisión de la EMA y la FDA sobre efectos adversos de las inmunoglobulinas, que describe como un tema de toda la industria.",
+     "fuentes": [
+      {
+       "nombre": "CP24 (23/09/2026)",
+       "url": "https://www.cp24.com/news/canada/2026/09/23/health-canada-suspends-collection-at-manitoba-donation-site/"
+      },
+      {
+       "nombre": "Nasdaq · transcripción de la conferencia del 3T 2026 (02/11/2026)",
+       "url": "https://nasdaq.com/articles/grifols-grfs-q3-2026-earnings-call-transcript"
+      }
+     ]
+    },
+    {
+     "titulo": "Nuevos fármacos pueden frenar la demanda de inmunoglobulinas, y SPARTA es una incógnita",
+     "texto": "Fármacos como Vyvgart (argenx), de la familia de inhibidores FcRn, compiten en enfermedades como la miastenia y la CIDP, que suponen el 27 % del uso de inmunoglobulinas en Europa; el estudio de ISPOR calcula que podrían restar 16 puntos al crecimiento de la demanda hasta 2030, y el consenso prevé que las ventas de argenx pasen de 6.200 M$ en 2026 a 11.700 M$ en 2030. Por otro lado, a finales del 4T 2026 se esperan los primeros resultados de SPARTA, el ensayo de fase 3 con 345 pacientes de Prolastin-C (su tratamiento para el déficit de alfa-1), un resultado binario que puede mover la acción en ambos sentidos.",
+     "fuentes": [
+      {
+       "nombre": "ISPOR Europe 2026",
+       "url": "https://www.ispor.org/heor-resources/presentations-database/presentation-cti/ispor-europe-2026/poster-session-1-5/the-growing-immunoglobulin-supply-demand-gap-in-europe-assessing-self-sufficiency-targets-and-therapeutic-alternatives"
+      },
+      {
+       "nombre": "S&P Global Market Intelligence (24/09/2026)",
+       "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/09/vyvgart-s-expanding-pipeline-supports-argenx-s-long-term-sales-potential"
+      },
+      {
+       "nombre": "Grifols (10/08/2026)",
+       "url": "https://www.grifols.com/en/view-news/-/news/grifols-announces-last-patient-last-visit-in-sparta-its-phase-3-outcomes-study-of-prolastin-c-in-patients-with-emphysema-due-to-alpha-1-antitrypsin-deficiency"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados preliminares del ensayo SPARTA (previstos a finales del 4T 2026, con presentación en el 1T 2027): si muestran que Prolastin-C frena la pérdida de pulmón, reforzarían el negocio de alfa-1.",
+    "Nombramiento del nuevo consejero delegado antes del 31 de marzo de 2027: un perfil externo e independiente de la familia reforzaría la tesis de mejor gobierno.",
+    "Resultados de 2026 (hacia finales de febrero de 2027): comprobar si cumple la guía de flujo de caja libre de 500–575 M€ y margen EBITDA ajustado de al menos el 25 %, y si la deuda avanza hacia 3,5 veces o menos a cierre de 2027.",
+    "Novedades sobre la salida a bolsa de Biopharma en EE. UU. (la dirección no espera noticias hasta 2027): precio y uso del dinero para reducir deuda.",
+    "Estabilización de la albúmina en China, cierre de la compra de los centros de Biotest (previsto el 31/12/2026) y reapertura completa de los centros de Canadá."
    ]
   }
  }
