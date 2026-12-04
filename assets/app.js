@@ -174,16 +174,63 @@
       return g;
     });
   }
-  /* ---------- Mapa de calor de cada índice (widget de TradingView) ---------- */
-  // dataSource del widget «Stock Heatmap» de TradingView para cada índice de la portada
-  // (comprobado el 04/12/2026: el widget no tiene Euro Stoxx 50, Nikkei 225 ni Hang Seng; con un código desconocido muestra el S&P 500 sin avisar)
-  // 04/12/2026: retirado. El widget enseñaba la variación de otro día (NVIDIA −0,76 % con la acción a −8 %): no es fiable.
-  const MAPAS = {};
-  let mapaAct = null;
+  /* ---------- Mapa de calor de cada índice (datos propios: scripts/mapas.py, cada 5 min) ---------- */
+  const MAPAS = { sp500: 1, nasdaq100: 1, eurostoxx50: 1, ibex35: 1, dax: 1, nikkei225: 1, hangseng: 1 };
+  let mapaAct = null, MAPAD = null, mapaHora = 0;
+  function datosMapas() {
+    if (MAPAD && Date.now() - mapaHora < 4 * 60 * 1000) return Promise.resolve(MAPAD);
+    return window.datosVivo("data/mapas.json").then((d) => { MAPAD = d; mapaHora = Date.now(); return d; });
+  }
   function pintarMapaChips() {
     const cont = $("#mc-chips"); if (!cont) return;
     cont.innerHTML = UNI.indices.filter((i) => MAPAS[i.id]).map((i) => '<button data-mapa="' + esc(i.id) + '"' + (mapaAct === i.id ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + ">" + bandera(i.pais) + " " + esc(i.nombre) + "</button>").join("");
     cont.onclick = (ev) => { const b = ev.target.closest("[data-mapa]"); if (b) abrirMapa(b.dataset.mapa); };
+  }
+  // Treemap «squarified» (Bruls et al.): reparte un rectángulo en piezas proporcionales a los valores, lo más cuadradas posible
+  function squarify(vals, x, y, w, h) {
+    const out = [], tot = vals.reduce((a, b) => a + b, 0); if (!tot || w <= 0 || h <= 0) return vals.map(() => [x, y, 0, 0]);
+    const esc_ = (w * h) / tot, areas = vals.map((v) => v * esc_);
+    let i = 0;
+    while (i < areas.length) {
+      const lado = Math.min(w, h); let fila = [areas[i]], j = i + 1, peor = Infinity;
+      const ratio = (f) => { const s = f.reduce((a, b) => a + b, 0), mx = Math.max(...f), mn = Math.min(...f); return Math.max((lado * lado * mx) / (s * s), (s * s) / (lado * lado * mn)); };
+      peor = ratio(fila);
+      while (j < areas.length) { const r = ratio(fila.concat(areas[j])); if (r > peor) break; fila.push(areas[j]); peor = r; j++; }
+      const s = fila.reduce((a, b) => a + b, 0);
+      if (w >= h) { const ancho = s / h; let yy = y; fila.forEach((a) => { const alto = a / ancho; out.push([x, yy, ancho, alto]); yy += alto; }); x += ancho; w -= ancho; }
+      else { const alto = s / w; let xx = x; fila.forEach((a) => { const an = a / alto; out.push([xx, y, an, alto]); xx += an; }); y += alto; h -= alto; }
+      i = j;
+    }
+    return out;
+  }
+  function colorCambio(c) {
+    const t = Math.max(-1, Math.min(1, c / 3)), base = [58, 62, 70], pos = [24, 150, 76], neg = [214, 52, 58];
+    const fin = t >= 0 ? pos : neg, k = Math.abs(t) ** 0.8;
+    return "rgb(" + base.map((b, n) => Math.round(b + (fin[n] - b) * k)).join(",") + ")";
+  }
+  function dibujarMapa(cont, emp) {
+    const W = cont.clientWidth, H = W < 640 ? 520 : 600; cont.style.height = H + "px";
+    const porSector = {};
+    emp.forEach((e) => { (porSector[e[4]] = porSector[e[4]] || []).push(e); });
+    const sect = Object.entries(porSector).map(([n, l]) => [n, l.sort((a, b) => b[3] - a[3]), l.reduce((a, e) => a + e[3], 0)]).sort((a, b) => b[2] - a[2]);
+    const rs = squarify(sect.map((x) => x[2]), 0, 0, W, H);
+    let h = "";
+    sect.forEach(([nom, lista], k) => {
+      const [x, y, w, hh] = rs[k]; if (w < 2 || hh < 2) return;
+      const cab = w > 70 && hh > 40 ? 16 : 0;
+      h += '<div class="mc-sec" style="left:' + x + "px;top:" + y + "px;width:" + w + "px;height:" + hh + 'px">' + (cab ? '<div class="mc-sec-n">' + esc(nom) + "</div>" : "");
+      const rc = squarify(lista.map((e) => e[3]), 0, cab, w, hh - cab);
+      lista.forEach((e, n) => {
+        const [ex, ey, ew, eh] = rc[n]; if (ew < 1 || eh < 1) return;
+        const area = ew * eh, fs = Math.max(9, Math.min(26, Math.sqrt(area) / 4.2));
+        const txt = ew > 34 && eh > 22 ? '<span class="t" style="font-size:' + fs.toFixed(0) + 'px">' + esc(e[0]) + "</span>" + (eh > 34 ? '<span class="c" style="font-size:' + Math.max(9, fs * 0.72).toFixed(0) + 'px">' + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " %</span>" : "") : "";
+        const enl = e[5] ? "#/empresa/" + e[5] : "https://www.tradingview.com/symbols/" + String(e[6]).replace(":", "-") + "/";
+        h += '<a class="mc-e" href="' + esc(enl) + '"' + (e[5] ? "" : ' target="_blank" rel="noopener"') + ' style="left:' + ex + "px;top:" + ey + "px;width:" + ew + "px;height:" + eh + "px;background:" + colorCambio(e[2]) +
+          '" title="' + esc(e[1] + " (" + e[0] + ") · " + (e[2] > 0 ? "+" : "") + nf(e[2], 2) + " % · " + nom) + '">' + txt + "</a>";
+      });
+      h += "</div>";
+    });
+    cont.innerHTML = h;
   }
   function abrirMapa(id, desplazar) {
     const panel = $("#mc-panel"); if (!panel) return;
@@ -191,11 +238,22 @@
     mapaAct = id; pintarMapaChips();
     const ind = UNI.indices.find((i) => i.id === id) || {};
     panel.hidden = false;
-    panel.innerHTML = '<div class="mc-tit"><b>' + esc(ind.nombre || id) + '</b> · tamaño = capitalización · color = variación de hoy (%) · agrupado por sectores. Pulsa una empresa para verla en TradingView; rueda o pellizco para acercar.</div><div class="mc-widget" id="mc-widget"></div>' +
-      '<p class="meta">Datos de <a href="https://www.tradingview.com/heatmap/stock/" target="_blank" rel="noopener">TradingView</a>, con el retraso que fija cada bolsa (en Europa, normalmente 15 minutos). Variaciones en la moneda de cada bolsa: el % es el mismo en euros.</p>';
-    widget($("#mc-widget"), "embed-widget-stock-heatmap.js", { exchanges: [], dataSource: MAPAS[id], grouping: "sector", blockSize: "market_cap_basic", blockColor: "change", symbolUrl: "", hasTopBar: false, isDataSetEnabled: false, isZoomEnabled: true, hasSymbolTooltip: true, isMonoSize: false, width: "100%", height: "100%" });
+    panel.innerHTML = '<div class="mc-tit"><b>' + esc(ind.nombre || id) + '</b> · tamaño = capitalización · color = variación de hoy · agrupado por sectores. Pulsa una empresa para abrir su ficha.</div><div class="mc-mapa" id="mc-mapa"><p class="meta">Cargando…</p></div>' +
+      '<div class="mc-leyenda">' + [-3, -2, -1, 0, 1, 2, 3].map((v) => '<span style="background:' + colorCambio(v) + '">' + (v > 0 ? "+" : "") + v + " %</span>").join("") + '</div><p class="meta" id="mc-hora"></p>';
     if (desplazar) setTimeout(() => $("#mapa-calor").scrollIntoView({ behavior: "smooth", block: "start" }), 50);
+    datosMapas().then((d) => {
+      const x = d && d.indices && d.indices[id], cont = $("#mc-mapa");
+      if (!cont || mapaAct !== id) return;
+      if (!x || !x.empresas || !x.empresas.length) { cont.innerHTML = '<p class="meta">Aún no hay datos de este índice.</p>'; return; }
+      dibujarMapa(cont, x.empresas);
+      const hora = new Date(x.hora), min = Math.round((Date.now() - hora) / 60000);
+      $("#mc-hora").innerHTML = x.empresas.length + " empresas · datos de las " + esc(hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" })) + " del " + esc(hora.toLocaleDateString("es-ES", { day: "numeric", month: "short" })) +
+        (x.retraso_min ? " (la bolsa los da con " + x.retraso_min + " min de retraso)" : "") + (min > 30 ? ' · <span class="neg">⚠ hace ' + min + " min: fuera del horario de actualización o la actualización va con retraso</span>" : "") +
+        ' · Fuente: <a href="' + esc(d.fuente.url) + '" target="_blank" rel="noopener">' + esc(d.fuente.nombre) + "</a>. Se renueva cada 5 min de lunes a viernes de 7:00 a 23:00.";
+    }).catch(() => { const c = $("#mc-mapa"); if (c) c.innerHTML = '<p class="meta">No se han podido cargar los datos del mapa.</p>'; });
   }
+  let mcRedim = 0;
+  window.addEventListener("resize", () => { clearTimeout(mcRedim); mcRedim = setTimeout(() => { const c = $("#mc-mapa"); if (c && mapaAct && MAPAD && MAPAD.indices[mapaAct]) dibujarMapa(c, MAPAD.indices[mapaAct].empresas); }, 200); });
   function recientes() {
     const r = store.get("recientes", []);
     const el = $("#recientes");

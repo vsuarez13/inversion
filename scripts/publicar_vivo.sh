@@ -6,7 +6,7 @@ repo="${GITHUB_REPOSITORY:?}"
 tmp=$(mktemp -d)
 mkdir -p "$tmp/data"
 cp -r data/precios "$tmp/data/"
-for f in verificacion.json cartera_calc.json cartera.json; do [ -f "data/$f" ] && cp "data/$f" "$tmp/data/"; done
+for f in verificacion.json cartera_calc.json cartera.json mapas.json; do [ -f "data/$f" ] && cp "data/$f" "$tmp/data/"; done
 cd "$tmp"
 git init -q
 git checkout -q -b vivo

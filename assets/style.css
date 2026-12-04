@@ -498,8 +498,13 @@ details.mas p{font-size:13.5px;color:var(--ink2);margin:6px 0 0}
 .g-mapa{margin:8px 0 2px;font-size:12.5px}
 .mc-panel{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:10px 12px 4px}
 .mc-tit{font-size:13px;color:var(--ink2);margin-bottom:8px}.mc-tit b{color:var(--ink);font-size:15px}
-.mc-widget{height:560px}
-.mc-widget .tradingview-widget-container__widget{height:0}
 .mc-chips .bandera{width:18px;height:12px;vertical-align:-1px;border-radius:2px}
 .mc-chips button{display:inline-flex;align-items:center;gap:6px}
-@media (max-width:640px){.mc-widget{height:460px}}
+.mc-mapa{position:relative;width:100%;height:600px;overflow:hidden;border-radius:8px;background:#15171b}
+.mc-sec{position:absolute;box-sizing:border-box;border:1px solid #15171b;overflow:hidden}
+.mc-sec-n{height:16px;line-height:16px;font-size:11px;font-weight:600;color:#cfd3da;padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#1d2026}
+.mc-e{position:absolute;box-sizing:border-box;border:1px solid #15171b;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-decoration:none;overflow:hidden;line-height:1.15;text-align:center}
+.mc-e:hover{outline:2px solid #fff;outline-offset:-2px;z-index:2}
+.mc-e .t{font-weight:700}.mc-e .c{opacity:.92}
+.mc-leyenda{display:flex;gap:2px;margin:8px 0 0}
+.mc-leyenda span{flex:1;text-align:center;font-size:11px;color:#fff;padding:2px 0;border-radius:3px}
