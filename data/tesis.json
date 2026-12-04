@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:43+01:00",
+ "actualizado": "2026-12-04T19:24+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -2586,6 +2586,1440 @@
     "Inicio de las ventas de ETF del BoJ a mayor ritmo desde enero de 2027 y su efecto sobre la bolsa.",
     "Resultados del ejercicio fiscal que cierra en marzo de 2027 (publicados en abril–mayo de 2027) y anuncios de recompras, frente a un PER esperado de 13,8 veces.",
     "Informes de gobierno corporativo adaptados al nuevo Código antes de finales de julio de 2027, y la política de EE. UU. sobre centros de datos de IA, que mueve a Advantest, Tokyo Electron y SoftBank."
+   ]
+  },
+  "ES0126962069": {
+   "nombre": "Nextil",
+   "fecha": "2026-12-04",
+   "resumen": "Nextil (la antigua Dogi) ha pasado en tres años de estar al borde de la disolución a ganar dinero, con fábricas en Portugal para marcas de lujo y en Guatemala para el mercado estadounidense. Ahora promete multiplicar por 25 sus ventas hasta 2030, casi todo a base de compras de otras empresas. El debate está en si sabrá ejecutar ese plan y financiarlo sin diluir ni endeudarse demasiado, porque la cotización ya paga hoy múltiplos muy por encima de los del sector.",
+   "alcista": [
+    {
+     "titulo": "Un giro de resultados real y comprobable",
+     "texto": "En 2023 Nextil tenía un EBITDA (beneficio operativo antes de amortizaciones) de -5 M€, una deuda de más de 60 M€ y un patrimonio neto negativo de -38 M€. En 2025 vendió 30,43 M€ (+26,8 %), ganó 3,71 M€ y redujo la deuda neta a 18,6 M€. En el primer semestre de 2026 las ventas comparables subieron un 66 % (27,2 M€), el EBITDA un 78 % (5,9 M€) y el beneficio neto un 165 % (3,2 M€).",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 (05/06/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/el-plan-estrategico-2026-2030-llevara-a-nextil-al-siguiente-nivel"
+      },
+      {
+       "nombre": "FashionUnited (24/02/2026, cierre 2025)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-cierra-2025-disparando-facturacion-y-beneficios-por-encima-del-20-por-ciento/2026022448466"
+      },
+      {
+       "nombre": "Demócrata (30/09/2026, 1S 2026)",
+       "url": "https://www.democrata.es/economia/nextil-eleva-un-165-su-beneficio-neto-comparable-hasta-3-241-millones-de-euros-a-junio/"
+      }
+     ]
+    },
+    {
+     "titulo": "Un plan ambicioso que, si se cumple, abarata mucho la acción",
+     "texto": "El Plan 2026-2030, presentado en junio, apunta a 118 M€ de ventas y 25 M€ de EBITDA en 2026, 237 M€ y 51 M€ en 2027, y 750 M€ y 150 M€ en 2030, con un BPA (beneficio por acción) de 0,22-0,25 € en 2030. Con un valor empresa (capitalización más deuda neta) de unos 467 M€, eso supondría unas 18,7 veces el EBITDA previsto para 2026 y unas 9 veces el de 2027, por debajo de las 15,2 veces de media del sector textil europeo según Damodaran. Además, a partir de 2028 el plan prevé destinar entre el 20 % y el 25 % del beneficio antes de impuestos a recomprar y amortizar acciones.",
+     "fuentes": [
+      {
+       "nombre": "FashionUnited (05/06/2026)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-presenta-su-plan-estrategico-y-apunta-a-los-750-millones-de-euros-en-ventas-para-2030/2026060549576"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria (05/01/2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Guatemala: contratos firmados para abastecer a EE. UU. sin pasar por Asia",
+     "texto": "En septiembre de 2025 Nextil firmó con la estadounidense Maxum un contrato de un mínimo de 175 M$ en cinco años (15 M$ el primer año y más de 40 M$ anuales a partir del segundo). Renta 4 cifra en 375-500 M$ los contratos garantizados en EE. UU. Es una apuesta por el «nearshoring», es decir, fabricar cerca del cliente final: en noviembre de 2025 EE. UU. y Guatemala anunciaron un preacuerdo para eliminar aranceles recíprocos a textiles con origen CAFTA-DR. En el primer semestre de 2026 las ventas de Guatemala subieron un 115 %.",
+     "fuentes": [
+      {
+       "nombre": "FashionUnited (16/09/2025)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-saca-ventaja-de-los-aranceles-de-trump-contrato-de-175-millones-con-la-estadounidense-maxum/2025091647004"
+      },
+      {
+       "nombre": "FashionUnited (14/11/2025)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-aplaude-el-preacuerdo-comercial-entre-eeuu-y-guatemala/2025111447655"
+      },
+      {
+       "nombre": "FashionUnited (01/10/2026)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-dispara-su-crecimiento-un-66-por-ciento-y-gana-3-millones-de-euros-en-el-primer-semestre/2026100150828"
+      }
+     ]
+    },
+    {
+     "titulo": "Un accionista de control que pone dinero, y por encima del precio de mercado",
+     "texto": "Para la emisión de 20 M€ en obligaciones convertibles (deuda que puede transformarse en acciones) que la junta votará el 22/12/2026, ya hay compromisos por 17,5 M€; de ellos, 13,5 M€ los pone Businessgate, que controla el 48,33 % del capital. El precio de conversión es de 0,965 € por acción, un 7,5 % por encima del cierre del 18/11/2026, y la dilución máxima es del 4,48 %. El plan limita las nuevas acciones a un 20 % más sobre las del primer semestre de 2026 (unos 550 millones de títulos en 2030).",
+     "fuentes": [
+      {
+       "nombre": "FashionUnited (20/11/2026)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-convoca-una-junta-general-extraordinaria-para-aprobar-la-emision-de-20-millones-de-euros-en-deuda-convertible/2026112051329"
+      },
+      {
+       "nombre": "Demócrata (noviembre 2026)",
+       "url": "https://www.democrata.es/economia/nextil-llama-a-junta-extraordinaria-para-dar-luz-verde-a-una-emision-de-obligaciones-de-20-millones/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "La valoración ya descuenta buena parte del plan",
+     "texto": "Con unos 444 M€ de capitalización, la acción cotiza a un PER (precio entre beneficio) de 77 veces los beneficios de los últimos doce meses, a unas 36 veces el EBITDA y a unas 11 veces las ventas. La media del sector textil europeo según Damodaran es de 15,2 veces el EBITDA y 3,4 veces las ventas. Es decir, el precio solo cuadra si se cumplen los objetivos de 2027 en adelante, que hoy son previsiones de la propia empresa.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria (05/01/2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Crecer comprando: un riesgo de ejecución y de financiación",
+     "texto": "El plan prevé invertir unos 250 M€ hasta 2030, de los que unos 220 M€ irían a adquisiciones (Sindutex en Portugal en marzo de 2026, el 51 % de Isavela en EE. UU. y otras en negociación). Renta 4 calcula un déficit de financiación de unos 130 M€ que se cubriría sobre todo con deuda, y señala como principales riesgos la integración de las compras, la sincronización de Guatemala con sus socios de confección y el capital circulante (el dinero inmovilizado en existencias y cobros pendientes). Para llegar a los 118 M€ de ventas de 2026, la segunda mitad tendría que sumar unos 90 M€, frente a 27,2 M€ comparables en el primer semestre, algo que depende en buena parte de cerrar adquisiciones a tiempo.",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 (05/06/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/el-plan-estrategico-2026-2030-llevara-a-nextil-al-siguiente-nivel"
+      },
+      {
+       "nombre": "FashionUnited (01/10/2026)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-dispara-su-crecimiento-un-66-por-ciento-y-gana-3-millones-de-euros-en-el-primer-semestre/2026100150828"
+      },
+      {
+       "nombre": "FashionUnited (18/12/2025, Isavela)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-compra-la-estadounidense-isavela/2025121847912"
+      }
+     ]
+    },
+    {
+     "titulo": "Caja negativa y deuda a corto plazo en aumento",
+     "texto": "Según la ficha de Yahoo, el flujo de caja libre (lo que queda tras pagar inversiones) de los últimos doce meses es negativo, equivalente a cerca del -51 % de las ventas. A junio de 2026 la deuda financiera neta era de 23,9 M€ (1,98 veces el EBITDA), con 22 M€ en pagarés del MARF (deuda a corto plazo emitida en el mercado alternativo de renta fija). El programa de pagarés se renovó el 09/11/2026 hasta 50 M€, a lo que se suman los 20 M€ de convertibles: la empresa depende de que los mercados sigan abiertos para refinanciarse.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/"
+      },
+      {
+       "nombre": "Demócrata (30/09/2026)",
+       "url": "https://www.democrata.es/economia/nextil-eleva-un-165-su-beneficio-neto-comparable-hasta-3-241-millones-de-euros-a-junio/"
+      },
+      {
+       "nombre": "FashionUnited (20/11/2026)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-convoca-una-junta-general-extraordinaria-para-aprobar-la-emision-de-20-millones-de-euros-en-deuda-convertible/2026112051329"
+      }
+     ]
+    },
+    {
+     "titulo": "Concentración en pocos clientes y en la política comercial de EE. UU.",
+     "texto": "El contrato con Maxum compromete producción «en exclusiva» en Guatemala durante cinco años, y en Portugal Nextil fabrica para unas pocas marcas europeas de lujo, sin que la empresa publique cuánto pesa cada cliente. La ventaja de Guatemala depende de un preacuerdo arancelario anunciado en noviembre de 2025 que, en el momento de anunciarse, aún no estaba redactado ni firmado. Si un gran cliente reduce pedidos o cambian las reglas comerciales, el efecto en una empresa de este tamaño sería grande.",
+     "fuentes": [
+      {
+       "nombre": "FashionUnited (16/09/2025)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-saca-ventaja-de-los-aranceles-de-trump-contrato-de-175-millones-con-la-estadounidense-maxum/2025091647004"
+      },
+      {
+       "nombre": "FashionUnited (14/11/2025)",
+       "url": "https://fashionunited.es/noticias/empresas/nextil-aplaude-el-preacuerdo-comercial-entre-eeuu-y-guatemala/2025111447655"
+      },
+      {
+       "nombre": "Renta 4 (03/06/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/ideas/nextil-reestructuracion-nearshoring-y-sostenibilidad-para-abrir-una-nueva-etapa"
+      }
+     ]
+    },
+    {
+     "titulo": "Poca cobertura independiente y acción poco líquida",
+     "texto": "Yahoo solo recoge un analista (precio objetivo de 1,45 €), y el análisis de Renta 4 que más se cita es un análisis esponsorizado: Nextil le paga honorarios por cubrir el valor, según figura en el propio documento. Con Businessgate controlando el 48,33 %, el capital que realmente cotiza es limitado, y la prensa económica describe la acción como un «chicharro» (pequeña capitalización y poca liquidez). Esto suele traducirse en movimientos bruscos de precio y en dificultad para comprar o vender cantidades grandes sin mover la cotización.",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 (03/06/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/ideas/nextil-reestructuracion-nearshoring-y-sostenibilidad-para-abrir-una-nueva-etapa"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NXT.MC/analysis"
+      },
+      {
+       "nombre": "Vozpópuli (10/06/2026)",
+       "url": "https://www.vozpopuli.com/economia/mercados/un-chicharro-listo-para-saltar-al-siguiente-nivel-potencial-del-27-por-ahora.html"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Junta extraordinaria del 22/12/2026 (23/12 en segunda convocatoria): aprobación de los 20 M€ en convertibles a 0,965 € y cierre de la emisión antes de fin de año.",
+    "Anuncio y cierre de las adquisiciones previstas en Portugal y América a finales de 2026 y principios de 2027: precio pagado, cuánto se paga con deuda y cuánto con acciones.",
+    "Resultados anuales de 2026 (los de 2025 se publicaron el 24/02/2026): si se alcanzan los 118 M€ de ventas y 25 M€ de EBITDA, y si la deuda neta sigue por debajo de 2,5 veces el EBITDA.",
+    "Número de acciones en circulación frente al techo de unos 550 millones fijado para 2030, y evolución del saldo de pagarés del MARF (límite de 50 M€).",
+    "Firma definitiva y entrada en vigor del acuerdo arancelario EE. UU.-Guatemala, y ritmo real de los pedidos de Maxum (más de 40 M$ anuales a partir del segundo año)."
+   ]
+  },
+  "US80004C2008": {
+   "nombre": "Sandisk",
+   "fecha": "2026-12-04",
+   "resumen": "Sandisk vive el mejor momento de su historia gracias a la escasez de memoria flash NAND que ha provocado la IA: vende cinco veces más que hace un año y con márgenes que antes eran impensables en este negocio. Desde su máximo de junio la acción ha caído alrededor de un 70 % porque el mercado teme que los precios de la NAND ya hayan tocado techo. El debate es si los contratos a largo plazo y la demanda de los centros de datos sostendrán los beneficios cuando el ciclo de precios se dé la vuelta, o si estos beneficios son el pico de un ciclo que siempre ha acabado mal.",
+   "alcista": [
+    {
+     "titulo": "Resultados récord y una previsión que sigue al alza",
+     "texto": "En el trimestre cerrado el 2 de octubre de 2026 (primer trimestre del ejercicio fiscal 2027) facturó 11.031 M$, un 378 % más que un año antes, con un margen bruto del 85 % (la parte de cada dólar vendido que queda tras pagar el coste de fabricar). Para el trimestre de diciembre prevé entre 12.200 y 12.600 M$ de ventas y un margen bruto de entre el 84,5 % y el 85,5 %. El negocio de centros de datos (SSD empresariales, discos de memoria flash para servidores) ingresó 4.802 M$, un 61 % más que el trimestre anterior.",
+     "fuentes": [
+      {
+       "nombre": "Nota de prensa de Sandisk vía Business Wire/Finviz (29/10/2026)",
+       "url": "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+      },
+      {
+       "nombre": "MarketWatch/Morningstar (29/10/2026)",
+       "url": "https://www.morningstar.com/news/marketwatch/20261029582/sandisk-sees-revenue-nearly-quintuple-and-a-stock-split-is-on-the-way"
+      }
+     ]
+    },
+    {
+     "titulo": "Contratos a largo plazo con precio mínimo que amortiguan el ciclo",
+     "texto": "Sandisk ha firmado 10 acuerdos plurianuales con ocho clientes de centros de datos y dispositivos, de hasta cinco años, con precios que tienen un suelo y un techo. A precio mínimo garantizan al menos 93.900 M$ de ingresos y cuentan con 16.500 M$ en depósitos y garantías por si un cliente se retira. Según la empresa, cubrirán más de la mitad de los bits (la cantidad de memoria vendida) del ejercicio 2027 y unos dos tercios del de 2028. En una industria donde tradicionalmente todo se vendía a precio de mercado, esto puede hacer los beneficios menos volátiles.",
+     "fuentes": [
+      {
+       "nombre": "Motley Fool vía Nasdaq (07/09/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-just-made-next-memory-crash-lot-less-scary"
+      },
+      {
+       "nombre": "MarketBeat vía Nasdaq (06/08/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-q4-earnings-call-highlights"
+      }
+     ]
+    },
+    {
+     "titulo": "Múltiplos muy bajos frente a su sector",
+     "texto": "A 101,12 $ cotiza a un PER de 5,8 veces el beneficio de los últimos 12 meses y de 3,2 veces el esperado (el PER indica cuántos años de beneficio pagas por la acción), con un EV/EBITDA de 4,4 veces (valor de la empresa, incluida la deuda neta, dividido entre el beneficio antes de intereses, impuestos y amortizaciones). Según los datos de Damodaran de enero de 2026, la media de las empresas de semiconductores de EE. UU. era de unas 35 veces EV/EBITDA y 37 veces PER esperado, y la de hardware, de 25 y 36 veces. Incluso si los beneficios bajaran mucho, el punto de partida es muy barato.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (datos de enero de 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucha caja, casi sin deuda y recompras agresivas",
+     "texto": "En el último trimestre generó 6.309 M$ de flujo de caja libre (el dinero que queda tras pagar operaciones e inversiones) y terminó con 5.136 M$ en caja; su valor de empresa (97.570 M$) es menor que su capitalización (102.530 M$), señal de que tiene más caja que deuda. Dedicó unos 5.000 M$ a recomprar acciones en el trimestre, y en agosto el consejo aprobó 14.000 M$ adicionales, hasta 15.500 M$ disponibles. Recomprar acciones reduce el número de títulos y aumenta el beneficio por acción de los que quedan.",
+     "fuentes": [
+      {
+       "nombre": "Nota de prensa de Sandisk vía Business Wire/Finviz (29/10/2026)",
+       "url": "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/"
+      },
+      {
+       "nombre": "MarketBeat vía Nasdaq (06/08/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-q4-earnings-call-highlights"
+      }
+     ]
+    },
+    {
+     "titulo": "Fábricas aseguradas con Kioxia y analistas favorables",
+     "texto": "La empresa conjunta (joint venture) con Kioxia, que fabrica la memoria de ambas en Japón, se ha prorrogado hasta diciembre de 2034, y en agosto de 2026 las dos anunciaron inversiones de más de 31.000 M$ hasta 2032 en las plantas de Yokkaichi y Kitakami, condicionadas a ayudas públicas. Así comparten el enorme coste de las fábricas. De los analistas que siguen el valor, 21 recomiendan comprar y 4 mantener, y su precio objetivo medio (236 $, ya ajustado al desdoblamiento) está muy por encima del precio actual, aunque muchos objetivos son anteriores a la caída de noviembre: Evercore, por ejemplo, lo rebajó de 200 a 175 $ el 24/11/2026.",
+     "fuentes": [
+      {
+       "nombre": "Nota de prensa de Sandisk (27/08/2026)",
+       "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-27-kioxia-and-sandisk-to-invest-over-31-billion-in-japan-extending-leadership-in-memory-industry"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/SNDK/analysis"
+      },
+      {
+       "nombre": "Motley Fool (24/11/2026)",
+       "url": "https://fool.com/investing/2026/11/24/why-sandisk-stock-plunged-today"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El ciclo de precios de la NAND puede estar girando",
+     "texto": "La NAND es una materia prima tecnológica: cuando falta oferta los precios se disparan, y cuando los fabricantes amplían capacidad se hunden. TrendForce prevé que los precios de contrato empiecen a bajar en el primer trimestre de 2027 (entre un 0 % y un 5 %) y que caigan en todas las categorías desde el segundo; además, los precios al contado (spot, el mercado inmediato) ya han caído más de un 20 %. Dos tercios del crecimiento de ventas del trimestre cerrado a principios de julio de 2026 vinieron de subidas de precio, no de más volumen, así que una bajada de precios afecta directamente al beneficio.",
+     "fuentes": [
+      {
+       "nombre": "Stocktwits, citando a TrendForce (20/11/2026)",
+       "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-falls-overnight-nand-price-forecast-turns-bearish-for-2027-according-to-trend-force/cNbSJomR9Kh"
+      },
+      {
+       "nombre": "MarketBeat vía Nasdaq (06/08/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-q4-earnings-call-highlights"
+      }
+     ]
+    },
+    {
+     "titulo": "Márgenes de pico difíciles de mantener",
+     "texto": "Hace solo cinco trimestres, en el cuarto trimestre del ejercicio 2025, Sandisk vendía 1.900 M$ con un margen bruto del 26 % y tenía pérdidas; hoy el margen es del 85 %. La propia empresa apunta a un margen bruto de alrededor del 80 % para los ejercicios 2028–2030, y los suelos de precio de los contratos no se han publicado ni se han puesto a prueba en una crisis. Un PER de 3 veces no suele indicar una ganga, sino que el mercado espera que los beneficios actuales sean el techo del ciclo.",
+     "fuentes": [
+      {
+       "nombre": "Motley Fool vía Nasdaq (07/09/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-just-made-next-memory-crash-lot-less-scary"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Más oferta de la competencia en camino",
+     "texto": "TrendForce calcula que la inversión en fábricas (capex) de toda la industria NAND subirá un 26,7 % en 2027, hasta 29.900 M$, y que la oferta de bits crecerá entre un 25 % y un 30 %. Además de Samsung, SK Hynix, Micron y Kioxia, el chino YMTC abrirá su tercera fábrica en Wuhan a finales de 2026 y aumentará la producción en 2027, y CXMT se prepara para entrar en NAND. Mientras tanto, los proveedores de nube chinos están recortando pedidos de SSD para 2027.",
+     "fuentes": [
+      {
+       "nombre": "Stocktwits, citando a TrendForce (20/11/2026)",
+       "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-falls-overnight-nand-price-forecast-turns-bearish-for-2027-according-to-trend-force/cNbSJomR9Kh"
+      },
+      {
+       "nombre": "TrendForce (24/09/2026)",
+       "url": "https://www.trendforce.com/news/2026/09/24/news-cxmt-ymtc-ramp-memory-capacity-but-chinas-ai-cloud-boom-could-soak-up-new-supply-through-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dependencia del gasto en IA y volatilidad extrema",
+     "texto": "El 25/11/2026 la acción llegó a caer un 28 % en una sola sesión, hasta 67,58 $, casi un 77 % por debajo de su máximo de un año (291,88 $ el 25 de junio), mientras Mizuho recortaba sus previsiones de gasto en infraestructura de IA para 2027. Desde entonces ha rebotado hasta 101 $, lo que muestra lo mucho que oscila. Gran parte del crecimiento depende de que los grandes clientes de la nube sigan invirtiendo; si retrasan proyectos, el negocio de centros de datos lo notaría rápido.",
+     "fuentes": [
+      {
+       "nombre": "Journal Arta (25/11/2026)",
+       "url": "https://journalarta.com/en/2026/11/25/sandisk-shares-plunge-to-67-58-as-memory-price-concerns-deepen/"
+      },
+      {
+       "nombre": "Trefis (01/12/2026)",
+       "url": "https://www.trefis.com/stock/sndk/articles/630195/what-is-behind-the-move-in-sandisk-stock-2/2026-12-01"
+      }
+     ]
+    },
+    {
+     "titulo": "Compromisos de inversión elevados y consumo en retroceso",
+     "texto": "El plan con Kioxia de más de 31.000 M$ hasta 2032 obliga a seguir invirtiendo aunque los precios bajen, y la empresa ya preveía que el capex subiera en el ejercicio 2027 con el despliegue de las generaciones BiCS8 y BiCS10. Por otro lado, el negocio de consumo (tarjetas y memorias USB) cayó un 29 % trimestral, hasta 397 M$, y entre los motivos de la caída tras los resultados se citó la debilidad del gasto del consumidor. Sin dividendo, el accionista depende por completo de la cotización.",
+     "fuentes": [
+      {
+       "nombre": "Nota de prensa de Sandisk (27/08/2026)",
+       "url": "https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-27-kioxia-and-sandisk-to-invest-over-31-billion-in-japan-extending-leadership-in-memory-industry"
+      },
+      {
+       "nombre": "MarketBeat vía Nasdaq (06/08/2026)",
+       "url": "https://www.nasdaq.com/articles/sandisk-q4-earnings-call-highlights"
+      },
+      {
+       "nombre": "Nota de prensa de Sandisk vía Business Wire/Finviz (29/10/2026)",
+       "url": "https://finviz.com/news/412099/sandisk-reports-fiscal-first-quarter-2027-financial-results"
+      },
+      {
+       "nombre": "Motley Fool (30/10/2026)",
+       "url": "https://www.fool.com/investing/2026/10/30/why-sandisk-stock-plunged-today/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados del segundo trimestre fiscal 2027 (previstos para enero de 2027): si las ventas quedan entre 12.200 y 12.600 M$ y el margen bruto se mantiene cerca del 85 %.",
+    "Precios de contrato de la NAND en el primer trimestre de 2027: TrendForce espera entre un 0 % y un 5 % de bajada; una caída mayor pondría a prueba los suelos de los contratos a largo plazo.",
+    "Evolución del negocio de centros de datos (4.802 M$ el último trimestre) y de los planes de inversión en IA de los grandes clientes de la nube para 2027.",
+    "Puesta en marcha de nueva capacidad de la competencia, especialmente la tercera fábrica de YMTC en Wuhan durante 2027, y el capex de Samsung, SK Hynix y Micron.",
+    "Si los analistas siguen rebajando precios objetivo tras la caída de noviembre (el objetivo medio de Yahoo es de 236 $ frente a 101 $ de cotización)."
+   ]
+  },
+  "US67066G1040": {
+   "nombre": "NVIDIA",
+   "fecha": "2026-12-04",
+   "resumen": "NVIDIA sigue creciendo a un ritmo excepcional para su tamaño (ventas del 3T fiscal 2027 de 115.800 M$, +103 %) y cotiza a múltiplos muy inferiores a los de su sector. Pero noviembre de 2026 abrió un frente nuevo: la dimisión y la readmisión en once días de su fundador, Jensen Huang, con investigaciones abiertas sobre seguridad nacional y sobre la información dada a los inversores. El debate es si los múltiplos bajos son una oportunidad o el precio razonable de riesgos de gobierno corporativo, de financiación de clientes y de márgenes que el mercado no puede medir bien todavía.",
+   "alcista": [
+    {
+     "titulo": "Un crecimiento que no se frena, con guía al alza",
+     "texto": "En el trimestre cerrado el 25/10/2026 las ventas fueron de 115.800 M$ (+103 % interanual) y las de centros de datos de 107.600 M$ (+110 %). Para el 4T guía 130.000 M$ (±3 %) sin contar ventas de computación a China, y elevó del 70 % al 75 % el crecimiento esperado de ingresos para el ejercicio fiscal 2028. La «guía» es la previsión oficial que da la propia empresa: que la suba es una señal de confianza en la demanda.",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · nota de prensa 3T FY2027 (17/11/2026)",
+       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+      },
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Vera Rubin arranca y la demanda supera a la oferta",
+     "texto": "La nueva plataforma Vera Rubin NVL72 ya se envía y la empresa la describe como la subida de producción más rápida de su historia; ya funciona en CoreWeave, Google Cloud, Microsoft Azure, Oracle y Nebius, y Meta, Anthropic y OpenAI amplían su uso. La dirección afirmó en la conferencia del 17/11/2026 que la demanda «sigue superando a la oferta», y sus compromisos de compra a proveedores subieron a 390.000 M$, lo que indica que se prepara para seguir vendiendo mucho volumen.",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · nota de prensa 3T FY2027 (17/11/2026)",
+       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+      },
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Múltiplos muy por debajo del sector",
+     "texto": "A 150,57 $ cotiza a un PER de 16,4 veces el beneficio de los últimos 12 meses (PER = precio / beneficio por acción: cuántos años de beneficio pagas) y a un EV/EBITDA de 13,1 (valor de la empresa incluida la deuda dividido entre el beneficio operativo antes de amortizaciones). La media de semiconductores de EE. UU. según Damodaran (enero 2026) es de 48,8 y 34,8 veces respectivamente. El PEG de 0,17 (PER dividido entre el crecimiento esperado del beneficio) indica que el mercado paga muy poco por cada punto de crecimiento.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por industria (datos enero 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Rentabilidad extraordinaria, balance sin deuda relevante y mucha recompra",
+     "texto": "Su margen bruto (lo que queda de cada dólar vendido tras pagar la fabricación) fue del 74,8 % en el 3T y su margen operativo ronda el 66 %; la deuda equivale a solo 0,16 veces el EBITDA. En el 3T devolvió 28.100 M$ al accionista (recompras y dividendos), amplió en 150.000 M$ el programa de recompra hasta 227.300 M$ disponibles y dice que planea ejecutarlo antes del fin del ejercicio fiscal 2028. Recomprar acciones reduce el número de acciones y aumenta el beneficio que corresponde a cada una.",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · nota de prensa 3T FY2027 (17/11/2026)",
+       "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+      },
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "El fundador vuelve y los analistas siguen viendo recorrido",
+     "texto": "El 23/11/2026 el consejo readmitió por unanimidad a Jensen Huang como consejero delegado, citando a altos cargos del Gobierno de EE. UU. para afirmar que su vuelta «no supone riesgo para la seguridad nacional», y creó un comité de seguridad nacional y control de exportaciones; ese día la acción llegó a subir entre un 26 % y un 28 % antes de la apertura. De 63 recomendaciones recogidas por Yahoo, 49 son de compra; el precio objetivo medio es de 239,11 $, un 58,8 % sobre el precio actual (precio y objetivo son coherentes: no hay indicios de split pendiente).",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · 8-K, nota del 23/11/2026",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+      },
+      {
+       "nombre": "Decrypt (23/11/2026)",
+       "url": "https://decrypt.co/383797/nvidia-reinstates-jensen-huang-as-ceo-days-after-board-ruled-out-his-return"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NVDA/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Riesgo de gobierno corporativo y frentes legales abiertos",
+     "texto": "Huang dimitió el 12/11/2026 tras un escándalo personal ligado a una directiva de Megaspeed, un cliente de Singapur sospechoso de desviar chips a China, y el consejo dijo el 17/11 que no lo readmitiría, para hacerlo seis días después. Siguen abiertas la investigación interna sobre si fue objetivo de un servicio de inteligencia extranjero, una investigación civil de la SEC (el regulador bursátil) sobre si la información dada a los inversores fue engañosa, según el WSJ, y el fiscal general de California también la estudia. Moody's rebajó la perspectiva de su rating a «estable» por esa incertidumbre.",
+     "fuentes": [
+      {
+       "nombre": "Constellation Research (12/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/nvidia-ceo-huang-resigns-kress-becomes-interim-ceo-looming-questions-abound"
+      },
+      {
+       "nombre": "InvestmentNews (17/11/2026)",
+       "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-mulls-action/269054"
+      },
+      {
+       "nombre": "FourWeekMBA (18/11/2026)",
+       "url": "https://fourweekmba.com/?p=310887"
+      }
+     ]
+    },
+    {
+     "titulo": "China, fuera del negocio y en el centro de la política",
+     "texto": "En el 3T vendió 2.400 M$ de chips Hopper con licencia a China, pero la empresa dijo que ya no los envía y la guía del 4T no incluye nada de China. Huang compareció a puerta cerrada ante comités de la Cámara el 1/12/2026 asegurando que NVIDIA cumplió todas las leyes de exportación, y el 3/12 estaba citado en el Senado sobre controles a la exportación. Cualquier nueva restricción o sanción podría afectar no solo a China, sino a ventas en otros países de Asia.",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      },
+      {
+       "nombre": "HotHardware (01/12/2026)",
+       "url": "https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims"
+      }
+     ]
+    },
+    {
+     "titulo": "Pocos clientes y una financiación cada vez más enredada",
+     "texto": "En el 3T tres clientes directos supusieron el 14 %, 11 % y 11 % de las ventas: más de un tercio en tres manos. Además, NVIDIA ha garantizado hasta 118.000 M$ de deuda o compromisos de terceros (105.000 M$ ligados a un campus de centros de datos de SB Energy alquilado a OpenAI) y suma 390.000 M$ en compromisos de compra. Los críticos lo llaman «financiación circular»: la empresa ayuda a financiar a quienes le compran, de modo que si la demanda de IA se enfría el golpe sería doble.",
+     "fuentes": [
+      {
+       "nombre": "sec-api.io · análisis de la presentación del 3T FY2027 (18/11/2026)",
+       "url": "https://sec-api.io/insights/nvidia-nvda-q3-fy2027-earnings-revenue-115-8bn-data-center-107-6bn-q4-outlook-130-0bn-sec-filing-analysis"
+      },
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      },
+      {
+       "nombre": "Constellation Research (12/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/nvidia-ceo-huang-resigns-kress-becomes-interim-ceo-looming-questions-abound"
+      }
+     ]
+    },
+    {
+     "titulo": "Márgenes a la baja y competencia que gana tracción",
+     "texto": "La guía del 4T sitúa el margen bruto en el 71–72 %, frente al 74,8 % del 3T, por el encarecimiento de suministros como la memoria; la dirección dice que será el suelo y espera un 72–73 % en el ejercicio fiscal 2028. Mientras, AMD elevó un 97 % sus ventas de centros de datos (8.500 M$ en su 3T de 2026) con clientes como Anthropic, Meta, Microsoft, OpenAI y Oracle, y Broadcom recibió pedidos de 21.000 M$ de Anthropic para racks con TPU de Google para finales de 2026. Más alternativas significan menos poder para fijar precios.",
+     "fuentes": [
+      {
+       "nombre": "NVIDIA · transcripción conferencia 3T FY2027 (17/11/2026)",
+       "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf"
+      },
+      {
+       "nombre": "Constellation Research (03/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+      },
+      {
+       "nombre": "Constellation Research (11/12/2025)",
+       "url": "https://www.constellationr.com/node/41114"
+      }
+     ]
+    },
+    {
+     "titulo": "El PER barato está inflado por ganancias financieras y la acción es muy volátil",
+     "texto": "El margen neto del 62,5 % que muestra Yahoo incluye unos 31.000 M$ de ganancias en participaciones en otras empresas en los últimos 12 meses, que no son negocio recurrente; sin ellas (beneficio de unos 195.000 M$ en lugar de 226.000 M$) el PER rondaría 19 veces, no 16. La beta de 2,25 (la acción se mueve en promedio más del doble que el mercado) se vio en noviembre: cayó un 14 % hasta 125,53 $ el 20/11 y rebotó con fuerza días después. Y el consenso se ha enfriado: hace dos meses 59 de 62 analistas recomendaban comprar o comprar fuerte y solo 2 mantener; hoy son 12 los que aconsejan mantener y 2 vender.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+      },
+      {
+       "nombre": "sec-api.io · análisis de la presentación del 3T FY2027 (18/11/2026)",
+       "url": "https://sec-api.io/insights/nvidia-nvda-q3-fy2027-earnings-revenue-115-8bn-data-center-107-6bn-q4-outlook-130-0bn-sec-filing-analysis"
+      },
+      {
+       "nombre": "Decrypt (23/11/2026)",
+       "url": "https://decrypt.co/383797/nvidia-reinstates-jensen-huang-as-ceo-days-after-board-ruled-out-his-return"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/NVDA/analysis"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Conclusión de la investigación del comité independiente sobre el presunto intento de inteligencia extranjera y avances de la investigación de la SEC y del fiscal general de California.",
+    "Consecuencias de las comparecencias de Huang en el Congreso (1/12/2026) y el Senado (3/12/2026): nuevas restricciones a la exportación o a ventas en Asia.",
+    "Resultados del 4T fiscal 2027 (trimestre que cierra a finales de enero de 2027): si cumple los 130.000 M$ de ventas y si el margen bruto del 71–72 % es realmente el suelo.",
+    "Evolución de las garantías (118.000 M$) y compromisos de compra (390.000 M$), y del peso de los tres mayores clientes en el próximo informe trimestral.",
+    "Cambios en las recomendaciones de los analistas y en el rating de Moody's tras la readmisión de Huang; dividendo de 0,25 $ pagadero el 23/12/2026."
+   ]
+  },
+  "GB0002074580": {
+   "nombre": "Genus",
+   "fecha": "2026-12-04",
+   "resumen": "Genus vende genética animal (cerdos con PIC, vacuno con ABS) y cobra royalties (una cuota por cada animal producido con su genética), un negocio estable que en el ejercicio 2026 mejoró beneficio y caja. El debate es cuánto vale su gran apuesta, el cerdo resistente al PRRS (una enfermedad vírica muy costosa para las granjas): ya está aprobado en EE. UU. y Canadá, pero faltan México, Japón y China, y nadie sabe cuándo llegarán. Ojo con los ratios automáticos: el PER de 4,95 y el margen neto del 43 % están inflados por una plusvalía puntual de 204 M£ por la venta del 51 % de PIC China.",
+   "alcista": [
+    {
+     "titulo": "El negocio de cerdos crece y aguanta bien los malos años",
+     "texto": "En el ejercicio cerrado en junio de 2026 el beneficio operativo ajustado de PIC (excluye partidas puntuales) subió un 17 %, hasta 130,8 M£, con un 12 % más de volumen y royalties de 196,9 M£ (+5 %). Como cobra por cada animal de sus clientes y no por el precio del cerdo, en la actualización del 18/11/2026 la empresa calificó la evolución de PIC como «resiliente» pese a mercados débiles, y mantuvo la previsión de beneficio antes de impuestos ajustado para 2027 en línea con el consenso (punto medio 93,3 M£).",
+     "fuentes": [
+      {
+       "nombre": "Genus · resultados anuales FY2026 (RNS, 10/09/2026)",
+       "url": "https://www.lse.co.uk/rns/preliminary-results-izpivdpz2rbpr7c.html"
+      },
+      {
+       "nombre": "Genus · AGM trading update (Reuters/TradingView, 18/11/2026)",
+       "url": "https://www.tradingview.com/news/reuters.com,2026-11-18:newsml_RSR5778Da:0-reg-genus-plc-agm-trading-update-solid-start-to-the-year/"
+      }
+     ]
+    },
+    {
+     "titulo": "El cerdo resistente al PRRS ya tiene aprobaciones clave",
+     "texto": "La FDA de EE. UU. aprobó el 30/04/2025 la edición genética (un cambio muy preciso en el ADN, sin introducir genes de otras especies) que hace a estos cerdos resistentes al PRRS. Después se sumaron Canadá, Argentina, Uruguay, Perú, Brasil y Colombia, y en 2026 empezó la venta en algunos países de Latinoamérica. JPMorgan (01/05/2026) estimaba que podría aportar unos 51 M£ de beneficio operativo adicional hacia 2035 y le daba un 70 % de probabilidad de éxito.",
+     "fuentes": [
+      {
+       "nombre": "PIC · aprobación de la FDA (30/04/2025)",
+       "url": "https://www.pic.com/pic-receives-fda-approval-for-technology-used-to-breed-prrs-resistant-pigs/"
+      },
+      {
+       "nombre": "Genus · resultados anuales FY2026 (PDF, 10/09/2026)",
+       "url": "https://www.genusplc.com/media/epbjebom/fy26-prelim-announcement-v4-final.pdf"
+      },
+      {
+       "nombre": "Investing.com · JPMorgan inicia cobertura (01/05/2026)",
+       "url": "https://www.investing.com/news/analyst-ratings/jpmorgan-initiates-genus-with-overweight-on-prp-upside-potential-4652243"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance muy saneado, caja récord y primera recompra de acciones",
+     "texto": "La deuda neta bajó de 228,2 M£ a 71,8 M£ y el apalancamiento (deuda neta entre EBITDA, el beneficio antes de intereses, impuestos y amortizaciones) quedó en 0,4 veces, por debajo de su propio objetivo de 1–2 veces. El flujo de caja libre (lo que queda tras pagar inversiones) fue récord: 62,0 M£ (+52 %). Con eso anunció su primera recompra de acciones, de 60 M£, y subió el dividendo un 10 %, hasta 35,2 peniques.",
+     "fuentes": [
+      {
+       "nombre": "Genus · resultados anuales FY2026 (RNS, 10/09/2026)",
+       "url": "https://www.lse.co.uk/rns/preliminary-results-izpivdpz2rbpr7c.html"
+      }
+     ]
+    },
+    {
+     "titulo": "China: más cuota de mercado con un socio local",
+     "texto": "El 31/01/2026 Genus vendió el 51 % de PIC China a Beijing Capital Agribusiness (BCA), cobró 97,7 M£ netos y conserva el 49 % y el derecho a nombrar al consejero delegado. La cuota de PIC en China pasó de alrededor del 3,4 % al 5,4 % y sus royalties allí crecieron un 52 %. Según la dirección, el socio ayuda en el proceso para aprobar el cerdo resistente al PRRS en China, el mayor mercado porcino del mundo.",
+     "fuentes": [
+      {
+       "nombre": "Genus · resultados anuales FY2026 (PDF, 10/09/2026)",
+       "url": "https://www.genusplc.com/media/epbjebom/fy26-prelim-announcement-v4-final.pdf"
+      },
+      {
+       "nombre": "Investing.com · conferencia de resultados FY2026",
+       "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-genus-shares-fall-after-strong-h2-2026-profit-growth-93CH-4863909"
+      }
+     ]
+    },
+    {
+     "titulo": "Los analistas ven bastante recorrido y ABS mejora con la reestructuración",
+     "texto": "De 13 analistas, 9 recomiendan comprar y 4 mantener (ninguno vender), con un precio objetivo medio de 2.980 peniques, un 43 % por encima de los 2.076 peniques del 3/12/2026. En vacuno, el plan de ahorro de costes de ABS (Value Acceleration Programme) aportó 9 M£ en el año y elevó su beneficio operativo un 17 %, hasta 22,9 M£; la meta es un margen de dos cifras a medio plazo, frente al 7,6 % actual. Además, el largo litigio con Inguran/STgenetics apenas costó 0,3 M£ en el ejercicio.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GNS.L/analysis"
+      },
+      {
+       "nombre": "Genus · resultados anuales FY2026 (PDF, 10/09/2026)",
+       "url": "https://www.genusplc.com/media/epbjebom/fy26-prelim-announcement-v4-final.pdf"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El calendario del cerdo resistente es imprevisible",
+     "texto": "Faltan México y Japón, grandes compradores de carne de cerdo estadounidense, y China. Sin ellos, los granjeros de EE. UU. no pueden usar el cerdo sin arriesgar sus exportaciones, por lo que la aprobación de la FDA no basta para venderlo allí. El consejero delegado admitió en septiembre de 2026 que en EE. UU. el proceso tardó «años más de lo esperado» y que es «muy difícil predecir» los plazos. JPMorgan esperaba México en el segundo semestre de 2026, y en la actualización del 18/11/2026 seguía pendiente.",
+     "fuentes": [
+      {
+       "nombre": "Investing.com · conferencia de resultados FY2026",
+       "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-genus-shares-fall-after-strong-h2-2026-profit-growth-93CH-4863909"
+      },
+      {
+       "nombre": "Investing.com · JPMorgan inicia cobertura (01/05/2026)",
+       "url": "https://www.investing.com/news/analyst-ratings/jpmorgan-initiates-genus-with-overweight-on-prp-upside-potential-4652243"
+      },
+      {
+       "nombre": "Genus · AGM trading update (Reuters/TradingView, 18/11/2026)",
+       "url": "https://www.tradingview.com/news/reuters.com,2026-11-18:newsml_RSR5778Da:0-reg-genus-plc-agm-trading-update-solid-start-to-the-year/"
+      }
+     ]
+    },
+    {
+     "titulo": "Las ventas no crecen y el beneficio contable engaña",
+     "texto": "Los ingresos de 2026 bajaron un 2 %, hasta 658,1 M£ (el mercado esperaba 670,6 M£), y sin China quedaron planos; la acción cayó un 4,7 % el día de los resultados. El beneficio neto contable de 285,5 M£ incluye la plusvalía de 204,1 M£ por vender el 51 % de PIC China. Por eso el PER (precio entre beneficio por acción) de 4,95 de Yahoo no sirve: con el beneficio por acción ajustado de 110,3 peniques el PER real ronda las 19 veces. La previsión para 2027 (unos 93 M£) solo está «moderadamente» por encima de los 90,3 M£ normalizados de 2026.",
+     "fuentes": [
+      {
+       "nombre": "Hargreaves Lansdown (10/09/2026)",
+       "url": "https://www.hl.co.uk/shares/stock-market-news/company--news/genus-announces-A60m-buyback-as-fy-profits-rise-but-shares-drop-on-revenue-miss"
+      },
+      {
+       "nombre": "Genus · resultados anuales FY2026 (RNS, 10/09/2026)",
+       "url": "https://www.lse.co.uk/rns/preliminary-results-izpivdpz2rbpr7c.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Enfermedades, precios bajos y divisas castigan a corto plazo",
+     "texto": "Los brotes de PRRS en Norteamérica frenaron los volúmenes del segundo semestre de 2026 (royalties en la región +1 %), y la empresa espera que sigan pesando en el primer semestre de 2027, junto con los precios bajos del cerdo en Brasil. Además, la debilidad del real brasileño y del peso mexicano restará entre 3 y 4 M£ al beneficio de 2027. Todo deja el año muy dependiente de una recuperación en la segunda mitad.",
+     "fuentes": [
+      {
+       "nombre": "Genus · resultados anuales FY2026 (PDF, 10/09/2026)",
+       "url": "https://www.genusplc.com/media/epbjebom/fy26-prelim-announcement-v4-final.pdf"
+      },
+      {
+       "nombre": "Genus · AGM trading update (Reuters/TradingView, 18/11/2026)",
+       "url": "https://www.tradingview.com/news/reuters.com,2026-11-18:newsml_RSR5778Da:0-reg-genus-plc-agm-trading-update-solid-start-to-the-year/"
+      }
+     ]
+    },
+    {
+     "titulo": "ABS sigue siendo el eslabón débil",
+     "texto": "Los ingresos de ABS cayeron un 3 % y su margen operativo (7,6 %) sigue lejos del objetivo de dos cifras. La leche barata reduce la demanda de semen sexado (el que permite elegir si nace macho o hembra), y China cerró de hecho su mercado a la genética bovina de EE. UU.: las ventas de ABS en Asia cayeron un 42 %. En noviembre de 2026 la empresa calificó la evolución de ABS de «difícil». Además, sus rivales estadounidenses STgenetics y Select Sires se están uniendo.",
+     "fuentes": [
+      {
+       "nombre": "Genus · resultados anuales FY2026 (PDF, 10/09/2026)",
+       "url": "https://www.genusplc.com/media/epbjebom/fy26-prelim-announcement-v4-final.pdf"
+      },
+      {
+       "nombre": "Genus · AGM trading update (Reuters/TradingView, 18/11/2026)",
+       "url": "https://www.tradingview.com/news/reuters.com,2026-11-18:newsml_RSR5778Da:0-reg-genus-plc-agm-trading-update-solid-start-to-the-year/"
+      },
+      {
+       "nombre": "Investing.com · conferencia de resultados FY2026",
+       "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-genus-shares-fall-after-strong-h2-2026-profit-growth-93CH-4863909"
+      }
+     ]
+    },
+    {
+     "titulo": "Se paga más que el sector agrícola y en China ya no manda",
+     "texto": "Con beneficios normalizados cotiza a un PER esperado de 20,7 veces y a unas 14 veces EV/EBITDA (valor de la empresa, incluida la deuda, entre EBITDA), frente a 16,9 y 12,3 veces de media en el sector agrícola europeo según Damodaran (enero de 2026). Esa prima depende de que llegue el cerdo resistente. En China, Genus tiene ahora 2 de 5 consejeros en la sociedad conjunta, y la dirección reconoce que el socio todavía no le ha abierto la puerta de las granjas estatales.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · múltiplos por industria, Europa (ene. 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Investing.com · conferencia de resultados FY2026",
+       "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-genus-shares-fall-after-strong-h2-2026-profit-growth-93CH-4863909"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Las decisiones de México (SENASICA) y Japón sobre el cerdo resistente al PRRS: son la llave para venderlo en EE. UU.; no hay fecha oficial.",
+    "Resultados semestrales del 25/02/2027: si el PRRS en Norteamérica y la leche barata siguen frenando a PIC y ABS, y si se cumple la previsión de unos 93 M£ de beneficio antes de impuestos ajustado.",
+    "El avance de la recompra de 60 M£ durante el ejercicio 2027 y si la deuda vuelve al rango de 1–2 veces EBITDA.",
+    "En China: el expediente del cerdo resistente ante el Ministerio de Agricultura y si la cuota de PIC sigue subiendo desde el 5,4 %.",
+    "El margen de ABS tras acabar la reestructuración en el primer semestre de 2027, camino del objetivo de dos cifras."
+   ]
+  },
+  "FR0000124141": {
+   "nombre": "Veolia",
+   "fecha": "2026-12-04",
+   "resumen": "Veolia es el mayor grupo mundial de agua, residuos y energía, un negocio defensivo de contratos largos que está rotando su cartera hacia actividades de más crecimiento (residuos peligrosos, tecnologías del agua, PFAS). La compra de Clean Earth por 3.000 M$ ha disparado la deuda. El debate es si las desinversiones prometidas y la mejora de márgenes la reducirán a tiempo, y si un precio cercano a la media de las utilities europeas deja recorrido para una empresa que crece a un dígito.",
+   "alcista": [
+    {
+     "titulo": "Márgenes al alza y objetivos de 2026 confirmados",
+     "texto": "En los nueve primeros meses de 2026 el EBITDA (beneficio antes de intereses, impuestos y amortizaciones, una medida de la caja que genera el negocio) fue de 5.404 M€, un 5,1 % más en términos orgánicos (sin contar compras ni efecto divisa). El margen EBITDA (EBITDA dividido entre ventas) subió del 15,7 % al 16,2 %. Las ventas aceleraron en el tercer trimestre (+5,0 % frente a +2,6 % en el acumulado). El 5/11/2026 la empresa confirmó toda su guía: EBITDA orgánico +5–6 % y beneficio neto corriente de al menos +8 % a tipo de cambio constante.",
+     "fuentes": [
+      {
+       "nombre": "Veolia · nota de prensa 9M 2026 (05/11/2026)",
+       "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures"
+      },
+      {
+       "nombre": "Idéal Investisseur (05/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/en/stock-news/veolia-5-growth-in-the-third-quarter-2026-targets-confirmed/28732.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Clean Earth la convierte en el nº 2 de residuos peligrosos en EE. UU.",
+     "texto": "En junio de 2026 cerró la compra de Clean Earth por unos 3.000 M$, que duplica aproximadamente su negocio de residuos peligrosos en EE. UU. y le da allí una plataforma de más de 6.000 M$ de ingresos. Prevé 120 M$ de sinergias (ahorros por integrar las dos empresas) en el cuarto año, y que la compra aumente el beneficio por acción desde 2027. Moody's calcula un precio de 9,8 veces EV/EBITDA contando las sinergias; en 2025 el EBITDA de residuos peligrosos de Veolia creció un 13 %.",
+     "fuentes": [
+      {
+       "nombre": "Veolia · resultados 1S 2026 (Business Wire, 29/07/2026)",
+       "url": "https://www.businesswire.com/news/home/20260729716027/en/Very-Solid-H1-Performance-Confirming-Strength-of-Veolia-Business-Model"
+      },
+      {
+       "nombre": "Moody's · Credit Opinion (04/05/2026)",
+       "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/05/Credit_Opinion-Veolia-Environnement-SA-04May2026.pdf"
+      },
+      {
+       "nombre": "Veolia · resultados 2025 (Business Wire, 25/02/2026)",
+       "url": "https://businesswire.com/news/home/20260225241172/en/Veolia-Environnement-2025-a-Pivotal-Year-Record-Results-Above-Guidance"
+      }
+     ]
+    },
+    {
+     "titulo": "Vende negocios maduros más caros de lo que cotiza la empresa",
+     "texto": "Hasta el 5/11/2026 había firmado 570 M€ de ventas de activos no estratégicos (servicios a edificios en Francia, reciclaje en Países Bajos y Corea, residuos sólidos en Chequia, entre otros) a una media de 10,4 veces EBITDA. Es bastante más que las 7,35 veces EV/EBITDA a las que cotiza el grupo entero. El EV/EBITDA es el valor de empresa (capitalización más deuda neta) dividido entre el EBITDA. Vender caro y recomprar o reducir deuda crea valor, y el objetivo es superar los 2.000 M€ antes de mediados de 2028.",
+     "fuentes": [
+      {
+       "nombre": "ABC Bourse (05/11/2026)",
+       "url": "https://www.abcbourse.com/marches/veolia-signe-570-millions-deuros-de-cessions-depuis-debut-2026_705663"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Valoración razonable y dividendo de más del 4 %",
+     "texto": "A 4/12/2026 cotiza a un PER esperado (precio entre el beneficio previsto de los próximos 12 meses) de 13,5 veces y a 7,35 veces EV/EBITDA. Las utilities europeas cotizan de media a 12,7 y 7,6 veces según Damodaran (datos de enero de 2026), y Engie a 8,7 veces EV/EBITDA. Es decir, no paga prima por una empresa con más crecimiento orgánico que muchas eléctricas. La rentabilidad por dividendo es del 4,14 % (dividendo de 1,50 € por acción con cargo a 2025), y el dividendo debe crecer al mismo ritmo que el beneficio por acción.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · múltiplos por industria, ene. 2026",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Veolia · resultados 2025 (Business Wire, 25/02/2026)",
+       "url": "https://businesswire.com/news/home/20260225241172/en/Veolia-Environnement-2025-a-Pivotal-Year-Record-Results-Above-Guidance"
+      }
+     ]
+    },
+    {
+     "titulo": "Nuevas fuentes de crecimiento: microelectrónica, IA y PFAS",
+     "texto": "En el evento THEMA de Singapur (diciembre de 2026) Veolia se fijó como objetivo llegar a 1.000 M€ de ingresos anuales en microelectrónica e IA en 2030. Espera más de 600 M€ de pedidos este año en tecnologías del agua para ese sector y duplicar sus ingresos con centros de datos entre 2025 y 2026. Además, en marzo de 2026 compró la australiana Enviropacific (228 M AUD) para reforzarse en la descontaminación de PFAS, los llamados «químicos eternos», cuya regulación se está endureciendo.",
+     "fuentes": [
+      {
+       "nombre": "Veolia · nota de prensa THEMA Asia (dic. 2026)",
+       "url": "https://www.veolia.com/en/our-media/press-releases/veolia-1bn-revenue-ambition-2030-ai-industries"
+      },
+      {
+       "nombre": "Veolia · resultados 1S 2026 (Business Wire, 29/07/2026)",
+       "url": "https://www.businesswire.com/news/home/20260729716027/en/Very-Solid-H1-Performance-Confirming-Strength-of-Veolia-Business-Model"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Deuda en máximos tras Clean Earth",
+     "texto": "La deuda financiera neta pasó de 19.657 M€ a finales de 2025 a 25.423 M€ en septiembre de 2026, por Clean Earth (2.804 M€), el dividendo (1.099 M€) y la devolución de un híbrido (500 M€). La propia empresa espera cerrar el año con un apalancamiento (deuda neta dividida entre EBITDA, que mide cuántos años de caja haría falta para pagar la deuda) igual o algo superior a 3 veces, el tope que se marcó en GreenUp. Con la deuda bruta de Yahoo, la ratio es de 5,85 veces. Moody's (Baa1, perspectiva estable) prevé que su ratio FFO/deuda neta baje al 18,5 % en 2026, cerca del «high teens» que desencadenaría una rebaja de calificación.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (05/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/en/stock-news/veolia-5-growth-in-the-third-quarter-2026-targets-confirmed/28732.html"
+      },
+      {
+       "nombre": "Moody's · Credit Opinion (04/05/2026)",
+       "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/05/Credit_Opinion-Veolia-Environnement-SA-04May2026.pdf"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Poca caja libre y un dividendo que se lleva casi todo el beneficio",
+     "texto": "En nueve meses de 2026 el flujo de caja libre neto (lo que queda tras inversiones y gastos financieros) fue de −200 M€, en parte por un consumo de circulante de 1.488 M€ ligado a cobros más lentos en Oriente Medio. El margen neto es solo del 2,79 % y el payout (porcentaje del beneficio que se reparte como dividendo) es del 87 %. Queda poco colchón si el negocio sufre un tropiezo, y la deuda se reducirá sobre todo vendiendo activos, no con caja propia.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (05/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/en/stock-news/veolia-5-growth-in-the-third-quarter-2026-targets-confirmed/28732.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Water Technologies y Oriente Medio flojean",
+     "texto": "Water Technologies, uno de los negocios «acelerador» del plan, cayó un 2,5 % orgánico en 9M 2026 (3.403 M€), lastrado por retrasos de proyectos de desalación y efluentes en Oriente Medio por la crisis geopolítica. En el tercer trimestre volvió a crecer (+2,3 %). Francia y Residuos Peligrosos Europa, el segmento más grande junto con Europa Central, estuvo plano (−0,2 %). Además, en 2026 Veolia paga 1.500 M€ por el 30 % minoritario de esa división, una apuesta concentrada en un negocio que todavía no ha retomado el ritmo.",
+     "fuentes": [
+      {
+       "nombre": "Veolia · nota de prensa 9M 2026 (05/11/2026)",
+       "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures"
+      },
+      {
+       "nombre": "Energynews (05/11/2026)",
+       "url": "https://energynews.pro/en/veolia-confirms-its-annual-targets-despite-water-technologies-decline-in-the-middle-east"
+      },
+      {
+       "nombre": "Veolia · resultados 2025 (Business Wire, 25/02/2026)",
+       "url": "https://businesswire.com/news/home/20260225241172/en/Veolia-Environnement-2025-a-Pivotal-Year-Record-Results-Above-Guidance"
+      }
+     ]
+    },
+    {
+     "titulo": "Poco recorrido según los analistas y sin catalizadores claros",
+     "texto": "El 28/07/2026 Morgan Stanley rebajó la acción a «equal-weight» (neutral) con un precio objetivo de 38 €. Argumentaba que, tras subir un 19,6 % en el año, ya cotiza en línea con las utilities europeas y no ve catalizadores a corto plazo. El precio objetivo medio de 18 analistas es de 38,32 €, solo un 7,5 % por encima de los 35,63 € del 3/12/2026, y las recomendaciones de mantener han pasado de 4 a 6 en tres meses. Con un PER de los últimos 12 meses de 20,4 veces frente a 14,0 en las utilities europeas (Damodaran), no es barata sobre beneficio contable.",
+     "fuentes": [
+      {
+       "nombre": "Tradingsat / Zonebourse (28/07/2026)",
+       "url": "https://www.tradingsat.com/veolia-environ-FR0000124141/actualites/veolia-environ-veolia-se-replie-morgan-stanley-juge-le-potentiel-d-appreciation-limite-1167607.html"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VIE.PA/analysis"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · múltiplos por industria, ene. 2026",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgo Francia y tipos de interés",
+     "texto": "Francia aporta una parte grande del negocio: según Moody's, el 39 % del EBITDA de 2025 viene del agua con contratos indexados, sobre todo allí. El 19/10/2026 la acción cayó un 2,35 % (−15,65 % en tres meses) en una sesión marcada por la tensión sobre la deuda pública francesa, con el bono a 10 años en el 4,85 %. Las compañías endeudadas y de perfil «bono», como las utilities, suelen perder atractivo cuando suben los tipos, porque su dividendo compite con la deuda pública y su financiación se encarece. Moody's señala además que residuos depende del ciclo económico europeo y que crece el peso de clientes industriales y de mercados emergentes, más volátiles.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (19/10/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/laction-veolia-recule-de-235-1565-sur-le-trimestre/27461.html"
+      },
+      {
+       "nombre": "Moody's · Credit Opinion (04/05/2026)",
+       "url": "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/05/Credit_Opinion-Veolia-Environnement-SA-04May2026.pdf"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de 2026 el 17/02/2027: si se cumple el +8 % de beneficio neto corriente, cómo queda el apalancamiento frente al tope de 3 veces y cuánto sube el dividendo sobre 1,50 €.",
+    "El objetivo final de GreenUp para 2027 (EBITDA de más de 8.000 M€, beneficio neto corriente creciendo de media un 10 % al año entre 2023 y 2027) y el anuncio del plan que lo sustituya.",
+    "El avance de las desinversiones (570 M€ firmados de más de 2.000 M€ previstos para mediados de 2028) y el múltiplo al que se venden.",
+    "Si Water Technologies sigue recuperándose en Oriente Medio y si se normalizan los cobros, que hoy consumen caja.",
+    "Las primeras sinergias de Clean Earth en 2027, la calificación de Moody's (Baa1) y la evolución de la rentabilidad del bono francés a 10 años."
+   ]
+  },
+  "FR0000120271": {
+   "nombre": "TotalEnergies",
+   "fecha": "2026-12-04",
+   "resumen": "TotalEnergies vive un 2026 excepcional: la guerra en Oriente Medio ha disparado el petróleo, el gas y, sobre todo, los márgenes de refino, y la empresa reparte más dinero que nunca a sus accionistas. El debate es cuánto de ese beneficio es repetible cuando el crudo ya ha empezado a bajar, y si sus planes de crecimiento en GNL y electricidad justifican la confianza frente a los riesgos fiscales, legales y de transición energética.",
+   "alcista": [
+    {
+     "titulo": "Una máquina de generar caja en el 3T 2026",
+     "texto": "En el tercer trimestre (publicado el 29/10/2026) el beneficio neto ajustado (sin partidas extraordinarias) fue de 9.100 M$, más de un 50 % por encima del trimestre anterior, y el flujo de caja operativo (CFFO, el dinero que generan las operaciones) llegó a 12.300 M$, un 25 % más. La rentabilidad sobre fondos propios (ROE) fue del 19,6 % y la empresa espera más de 42.000 M$ de flujo de caja operativo en todo 2026. En nueve meses el beneficio ajustado suma 20.500 M$, un 75 % más que un año antes.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      },
+      {
+       "nombre": "TotalEnergies · nota de prensa 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/newsroom/resultats-du-troisieme-trimestre-2026-516472/?lang=eng"
+      },
+      {
+       "nombre": "Investegate · resultados 3T 2026",
+       "url": "https://www.investegate.co.uk/announcement/bzw/totalenergies-se--tte/3rd-quarter-results/9847787"
+      }
+     ]
+    },
+    {
+     "titulo": "Política de retribución al accionista clara y creciente",
+     "texto": "El 28/09/2026 el consejo fijó subir el dividendo más de un 5 % al año entre 2026 y 2030 y devolver al menos el 40 % del flujo de caja a los accionistas. Las recompras de acciones (la empresa compra sus propios títulos, de modo que cada acción restante tiene una porción mayor del beneficio) suben a 2.500 M$ en el 4T 2026, desde 1.500 M$ en el 3T, y otros 2.000–2.500 M$ en el 1T 2027. El dividendo a cuenta del 3T es de 0,90 € (+5,9 %) y la rentabilidad por dividendo ronda el 4,9 %, con un payout (parte del beneficio que se reparte como dividendo) de solo el 40 %.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · Strategy & Outlook, Form 6-K SEC (28/09/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      {
+       "nombre": "Euronews (28/09/2026)",
+       "url": "https://euronews.com/2026/09/28/totalenergies-raises-buybacks-and-pledges-higher-dividends-as-oil-trades-around-100"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Cotiza barata frente a su propio sector",
+     "texto": "Con datos de Yahoo del 04/12/2026, cotiza a un PER (precio dividido entre beneficio por acción) de 9,2 veces el beneficio de los últimos 12 meses y 7,8 veces el esperado, y a un EV/EBITDA (valor de la empresa incluida la deuda, dividido entre el beneficio antes de intereses, impuestos y amortizaciones) de 4,3 veces. Las petroleras integradas europeas cotizaban de media, según Damodaran (datos de enero de 2026), a 10,1 veces el PER esperado y 5,9 veces EV/EBITDA, y las estadounidenses a 8,2 veces EV/EBITDA. Si el beneficio se mantiene razonablemente, el descuento deja margen.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/"
+      },
+      {
+       "nombre": "Aswath Damodaran, NYU Stern · múltiplos por industria (enero 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Crecimiento planificado en producción, GNL y electricidad",
+     "texto": "El plan de septiembre de 2026 prevé que la producción de petróleo y gas crezca más de un 3 % anual entre 2025 y 2030 y que el flujo de caja libre (lo que queda tras inversiones) suba unos 10.000 M$ de 2025 a 2030 con los mismos precios. En enero de 2026 reactivó Mozambique LNG, un proyecto de 20.000 M$ y más de 13 millones de toneladas al año de gas natural licuado (GNL), con primera producción prevista en 2029. Integrated Power (su negocio de electricidad) produjo 44,3 TWh en nueve meses (+25 %), apunta a 100–120 TWh en 2030 y espera flujo de caja libre positivo en 2027.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · Strategy & Outlook, Form 6-K SEC (28/09/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      {
+       "nombre": "Al Jazeera (29/01/2026)",
+       "url": "https://www.aljazeera.com/news/2026/1/29/total-restarts-20bn-lng-project-in-mozambique-after-five-year-freeze"
+      },
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance sólido y analistas mayoritariamente favorables",
+     "texto": "El gearing (deuda neta sobre deuda neta más fondos propios) bajó al 9,1 % a finales de septiembre desde el 13,1 % en junio, y la deuda equivale a unas 1,3 veces el EBITDA, un nivel cómodo. De 22 analistas que sigue Yahoo, 15 recomiendan comprar o comprar con fuerza, 6 mantener y 1 vender con fuerza; su precio objetivo medio de 93,17 € está alrededor de un 15 % por encima de los 80,92 € del cierre del 03/12/2026.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TTE.PA/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Beneficios inflados por un entorno excepcional",
+     "texto": "Buena parte del salto del 3T vino del refino: el margen europeo promedió 33 $ por barril, unas 2,5 veces el del 2T, y Refino y Química ganó 3.500 M$ frente a 687 M$ un año antes. El propio consejero delegado habló de márgenes de refino en niveles históricos. Son condiciones ligadas a la guerra y a ataques a refinerías, que no tienen por qué repetirse; un PER bajo sobre beneficios máximos de ciclo puede ser menos barato de lo que parece.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      },
+      {
+       "nombre": "Connaissance des Énergies / AFP (29/10/2026)",
+       "url": "https://www.connaissancedesenergies.org/afp/totalenergies-engrange-un-benefice-net-record-au-3t-avec-lenvolee-des-hydrocarbures-261029"
+      }
+     ]
+    },
+    {
+     "titulo": "El petróleo ya ha empezado a bajar, y la acción con él",
+     "texto": "El Brent cayó casi un 19 % en noviembre de 2026, su primer descenso mensual desde junio, y cerró el mes en unos 90 $ (contrato de febrero) al aumentar las exportaciones del Golfo por Ormuz; en el 3T había promediado 97 $. La acción marcó máximos de 84,87 € el 29/10/2026 y bajaba a unos 77,8 € el 23/11/2026, una caída semanal superior al 5 %. Su beta (sensibilidad frente al mercado) de 0,04 indica que la mueve el crudo, no la bolsa.",
+     "fuentes": [
+      {
+       "nombre": "The Nation Thailand / Reuters (30/11/2026)",
+       "url": "https://www.nationthailand.com/news/world/40074120"
+      },
+      {
+       "nombre": "Idéal Investisseur (06/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/en/stock-news/totalenergies-shares-fall-back-below-their-50-day-moving-average-to-eur79-41-after-a-record-on-october-29/28874.html"
+      },
+      {
+       "nombre": "Idéal Investisseur (23/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/en/stock-news/totalenergies-shares-fall-to-eur78-19-and-drop-5-5-over-the-week/29949.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "La guerra también resta producción y GNL",
+     "texto": "El conflicto en Oriente Medio le ha recortado cerca de un 5 % de la producción; según AFP, la producción de hidrocarburos cayó un 1 % interanual en el 3T. Los contratos de suministro de GNL de Catar siguen en fuerza mayor (suspensión por causas ajenas) y los flujos de GNL por Ormuz estaban en torno al 25 % del nivel anterior a la guerra. Además, la producción de GNL del trimestre bajó un 7 % por mantenimiento: el GNL es una gran baza, pero hoy depende de rutas y socios expuestos al conflicto.",
+     "fuentes": [
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      },
+      {
+       "nombre": "Connaissance des Énergies / AFP (29/10/2026)",
+       "url": "https://www.connaissancedesenergies.org/afp/totalenergies-engrange-un-benefice-net-record-au-3t-avec-lenvolee-des-hydrocarbures-261029"
+      }
+     ]
+    },
+    {
+     "titulo": "Presión política y fiscal en Francia",
+     "texto": "Los beneficios récord han reabierto el debate sobre gravar los «superbeneficios». En mayo de 2026 el ministro de Presupuesto dijo que no había «tabú» sobre un impuesto excepcional, aunque prefería el tope de precios en surtidor; ese tope del gasóleo (2,25 € por litro) le ha costado ya unos 500 M$, según Pouyanné. Las enmiendas para gravar a las petroleras en el presupuesto de 2027 fueron rechazadas a principios de noviembre, pero el texto final no estaba cerrado y el riesgo vuelve con cada trimestre récord.",
+     "fuentes": [
+      {
+       "nombre": "Bloomberg Law (17/05/2026)",
+       "url": "https://news.bloomberglaw.com/health-law-and-business/france-says-no-taboo-on-possible-totalenergies-exceptional-tax"
+      },
+      {
+       "nombre": "Le Courrier de l'Atlas (06/11/2026)",
+       "url": "https://www.lecourrierdelatlas.com/?p=218821"
+      },
+      {
+       "nombre": "TotalEnergies · conferencia de resultados 3T 2026 (29/10/2026)",
+       "url": "https://totalenergies.com/sites/g/files/nytnzq121/files/documents/totalenergies_3q26-results-transcript_2026.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Transición energética: riesgo legal y apuestas de capital intensivo",
+     "texto": "El 25/06/2026 un tribunal de París obligó a TotalEnergies a evaluar y publicar en seis meses los riesgos climáticos de las emisiones de sus clientes (alcance 3), lo que abre la puerta a más litigios. Integrated Power exige mucha inversión y su flujo de caja libre solo estará equilibrado en 2026; el objetivo de rentabilidad sobre capital (ROACE) es del 12 % en 2030, inferior al 17,4 % del grupo en el 3T. Mozambique LNG sigue en una zona con insurgencia armada y Reino Unido retiró 1.150 M$ de financiación a la exportación.",
+     "fuentes": [
+      {
+       "nombre": "Euronews (25/06/2026)",
+       "url": "https://fr.euronews.com/2026/06/25/le-tribunal-de-paris-impose-a-totalenergies-de-prendre-en-compte-les-emissions-de-ses-clie"
+      },
+      {
+       "nombre": "TotalEnergies · Strategy & Outlook, Form 6-K SEC (28/09/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0000879764/000110465926112504/tm2626677d1_ex99-15.htm"
+      },
+      {
+       "nombre": "Al Jazeera (29/01/2026)",
+       "url": "https://www.aljazeera.com/news/2026/1/29/total-restarts-20bn-lng-project-in-mozambique-after-five-year-freeze"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Precio del Brent y tráfico por el estrecho de Ormuz: tras caer casi un 19 % en noviembre de 2026 hasta unos 90 $, cualquier normalización del suministro del Golfo presiona los beneficios de 2027.",
+    "Resultados del 4T 2026 y año completo (previstos para febrero de 2027): si se cumple la guía de más de 42.000 M$ de flujo de caja operativo, el posible aumento del dividendo final y la cifra de recompras para el 2T 2027.",
+    "Si se mantienen los márgenes de refino (33 $/barril en el 3T) y el precio medio del GNL supera los 14 $/MMBtu que la empresa espera para el 4T.",
+    "Texto final del presupuesto francés de 2027 y nuevas propuestas de impuesto sobre los superbeneficios o sobre el tope de precios de los carburantes.",
+    "Plan de vigilancia con riesgos de alcance 3 que exige el tribunal de París (plazo de seis meses desde el 25/06/2026, es decir, hacia finales de diciembre de 2026) y avances de Mozambique LNG hacia su arranque en 2029."
+   ]
+  },
+  "ES0173093024": {
+   "nombre": "Redeia",
+   "fecha": "2026-12-04",
+   "resumen": "Redeia (Red Eléctrica) es un negocio casi monopolístico de 'peaje': cobra una retribución regulada por construir y operar la red de transporte eléctrico, y la CNMC acaba de mejorarle la rentabilidad reconocida justo cuando España necesita duplicar la inversión en redes. El debate es si ese crecimiento compensa una deuda al alza, un regulador que ajusta otros conceptos a la baja, la sombra del apagón del 28/04/2025 y un precio que ya ha subido mucho desde octubre.",
+   "alcista": [
+    {
+     "titulo": "La CNMC sube la rentabilidad regulada al 6,58 % hasta 2031",
+     "texto": "El 22/12/2025 la CNMC fijó la tasa de retribución financiera (TRF, el porcentaje que el regulador reconoce como rendimiento sobre los activos de red) en el 6,58 % para todo el periodo 2026-2031, unos 100 puntos básicos (1 punto porcentual) más que en el periodo anterior. Para una empresa regulada esto es lo esencial: fija durante seis años cuánto gana por cada euro invertido en la red, lo que da una visibilidad de ingresos que pocas empresas tienen.",
+     "fuentes": [
+      {
+       "nombre": "CNMC, nota de prensa (22/12/2025)",
+       "url": "https://www.cnmc.es/prensa/circulares-retribucion-electrica-20251222"
+      }
+     ]
+    },
+    {
+     "titulo": "Más inversión significa más base de activos retribuida",
+     "texto": "El plan estratégico presentado el 26/02/2026 prevé 6.000 M€ de inversión en la red española en 2026-2029 (un 70 % más de inversión media anual que el plan anterior) y que la RAB (base de activos regulados, el valor de la red sobre el que se calcula la retribución) crezca un 35 %, hasta 12.000 M€ en 2029 y más de 15.000 M€ en 2031. Además, la propuesta de planificación de la red a 2030 que tramita el Gobierno subió en septiembre de 2026 a más de 17.000 M€, un 30 % más que el borrador inicial de 13.600 M€: más obra potencial para el único transportista del país.",
+     "fuentes": [
+      {
+       "nombre": "Redeia, nota de prensa del plan estratégico (26/02/2026)",
+       "url": "https://www.redeia.com/en/press-office/news/press-release/2026/02/redeia-increases-its-average-annual-investment-red-electrica-70-implement-next-plan"
+      },
+      {
+       "nombre": "La Moncloa (16/09/2026)",
+       "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transicion-ecologica/paginas/2026/160926-inversion-planificacion-electrica.aspx"
+      }
+     ]
+    },
+    {
+     "titulo": "Resultados de 9M 2026: el negocio regulado ya tira",
+     "texto": "Entre enero y septiembre de 2026 el beneficio neto subió un 5,3 %, hasta 410,3 M€, y el EBITDA (beneficio antes de intereses, impuestos y amortizaciones, una medida de lo que genera la operación) otro 5,3 %, hasta 1.001,4 M€. El transporte eléctrico regulado, que aporta el 83 % del EBITDA del grupo, creció un 9 % gracias a una RAB mayor y a la nueva retribución financiera. La inversión alcanzó 1.138,9 M€ (+17,7 %), señal de que el plan se está ejecutando.",
+     "fuentes": [
+      {
+       "nombre": "Vozpópuli (28/10/2026)",
+       "url": "https://www.vozpopuli.com/economia/empresas/redeia-eleva-un-53-el-beneficio-y-acelera-el-gasto-en-redes-hasta-superar-los-1100-millones.html"
+      },
+      {
+       "nombre": "Bolsamanía, análisis de Bankinter (05/11/2026)",
+       "url": "https://www.bolsamania.com/noticias/analisis-fundamental/bankinter-eleva-precio-redeia-tras-resultados-da-potencial-118--24050292.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Dividendo previsible y creciente",
+     "texto": "La política de dividendo prevé subidas del 2 % anual hasta 0,87 € por acción en 2029, y el plan se financia sin ampliación de capital (sin emitir acciones nuevas que diluyan al accionista). Ya ha anunciado un dividendo a cuenta de 0,204 € con cargo a 2026. Según Yahoo Finance (04/12/2026), la rentabilidad por dividendo (dividendo anual entre precio) es del 4,79 %, con un payout (porcentaje del beneficio que se reparte) del 85,3 %.",
+     "fuentes": [
+      {
+       "nombre": "Energías Renovables (28/10/2026)",
+       "url": "https://www.energias-renovables.com/panorama/el-96-de-las-inversiones-de-redeia-20261028"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Perfil defensivo y analistas que suben objetivos",
+     "texto": "Con una beta de 0,49 (se mueve, de media, la mitad que el mercado) y un margen EBITDA del 64,6 %, es un valor de perfil defensivo, que tiende a aguantar mejor las caídas del mercado. Tras los resultados, Bankinter elevó su precio objetivo de 16,50 a 17,50 € el 05/11/2026, y en Yahoo 11 de 22 analistas recomiendan comprar o comprar con fuerza, frente a 3 que recomiendan vender, con un objetivo máximo de 19,40 €.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/analysis"
+      },
+      {
+       "nombre": "Bolsamanía (05/11/2026)",
+       "url": "https://www.bolsamania.com/noticias/analisis-fundamental/bankinter-eleva-precio-redeia-tras-resultados-da-potencial-118--24050292.html"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El apagón sigue abierto: expediente 'muy grave'",
+     "texto": "El 17/04/2026 la CNMC abrió a Red Eléctrica un expediente sancionador por una posible infracción muy grave, la categoría más dura, por cómo operó el sistema el 28/04/2025. El informe final de los expertos europeos (marzo de 2026) señaló como factor clave la ineficacia del control de tensión en la red española, aunque describió un fallo sistémico con varias causas. La empresa niega la infracción, pero la sanción la decidirá el Ministerio y el proceso puede durar hasta 18 meses, y años más si acaba en los tribunales. Bankinter recuerda además el riesgo de tener que indemnizar si se atribuye el apagón a un fallo de planificación.",
+     "fuentes": [
+      {
+       "nombre": "Ara (17/04/2026)",
+       "url": "https://es.ara.cat/economia/energia/cnmc-abre-expedientes-sancionadores-raiz-apagon-electrico_1_5709975.html"
+      },
+      {
+       "nombre": "El Español (13/05/2026)",
+       "url": "https://www.elespanol.com/invertia/empresas/energia/20260513/corredor-carga-cnmc-expediente-apagon-gana-tiempo-retrasar-maximo-posible-sancion/1003744242807_0.html"
+      },
+      {
+       "nombre": "elDiario.es (20/03/2026)",
+       "url": "https://www.eldiario.es/economia/expertos-europeos-reparten-culpas-gran-apagon-espana-fallo-sistemico-impulsado-problemas-tecnicos-operativos-regulatorios_1_13082766.html"
+      }
+     ]
+    },
+    {
+     "titulo": "La inversión se paga con deuda y ya le ha costado el rating",
+     "texto": "Fitch (febrero) y S&P (marzo de 2026) rebajaron su calificación crediticia de A- a BBB+. S&P espera que la deuda suba unos 3.000 M€, hasta unos 8.700 M€ en 2029, y que el FFO/deuda (caja de las operaciones entre deuda, una medida de capacidad de pago) baje al 14 % desde más del 17 %. En 9M 2026 la caja operativa (823,8 M€) no cubrió la inversión (1.138,9 M€); Yahoo muestra un margen de flujo de caja libre del −33 % y una deuda/EBITDA de 5,3 veces. Más deuda significa más gasto en intereses, sobre todo si suben los tipos.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (15/03/2026)",
+       "url": "https://www.merca2.es/2026/03/15/mala-regulacion-rating-redeia-2360268/"
+      },
+      {
+       "nombre": "Vozpópuli (28/10/2026)",
+       "url": "https://www.vozpopuli.com/economia/empresas/redeia-eleva-un-53-el-beneficio-y-acelera-el-gasto-en-redes-hasta-superar-los-1100-millones.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "La regulación da con una mano y quita con otra",
+     "texto": "La subida de la TRF se compensa en parte con un recorte del 13 % (unos 60 M€) en la retribución de los gastos de operación; el marco no se actualiza con la inflación y los activos solo cobran unos dos años después de entrar en servicio. Por eso el propio plan solo promete un crecimiento del beneficio neto de en torno al 3 % anual hasta 2029. Con un PER (precio entre beneficio por acción) de 17,9 veces, el PEG (PER dividido entre el crecimiento esperado) es de 5,0: se paga mucho por cada punto de crecimiento.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (15/03/2026)",
+       "url": "https://www.merca2.es/2026/03/15/mala-regulacion-rating-redeia-2360268/"
+      },
+      {
+       "nombre": "Redeia, plan estratégico (26/02/2026)",
+       "url": "https://www.redeia.com/en/press-office/news/press-release/2026/02/redeia-increases-its-average-annual-investment-red-electrica-70-implement-next-plan"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "El precio ya supera el objetivo medio de los analistas",
+     "texto": "La acción cotizaba a 14,71 € el 19/10/2026, cuando Morgan Stanley la rebajó a infraponderar con objetivo de 14 €, y el 03/12/2026 estaba en 16,88 €, por encima del precio objetivo medio de Yahoo (16,44 €). Ojo con el EV/EBITDA de 6,7 que muestra Yahoo: su valor de empresa (EV, capitalización más deuda neta) no suma la deuda. Añadiendo los 5.601 M€ de deuda neta, el EV ronda los 14.700 M€ y el múltiplo se acerca a 11 veces, frente a 8,8 de media del sector eléctrico europeo según Damodaran (enero de 2026).",
+     "fuentes": [
+      {
+       "nombre": "XTB (19/10/2026)",
+       "url": "https://www.xtb.com/es/analisis-de-mercado/las-acciones-de-redeia-caen-un-2-tras-la-rebaja-de-precio-objetivo-de-morgan-stanley"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/analysis"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (05/01/2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Dependencia política y negocios no regulados débiles",
+     "texto": "La planificación de más de 17.000 M€ sigue en tramitación, y Morgan Stanley veía 'cada vez más improbable' que se aprobase antes de fin de año por el adelanto electoral. El Estado (SEPI) tiene el 20 % del capital, y el 03/12/2026 se publicó que la presidenta, Beatriz Corredor, ha obtenido plaza de registradora y podría dejar el cargo en enero de 2027, algo que la empresa no ha confirmado. Fuera del negocio regulado, en 9M 2026 la fibra óptica cayó un 11 % y el negocio internacional un 9 %; tras vender Hispasat a Indra por 725 M€ (cerrado el 30/12/2025), el grupo depende aún más de España.",
+     "fuentes": [
+      {
+       "nombre": "XTB (19/10/2026)",
+       "url": "https://www.xtb.com/es/analisis-de-mercado/las-acciones-de-redeia-caen-un-2-tras-la-rebaja-de-precio-objetivo-de-morgan-stanley"
+      },
+      {
+       "nombre": "TarifaLuzHora (03/12/2026)",
+       "url": "https://tarifaluzhora.es/noticias/red-electrica-2026-corredor-registradora-madrid"
+      },
+      {
+       "nombre": "Bolsamanía (05/11/2026)",
+       "url": "https://www.bolsamania.com/noticias/analisis-fundamental/bankinter-eleva-precio-redeia-tras-resultados-da-potencial-118--24050292.html"
+      },
+      {
+       "nombre": "Ara (30/12/2025)",
+       "url": "https://es.ara.cat/economia/industria/indra-completa-compra-hispasat-725-millones-euros_1_5605817.html"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "La aprobación definitiva de la planificación de la red a 2030 (más de 17.000 M€) por el Gobierno que salga de las elecciones anticipadas: es el gran catalizador de inversión más allá de 2029.",
+    "El expediente del apagón: la CNMC ya prepara las primeras propuestas de multa (03/12/2026); el de Red Eléctrica es 'muy grave', lo resuelve el Ministerio y su plazo máximo es de unos 18 meses desde abril de 2026.",
+    "El relevo en la presidencia si Beatriz Corredor deja el cargo (la prensa habla de enero de 2027) y quién la sustituye.",
+    "Deuda neta y rating BBB+ en los resultados anuales de 2026 (en 2026 se presentaron el 26 de febrero junto al plan): si la deuda crece más rápido de lo previsto, presión sobre el dividendo.",
+    "La evolución de los tipos de interés de los bonos: Morgan Stanley la citó en octubre de 2026 como el principal freno del beneficio por acción."
+   ]
+  },
+  "US5949181045": {
+   "nombre": "Microsoft",
+   "fecha": "2026-12-04",
+   "resumen": "Microsoft crece al 19 % con Azure, su nube, acelerando al 48 %, y tiene una cartera de contratos firmados de 677.000 M$. A cambio gasta en centros de datos para IA unos 170.000 M$ al año, y eso ya se nota en el flujo de caja y en los márgenes. Lo que se discute es si esa inversión rendirá lo suficiente y si los agentes de IA y la competencia de AWS, Google o Anthropic amenazan el negocio de Office. La acción ha caído alrededor de un 16 % desde el máximo del 4 de noviembre.",
+   "alcista": [
+    {
+     "titulo": "El crecimiento se acelera en lugar de frenarse",
+     "texto": "En el primer trimestre de su año fiscal 2027 (julio-septiembre de 2026, presentado el 28/10/2026), Microsoft facturó 92.300 M$, un 19 % más. El beneficio por acción ajustado fue de 4,89 $ (+18 %). Azure creció un 48 %, frente al 42 % del trimestre anterior, y la empresa espera entre un 49 % y un 50 % para octubre-diciembre, con ventas totales de 96.000-97.100 M$. Que una empresa de este tamaño acelere es poco habitual.",
+     "fuentes": [
+      {
+       "nombre": "Microsoft · nota de prensa FY27 T1 (28/10/2026)",
+       "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
+      },
+      {
+       "nombre": "Zacks (resultados y guía, 10/2026)",
+       "url": "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"
+      }
+     ]
+    },
+    {
+     "titulo": "Cartera de 677.000 M$: la demanda ya está firmada",
+     "texto": "La cartera comercial es lo que los clientes ya han contratado y todavía no se ha facturado (en inglés, RPO). A 30/09/2026 sumaba 677.000 M$, un 73 % más que un año antes. Más o menos un 30 % se convertirá en ventas en los próximos 12 meses. Esto da mucha visibilidad: buena parte del capex responde a demanda ya comprometida, no a una apuesta a ciegas.",
+     "fuentes": [
+      {
+       "nombre": "Microsoft · nota de prensa FY27 T1 (28/10/2026)",
+       "url": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast"
+      },
+      {
+       "nombre": "Zacks (desglose de la cartera, 10/2026)",
+       "url": "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"
+      }
+     ]
+    },
+    {
+     "titulo": "Más barata que su sector y que su propia historia",
+     "texto": "El PER (precio dividido entre el beneficio anual por acción) es de 25,4 veces sobre beneficios pasados y de 23,6 sobre los esperados. El EV/EBITDA (valor de la empresa, deuda incluida, dividido entre el beneficio antes de intereses, impuestos y amortizaciones) es de 16,1. La media del software estadounidense según Damodaran (datos de enero de 2026) es de 37,5 de PER y 24,5 de EV/EBITDA. El PER esperado de unas 23 veces está además por debajo de su media de cinco años, unas 29 veces.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por sector (01/2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Yahoo Finance / Motley Fool (03/12/2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-just-dropped-10-month-225750231.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Rentabilidad y balance de primera división",
+     "texto": "El margen operativo (lo que queda de cada dólar vendido después de pagar los costes del negocio) es del 47 %. La media del software estadounidense está en torno al 33 %. El ROE (beneficio entre fondos propios) es del 34 %. La deuda equivale solo a 0,65 veces el EBITDA. Entre julio y septiembre generó 58.000 M$ de caja operativa (+29 %), y la directora financiera, Amy Hood, dice que el flujo de caja libre seguirá en positivo todo el ejercicio sin necesidad de financiación externa.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern (01/2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "investingLive (conferencia de resultados, 29/10/2026)",
+       "url": "https://investinglive.com/stocks/microsoft-sees-170bn-capex-in-fiscal-2027-but-says-it-will-stay-cash-flow-positive/"
+      }
+     ]
+    },
+    {
+     "titulo": "OpenAI ya no es una lotería y la IA propia gana tracción",
+     "texto": "El acuerdo con OpenAI se rehízo el 27/04/2026. Microsoft conserva la licencia de sus modelos hasta 2032 y cobra una parte de sus ingresos hasta 2030, con un tope total. Además, ya no tiene que pagarle a OpenAI una parte de lo que ingresa Azure, y mantiene alrededor de un 27 % del capital. Por su lado, el uso diario de Copilot se ha multiplicado por más de 5 en un año y los ingresos de Foundry (su plataforma para que las empresas construyan aplicaciones de IA) se han triplicado, con más de 120.000 clientes. El 11/11/2026 Anthropic firmó un contrato de computación con Microsoft de unos 4.300 M$, según la recopilación de Slicast.",
+     "fuentes": [
+      {
+       "nombre": "Blog oficial de Microsoft (27/04/2026)",
+       "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+      },
+      {
+       "nombre": "GigaNectar (participación en OpenAI, 2026)",
+       "url": "https://giganectar.com/openai-microsoft-amended-partnership-revenue-share-cap-cloud-exclusivity-2026/"
+      },
+      {
+       "nombre": "Redmond Magazine (30/10/2026)",
+       "url": "https://redmondmag.com/articles/2026/10/30/microsoft-revenue-jumps-as-azure-and-ai-demand--fuel-growth.aspx"
+      },
+      {
+       "nombre": "Slicast (24/11/2026)",
+       "url": "https://slicast.com/commentary/microsoft-2026-11-24"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El capex se come el flujo de caja",
+     "texto": "El capex es la inversión en activos físicos, en este caso centros de datos y chips. En el año fiscal 2026 fueron 116.000 M$, frente a 64.550 M$ el año anterior. Para el año natural 2026 la empresa calcula unos 170.000 M$, y para octubre-diciembre más de 50.000 M$. El flujo de caja libre (la caja que queda después de invertir) bajó a 18.600 M$ en el trimestre, desde 25.700 M$ un año antes: su margen pasó del 33 % al 20 %. Además, el gasto de este trimestre fue menor de lo previsto solo porque algunas entregas se retrasaron, no porque haya bajado de verdad.",
+     "fuentes": [
+      {
+       "nombre": "Zacks (10/2026)",
+       "url": "https://www.zacks.com/stock/news/3018768/microsoft-q1-earnings-beat-estimates-as-cloud-accelerates"
+      },
+      {
+       "nombre": "INDmoney (análisis del T1, 10/2026)",
+       "url": "https://www.indmoney.com/blog/us-stocks/microsoft-stock-q1-earnings-analysis-why-msft-jumped"
+      },
+      {
+       "nombre": "Slicast (24/11/2026)",
+       "url": "https://slicast.com/commentary/microsoft-2026-11-24"
+      }
+     ]
+    },
+    {
+     "titulo": "Los márgenes ya empiezan a ceder",
+     "texto": "El margen bruto de Microsoft Cloud cayó al 66 %, y la directiva espera que baje hacia el 65 % el próximo trimestre. Influyen la amortización de los centros de datos (el coste contable de repartir la inversión a lo largo de los años) y el encarecimiento de la memoria, las CPU y las GPU. Para octubre-diciembre también espera un margen operativo algo inferior al de hace un año: la cifra que se deduce de su guía ronda el 46,8 %, frente al 49,8 % del trimestre pasado. Si la IA tiene márgenes más bajos que el software tradicional, la empresa en conjunto ganará menos por cada dólar vendido.",
+     "fuentes": [
+      {
+       "nombre": "TradingKey (02/12/2026)",
+       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262331269-stock-microsoft-msft-price-prediction-cpu-gpu-adp-tradingkey"
+      },
+      {
+       "nombre": "Yahoo Finance · resumen de la conferencia (29/10/2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-q1-2027-earnings-123000174.html"
+      },
+      {
+       "nombre": "INDmoney (10/2026)",
+       "url": "https://www.indmoney.com/blog/us-stocks/microsoft-stock-q1-earnings-analysis-why-msft-jumped"
+      }
+     ]
+    },
+    {
+     "titulo": "Los agentes de IA amenazan el negocio de Office",
+     "texto": "Office generó el 54 % del beneficio operativo de Microsoft en el año fiscal 2026, y se cobra por usuario. Al mercado le preocupa que los agentes de IA reduzcan el número de usuarios que pagan licencia. El 30/11/2026 AWS lanzó tres aplicaciones de oficina con agentes que compiten con Word, Excel y PowerPoint, y Anthropic ofrece herramientas parecidas gratis. Copilot tenía unos 30 millones de usuarios de pago en junio, frente a más de 450 millones de usuarios de pago de Microsoft 365 comercial: queda mucho por demostrar. A esto se suma una caída global a mediados de noviembre que dejó sin Outlook, Teams y Copilot durante más de 12 horas; las compensaciones a clientes podrían costar cerca de 500 M$ en ventas.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance / Motley Fool (03/12/2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-just-dropped-10-month-225750231.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Depende mucho de OpenAI, que ahora también trabaja con otras nubes",
+     "texto": "En el trimestre, unos 10.000 M$ de ingresos (el 10,8 % del total) salieron de los contratos con OpenAI, que en 2025 se había comprometido a gastar 250.000 M$ en Azure. Desde abril de 2026 la licencia de Microsoft ya no es exclusiva y OpenAI puede vender sus productos en cualquier nube. En diciembre AWS amplió su alianza con OpenAI, y Google Cloud y otros proveedores también se están llevando cargas de trabajo de IA. Si OpenAI tuviera problemas para financiarse, una parte importante de la cartera quedaría en duda.",
+     "fuentes": [
+      {
+       "nombre": "INDmoney (10/2026)",
+       "url": "https://www.indmoney.com/blog/us-stocks/microsoft-stock-q1-earnings-analysis-why-msft-jumped"
+      },
+      {
+       "nombre": "Blog oficial de Microsoft (27/04/2026)",
+       "url": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+      },
+      {
+       "nombre": "GigaNectar (2026)",
+       "url": "https://giganectar.com/openai-microsoft-amended-partnership-revenue-share-cap-cloud-exclusivity-2026/"
+      },
+      {
+       "nombre": "TradingKey (02/12/2026)",
+       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262331269-stock-microsoft-msft-price-prediction-cpu-gpu-adp-tradingkey"
+      }
+     ]
+    },
+    {
+     "titulo": "Regulación, política y tipos de interés",
+     "texto": "La FTC, el regulador de la competencia de EE. UU., investiga si Microsoft abusa de su posición en el software para empresas, la nube y la IA. En febrero de 2026 pidió información a sus competidores. Después de las elecciones del 4/11/2026, algunos demócratas que ganaron sus escaños pidieron frenar la construcción de centros de datos y podrían ir contra sus ventajas fiscales en 2027. Además, la rentabilidad del bono estadounidense a 10 años ha vuelto a superar el 5 %. Cuanto más altos están los tipos, menos vale hoy el beneficio que se espera para dentro de muchos años, y las acciones que se pagan por su crecimiento futuro son las que más lo notan.",
+     "fuentes": [
+      {
+       "nombre": "Bloomberg Law (13/02/2026)",
+       "url": "https://news.bloomberglaw.com/antitrust/ftc-ratchets-up-microsoft-probe-queries-rivals-on-cloud-ai"
+      },
+      {
+       "nombre": "Yahoo Finance / Motley Fool (03/12/2026)",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-just-dropped-10-month-225750231.html"
+      },
+      {
+       "nombre": "TradingKey (02/12/2026)",
+       "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262331269-stock-microsoft-msft-price-prediction-cpu-gpu-adp-tradingkey"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reunión de la Reserva Federal del 8-9 de diciembre de 2026: con el bono a 10 años por encima del 5 %, una subida de tipos presionaría la valoración de las grandes tecnológicas.",
+    "Resultados de octubre-diciembre de 2026, previstos para el 27/01/2027 (fecha aún no confirmada por Microsoft): si Azure crece entre un 49 % y un 50 % como ha prometido, y cuánto le resta a Microsoft 365 comercial la compensación por la caída de noviembre.",
+    "Capex por encima de 50.000 M$ en el trimestre y unos 170.000 M$ en el año natural 2026, frente a la caja operativa: si el flujo de caja libre sigue en positivo como promete la empresa.",
+    "Margen bruto de Microsoft Cloud, cuya guía apunta hacia el 65 %, y evolución de los usuarios de pago de Copilot frente a las alternativas de AWS y Anthropic.",
+    "Novedades sobre OpenAI (financiación, contratos con otras nubes) y sobre la investigación de la FTC."
    ]
   }
  }
