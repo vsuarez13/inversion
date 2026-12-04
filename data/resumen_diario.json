@@ -1,34 +1,31 @@
 {
- "fecha": "2026-12-03T07:56:27+01:00",
- "titular": "Los mercados esperan subidas de tipos de la Fed y el BCE con el petróleo en 95 dólares; NVIDIA, bajo la lupa en Washington, e Inditex brilla con sus ventas de noviembre.",
+ "fecha": "2026-12-04T08:05:00+01:00",
+ "titular": "Grifols se hunde por la salida de su consejero delegado, NVIDIA sigue en el punto de mira de Washington y la ciberseguridad se dispara en Wall Street mientras SoftBank y los chips coreanos caen en Asia.",
  "claves": [
   {
-   "titulo": "La Fed se prepara para volver a subir los tipos la semana que viene",
-   "texto": "La Reserva Federal (el banco central de EE. UU.) decide los tipos el 8–9 de diciembre y se da por hecho que los subirá; la duda es si un cuarto de punto o medio, con el rango actual en el 3,75%–4%. La inflación de octubre siguió alta (la subyacente, que excluye energía y alimentos, avanzó un 0,3% por tercer mes) y el bono a 10 años ha superado el 5%. Tipos más altos encarecen el crédito y suelen pesar en la bolsa, sobre todo en las tecnológicas, que tienen mucho peso en tus fondos de EE. UU.",
-   "empresas": [],
-   "fuentes": [
+   "titulo": "Grifols cae casi un 10% en dos sesiones por la salida de su consejero delegado",
+   "texto": "Grifols anunció el martes por la noche que su consejero delegado, José Ignacio Abia, dejará el cargo el 31 de marzo; el consejo dice que ha cumplido los objetivos y que buscará un perfil que impulse el crecimiento. La acción ya venía de caer el martes tras una rebaja de recomendación de Bank of America y el miércoles fue la que más bajó del Ibex (−9,2% al cierre según nuestros datos), borrando la subida del año. Para ti, como accionista, supone más incertidumbre hasta que se conozca el sustituto; analistas como JPMorgan y Renta 4 lo ven como una noticia negativa porque Abia estaba bien valorado por el mercado.",
+   "empresas": [
     {
-     "nombre": "J.P. Morgan (Chase)",
-     "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+     "nombre": "Grifols, S.A.",
+     "isin": "ES0171996087"
     }
    ],
-   "tuyo": false
-  },
-  {
-   "titulo": "En Europa, el mercado da casi por segura otra subida del BCE el 17 de diciembre",
-   "texto": "La inflación de la zona euro bajó en noviembre más de lo esperado, pero sigue cerca del doble del objetivo del 2% del Banco Central Europeo. Según datos de LSEG citados por Reuters, los operadores ven un 99% de probabilidad de una subida de 0,25 puntos (25 «puntos básicos») el 17 de diciembre, que sería la tercera del año. El martes el STOXX 600 subió un 0,7%, con bancos (+1,4%), energía (+2,1%) y minería (+1,6%) al frente.",
-   "empresas": [],
    "fuentes": [
     {
-     "nombre": "Reuters (Business Recorder)",
-     "url": "https://www.brecorder.com/news/40451630/banks-commodity-shares-lift-europes-stoxx-600"
+     "nombre": "Press Digital (Europa Press)",
+     "url": "https://www.pressdigital.es/articulo/economia/2026-12-02/6117704-grifols-deploma-5-anunciar-salida-consejero-delegado-jose-ignacio-abia"
+    },
+    {
+     "nombre": "Merca2",
+     "url": "https://www.merca2.es/2026/12/02/grifols-caida-bolsa-revalorizacion-2561585/"
     }
    ],
-   "tuyo": false
+   "tuyo": true
   },
   {
-   "titulo": "NVIDIA: se amplía la investigación en Washington y hoy declara Jensen Huang",
-   "texto": "La investigación en EE. UU. sobre el supuesto incumplimiento de los controles a la exportación de chips a China se amplía: según AP, el jefe jurídico de NVIDIA testificó a puerta cerrada el miércoles y parece haber contradicho partes del testimonio previo de su consejero delegado, Jensen Huang, que comparece hoy jueves en una audiencia pública del Senado. Además, según Yahoo Finance, el Departamento de Justicia ha citado a NVIDIA como testigo en una investigación sobre contrabando de chips (no pudimos abrir esa noticia; solo usamos su titular y resumen). La acción cayó un 3% el miércoles y otro 0,9% después del cierre. Como la tienes en tu base, y NVIDIA pesa mucho en los índices de EE. UU. y globales, te afecta por dos vías.",
+   "titulo": "NVIDIA sigue bajo la lupa de Washington",
+   "texto": "Jensen Huang, consejero delegado de NVIDIA, volvió el jueves al Congreso de EE. UU., esta vez en una audiencia pública, tras las entrevistas a puerta cerrada del lunes, en las que varios congresistas le acusaron de «ceguera voluntaria» en materia de seguridad nacional por su relación con una exdirectiva de Megaspeed sospechosa de colaborar con la inteligencia china. El Wall Street Journal señaló la acción como bajista en la sesión, aunque no hemos podido verificar cuánto cayó. Para ti, como accionista, el riesgo es regulatorio y de reputación más que de negocio, pero puede pesar en la cotización mientras dure la investigación.",
    "empresas": [
     {
      "nombre": "NVIDIA Corporation",
@@ -37,19 +34,90 @@
    ],
    "fuentes": [
     {
-     "nombre": "AP (Business Standard)",
-     "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+     "nombre": "Bloomberg Government",
+     "url": "https://news.bgov.com/bloomberg-government-news/nvidias-jensen-huang-arrives-at-us-capitol-for-questioning-1"
     },
     {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-subpoenaed-by-doj-in-chip-investigation-180510640.html"
+     "nombre": "The Wall Street Journal",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB?siteid=yhoof2&yptr=yahoo"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Wall Street, plano; Asia sube con los chips y SoftBank se dispara",
-   "texto": "El miércoles el S&P 500 cerró casi plano (−0,04%), el Nasdaq bajó un 0,45% por el tirón de NVIDIA y el Dow Jones subió un 0,6%. Esta mañana en Asia el Nikkei japonés sube un 1,6% y el Kospi coreano un 3,1%, con SoftBank (+9,2%), Tokyo Electron (+6,4%) y SK Hynix (+4,1%) al alza, mientras que el Hang Seng de Hong Kong cae un 1%. Lo notan tus fondos de Japón y de emergentes.",
+   "titulo": "Tesla: Musk no dice nada sobre una posible fusión con SpaceX",
+   "texto": "Los accionistas de Tesla esperaban el jueves alguna pista sobre una posible fusión con SpaceX, la empresa espacial de Elon Musk, y se quedaron sin respuesta: Musk no mencionó el tema, según Yahoo Finance. La acción apenas se movió (+0,04%). Como accionista, la incógnita sigue abierta: una fusión cambiaría por completo qué empresa tienes, pero de momento no hay nada anunciado (solo hemos podido leer el titular y el resumen de la noticia).",
+   "empresas": [
+    {
+     "nombre": "Tesla, Inc.",
+     "isin": "US88160R1014"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "La ciberseguridad se dispara en Wall Street por los temores a ataques con IA",
+   "texto": "Palo Alto Networks (+14,2%) y CrowdStrike (+13,5%) lideraron el jueves una fuerte subida del sector de ciberseguridad ante el temor a nuevos ataques informáticos apoyados en inteligencia artificial, que obligarían a las empresas a gastar más en protegerse. Netskope se disparó un 30,8% tras presentar unas pérdidas menores de lo previsto y unos ingresos por encima de lo esperado. Es un buen ejemplo de cómo una idea (la IA como amenaza) puede mover un sector entero en un día; no hemos podido abrir los artículos completos, así que nos quedamos con titulares y cifras de cotización.",
+   "empresas": [
+    {
+     "nombre": "Palo Alto Networks, Inc.",
+     "isin": "US6974351057"
+    },
+    {
+     "nombre": "CrowdStrike Holdings, Inc.",
+     "isin": "US22788C1053"
+    },
+    {
+     "nombre": "Netskope Inc.",
+     "isin": "US64119N6085"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+    },
+    {
+     "nombre": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/technology/netskope-stock-earnings-ntsk-q32026/?src=A00220&yptr=yahoo"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Wall Street cierra plano, pero los chips y la gran tecnología tiran del Nasdaq",
+   "texto": "El S&P 500 apenas subió un 0,06% el jueves, mientras que el Nasdaq 100, más cargado de tecnología, ganó un 0,89%, con fuertes subidas de IBM (+8,7%), Cisco (+7,5%), AMD (+7,1%), Micron (+5,8%) e Intel (+4,2%). Micron se benefició de una mejora de recomendación de Goldman Sachs, que cree que el auge de precios de la memoria seguirá un tiempo, algo relevante también para Sandisk, otra fabricante de memoria de tu base. En Europa, el Euro Stoxx 50 subió un 0,17%, el DAX un 0,04% y el Ibex 35 cedió un 0,29%.",
+   "empresas": [
+    {
+     "nombre": "Micron Technology, Inc.",
+     "isin": "US5951121038"
+    },
+    {
+     "nombre": "Advanced Micro Devices, Inc.",
+     "isin": "US0079031078"
+    },
+    {
+     "nombre": "International Business Machines Corporation",
+     "isin": "US4592001014"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Asia: caen los chips coreanos y SoftBank se hunde un 9%",
+   "texto": "Este viernes, SK hynix (−6,3%) y Samsung (−5,6%) caen con fuerza en Seúl y SoftBank se desploma un 9% en Tokio después de que Hunterbrook Media y The Bear Cave, dos publicaciones vinculadas a inversores bajistas (que ganan si la acción cae), le acusen de sostener artificialmente a Arm en plena tensión por la deuda ligada a la IA. A la vez, la china MiniMax sube un 14,6% tras lanzar su modelo M4, que según la empresa funciona más rápido en chips chinos que en los de NVIDIA. No hemos podido confirmar la causa concreta de la caída de los chips coreanos; son cifras de la sesión en curso y pueden cambiar.",
    "empresas": [
     {
      "nombre": "SoftBank Group Corp.",
@@ -58,23 +126,31 @@
     {
      "nombre": "SK hynix Inc.",
      "isin": "KR7000660001"
+    },
+    {
+     "nombre": "Samsung Electronics Co., Ltd.",
+     "isin": "KR7005930003"
+    },
+    {
+     "nombre": "MiniMax Group Inc",
+     "isin": "KYG6181S1093"
     }
    ],
    "fuentes": [
     {
-     "nombre": "The Motley Fool",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-opendoor-falls-ahead-of-fed-meeting/"
+     "nombre": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
     },
     {
-     "nombre": "AP (Business Standard)",
-     "url": "https://www.business-standard.com/markets/news/asian-stocks-mixed-as-nvidia-inquiry-widens-japan-s-nikkei-gains-1-6-126120300314_1.html"
+     "nombre": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "El petróleo encadena subidas por los ataques a petroleros en el Golfo",
-   "texto": "El Brent (el crudo de referencia en Europa) subía esta madrugada a unos 95,5 dólares por barril y el WTI estadounidense a unos 87 dólares, tras subir todos los días de diciembre, por los ataques iraníes a petroleros y las minas cerca del estrecho de Ormuz. Antes de la guerra con Irán, a finales de febrero, el Brent estaba en torno a 72 dólares. Un crudo caro alimenta la inflación (y con ella las subidas de tipos) y favorece a petroleras como TotalEnergies, que está en tu base.",
+   "titulo": "El petróleo sigue bajando por el aumento de la oferta de EE. UU.",
+   "texto": "Según Reuters, el crudo prolonga su caída porque la mayor producción de EE. UU. compensa las interrupciones de suministro en Oriente Medio. Un petróleo más barato ayuda a contener la inflación (y con ello presiona menos a los bancos centrales para subir tipos), pero resta ingresos a las petroleras como TotalEnergies, de tu base. Solo hemos podido leer el titular, así que no damos cifras de precio.",
    "empresas": [
     {
      "nombre": "TotalEnergies",
@@ -83,114 +159,49 @@
    ],
    "fuentes": [
     {
-     "nombre": "Reuters (Business Recorder)",
-     "url": "https://www.brecorder.com/news/40451875/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries"
-    },
-    {
-     "nombre": "EnergyNow",
-     "url": "https://energynow.ca/2026/12/oil-prices-extend-rally-as-strait-of-hormuz-shipping-attacks-push-wti-above-87-and-brent-above-96/"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Inditex gana un 7,8% más y sus ventas siguen creciendo en noviembre",
-   "texto": "El dueño de Zara ganó 4.982 millones de euros entre febrero y octubre (+7,8%), con ventas de 30.525 millones (+8,4%); en el tercer trimestre las ventas crecieron un 9,7%. Lo que más gustó: del 1 al 28 de noviembre las ventas suben un 8% a tipo de cambio constante (es decir, sin el efecto de las divisas), y la acción subía un 2,6% en la apertura según Reuters. Forma parte del IBEX 35, así que influye en tu ETF del IBEX.",
-   "empresas": [
-    {
-     "nombre": "Inditex"
-    }
-   ],
+   "titulo": "EE. UU. busca un acuerdo para evitar el cierre del Gobierno",
+   "texto": "Los senadores estadounidenses ven un camino hacia un acuerdo para evitar un cierre del Gobierno federal (el llamado «shutdown», cuando se paraliza parte de la administración por falta de presupuesto), según Reuters. Un cierre suele retrasar la publicación de datos económicos y añadir nervios al mercado; de momento solo hay negociaciones, no un acuerdo cerrado.",
+   "empresas": [],
    "fuentes": [
     {
-     "nombre": "El Español",
-     "url": "https://www.elespanol.com/invertia/empresas/distribucion/20261202/inditex-gana-millones-primeros-meses-eleva-ventas/1003744480140_0.html"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Compras con la IA y la energía de fondo: STMicro y Capital Power",
+   "texto": "La europea STMicroelectronics comprará PICadvanced, especialista en fotónica (chips que transmiten datos con luz), para ampliar su producción y atender la demanda de infraestructura de IA; no se ha publicado el precio en lo que hemos podido leer. En Canadá, la eléctrica Capital Power acepta ser comprada por Apollo y el fondo de pensiones CPP Investments por 9.800 millones de dólares. Son señales de que el dinero sigue fluyendo hacia todo lo que rodea a los centros de datos: chips y electricidad.",
+   "empresas": [
+    {
+     "nombre": "STMicroelectronics N.V.",
+     "isin": "NL0000226223"
     },
     {
-     "nombre": "Bolsamanía",
-     "url": "https://www.bolsamania.com/noticias/resultados-anuncios/inditex-gana-4982-millones-septiembre-78-ventas-nuevo-trimestre-crecen-8--24345808.html"
-    },
-    {
-     "nombre": "Reuters (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-rally-fed-081502831.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Salesforce bate previsiones pero cae un 10% por su guía floja",
-   "texto": "El gigante del software empresarial facturó 11.630 millones de dólares en el trimestre (+13%), por encima de lo esperado, aunque parte del beneficio vino de ganancias en sus inversiones (entre ellas Anthropic). Pero su previsión de ingresos para el próximo trimestre (la «guía») quedó por debajo de lo que esperaban los analistas y la acción caía un 10% después del cierre. Datos de una sola fuente que no hemos podido contrastar.",
-   "empresas": [
-    {
-     "nombre": "Salesforce"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Implicator",
-     "url": "https://www.implicator.ai/salesforce-reports-q3-revenue-up-13-yoy-11-6b-vs-11-5b-est/"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Muere Warren Buffett a los 96 años; Berkshire apenas se mueve",
-   "texto": "Berkshire Hathaway anunció el martes por la tarde la muerte de Warren Buffett, el inversor más famoso del mundo, a los 96 años. La sucesión ya estaba hecha: Greg Abel es consejero delegado desde final de 2025 y Howard Buffett preside el consejo desde septiembre. La acción B bajaba un 0,7% antes de la apertura del miércoles, así que el mercado lo ha tomado con calma. Berkshire está dentro del S&P 500, y por tanto en tus fondos de EE. UU.",
-   "empresas": [
-    {
-     "nombre": "Berkshire Hathaway"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Forbes",
-     "url": "https://www.forbes.com/sites/siladityaray/2026/12/02/berkshire-hathaway-shares-fall-in-premarket-after-warren-buffetts-death/"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Veolia compra la mayoría de la china N-Tech",
-   "texto": "Según el titular y el resumen del Wall Street Journal (no pudimos abrir el artículo), Veolia compra una participación mayoritaria en la china N-Tech por 218 millones de dólares para crecer en tecnología del agua en Asia. Es una operación pequeña para el tamaño de Veolia, que está en tu base, pero va en la línea de reforzar su negocio de agua; no hay más detalles verificados.",
-   "empresas": [
-    {
-     "nombre": "Veolia Environnement",
-     "isin": "FR0000124141"
+     "nombre": "Apollo Global Management, Inc.",
+     "isin": "US03769M1062"
     }
    ],
    "fuentes": [
     {
      "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/business/deals/veolia-buys-majority-stake-in-chinas-n-tech-in-218-million-deal-9d1ee45b"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Operaciones en Europa: Intesa–Monte dei Paschi y Safran–Theon",
-   "texto": "Según los titulares (no pudimos abrir los artículos), la autoridad de competencia italiana aprueba que Intesa Sanpaolo compre Monte dei Paschi, con condiciones estrictas como vender oficinas a terceros, y la francesa Safran negocia comprar al fabricante de visión nocturna Theon International, valorado en 4.000 millones de dólares. Son muestras de la ola de concentración en la banca europea y del auge del gasto en defensa.",
-   "empresas": [
-    {
-     "nombre": "Intesa Sanpaolo S.p.A.",
-     "isin": "IT0000072618"
-    },
-    {
-     "nombre": "Safran SA",
-     "isin": "FR0000073272"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Euronews",
-     "url": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi"
+     "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?siteid=yhoof2&yptr=yahoo"
     },
     {
      "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/business/deals/safran-in-talks-to-buy-night-vision-system-maker-theon-c5ff8fb2"
+     "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?siteid=yhoof2&yptr=yahoo"
     }
    ],
    "tuyo": false
   }
  ],
- "proximos": "Hoy jueves publican Royal Bank of Canada, Toronto-Dominion, Kroger, Dollar General y DocuSign; el martes 8, Synopsys, Lululemon y AutoZone; el miércoles 9, Broadcom y Adobe (el mismo día que decide la Fed), y el jueves 10, Costco (fechas de Yahoo Finance; pueden ser estimadas). Ninguna empresa de tu base presenta resultados estos 7 días; según tu agenda, Microsoft paga dividendo el 10 de diciembre."
+ "proximos": "Hoy publica National Bank of Canada; el lunes 7, Toll Brothers; el martes 8, Synopsys, Lululemon, AutoZone y GameStop; el miércoles 9, Broadcom y Adobe (la misma semana en que la Fed anuncia su decisión de tipos), y el jueves 10, Costco y Ciena (fechas de Yahoo Finance, pueden ser estimadas). Ninguna empresa de tu base presenta resultados estos 7 días; según tu agenda, Microsoft paga dividendo el 10 de diciembre."
 }
