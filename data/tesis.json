@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:21+01:00",
+ "actualizado": "2026-12-04T16:35+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -835,79 +835,91 @@
   "IE000N51F726": {
    "nombre": "iShares Developed World Screened Index Fund (IE) D Acc EUR",
    "fecha": "2026-12-04",
-   "resumen": "Es un fondo indexado que replica el MSCI World Screened: unas 1.145 empresas grandes y medianas de países desarrollados, sin las que fabrican armas controvertidas o civiles, tabaco o carbón, ni las que incumplen el Pacto Mundial de la ONU. El debate es si los fuertes beneficios esperados justifican un índice muy dependiente de EE. UU. (73,6 %) y de unas pocas tecnológicas justo cuando la bolsa duda del negocio de la inteligencia artificial y el euro puede recuperarse frente al dólar.",
+   "resumen": "Fondo indexado de BlackRock que replica el MSCI World Screened (en euros, sin cubrir la divisa): unas 1.145 empresas grandes y medianas de países desarrollados, sin las que fabrican armas controvertidas, nucleares o civiles, tabaco o carbón térmico, ni las que incumplen el Pacto Mundial de la ONU. El debate es si los fuertes beneficios esperados justifican un índice muy dependiente de EE. UU. (73,59 %) y de unas pocas tecnológicas —las mismas que dominan los dos fondos del S&P 500 de la cartera— justo cuando la bolsa duda del negocio de la inteligencia artificial y el euro puede recuperarse frente al dólar.",
    "alcista": [
     {
      "titulo": "La valoración se ha abaratado porque los beneficios suben más que las cotizaciones",
-     "texto": "El PER esperado (precio dividido entre el beneficio previsto para los próximos 12 meses: cuántos años de beneficio pagas) del MSCI World Screened era de 16,76 veces a 30/11/2026, frente a un PER de 21,61 sobre beneficios pasados. En el S&P 500, que es casi tres cuartas partes del índice, el PER esperado bajó de 22,0 a finales de 2025 a 17,7 el 5/11/2026, por debajo de sus medias de 5 años (19,8) y 10 años (19,1). FactSet lo atribuye a que las previsiones de beneficio subieron un 33,6 % en el año mientras el precio solo subió un 7,4 %.",
+     "texto": "El PER esperado (precio dividido entre el beneficio previsto para los próximos 12 meses: cuántos años de beneficio pagas) del MSCI World Screened era de 16,76 veces a 30/11/2026, frente a un PER de 21,61 sobre beneficios pasados. En el S&P 500, casi tres cuartas partes del índice, el PER esperado bajó de 22,0 a finales de 2025 a 17,1 el 20/11/2026, por debajo de sus medias de 5 años (19,8) y 10 años (19,1). FactSet lo atribuye a que, hasta el 5/11, las previsiones de beneficio subieron un 33,6 % en el año mientras el precio solo subió un 7,4 %.",
      "fuentes": [
       {
        "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
       },
       {
-       "nombre": "FactSet Insight (09/11/2026)",
+       "nombre": "FactSet Insight (9/11/2026)",
        "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
+      },
+      {
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
       }
      ]
     },
     {
      "titulo": "Crecimiento de beneficios muy fuerte y con buenas sorpresas",
-     "texto": "Con el 91 % del S&P 500 publicado, los beneficios del tercer trimestre de 2026 crecían un 31,9 % interanual, más del doble de la media de 10 años (12,6 %), y el 84 % de las empresas superó lo previsto. Los analistas esperan un +33,3 % para todo 2026 y un +16,2 % para 2027: si se cumple, el precio actual quedaría respaldado por beneficios reales y no solo por expectativas.",
+     "texto": "Con el 93 % del S&P 500 publicado, los beneficios del tercer trimestre de 2026 crecían un 32,9 % interanual y el 84 % de las empresas superó lo previsto. Los analistas esperan un +33,7 % para todo 2026 y un +16,4 % para 2027: si se cumple, el precio actual quedaría respaldado por beneficios reales y no solo por expectativas.",
      "fuentes": [
       {
-       "nombre": "FactSet Earnings Insight (13/11/2026)",
-       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_111326.pdf"
+       "nombre": "FactSet Earnings Insight (20/11/2026)",
+       "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026.pdf"
       }
      ]
     },
     {
      "titulo": "Diversificación amplia a un coste bajo",
-     "texto": "Con una sola participación se tienen 1.147 empresas de países desarrollados. La clase D cobra un TER (gastos corrientes anuales que se restan del valor del fondo) del 0,15 %, en línea con los indexados globales más baratos que se comparan en España (Fidelity desde 0,12 %, Amundi desde 0,16 %, Vanguard desde 0,18 %). El fondo gestiona 4.782 millones de dólares (166 M€ en esta clase, a 02/12/2026), un tamaño que reduce el riesgo de cierre y abarata la operativa.",
+     "texto": "Con una sola participación se tienen 1.147 empresas de países desarrollados (a 30/10/2026). La clase D cobra unos gastos corrientes (TER: lo que se resta cada año del valor del fondo) del 0,15 %, confirmado en el KID de BlackRock, en línea con los indexados globales que se comparan en España (Fidelity desde 0,12 %, Amundi desde 0,16 %, Vanguard desde 0,18 %, datos a 5/11/2026). El fondo gestiona 4.782 millones de dólares (166 M€ en esta clase, a 2/12/2026), un tamaño que reduce el riesgo de cierre.",
      "fuentes": [
       {
-       "nombre": "BlackRock · ficha de la clase D EUR (02/12/2026)",
+       "nombre": "BlackRock · ficha de la clase D Acc EUR (datos a 2/12/2026)",
        "url": "https://www.blackrock.com/lu/individual/products/345270/ishares-developed-world-screened-index-fund-ie"
       },
       {
-       "nombre": "Finect (datos a 05/11/2026)",
+       "nombre": "BlackRock · KID de la clase D Acc EUR (9/02/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-developed-world-screened-index-fund-d-acc-eur-gb-ie000n51f726-en.pdf"
+      },
+      {
+       "nombre": "Finect (datos a 5/11/2026)",
        "url": "https://www.finect.com/usuario/davidcarmona/articulos/3-fondos-como-el-fidelity-msci-world-que-ganan-hasta-un-12-a-5-anos"
       }
      ]
     },
     {
      "titulo": "Las exclusiones no han restado rentabilidad a largo plazo",
-     "texto": "Desde mayo de 2012 el MSCI World Screened ha rendido un 12,28 % anual frente al 11,93 % del MSCI World normal, y a 10 años un 12,75 % frente a 12,42 % (rentabilidad neta en dólares a 30/11/2026). Su tracking error (cuánto se desvía de media respecto al índice general) es solo del 0,75 %: excluir unas 100 empresas, sobre todo de energía, tabaco y armas, apenas cambia el comportamiento, y el fondo está clasificado como artículo 8 SFDR (promueve criterios ESG: ambientales, sociales y de buen gobierno).",
+     "texto": "Desde el 31/05/2012 el MSCI World Screened ha rendido un 12,28 % anual frente al 11,93 % del MSCI World normal, y a 10 años un 12,75 % frente a 12,42 % (rentabilidad neta en dólares a 30/11/2026). Su tracking error (cuánto se desvía de media respecto al índice general) es solo del 0,75 %: excluir unas 100 empresas apenas cambia el comportamiento, y el fondo está clasificado como artículo 8 SFDR (promueve criterios ambientales, sociales y de buen gobierno).",
      "fuentes": [
       {
        "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
       },
       {
-       "nombre": "iShares · ficha del fondo (Reino Unido)",
-       "url": "https://www.ishares.com/uk/professional/en/products/345270/ishares-developed-world-screened-index-fund-ie"
+       "nombre": "BlackRock · ficha de la clase D Acc EUR (datos a 2/12/2026)",
+       "url": "https://www.blackrock.com/lu/individual/products/345270/ishares-developed-world-screened-index-fund-ie"
       }
      ]
     },
     {
      "titulo": "El dólar suele hacer de colchón en las crisis",
-     "texto": "Esta clase está en euros pero no cubre la divisa: casi todo lo que posee cotiza en dólares y otras monedas. En los sustos el dólar tiende a subir por ser refugio; en noviembre de 2026, con caídas en bolsa y tensión en Oriente Medio, el euro bajó a unos 1,09 dólares, un 6 % menos que a principios de septiembre. Esa subida del dólar amortigua parte de las caídas de las acciones para quien invierte en euros.",
+     "texto": "Esta clase está en euros pero no cubre la divisa (BlackRock ofrece aparte una clase «Inst Hedged (EUR)» cubierta; el KID de la clase D avisa de que el tipo de cambio afecta a la rentabilidad). En los sustos el dólar tiende a subir por ser refugio: BBVA Research recuerda que la tensión geopolítica sostiene la demanda de dólares, y a finales de noviembre de 2026, con caídas en bolsa y el bloqueo entre EE. UU. e Irán, el euro estaba en unos 1,09 dólares, un 6 % menos que a principios de septiembre. Esa subida del dólar amortigua parte de las caídas de las acciones para quien invierte en euros.",
      "fuentes": [
       {
-       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "nombre": "BBVA Research / Expansión (30/11–1/12/2026)",
        "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
       },
       {
        "nombre": "investingLive (26/11/2026)",
        "url": "https://investinglive.com/es/forex/eur-usd-podria-estar-tocando-fondo-en-medio-del-pico-de-la-postura-restrictiva-de-la-fed-y-riesgos-de-una-revaloracion-a-la-baja/"
+      },
+      {
+       "nombre": "BlackRock · KID de la clase D Acc EUR (9/02/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-developed-world-screened-index-fund-d-acc-eur-gb-ie000n51f726-en.pdf"
       }
      ]
     }
    ],
    "bajista": [
     {
-     "titulo": "Mucha concentración en EE. UU. y en un puñado de tecnológicas",
-     "texto": "EE. UU. pesa el 73,6 % del índice y sus 10 mayores empresas (Apple, NVIDIA, Microsoft, Amazon, Alphabet, Broadcom, Meta, Tesla, Eli Lilly) suman el 28,7 %, más que en el MSCI World normal (26,4 %). La tecnología supone el 30,2 % frente al 27,8 % del índice general. Es «diversificado» en número de empresas, pero en la práctica depende mucho de lo que hagan unas pocas compañías ligadas a la inteligencia artificial.",
+     "titulo": "Mucha concentración en EE. UU. y en las mismas tecnológicas que el S&P 500",
+     "texto": "EE. UU. pesa el 73,59 % del índice (72,85 % en el MSCI World normal) y sus 10 mayores empresas (Apple, NVIDIA, Microsoft, Amazon, Alphabet, Broadcom, Meta, Tesla, Eli Lilly) suman el 28,72 %, frente al 26,40 % del MSCI World; la tecnología supone el 30,19 % frente al 27,78 %. Son las mismas empresas que encabezan el S&P 500 que replican el iShares US Index y el Vanguard U.S. 500 (las diez primeras suman allí el 37,28 % y el 38,9 %), así que en una cartera que ya tiene esos dos fondos este aporta menos diversificación de la que sugiere su nombre «mundial».",
      "fuentes": [
       {
        "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
@@ -916,12 +928,20 @@
       {
        "nombre": "MSCI · factsheet MSCI World (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb"
+      },
+      {
+       "nombre": "iShares Suiza · iShares US Index Fund (posiciones a 30/10/2026)",
+       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+      },
+      {
+       "nombre": "Vanguard · ficha U.S. 500 Stock Index EUR Hedged (31/10/2026)",
+       "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EU_RET_GE.pdf"
       }
      ]
     },
     {
      "titulo": "El mercado empieza a dudar del negocio de la IA",
-     "texto": "En noviembre de 2026 el sector tecnológico del S&P 500 cayó un 9,7 % y NVIDIA un 25,5 %; fue el peor noviembre del Nasdaq desde 2008. En la semana previa al 23/11 el Nasdaq perdió cerca de un 10 % por dudas sobre las valoraciones, la rentabilidad de las enormes inversiones en IA y la deuda de estas empresas. El índice Screened cedió un 5,45 % en tres meses (hasta el 30/11); si la corrección sigue, su sobrepeso en tecnología lo haría caer más.",
+     "texto": "En noviembre de 2026 el sector tecnológico del S&P 500 cayó un 9,7 % y NVIDIA un 25,5 %; fue el peor noviembre del Nasdaq desde 2008. En la semana previa al 23/11 el Nasdaq perdió un 10 % por dudas sobre las valoraciones, la rentabilidad de las enormes inversiones en IA y la deuda de estas empresas. El índice Screened cedió un 5,45 % en tres meses (hasta el 30/11), más que el 5,03 % del MSCI World; si la corrección sigue, su sobrepeso en tecnología lo haría caer más.",
      "fuentes": [
       {
        "nombre": "investingLive (30/11/2026)",
@@ -939,7 +959,7 @@
     },
     {
      "titulo": "Las exclusiones quitan sectores defensivos y a veces penalizan",
-     "texto": "Al excluir tabaco, carbón, petróleo no convencional y armas, el índice tiene un 2,05 % en energía y un 3,14 % en consumo básico, frente al 4,19 % y 5,61 % del MSCI World. Eso lo hace más dependiente del crecimiento: en 2022, cuando subió la energía, cayó un 19,61 % frente al 18,14 % del índice general, y en los últimos 12 meses gana un 7,51 % frente a un 8,28 %.",
+     "texto": "Al excluir tabaco, carbón térmico, petróleo y gas no convencionales o del Ártico y varias categorías de armas, el índice tiene un 2,05 % en energía y un 3,14 % en consumo básico, frente al 4,19 % y 5,61 % del MSCI World. Eso lo hace más dependiente del crecimiento: en 2022, cuando subió la energía, cayó un 19,61 % frente al 18,14 % del índice general, y en los últimos 12 meses gana un 7,51 % frente a un 8,28 % (rentabilidades netas en dólares).",
      "fuentes": [
       {
        "nombre": "MSCI · metodología de los índices Screened (feb. 2025)",
@@ -957,39 +977,43 @@
     },
     {
      "titulo": "Riesgo divisa: el euro está bajo y podría rebotar",
-     "texto": "La clase no está cubierta, así que si el dólar se debilita el inversor en euros pierde aunque las acciones no se muevan. El euro ha pasado de superar 1,20 dólares en enero a unos 1,09 a finales de noviembre de 2026; BBVA Research ve posible una recuperación gradual en 2027, sobre todo en la segunda mitad, si baja la inflación en EE. UU. y la Reserva Federal (Fed) deja de subir tipos. Parte de lo ganado en 2026 se debe a ese dólar fuerte y podría deshacerse.",
+     "texto": "La clase no está cubierta, así que si el dólar se debilita el inversor en euros pierde aunque las acciones no se muevan. El euro ha pasado de superar 1,20 dólares en enero a unos 1,09 a finales de noviembre de 2026; BBVA Research ve posible una recuperación gradual en 2027, sobre todo en la segunda mitad, si mejoran las perspectivas europeas y se estrechan las diferencias económicas y de tipos con EE. UU. Parte de lo ganado en 2026 se debe a ese dólar fuerte y podría deshacerse.",
      "fuentes": [
       {
-       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "nombre": "BBVA Research / Expansión (30/11–1/12/2026)",
        "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
       }
      ]
     },
     {
      "titulo": "Tipos al alza y previsiones de beneficio exigentes",
-     "texto": "La Fed subió tipos al 3,75 %-4 % en septiembre y el mercado descuenta tres subidas más hasta mediados de 2027; un gobernador habló incluso de subir medio punto en diciembre. Tipos más altos suelen bajar el PER que se paga por las acciones. Además, el PER esperado del S&P 500 (17,7) sigue por encima de sus medias de 20 y 25 años (16,5 y 16,4), y descansa en previsiones de beneficio que han subido un 33,6 % en un año: si la inversión en IA se frena, esas previsiones podrían recortarse.",
+     "texto": "La Fed subió tipos al 3,75 %-4 % el 16/09/2026 y el mercado descuenta tres subidas más hasta mediados de 2027; el gobernador Waller llegó a plantear subir más de medio punto en diciembre. Tipos más altos suelen bajar el PER que se paga por las acciones. Además, el PER esperado del S&P 500 (17,1 el 20/11) sigue por encima de sus medias de 20 y 25 años (16,5 y 16,4), y descansa en previsiones de beneficio que han subido un 33,6 % en el año: si la inversión en IA se frena, esas previsiones podrían recortarse.",
      "fuentes": [
       {
-       "nombre": "BBVA Research / Expansión (30/11/2026)",
+       "nombre": "Reserva Federal (16/09/2026)",
+       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+      },
+      {
+       "nombre": "BBVA Research / Expansión (30/11–1/12/2026)",
        "url": "https://www.bbvaresearch.com/publicaciones/europa-el-euro-bajo-presion/"
       },
       {
-       "nombre": "OCU (23/11/2026)",
-       "url": "https://www.ocu.org/inversiones/invertir/acciones/articulos/caidas-bolsas-inteligencia-artificial-nvidia"
+       "nombre": "investingLive (26/11/2026)",
+       "url": "https://investinglive.com/es/forex/eur-usd-podria-estar-tocando-fondo-en-medio-del-pico-de-la-postura-restrictiva-de-la-fed-y-riesgos-de-una-revaloracion-a-la-baja/"
       },
       {
-       "nombre": "FactSet Insight (09/11/2026)",
+       "nombre": "FactSet Insight (9/11/2026)",
        "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
       }
      ]
     }
    ],
    "vigilar": [
-    "Reuniones de diciembre de 2026 de la Fed y del BCE: una subida de medio punto en EE. UU. presionaría las valoraciones; una Fed más suave podría debilitar el dólar (malo para la parte divisa del fondo en euros).",
-    "Resultados del cuarto trimestre de 2026 (enero-febrero de 2027): el consenso espera +28,3 % de beneficio en el S&P 500 y +16,2 % para 2027; recortes de previsiones, sobre todo en semiconductores, debilitarían el argumento de valoración.",
-    "Cotización euro/dólar: por debajo de 1,08 seguiría sumando en euros; una vuelta hacia 1,15-1,20 restaría varios puntos de rentabilidad.",
-    "NVIDIA y el resto de grandes tecnológicas: si la corrección de noviembre se extiende, el índice Screened (30,2 % en tecnología) sufrirá más que el MSCI World.",
-    "Diferencia de rentabilidad entre el MSCI World Screened y el MSCI World en los próximos factsheets mensuales de MSCI, especialmente si la energía o el consumo básico se comportan mejor que la tecnología."
+    "Reuniones de la Fed (9/12/2026) y del BCE (17/12/2026): una subida grande en EE. UU. presionaría las valoraciones; una Fed más suave podría debilitar el dólar (malo para esta clase no cubierta).",
+    "Resultados del cuarto trimestre de 2026 (enero-febrero de 2027): el consenso espera +28,9 % de beneficio en el S&P 500 en el trimestre y +16,4 % para 2027; recortes de previsiones, sobre todo en semiconductores, debilitarían el argumento de valoración.",
+    "Cotización euro/dólar (unos 1,08–1,09 a principios de diciembre de 2026): una vuelta hacia 1,15-1,20 restaría varios puntos de rentabilidad.",
+    "Peso de EE. UU. (73,59 %) y de las 10 mayores (28,72 %) en el factsheet mensual de MSCI: si sigue subiendo, el fondo se parece cada vez más a los dos fondos del S&P 500 de la cartera.",
+    "Diferencia de rentabilidad entre el MSCI World Screened y el MSCI World en los próximos factsheets de MSCI, y el coste de la clase D (0,15 %) frente a otras clases del mismo fondo, que Finect sitúa desde el 0,06 % (clase S)."
    ]
   },
   "US9264001028": {
@@ -1159,11 +1183,11 @@
   "IE00B1G3DH73": {
    "nombre": "Vanguard U.S. 500 Stock Index Fund EUR Hedged Acc",
    "fecha": "2026-12-04",
-   "resumen": "Fondo indexado que replica el S&P 500 (las ~500 mayores empresas de EE. UU.) en una clase cubierta a euros: el inversor recibe la rentabilidad de las acciones en dólares sin la subida o bajada del dólar frente al euro, a cambio del coste de esa cobertura. El debate es si el fuerte crecimiento de beneficios compensa una bolsa muy concentrada en tecnología, unos tipos de interés al alza y una cobertura que hoy cuesta dinero.",
+   "resumen": "Fondo indexado de Vanguard que replica el S&P 500 (las ~500 mayores empresas de EE. UU.) en una clase cubierta a euros: se compara con una versión cubierta del índice, así que el inversor recibe la rentabilidad de las acciones sin la subida o bajada del dólar frente al euro, a cambio del coste de esa cobertura. El debate es si el fuerte crecimiento de beneficios compensa una bolsa muy concentrada en tecnología —la misma que la del iShares US Index de la cartera—, unos tipos al alza y una cobertura que hoy cuesta dinero.",
    "alcista": [
     {
      "titulo": "Beneficios creciendo con fuerza",
-     "texto": "En el tercer trimestre de 2026 los beneficios del S&P 500 crecieron un 32,9 % y el 84 % de las empresas superó las previsiones. Los analistas esperan un +33,7 % para todo 2026 y un +16,4 % en 2027, con ventas creciendo un 13,5 % y un 10 %.",
+     "texto": "En el tercer trimestre de 2026 los beneficios del S&P 500 crecieron un 32,9 % (con el 93 % publicado) y el 84 % de las empresas superó las previsiones. Los analistas esperan un +33,7 % para todo 2026 y un +16,4 % en 2027, con ventas creciendo un 13,5 % y un 10,0 %.",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1173,17 +1197,21 @@
     },
     {
      "titulo": "Valoración por debajo de su media reciente",
-     "texto": "Según FactSet, el índice cotiza a 17,1 veces los beneficios esperados a 12 meses (PER adelantado), por debajo de su media de 5 años (19,8) y de 10 años (19,1). Como los beneficios han crecido más que el precio, el índice es hoy más barato que en años anteriores con esta métrica.",
+     "texto": "Según FactSet, el índice cotiza a 17,1 veces los beneficios esperados a 12 meses (PER adelantado: precio entre beneficio previsto), por debajo de su media de 5 años (19,8) y de 10 años (19,1), y del 19,0 del 30/09/2026. Desde finales de 2025 (22,0) hasta el 5/11 el precio subió un 7,4 % y el beneficio esperado un 33,6 %: el abaratamiento viene de los beneficios, no de un desplome del precio.",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
        "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf"
+      },
+      {
+       "nombre": "FactSet Insight (9/11/2026)",
+       "url": "https://insight.factset.com/lowest-forward-12-month-p/e-ratio-for-the-sp-500-in-more-than-3-years"
       }
      ]
     },
     {
-     "titulo": "Muy barato y fiel al índice",
-     "texto": "El fondo tiene unos gastos corrientes (OCF, lo que cuesta al año) del 0,10 %, gestiona 18.616 M€ y reparte el dinero en 505 empresas. En 10 años su clase cubierta ha rendido un 12,23 % anual frente al 12,28 % del índice cubierto: la diferencia apenas es el coste.",
+     "titulo": "Barato y fiel al índice",
+     "texto": "Según la ficha de Vanguard, el fondo tiene unos gastos corrientes (OCF, lo que cuesta al año) del 0,10 %, gestiona 18.616 M€ (2.309 M€ en esta clase) y reparte el dinero en 505 valores. En 10 años su clase cubierta ha rendido un 12,23 % anual frente al 12,28 % del índice cubierto (a 31/10/2026): la diferencia apenas es el coste.",
      "fuentes": [
       {
        "nombre": "Vanguard · ficha del fondo (31/10/2026)",
@@ -1193,21 +1221,21 @@
     },
     {
      "titulo": "La cobertura elimina el riesgo del dólar",
-     "texto": "Al estar cubierto a euros, una caída del dólar no resta rentabilidad. Su rentabilidad en el año es del 9,45 % (Yahoo, 04/12/2026), en línea con el 9,45 % del fondo y el 9,48 % del índice cubierto a 31/10/2026. Para quien ahorra y gasta en euros, eso hace la inversión más previsible.",
+     "texto": "Al estar cubierto a euros, una caída del dólar no resta rentabilidad: en lo que va de 2026 (a 31/10) la clase gana un 9,45 % frente al 9,48 % del índice cubierto. Es relevante porque el euro está bajo (cerca de 1,08 dólares el 3/12/2026, mínimo desde marzo de 2025) y una recuperación golpearía a los fondos sin cubrir de la cartera (iShares US Index, Developed World) pero no a este. Para quien ahorra y gasta en euros, eso hace la inversión más previsible.",
      "fuentes": [
-      {
-       "nombre": "Yahoo Finance · ficha del fondo (04/12/2026)",
-       "url": "https://finance.yahoo.com/quote/0P00006TV8.F/"
-      },
       {
        "nombre": "Vanguard · ficha del fondo (31/10/2026)",
        "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EU_RET_GE.pdf"
+      },
+      {
+       "nombre": "Trading Economics · euro (16/11–3/12/2026)",
+       "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
       }
      ]
     },
     {
      "titulo": "Los analistas ven recorrido",
-     "texto": "La suma de los precios objetivo de los analistas para cada empresa sitúa el S&P 500 en 9.099,54 puntos a 12 meses, un 26,8 % por encima del cierre de 7.175,83 del 19/11/2026. El 59,7 % de las 13.221 recomendaciones sobre sus empresas son de comprar.",
+     "texto": "La suma de los precios objetivo de los analistas para cada empresa sitúa el S&P 500 en 9.099,54 puntos a 12 meses, un 26,8 % por encima del cierre de 7.175,83 recogido en el informe del 20/11/2026. El 59,7 % de las 13.221 recomendaciones sobre sus empresas son de comprar.",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1219,22 +1247,16 @@
    "bajista": [
     {
      "titulo": "La cobertura cuesta dinero cuando EE. UU. paga más tipos",
-     "texto": "Cubrir dólares a euros cuesta, aproximadamente, la diferencia entre los tipos de interés de ambas zonas. Desde septiembre la Reserva Federal está en el 3,75–4 % y el BCE paga un 2,50 % por los depósitos: un diferencial de entre 1,25 y 1,5 puntos que resta rentabilidad cada año frente a la clase sin cubrir.",
+     "texto": "Cubrir dólares a euros cuesta, aproximadamente, la diferencia entre los tipos de interés a corto plazo de ambas zonas. La Reserva Federal está en el 3,75–4 % desde el 16/09/2026 y el BCE mantuvo la facilidad de depósito en el 2,50 % el 29/10: un diferencial de entre 1,25 y 1,5 puntos que resta rentabilidad cada año frente a una clase sin cubrir. Si la Fed sube el 9/12 hasta el 4–4,25 %, el diferencial podría ampliarse.",
      "fuentes": [
       {
        "nombre": "Reserva Federal (16/09/2026)",
        "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
       },
       {
-       "nombre": "Banco de España · decisión del BCE (10/09/2026)",
-       "url": "https://www.bde.es/wbe/es/noticias-eventos/actualidad-bce/decisiones-politica-monetaria/el-bce-sube-los-tipos-25-puntos-basicos-en-septiembre-2026.html"
-      }
-     ]
-    },
-    {
-     "titulo": "Y se pierde la subida del dólar",
-     "texto": "Si el dólar se aprecia, la clase cubierta no se beneficia. En noviembre de 2026 el euro bajó de unos 1,117 a 1,093 dólares, mínimo desde abril de 2025: una revalorización del dólar de alrededor del 2 % que el inversor en la clase sin cubrir sí habría ganado.",
-     "fuentes": [
+       "nombre": "BCE · decisión de política monetaria (29/10/2026)",
+       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html"
+      },
       {
        "nombre": "Babypips (30/11/2026)",
        "url": "https://www.babypips.com/news/headline-both-the-fed-and-ecb-are-raising-rates-so-why-is-eurusd-falling-2026-11-30"
@@ -1242,16 +1264,34 @@
      ]
     },
     {
-     "titulo": "Muy concentrado en pocas tecnológicas",
-     "texto": "Las diez primeras posiciones suman alrededor del 38,9 % del fondo (Apple 7,7 %, NVIDIA 7,6 %, Microsoft 5,9 %) y la tecnología pesa un 37,4 %. Un tropiezo de unas pocas empresas ligadas a la inteligencia artificial mueve todo el índice: en el 3T26 los beneficios de las «7 Magníficas» quedaron un 4,9 % por debajo de lo esperado.",
+     "titulo": "Y se pierde la subida del dólar",
+     "texto": "Si el dólar se aprecia, la clase cubierta no se beneficia. En noviembre de 2026 el euro bajó de unos 1,117 a 1,093 dólares, tras tocar 1,088 en la última semana del mes, su nivel más bajo desde abril de 2025: una revalorización del dólar de alrededor del 2 % que la clase sin cubrir sí habría ganado. En 12 meses el euro ha caído un 6,28 %.",
+     "fuentes": [
+      {
+       "nombre": "Babypips (30/11/2026)",
+       "url": "https://www.babypips.com/news/headline-both-the-fed-and-ecb-are-raising-rates-so-why-is-eurusd-falling-2026-11-30"
+      },
+      {
+       "nombre": "Trading Economics · euro (16/11–3/12/2026)",
+       "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
+      }
+     ]
+    },
+    {
+     "titulo": "Muy concentrado en pocas tecnológicas, y duplicado en la cartera",
+     "texto": "Las diez primeras posiciones suman el 38,9 % del fondo (Apple 7,7 %, NVIDIA 7,6 %, Microsoft 5,9 %) y la tecnología pesa un 37,4 % (31/10/2026); en el 3T26 los beneficios de las «7 Magníficas» quedaron un 4,9 % por debajo de lo esperado. El iShares US Index replica el mismo S&P 500 con casi idénticos pesos (Apple 7,70 %, Nvidia 7,58 %, Microsoft 5,93 % a 30/10/2026), así que los dos fondos son, en la práctica, el mismo mercado con distinto tratamiento de la divisa, y el Developed World añade otro 73,59 % en EE. UU.",
      "fuentes": [
       {
        "nombre": "Vanguard · ficha del fondo (31/10/2026)",
        "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EU_RET_GE.pdf"
       },
       {
-       "nombre": "Yahoo Finance · composición (04/12/2026)",
-       "url": "https://finance.yahoo.com/quote/0P00006TV8.F/holdings"
+       "nombre": "iShares Suiza · iShares US Index Fund (posiciones a 30/10/2026)",
+       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
       },
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1261,7 +1301,7 @@
     },
     {
      "titulo": "Valoración exigente sobre beneficios pasados",
-     "texto": "Sobre los beneficios ya obtenidos, el fondo cotiza a un PER de 23,7 veces y a 5,1 veces su valor contable, con una rentabilidad por dividendo de solo el 1,1 %. El PER adelantado bajo (17,1) depende de que se cumpla un crecimiento de beneficios difícil de repetir: los analistas ya esperan que se reduzca casi a la mitad en 2027 (del 33,7 % al 16,4 %).",
+     "texto": "Sobre los beneficios ya obtenidos, el fondo cotiza a un PER de 23,7 veces y a 5,1 veces su valor contable, con una rentabilidad por dividendo de solo el 1,1 % (31/10/2026). El PER adelantado bajo (17,1) depende de que se cumpla un crecimiento de beneficios difícil de repetir: los analistas ya esperan que se reduzca casi a la mitad en 2027 (del 33,7 % al 16,4 %).",
      "fuentes": [
       {
        "nombre": "Vanguard · ficha del fondo (31/10/2026)",
@@ -1275,11 +1315,15 @@
     },
     {
      "titulo": "Inflación y tipos al alza",
-     "texto": "La Reserva Federal volvió a subir tipos el 16/09/2026 por primera vez desde 2023, el mercado espera otra subida el 9/12/2026 y el bono a 10 años llegó al 5,15 % el 13/11/2026. Tipos más altos encarecen la financiación de las empresas y hacen más atractivos los bonos frente a las acciones.",
+     "texto": "La Reserva Federal subió tipos el 16/09/2026 para frenar una inflación «todavía elevada», el dato de octubre se aceleró y el mercado espera otra subida el 9/12/2026; el bono a 10 años llegó al 5,15 % el 13/11/2026. Tipos más altos encarecen la financiación de las empresas y hacen más atractivos los bonos frente a las acciones.",
      "fuentes": [
       {
        "nombre": "Reserva Federal (16/09/2026)",
        "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm"
+      },
+      {
+       "nombre": "Bloomberg Government (13/11/2026)",
+       "url": "https://news.bgov.com/banking-law/fed-on-track-for-december-rate-hike-as-debate-moves-to-january"
       },
       {
        "nombre": "Babypips (30/11/2026)",
@@ -1295,19 +1339,19 @@
    "vigilar": [
     "Reuniones de la Reserva Federal (9/12/2026) y del BCE (17/12/2026): si el diferencial de tipos se amplía, la cobertura cuesta más.",
     "Resultados del cuarto trimestre (enero–febrero 2027) y si se mantiene la previsión de +16,4 % de beneficios en 2027.",
-    "Resultados de las grandes tecnológicas (Apple, NVIDIA, Microsoft), que suman cerca del 21 % del fondo.",
-    "Diferencia anual de rentabilidad entre esta clase cubierta y una clase sin cubrir del mismo fondo, para ver el coste real de la cobertura.",
+    "Resultados de Apple, NVIDIA y Microsoft, que suman cerca del 21 % del fondo (y lo mismo en el iShares US Index).",
+    "Diferencia de rentabilidad anual entre esta clase cubierta y el iShares US Index sin cubrir de la cartera (mismo índice): mide el coste o beneficio real de la cobertura.",
     "Evolución del bono a 10 años de EE. UU. por encima o por debajo del 5 %."
    ]
   },
   "IE000N4ZYX28": {
    "nombre": "iShares US Index Fund (IE) S Acc EUR",
    "fecha": "2026-12-04",
-   "resumen": "Fondo indexado de BlackRock que replica el S&P 500 (las 500 mayores empresas de EE. UU.) en euros y sin cubrir la divisa, con un coste del 0,05 % anual. El debate es si el índice, que tras la caída de noviembre cotiza a unas 17 veces beneficios (lo más barato desde 2023), está realmente barato o si esos beneficios están inflados por el ciclo de inversión en inteligencia artificial, todo ello con una concentración récord en unos pocos valores, la Fed subiendo tipos y la exposición al dólar.",
+   "resumen": "Fondo indexado de BlackRock que replica el S&P 500 con dividendos netos (las ~500 mayores empresas de EE. UU.) en una clase en euros sin cobertura de divisa, con un coste del 0,05 % anual. El debate es si el índice, que tras la caída de noviembre cotiza a unas 17 veces beneficios (lo más bajo desde noviembre de 2023), está realmente barato o si esos beneficios están inflados por el ciclo de inversión en inteligencia artificial, con una concentración récord en pocos valores, la Fed subiendo tipos y la exposición al dólar. Además, replica casi el mismo mercado que el Vanguard U.S. 500 y que el ~74 % del Developed World Screened, así que su peso real en la cartera es mayor de lo que parece.",
    "alcista": [
     {
      "titulo": "El índice está más barato que su media porque los beneficios han crecido mucho",
-     "texto": "El PER esperado a 12 meses (precio dividido entre el beneficio que se espera para el próximo año) del S&P 500 era de 17,1 veces el 20/11/2026, por debajo de su media de 5 años (19,8) y de 10 años (19,1). Empezó 2026 en 22,0: desde entonces el precio subió un 7,4 % pero el beneficio esperado un 33,6 % (datos a 5/11), así que el abaratamiento viene de que suben los beneficios, no de que se hunda el precio. El sector tecnológico cotiza a 17,3 veces, lo más bajo desde marzo de 2020.",
+     "texto": "El PER esperado a 12 meses (precio dividido entre el beneficio que se espera para el próximo año) del S&P 500 era de 17,1 veces según el informe de FactSet del 20/11/2026, por debajo de su media de 5 años (19,8) y de 10 años (19,1). Empezó 2026 en 22,0: hasta el 5/11 el precio subió un 7,4 % pero el beneficio esperado un 33,6 %, así que el abaratamiento viene de que suben los beneficios, no de que se hunda el precio. Ese 5/11 el sector tecnológico cotizaba a 17,3 veces, su PER esperado más bajo desde el 23/03/2020.",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1321,7 +1365,7 @@
     },
     {
      "titulo": "Beneficios creciendo con fuerza en 2026 y previsión de dos dígitos en 2027",
-     "texto": "Con el 93 % de las empresas publicadas, los beneficios del tercer trimestre de 2026 crecieron un 32,9 % y el 84 % superó lo previsto por los analistas. El consenso espera un aumento del beneficio del 33,7 % en 2026 y del 16,4 % en 2027, con ventas creciendo un 13,5 % y un 10,0 %. El precio objetivo agregado de los analistas (9.099,54 puntos) queda un 26,8 % por encima del cierre del 19/11.",
+     "texto": "Con el 93 % de las empresas publicadas, los beneficios del tercer trimestre de 2026 crecieron un 32,9 % y el 84 % superó lo previsto por los analistas. El consenso espera un aumento del beneficio del 33,7 % en 2026 y del 16,4 % en 2027, con ventas creciendo un 13,5 % y un 10,0 %. El precio objetivo agregado de los analistas (9.099,54 puntos) queda un 26,8 % por encima del último cierre recogido en el informe (7.175,83).",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1341,28 +1385,28 @@
     },
     {
      "titulo": "Coste mínimo y fondo grande",
-     "texto": "Los gastos corrientes (TER, el porcentaje del patrimonio que se cobra cada año por gestionar el fondo) son del 0,05 %, es decir, 5 € al año por cada 10.000 € invertidos, de los que 0,04 % es comisión de gestión. El fondo existe desde 1998 y gestiona unos 3.764 millones de dólares; la clase S en euros, lanzada el 21/08/2025, ya suma unos 528 millones de euros (3/12/2026), lo que reduce el riesgo de cierre por falta de tamaño.",
+     "texto": "Los gastos corrientes (TER, el porcentaje del patrimonio que se cobra cada año por gestionar el fondo) son del 0,05 %, es decir, 5 € al año por cada 10.000 € invertidos, de los que 0,04 % es comisión de gestión; el documento de datos fundamentales (KID) de BlackRock confirma ese 0,05 %. El fondo existe desde el 12/11/1998 y gestiona 3.763 millones de dólares; la clase S en euros, lanzada el 21/08/2025, suma 525 millones de euros (a 2/12/2026), lo que reduce el riesgo de cierre por falta de tamaño.",
      "fuentes": [
       {
-       "nombre": "BlackRock · ficha de la clase S Acc EUR (dic. 2026)",
+       "nombre": "BlackRock · ficha de la clase S Acc EUR (datos a 2/12/2026)",
        "url": "https://www.blackrock.com/lu/individual/products/345272/ishares-us-index-fund-ie"
       },
       {
-       "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
-       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+       "nombre": "BlackRock · KID de la clase S Acc EUR (9/02/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-us-index-fund-ie-s-acc-eur-gb-ie000n4zyx28-en.pdf"
       }
      ]
     },
     {
      "titulo": "Sin cobertura de divisa, la subida del dólar ha sumado",
-     "texto": "El índice de referencia de esta clase es el «S&P 500 Net TR Index (EUR)», es decir, el índice convertido a euros sin cubrir, y la ficha advierte de que la rentabilidad puede variar por los tipos de cambio. Eso ha jugado a favor: el euro cayó un 2,5 % en noviembre y un 6,28 % en 12 meses frente al dólar, hasta unos 1,08 dólares el 3/12/2026, su nivel más bajo desde marzo de 2025, lo que aumenta el valor en euros de las acciones estadounidenses.",
+     "texto": "El índice de referencia de esta clase es el «S&P 500 Net TR Index (EUR)», es decir, el índice convertido a euros sin cubrir, y el KID avisa de que la moneda base del fondo es el dólar mientras las participaciones se compran en euros, por lo que el tipo de cambio afecta a la rentabilidad. Eso ha jugado a favor: el euro cayó un 2,5 % en noviembre y un 6,28 % en 12 meses frente al dólar, hasta acercarse a 1,08 dólares el 3/12/2026, su nivel más bajo desde marzo de 2025, lo que aumenta el valor en euros de las acciones estadounidenses.",
      "fuentes": [
       {
-       "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
-       "url": "https://www.ishares.com/ch/individual/en/products/345272/ishares-us-index-fund-ie"
+       "nombre": "BlackRock · KID de la clase S Acc EUR (9/02/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-us-index-fund-ie-s-acc-eur-gb-ie000n4zyx28-en.pdf"
       },
       {
-       "nombre": "Trading Economics · euro (3/12/2026)",
+       "nombre": "Trading Economics · euro (16/11–3/12/2026)",
        "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
       }
      ]
@@ -1370,8 +1414,8 @@
    ],
    "bajista": [
     {
-     "titulo": "Concentración récord: 10 empresas pesan casi el 40 %",
-     "texto": "A 30/10/2026 las diez mayores posiciones del fondo (Apple 7,70 %, Nvidia 7,58 %, Microsoft 5,93 %, Amazon 3,61 %, Alphabet, Broadcom, Meta, Eli Lilly y Tesla) suman alrededor del 37 %. El 6/10/2026 Nvidia, Apple y Microsoft llegaron a superar juntas el 21 % del índice, el máximo histórico (el récord anterior, en los años 80, era del 13,4 %). Comprar «500 empresas» es en la práctica una apuesta muy cargada a un puñado de tecnológicas.",
+     "titulo": "Concentración récord, y repetida en otros fondos de la cartera",
+     "texto": "A 30/10/2026 las diez mayores posiciones del fondo (Apple 7,70 %, Nvidia 7,58 %, Microsoft 5,93 %, Amazon 3,61 %, Alphabet en sus dos clases, Broadcom, Meta, Eli Lilly y Tesla) suman el 37,28 %; el 6/10/2026 Nvidia, Apple y Microsoft superaron juntas el 21 % del índice, máximo histórico (el récord anterior, de mediados de los 80, era del 13,4 %). El Vanguard U.S. 500 replica el mismo S&P 500 con prácticamente los mismos pesos (Apple 7,7 %, Nvidia 7,6 %, Microsoft 5,9 % a 31/10/2026), y el MSCI World Screened que sigue el iShares Developed World tiene un 73,59 % en EE. UU. con las mismas diez primeras empresas: en conjunto, la cartera está mucho más expuesta a este puñado de tecnológicas de lo que sugiere tener varios fondos.",
      "fuentes": [
       {
        "nombre": "iShares Suiza · ficha del fondo (posiciones a 30/10/2026)",
@@ -1380,12 +1424,20 @@
       {
        "nombre": "24/7 Wall St. (7/10/2026)",
        "url": "https://247wallst.com/investing/2026/10/07/three-stocks-are-now-21-of-the-sp-500-the-most-ever/"
+      },
+      {
+       "nombre": "Vanguard · ficha U.S. 500 Stock Index EUR Hedged (31/10/2026)",
+       "url": "https://fund-docs.vanguard.com/U.S._500_Stock_Index_Fund_9117_EUR_EU_RET_GE.pdf"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
       }
      ]
     },
     {
      "titulo": "El índice depende de la inversión en IA, y su financiación preocupa",
-     "texto": "Según J.P. Morgan (citado el 29/11/2026), las cinco grandes «hiperescaladoras» (Alphabet, Amazon, Meta, Microsoft y Oracle) gastarían 1,27 billones de dólares en inversión (capex, gasto en centros de datos y chips) en 2027, un 58 % más, con un hueco de financiación de 595.000 millones en 2027-2028; Moody's avisa de que ese gasto se está comiendo su flujo de caja y elevando su deuda. Si esa inversión no rinde, caerían a la vez los beneficios de quien gasta y de quien vende (Nvidia, Broadcom), que son los mayores pesos del fondo.",
+     "texto": "Según un informe de J.P. Morgan recogido el 29/11/2026, Alphabet, Amazon, Meta, Microsoft y Oracle gastarían 1,27 billones de dólares en inversión (capex: centros de datos y chips) en 2027, un 58 % más, con un hueco de financiación de 595.000 millones en 2027-2028; Moody's prevé que ese gasto se acerque al billón en 2027 y avisa de que se está comiendo su flujo de caja operativo y elevando su deuda. Si esa inversión no rinde, caerían a la vez los beneficios de quien gasta y de quien vende (Nvidia, Broadcom), que son los mayores pesos del fondo.",
      "fuentes": [
       {
        "nombre": "FourWeekMBA sobre informe de J.P. Morgan (29/11/2026)",
@@ -1399,7 +1451,7 @@
     },
     {
      "titulo": "El PER bajo puede ser un espejismo de beneficios en máximos de ciclo",
-     "texto": "Un crecimiento de beneficios del 33,7 % en un año es excepcional y descansa en buena parte en la tecnología, cuyo beneficio subió un 72,7 % en el tercer trimestre. Si esos beneficios son cíclicos, el PER de 17 veces estaría calculado sobre un pico. El mercado ya ha dudado: el 20/11/2026 el S&P 500 cayó un 3,7 % en un día, entró en corrección (más de un 10 % desde el máximo del 6/10) y Nvidia acumulaba caídas de más del 25 % tras el escándalo de su cofundador Jensen Huang; el 2/12 seguía un 34 % por debajo de su máximo.",
+     "texto": "Un crecimiento de beneficios del 33,7 % en un año es excepcional y descansa en buena parte en la tecnología, cuyo beneficio subió un 72,7 % en el tercer trimestre, y las «7 Magníficas» ya quedaron en conjunto un 4,9 % por debajo de lo esperado. Si esos beneficios son cíclicos, el PER de 17 veces estaría calculado sobre un pico. El mercado ya ha dudado: el 20/11/2026 el S&P 500 cayó un 3,7 % en un día y entró en corrección (más de un 10 % desde el máximo del 6/10), y Nvidia, tras la salida de su cofundador Jensen Huang, seguía el 2/12 un 34 % por debajo de su máximo.",
      "fuentes": [
       {
        "nombre": "FactSet Earnings Insight (20/11/2026)",
@@ -1417,8 +1469,12 @@
     },
     {
      "titulo": "Tipos de interés al alza y bonos que compiten con las acciones",
-     "texto": "Con la inflación repuntando, los mercados descuentan casi por completo una subida de tipos de la Reserva Federal en su reunión de diciembre, y el bono a 10 años de EE. UU. rondaba el 4,93 % el 20/11. La inversa del PER (rentabilidad por beneficios) de 17,1 veces es de aproximadamente un 5,8 %, apenas un punto más que un bono sin riesgo: el colchón que compensa el riesgo de tener acciones es estrecho.",
+     "texto": "Con la inflación de octubre acelerándose, los responsables de la Fed dejaron encarrilada una subida de tipos en diciembre y el mercado la descuenta casi por completo; el bono a 10 años de EE. UU. cerró en el 4,93 % el 20/11. La inversa del PER (rentabilidad por beneficios) de 17,1 veces es de aproximadamente un 5,8 %, apenas un punto más que un bono sin riesgo: el colchón que compensa el riesgo de tener acciones es estrecho.",
      "fuentes": [
+      {
+       "nombre": "Bloomberg Government (13/11/2026)",
+       "url": "https://news.bgov.com/banking-law/fed-on-track-for-december-rate-hike-as-debate-moves-to-january"
+      },
       {
        "nombre": "Reuters vía Devdiscourse (2/12/2026)",
        "url": "https://www.devdiscourse.com/article/international/4014877-us-stocks-wall-st-ends-higher-as-bruised-ai-trade-steadies"
@@ -1426,34 +1482,30 @@
       {
        "nombre": "AP vía KUOW/NPR (20/11/2026)",
        "url": "https://www.kuow.org/npr-news/2026-11-20/s-p-500-sinks-3-7-and-the-nasdaq-composite-goes-negative-for-the-year"
-      },
-      {
-       "nombre": "Bloomberg Government (13/11/2026)",
-       "url": "https://news.bgov.com/banking-law/fed-on-track-for-december-rate-hike-as-debate-moves-to-january"
       }
      ]
     },
     {
      "titulo": "El dólar puede girarse en contra",
-     "texto": "Al no estar cubierta, la clase en euros sufre si el euro se recupera. Tras caer a unos 1,08 dólares, el euro tiene apoyos: se espera que el BCE suba tipos 25 puntos básicos en diciembre (la tercera subida del año) con una inflación del 3,7 % en noviembre. Una vuelta del euro hacia los niveles de hace un año (algo más de un 6 % arriba) restaría esa diferencia a la rentabilidad en euros aunque el S&P 500 no se moviera.",
+     "texto": "Al no estar cubierta, la clase en euros sufre si el euro se recupera. Tras caer cerca de 1,08 dólares, el euro tiene apoyos: el mercado da casi por segura una subida de 25 puntos básicos del BCE en diciembre (la tercera del año) con una inflación del 3,7 % en noviembre. Una vuelta del euro hacia los niveles de hace un año (algo más de un 6 % arriba) restaría esa diferencia a la rentabilidad en euros aunque el S&P 500 no se moviera.",
      "fuentes": [
       {
-       "nombre": "Trading Economics · euro (3/12/2026)",
+       "nombre": "Trading Economics · euro (16/11–3/12/2026)",
        "url": "https://tradingeconomics.com/euro-area/currency/news/601636"
       },
       {
-       "nombre": "BlackRock · ficha de la clase S Acc EUR (dic. 2026)",
-       "url": "https://www.blackrock.com/lu/individual/products/345272/ishares-us-index-fund-ie"
+       "nombre": "BlackRock · KID de la clase S Acc EUR (9/02/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-us-index-fund-ie-s-acc-eur-gb-ie000n4zyx28-en.pdf"
       }
      ]
     }
    ],
    "vigilar": [
-    "Reunión de la Reserva Federal de mediados de diciembre de 2026: si confirma la subida y anuncia más para enero, presión sobre el PER; si se frena, alivio.",
-    "Previsiones de capex 2027 que den Alphabet, Microsoft, Amazon y Meta con sus resultados de enero-febrero de 2027, y los resultados de Nvidia de finales de febrero: confirmarán o no que la inversión en IA sigue y se rentabiliza.",
-    "Evolución del PER esperado del S&P 500 en el informe semanal de FactSet (17,1 el 20/11/2026 frente a una media de 10 años de 19,1) y de la previsión de crecimiento de beneficios de 2027 (16,4 %): recortes de esta última indicarían beneficios en pico.",
-    "Cambio euro/dólar (unos 1,08 el 3/12/2026) y la reunión del BCE de diciembre: una recuperación del euro restaría rentabilidad a esta clase no cubierta.",
-    "Peso de las 10 mayores posiciones en la ficha mensual de iShares (alrededor del 37 % a 30/10/2026): si sigue subiendo, el fondo depende aún más de pocas empresas."
+    "Reunión de la Reserva Federal del 9/12/2026: si confirma la subida (hasta el 4–4,25 %) y anuncia más para enero, presión sobre el PER; si se frena, alivio.",
+    "Previsiones de capex 2027 de Alphabet, Microsoft, Amazon y Meta con sus resultados de enero-febrero de 2027, y los resultados de Nvidia de finales de febrero: confirmarán o no que la inversión en IA sigue y se rentabiliza.",
+    "PER esperado del S&P 500 en el informe semanal de FactSet (17,1 el 20/11/2026 frente a una media de 10 años de 19,1) y previsión de crecimiento de beneficios de 2027 (16,4 %): recortes de esta última indicarían beneficios en pico.",
+    "Cambio euro/dólar (cerca de 1,08 el 3/12/2026) y la reunión del BCE del 17/12/2026: una recuperación del euro restaría rentabilidad a esta clase no cubierta.",
+    "Peso de las 10 mayores posiciones en la ficha mensual de iShares (37,28 % a 30/10/2026), que se suma al de las mismas empresas en el Vanguard U.S. 500 y el Developed World: si sigue subiendo, la cartera depende aún más de pocas compañías."
    ]
   },
   "US3984382008": {
@@ -1635,7 +1687,7 @@
   "IE00BYX5MD61": {
    "nombre": "Fidelity MSCI Europe Index Fund EUR P Acc",
    "fecha": "2026-12-04",
-   "resumen": "Es un fondo indexado que copia el MSCI Europe: 384 grandes y medianas empresas de los países desarrollados de Europa, con Reino Unido, Suiza, Francia y Alemania como principales pesos. El debate es si Europa sigue siendo barata frente a la bolsa mundial y si sus beneficios aguantarán en 2027, con un BCE que sube tipos, elecciones en Francia y un euro débil.",
+   "resumen": "Fondo indexado de Fidelity que copia el MSCI Europe (dividendos netos) en una clase en euros sin cobertura de divisa: unas 384 grandes y medianas empresas de los países desarrollados de Europa, con Reino Unido, Suiza, Francia y Alemania como principales pesos. El debate es si Europa sigue siendo barata frente a la bolsa mundial y si sus beneficios aguantarán en 2027, con un BCE que sube tipos y elecciones en Francia; en una cartera dominada por EE. UU., es además el fondo que no tiene acciones estadounidenses.",
    "alcista": [
     {
      "titulo": "Más barata que la bolsa mundial y con más dividendo",
@@ -1647,13 +1699,13 @@
       },
       {
        "nombre": "MSCI · ficha del índice MSCI World (30/11/2026)",
-       "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+       "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb"
       }
      ]
     },
     {
      "titulo": "Beneficios empresariales al alza",
-     "texto": "Goldman Sachs calcula que el beneficio por acción de las empresas europeas crecerá en torno a un 18 % en 2026 y un 7 % en 2027, y prevé una rentabilidad total del 9 % a 12 meses (informe del 25/11/2026). Según la encuesta de Reuters publicada ese mismo día, la temporada de resultados del tercer trimestre fue la mejor en cuatro años, con beneficios alrededor de un 25 % superiores.",
+     "texto": "Goldman Sachs calcula que el beneficio por acción de las empresas europeas crecerá en torno a un 18 % en 2026 y un 7 % en 2027, y prevé una rentabilidad total del 9 % a 12 meses para el STOXX 600 (25/11/2026). Según Reuters, ese mismo día, las cotizadas europeas iban camino de su mejor temporada de resultados en cuatro años, con un crecimiento de beneficios del tercer trimestre de alrededor del 25 %.",
      "fuentes": [
       {
        "nombre": "investingLive · Goldman Sachs sobre bolsa europea (25/11/2026)",
@@ -1667,7 +1719,7 @@
     },
     {
      "titulo": "Los estrategas aún ven recorrido",
-     "texto": "La encuesta de Reuters entre estrategas (16–24/11/2026) sitúa la mediana del STOXX 600, índice similar al MSCI Europe, en 680 puntos a mediados de 2027 (más de un 7 % por encima del cierre del 24/11) y en 703 a final de 2027. Goldman prefiere los sectores cíclicos (los que más dependen del ciclo económico) y la bolsa alemana, que se beneficiaría de una energía más barata.",
+     "texto": "La encuesta de Reuters entre estrategas (16–24/11/2026) sitúa la mediana del STOXX 600, índice similar al MSCI Europe, en 680 puntos a mediados de 2027 (más de un 7 % por encima de su nivel del 24/11) y en 703 a final de 2027. Goldman prefiere los sectores cíclicos (los que más dependen del ciclo económico) y la bolsa alemana, por sus valoraciones relativamente bajas, el gasto público y una energía que espera más barata.",
      "fuentes": [
       {
        "nombre": "Euronext/Reuters · encuesta a estrategas (25/11/2026)",
@@ -1680,33 +1732,41 @@
      ]
     },
     {
-     "titulo": "Muy diversificado y muy barato de mantener",
-     "texto": "Las 10 mayores posiciones (ASML, Roche, HSBC, Shell, Novartis…) suman solo el 21,26 % del índice y ningún sector pasa del 25 % (financiero, 24,5 %), así que no depende de unas pocas empresas. El TER (gasto anual total que se descuenta del fondo) es del 0,10 %, y el fondo suma unos 279 M€ de patrimonio.",
+     "titulo": "Muy diversificado y barato de mantener",
+     "texto": "Las 10 mayores posiciones del índice suman solo el 21,26 % (30/11/2026); en el fondo, la primera, ASML, pesa un 4,4 %, seguida de Roche (2,6 %), Shell (2,3 %), Novartis (2,2 %) y HSBC (2,1 %) a 31/10/2026, y el sector financiero, un 24,5 % del índice. La ficha mensual de Fidelity confirma unos gastos corrientes (TER: gasto anual total que se descuenta del fondo) del 0,10 %, 386 posiciones y 279 M€ de patrimonio.",
      "fuentes": [
       {
        "nombre": "MSCI · ficha del índice MSCI Europe (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/255599/msci-europe-index-net.pdf"
       },
       {
-       "nombre": "Finect · ficha del fondo (datos a 02/12/2026)",
+       "nombre": "Fidelity · ficha mensual P-ACC-Euro (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BYX5MD61.pdf"
+      },
+      {
+       "nombre": "Finect · ficha del fondo (datos a 2/12/2026)",
        "url": "https://www.finect.com/fondos-inversion/IE00BYX5MD61-Fidelity_msci_europe_indx_eur_p_acc"
       }
      ]
     },
     {
-     "titulo": "El euro débil juega a favor del inversor en euros",
-     "texto": "Al menos un 38 % del índice cotiza fuera de la zona euro (Reino Unido 22,94 % y Suiza 15,42 %) y el fondo no cubre la divisa. Con el euro cerca de 1,08 dólares el 03/12/2026, en mínimos de 20 meses, esas posiciones valen más en euros: en 2026 el fondo gana un 14,26 % en euros (a 02/12/2026), mientras que el índice en dólares sube un 3,48 % hasta el 30/11.",
+     "titulo": "Contrapeso a EE. UU. y al dólar dentro de la cartera",
+     "texto": "El fondo no tiene acciones de EE. UU. y su tecnología es solo el 7,97 % del índice, cuando el iShares US Index y el Vanguard U.S. 500 replican el S&P 500 y el MSCI World Screened tiene un 73,59 % en EE. UU.: es la parte de la cartera menos expuesta a las grandes tecnológicas estadounidenses y a la caída del dólar. Su riesgo de divisa se limita a la parte fuera del euro (Reino Unido 23,0 %, Suiza 15,2 %, Suecia 5,5 % y Dinamarca 2,6 % a 31/10/2026, sin cubrir). En 2026 el fondo gana un 14,26 % en euros (a 2/12/2026).",
      "fuentes": [
+      {
+       "nombre": "Fidelity · ficha mensual P-ACC-Euro (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BYX5MD61.pdf"
+      },
       {
        "nombre": "MSCI · ficha del índice MSCI Europe (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/255599/msci-europe-index-net.pdf"
       },
       {
-       "nombre": "Trading Economics · euro (noticias 12/11–03/12/2026)",
-       "url": "https://tradingeconomics.com/euro-area/currency/news/600806"
+       "nombre": "MSCI · factsheet MSCI World Screened (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/868074a7-691a-6872-00e7-bcb33275ef7c"
       },
       {
-       "nombre": "Finect · ficha del fondo (datos a 02/12/2026)",
+       "nombre": "Finect · ficha del fondo (datos a 2/12/2026)",
        "url": "https://www.finect.com/fondos-inversion/IE00BYX5MD61-Fidelity_msci_europe_indx_eur_p_acc"
       }
      ]
@@ -1715,17 +1775,21 @@
    "bajista": [
     {
      "titulo": "El BCE sube tipos con la inflación lejos del 2 %",
-     "texto": "La inflación de la zona euro fue del 3,7 % en noviembre de 2026 y el mercado da por casi segura una subida de 0,25 puntos del BCE en diciembre, que sería la tercera del año, y otra antes de abril. Con los tipos al alza, los bonos se convierten en una alternativa más atractiva a la bolsa y la financiación de las empresas se encarece.",
+     "texto": "La inflación de la zona euro fue del 3,7 % en noviembre de 2026 y el mercado da por casi segura una subida de 0,25 puntos del BCE en diciembre, que sería la tercera del año (la facilidad de depósito está en el 2,50 % desde septiembre), y otra hacia abril de 2027. Con los tipos al alza, los bonos se convierten en una alternativa más atractiva a la bolsa y la financiación de las empresas se encarece.",
      "fuentes": [
       {
-       "nombre": "Trading Economics · euro (noticias 12/11–03/12/2026)",
+       "nombre": "Trading Economics · euro (noticias 12/11–3/12/2026)",
        "url": "https://tradingeconomics.com/euro-area/currency/news/600806"
+      },
+      {
+       "nombre": "BCE · decisión de política monetaria (29/10/2026)",
+       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html"
       }
      ]
     },
     {
      "titulo": "Riesgo político y fiscal: Francia en el punto de mira",
-     "texto": "Francia (14,89 % del índice) celebra elecciones presidenciales en abril de 2027, con posible segunda vuelta en mayo, y arrastra semanas de inestabilidad y dudas sobre su presupuesto. Goldman calcula que, históricamente, cada aumento de 0,10 puntos en el diferencial con el bono alemán (lo que paga de más Francia al endeudarse) ha coincidido con una caída de alrededor del 3 % en el CAC 40, y que bancos y empresas domésticas no escaparían a una crisis de deuda soberana.",
+     "texto": "Francia (14,89 % del índice) celebra elecciones presidenciales en abril de 2027, con posible segunda vuelta en mayo, y arrastra semanas de inestabilidad y dudas sobre su presupuesto. Goldman calcula que, históricamente, cada aumento de 0,10 puntos en el diferencial con el bono alemán (lo que paga de más Francia al endeudarse) ha coincidido con una caída de alrededor del 3 % en el CAC 40 y del 4 % en las empresas domésticas francesas, y considera pronto para volver a ellas.",
      "fuentes": [
       {
        "nombre": "investingLive · el euro cae por debajo de 1,10 (19/11/2026)",
@@ -1742,8 +1806,8 @@
      ]
     },
     {
-     "titulo": "El crecimiento de beneficios se frena en 2027",
-     "texto": "El propio Goldman espera que el aumento del beneficio por acción baje de cerca del 18 % en 2026 a un 7 % en 2027, y Amundi también prevé una moderación. Además, la ventaja de precio ha menguado: según Goldman, el descuento de Europa frente a EE. UU., ajustado por sectores, ha bajado a cerca del 14 % desde un máximo del 34 %, en línea con la media histórica.",
+     "titulo": "El crecimiento de beneficios se frena en 2027 y el descuento ya no es tan grande",
+     "texto": "Goldman espera que el aumento del beneficio por acción baje de cerca del 18 % en 2026 a un 7 % en 2027, y Amundi también prevé una moderación con un entorno macro «frágil». Además, la ventaja de precio ha menguado: según Goldman, el descuento de Europa frente a EE. UU., ajustado por sectores, ha bajado a cerca del 14 % desde un máximo de hasta el 34 %, y su 9 % de rentabilidad esperada queda por detrás de la de EE. UU. y Asia.",
      "fuentes": [
       {
        "nombre": "investingLive · Goldman Sachs sobre bolsa europea (25/11/2026)",
@@ -1757,7 +1821,7 @@
     },
     {
      "titulo": "Energía cara y guerra en Irán",
-     "texto": "Goldman estima que cada subida del 10 % del Brent resta cerca de un 1 % a las valoraciones europeas, y la encuesta de Reuters cita la guerra en Irán, la inflación y unos bancos centrales duros como los principales riesgos para 2027.",
+     "texto": "Goldman estima que cada subida del 10 % del Brent resta cerca de un 1 % a las valoraciones europeas (el Brent rondaba recientemente los 91 dólares), y la encuesta de Reuters cita la guerra en Irán, la inflación y las subidas de tipos de los bancos centrales como principales riesgos para 2027.",
      "fuentes": [
       {
        "nombre": "investingLive · Goldman Sachs sobre bolsa europea (25/11/2026)",
@@ -1771,7 +1835,7 @@
     },
     {
      "titulo": "La corrección ya ha empezado",
-     "texto": "El MSCI Europe cayó un 2,78 % en noviembre y un 6,86 % en los tres meses hasta el 30/11/2026 (en dólares). El STOXX 600 marcó máximos históricos el 12/11 y retrocede desde entonces. Además, con solo un 7,97 % en tecnología, el índice apenas participa en el crecimiento ligado a la inteligencia artificial, aunque sí sufre el contagio de sus vaivenes.",
+     "texto": "El MSCI Europe cayó un 2,78 % en noviembre y un 6,86 % en los tres meses hasta el 30/11/2026 (en dólares). El STOXX 600 marcó máximos históricos el 12/11 y ha retrocedido desde entonces con los vaivenes del sector de IA. Además, con solo un 7,97 % en tecnología, el índice apenas participa en el crecimiento ligado a la inteligencia artificial, aunque sí sufre el contagio de sus vaivenes.",
      "fuentes": [
       {
        "nombre": "MSCI · ficha del índice MSCI Europe (30/11/2026)",
@@ -1785,21 +1849,21 @@
     }
    ],
    "vigilar": [
-    "La reunión del BCE de diciembre de 2026 y el mensaje para 2027: si confirma más subidas o anticipa una pausa.",
+    "La reunión del BCE del 17/12/2026 y su mensaje para 2027: si confirma más subidas (el mercado espera otra hacia abril) o anticipa una pausa.",
     "Las elecciones presidenciales francesas (abril-mayo de 2027) y el diferencial de la deuda francesa frente a la alemana.",
-    "Si los resultados del cuarto trimestre de 2026 (enero-febrero de 2027) confirman el crecimiento de beneficios y qué previsiones dan las empresas para 2027.",
-    "El precio del petróleo y del gas, por su efecto en la inflación y los márgenes.",
-    "El euro frente al dólar, la libra y el franco suizo: los bancos prevén 1,08 dólares por euro en 2027; si el euro rebota, la parte no euro del fondo valdrá menos en euros."
+    "Si los resultados del cuarto trimestre de 2026 (enero-febrero de 2027) confirman el crecimiento de beneficios y si se mantiene la previsión de Goldman de +7 % para 2027.",
+    "El precio del petróleo (Goldman espera un Brent de 78 dólares a finales de 2027) y del gas, por su efecto en la inflación y los márgenes.",
+    "El euro frente a la libra y el franco suizo (más del 38 % del índice): si el euro se fortalece frente a ellas, esa parte del fondo vale menos en euros."
    ]
   },
   "IE00BDZVHT63": {
    "nombre": "Fidelity MSCI Pacific ex Japan Index Fund USD P Acc",
    "fecha": "2026-12-04",
-   "resumen": "Es un fondo indexado que copia el MSCI Pacific ex Japan: 89 grandes y medianas empresas de Australia (63,8 %), Hong Kong (18,5 %), Singapur (15,9 %) y Nueva Zelanda (1,8 %). Es una apuesta muy concentrada en bancos y materias primas. El debate es si sus dividendos altos y unos tipos que podrían bajar en 2027 compensan unos bancos australianos caros, un mineral de hierro débil y el riesgo de divisa para quien invierte en euros.",
+   "resumen": "Fondo indexado de Fidelity que copia el MSCI Pacific ex Japan (dividendos netos) en una clase en dólares sin cobertura: 89 grandes y medianas empresas de Australia (63,81 %), Hong Kong (18,45 %), Singapur (15,91 %) y Nueva Zelanda (1,83 %). Es una apuesta muy concentrada en bancos y materias primas, sin apenas tecnología. El debate es si sus dividendos altos y unos tipos que podrían bajar en 2027 compensan unos bancos australianos caros, un mineral de hierro débil y el riesgo de divisa para quien invierte en euros.",
    "alcista": [
     {
      "titulo": "Mucho dividendo y valoración contable moderada",
-     "texto": "A 30/11/2026 el índice ofrecía una rentabilidad por dividendo del 3,56 % (más del doble del 1,58 % del MSCI World) y cotizaba a 2,13 veces su valor contable (patrimonio neto de las empresas), frente a 3,91 veces del índice mundial. Como la clase es de acumulación, el fondo reinvierte esos dividendos en lugar de repartirlos.",
+     "texto": "A 30/11/2026 el índice ofrecía una rentabilidad por dividendo del 3,56 % (más del doble del 1,58 % del MSCI World), cotizaba a un PER esperado de 16,60 veces y a 2,13 veces su valor contable (patrimonio neto de las empresas), frente a 3,91 veces del índice mundial. Como la clase es de acumulación, el fondo reinvierte esos dividendos en lugar de repartirlos.",
      "fuentes": [
       {
        "nombre": "MSCI · ficha del índice MSCI Pacific ex Japan (30/11/2026)",
@@ -1807,13 +1871,13 @@
       },
       {
        "nombre": "MSCI · ficha del índice MSCI World (30/11/2026)",
-       "url": "https://www.msci.com/documents/10199/255599/msci-world-index.pdf"
+       "url": "https://www.msci.com/documents/10199/178e6643-6ae6-47b9-82be-e1fc565ededb"
       }
      ]
     },
     {
      "titulo": "Los tipos en Australia estarían tocando techo",
-     "texto": "El banco central australiano (RBA) subió tipos cinco veces en 2026, hasta el 4,85 % el 03/11, el nivel más alto desde 2008. Westpac cree que ya no habrá más subidas, y ANZ prevé la primera bajada en junio de 2027 y tres recortes hasta el 4,10 % a principios de 2028; el paro subió al 4,9 % en octubre. Unos tipos más bajos suelen favorecer a las bolsas y a la calidad del crédito de los bancos.",
+     "texto": "El banco central australiano (RBA) subió tipos cinco veces en 2026, hasta el 4,85 % el 3/11, el nivel más alto desde 2008. Westpac cree que probablemente ya ha terminado de subir, y ANZ prevé la primera bajada en junio de 2027 y tres recortes hasta el 4,10 % a principios de 2028; el paro subió al 4,9 % en octubre. Unos tipos más bajos suelen favorecer a las bolsas y a los bancos con hipotecas a tipo variable.",
      "fuentes": [
       {
        "nombre": "investingLive · ANZ adelanta la primera bajada del RBA (23/11/2026)",
@@ -1827,10 +1891,10 @@
     },
     {
      "titulo": "Bancos asiáticos muy rentables",
-     "texto": "DBS, la mayor posición de Singapur (4,97 % del índice), obtuvo un beneficio récord de 8.820 M SGD en los nueve primeros meses de 2026 (+2 %), con una rentabilidad sobre fondos propios (ROE: beneficio entre patrimonio) del 17 %, y repartió 2,43 SGD por acción en dividendos y devolución de capital. Los créditos, los depósitos y las comisiones de gestión de patrimonio siguieron creciendo.",
+     "texto": "DBS, la mayor posición de Singapur (4,97 % del índice), obtuvo un beneficio récord de 8.820 M SGD en los nueve primeros meses de 2026 (+2 %), con una rentabilidad sobre fondos propios (ROE: beneficio entre patrimonio) del 17,0 %, y repartió 2,43 SGD por acción entre dividendos ordinarios (1,98) y devolución de capital (0,45).",
      "fuentes": [
       {
-       "nombre": "DBS · nota de prensa resultados 3T 2026 (05/11/2026)",
+       "nombre": "DBS · nota de prensa resultados 3T 2026 (5/11/2026)",
        "url": "https://www.dbs.com/newsroom/DBS_third_quarter_net_profit_at_SGD_2_81_billion"
       },
       {
@@ -1840,16 +1904,20 @@
      ]
     },
     {
-     "titulo": "Buen comportamiento en euros y coste bajo",
-     "texto": "Medido en euros, el fondo gana un 17,48 % en 2026 y un 18,51 % a un año (datos a 02/12/2026), mucho más que el +7,43 % del índice en dólares hasta el 30/11, sobre todo porque el euro se ha depreciado. A cinco años acumula un 47,23 %, frente al 28,59 % de su categoría. Su coste anual ronda el 0,10–0,13 %, según la fuente.",
+     "titulo": "Buen comportamiento en euros, coste bajo y diversificación frente a EE. UU.",
+     "texto": "Medido en euros, el fondo gana un 17,48 % en 2026 y un 18,51 % a un año (a 2/12/2026), mucho más que el +7,43 % del índice en dólares hasta el 30/11, sobre todo porque el euro se ha depreciado; a cinco años acumula un 47,23 %, frente al 28,59 % de su categoría. La ficha mensual de Fidelity (31/10/2026) fija sus gastos corrientes en el 0,13 % (el KID los redondea a 0,1 %). Al no tener acciones de EE. UU., es junto al fondo europeo la parte de la cartera que no depende de las grandes tecnológicas estadounidenses.",
      "fuentes": [
       {
-       "nombre": "Quefondos · ficha del fondo (datos a 02/12/2026)",
+       "nombre": "Quefondos · ficha del fondo (datos a 2/12/2026)",
        "url": "https://www.quefondos.com/es/fondos/ficha/index.html?isin=IE00BDZVHT63"
       },
       {
-       "nombre": "Finect · ficha del fondo (datos a 03/12/2026)",
-       "url": "https://www.finect.com/fondos-inversion/IE00BDZVHT63-Fidelity_msci_pac_ex_jpn_idx_usd_p_acc"
+       "nombre": "Fidelity · ficha mensual P USD Acc (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BDZVHT63.pdf"
+      },
+      {
+       "nombre": "Fidelity · KID (30/04/2026)",
+       "url": "https://www.easybank.at/markets/dokumente/PR-b1e9cf27-e0e9-4721-97eb-a7c1cde2bade.pdf"
       },
       {
        "nombre": "MSCI · ficha del índice MSCI Pacific ex Japan (30/11/2026)",
@@ -1859,10 +1927,10 @@
     },
     {
      "titulo": "Mucho pesimismo ya en el precio de las materias primas y la divisa",
-     "texto": "El mineral de hierro, del que depende BHP (8,79 % del índice), cayó el 16/11/2026 a mínimos desde octubre de 2022, pero a principios de diciembre ya se recuperaba por encima de 670 CNY por tonelada, gracias a que las acerías volvían a hacer acopio. Las apuestas contra el dólar australiano están en máximos y, según FXStreet, una noticia algo mejor de lo esperado podría provocar un rebote brusco.",
+     "texto": "El mineral de hierro, del que depende BHP (8,79 % del índice), cayó el 16/11/2026 hacia 650 CNY por tonelada, mínimos desde octubre de 2022, pero el 2/12 ya superaba los 670 CNY, máximo de tres semanas. Las apuestas especulativas contra el dólar australiano eran las mayores de la serie (unos 129.000 contratos a 3/11) y, según FXStreet, una noticia solo algo menos mala de lo esperado podría provocar un rebote brusco.",
      "fuentes": [
       {
-       "nombre": "Trading Economics · mineral de hierro en mínimos de 4 años (16/11/2026)",
+       "nombre": "Trading Economics · mineral de hierro (16/11–2/12/2026)",
        "url": "https://tradingeconomics.com/commodity/iron-ore-cny/news/601447"
       },
       {
@@ -1879,21 +1947,21 @@
    "bajista": [
     {
      "titulo": "Concentración extrema: un fondo de bancos australianos",
-     "texto": "Las 10 mayores posiciones suman el 47,40 % del índice, el sector financiero pesa un 45,8 % y Australia, un 63,81 %. Solo Commonwealth Bank (8,85 %) y BHP (8,79 %) suponen casi la quinta parte. La tecnología apenas llega al 0,73 %. Es mucho menos diversificado de lo que sugiere el nombre «Pacífico».",
+     "texto": "Las 10 mayores posiciones suman el 47,40 % del índice, el sector financiero pesa un 45,8 % y Australia, un 63,81 % (30/11/2026). Solo Commonwealth Bank (8,85 %) y BHP (8,79 %) suponen casi la quinta parte, y en la cartera del fondo a 31/10/2026 seis de las diez primeras son bancos o aseguradoras. La tecnología apenas llega al 0,73 %. Es mucho menos diversificado de lo que sugiere el nombre «Pacífico».",
      "fuentes": [
       {
        "nombre": "MSCI · ficha del índice MSCI Pacific ex Japan (30/11/2026)",
        "url": "https://www.msci.com/documents/10199/255599/msci-pacific-ex-japan-index.pdf"
       },
       {
-       "nombre": "Yahoo Finance · composición del fondo (04/12/2026)",
-       "url": "https://finance.yahoo.com/quote/0P0001COSJ/holdings"
+       "nombre": "Fidelity · ficha mensual P USD Acc (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BDZVHT63.pdf"
       }
      ]
     },
     {
      "titulo": "El banco más grande cotiza muy caro",
-     "texto": "Commonwealth Bank, primera posición del índice, cotizaba a un PER de 25,9 veces tras sus resultados del ejercicio 2026 (beneficio +7 %), muy por encima de los bancos locales y mundiales. A mediados de septiembre de 2026 había caído un 12 % desde los resultados y 14 de 16 analistas recomendaban vender, con un precio objetivo medio un 16 % por debajo de la cotización de entonces.",
+     "texto": "Commonwealth Bank, primera posición del índice, cotizaba a un PER de 25,9 veces tras sus resultados del ejercicio 2026 (beneficio de caja +7 %), muy por encima de los bancos locales y mundiales. El 15/09/2026 había caído un 12 % desde los resultados y, según TradingView, 14 de 16 analistas recomendaban vender, con un precio objetivo medio un 16 % por debajo de la cotización de entonces.",
      "fuentes": [
       {
        "nombre": "Webull/Motley Fool · CBA tras resultados FY26 (13/08/2026)",
@@ -1907,7 +1975,7 @@
     },
     {
      "titulo": "Economía australiana con rasgos de estanflación",
-     "texto": "El RBA prevé que la inflación siga por encima del 3 % durante el próximo año y no vuelva a su banda objetivo (2–3 %) hasta finales de 2027, a la vez que el paro sube al 4,9 %, máximo en cinco años. Esta mezcla de inflación alta y menor crecimiento (estanflación) presiona a los bancos: menos hipotecas nuevas, más competencia y más riesgo de impagos.",
+     "texto": "El RBA prevé que la inflación siga por encima del 3 % durante el próximo año y no vuelva a su banda objetivo (2–3 %) hasta finales de 2027, a la vez que el paro sube al 4,9 %, máximo en cinco años. Esta mezcla de inflación alta y menor crecimiento (estanflación) presiona a los bancos: CBA ya señalaba en septiembre menor demanda de hipotecas, un mercado inmobiliario más débil y una competencia que estrecha los márgenes.",
      "fuentes": [
       {
        "nombre": "investingLive · ANZ adelanta la primera bajada del RBA (23/11/2026)",
@@ -1921,10 +1989,10 @@
     },
     {
      "titulo": "Materias primas y China, viento en contra",
-     "texto": "El mineral de hierro tocó mínimos de cuatro años en noviembre de 2026: la producción de acero en China cayó un 1,6 % en octubre, la nueva mina de Simandou (Guinea) añade oferta y el comprador estatal chino CMRG negocia precios de forma centralizada. Las materias primas suponen el 14,71 % del índice.",
+     "texto": "El mineral de hierro tocó mínimos desde octubre de 2022 en noviembre de 2026: la producción de acero en China cayó un 1,6 % en octubre, la nueva mina de Simandou (Guinea) añade oferta (sus primeros envíos salieron hacia Europa a principios de diciembre) y el comprador estatal chino CMRG negocia precios de forma centralizada. Las materias primas suponen el 14,71 % del índice.",
      "fuentes": [
       {
-       "nombre": "Trading Economics · mineral de hierro en mínimos de 4 años (16/11/2026)",
+       "nombre": "Trading Economics · mineral de hierro (16/11–2/12/2026)",
        "url": "https://tradingeconomics.com/commodity/iron-ore-cny/news/601447"
       },
       {
@@ -1935,10 +2003,14 @@
     },
     {
      "titulo": "Doble riesgo de divisa y bancos asiáticos frenando",
-     "texto": "El fondo cotiza en dólares y no cubre la divisa, así que quien invierte en euros asume la evolución del euro frente al dólar australiano, el de Hong Kong y el de Singapur. Buena parte de la subida de 2026 en euros se debe a la caída del euro: si se da la vuelta, restará rentabilidad. Además, DBS ganó un 5 % menos en el tercer trimestre, con un margen de intereses (lo que gana el banco entre lo que cobra por los préstamos y lo que paga por los depósitos) a la baja, y su consejera delegada ve un panorama «más incierto».",
+     "texto": "La clase cotiza en dólares y, según la ficha de Fidelity, solo las clases cubiertas eliminan el riesgo de divisa, así que quien invierte en euros asume la evolución del euro frente al dólar australiano, el de Hong Kong y el de Singapur. Buena parte de la subida de 2026 en euros (17,48 %, frente al 7,43 % del índice en dólares) se debe a la caída del euro: si se da la vuelta, restará rentabilidad. Además, DBS ganó un 5 % menos en el tercer trimestre, con un margen de intereses (lo que gana el banco entre lo que cobra por los préstamos y lo que paga por los depósitos) del 1,87 %, 9 centésimas menos que un año antes.",
      "fuentes": [
       {
-       "nombre": "Quefondos · ficha del fondo (datos a 02/12/2026)",
+       "nombre": "Fidelity · ficha mensual P USD Acc (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BDZVHT63.pdf"
+      },
+      {
+       "nombre": "Quefondos · ficha del fondo (datos a 2/12/2026)",
        "url": "https://www.quefondos.com/es/fondos/ficha/index.html?isin=IE00BDZVHT63"
       },
       {
@@ -1946,22 +2018,18 @@
        "url": "https://www.msci.com/documents/10199/255599/msci-pacific-ex-japan-index.pdf"
       },
       {
-       "nombre": "DBS · nota de prensa resultados 3T 2026 (05/11/2026)",
+       "nombre": "DBS · nota de prensa resultados 3T 2026 (5/11/2026)",
        "url": "https://www.dbs.com/newsroom/DBS_third_quarter_net_profit_at_SGD_2_81_billion"
-      },
-      {
-       "nombre": "investingLive · el euro cae por debajo de 1,10 (19/11/2026)",
-       "url": "https://investinglive.com/es/forex/el-euro-cae-por-debajo-de-110-a-medida-que-aumenta-el-riesgo-electoral-frances-tres-bancos-pronostican-los-108-a-continuacion/"
       }
      ]
     }
    ],
    "vigilar": [
-    "La decisión del RBA del 08/12/2026 y, sobre todo, si se confirma la primera bajada de tipos en junio-agosto de 2027.",
-    "La decisión de la Reserva Federal del 09/12/2026, que mueve el dólar y, con él, el valor del fondo en euros.",
-    "El precio del mineral de hierro y el resultado de las negociaciones de China (CMRG) con las mineras australianas.",
+    "La decisión del RBA del 8/12/2026 y, sobre todo, si se confirma la primera bajada de tipos que ANZ espera para junio de 2027.",
+    "La decisión de la Reserva Federal del 9/12/2026, que mueve el dólar y, con él, el valor del fondo en euros.",
+    "El precio del mineral de hierro (unos 670 CNY por tonelada el 2/12/2026) y el resultado de las negociaciones de China (CMRG) con las mineras australianas.",
     "Los próximos resultados de Commonwealth Bank y los demás grandes bancos australianos: crecimiento del crédito, morosidad y margen de intereses.",
-    "La cotización del euro frente al dólar (los bancos prevén 1,08 dólares por euro en 2027) y frente al dólar australiano."
+    "La cotización del euro frente al dólar (Morgan Stanley y Deutsche Bank prevén 1,08 dólares por euro en 2027) y frente al dólar australiano."
    ]
   }
  }
