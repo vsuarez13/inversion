@@ -176,7 +176,8 @@
   }
   /* ---------- Mapa de calor de cada índice (widget de TradingView) ---------- */
   // dataSource del widget «Stock Heatmap» de TradingView para cada índice de la portada
-  const MAPAS = { sp500: "SPX500", nasdaq100: "NASDAQ100", eurostoxx50: "SX5E", ibex35: "IBEX35", dax: "DAX", nikkei225: "NI225", hangseng: "HSI" };
+  // (comprobado el 04/12/2026: el widget no tiene Euro Stoxx 50, Nikkei 225 ni Hang Seng; con un código desconocido muestra el S&P 500 sin avisar)
+  const MAPAS = { sp500: "SPX500", nasdaq100: "NASDAQ100", ibex35: "IBEX35", dax: "DAX" };
   let mapaAct = null;
   function pintarMapaChips() {
     const cont = $("#mc-chips"); if (!cont) return;
