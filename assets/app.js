@@ -384,7 +384,9 @@
       "&body=" + encodeURIComponent("Por favor, escribe (o actualiza) la tesis alcista y bajista de " + e.nombre + " con ISIN " + e.isin + ".");
     const btn = (txt) => '<a class="btn sec btn-tesis" href="' + esc(pedir) + '" target="_blank" rel="noopener">' + txt + "</a>";
     let h = '<section class="grupo tesis"><h2>Tesis alcista y bajista</h2>';
-    if (!t) return h + '<p class="meta">Aún no hay tesis para este activo. ' + btn("Pedir tesis") + " Se abrirá GitHub con la petición escrita: pulsa «Create». Claude la escribe con fuentes en la siguiente revisión (cada día laborable a las 14:00 aprox.).</p></section>";
+    if (!t) return h + (e.origen === "base"
+      ? '<p class="meta">La tesis de este activo se está preparando: Claude la escribe con fuentes en menos de una hora desde que entra en tu base (revisa cada hora de 8:00 a 23:00).</p></section>'
+      : '<p class="meta">Aún no hay tesis para este activo. ' + btn("Pedir tesis") + " Se abrirá GitHub con la petición escrita: pulsa «Create». Se añadirá a tu base y Claude escribirá su tesis en menos de una hora.</p></section>");
     const lado = (cls, tit, lista) => '<details class="tesis-lado ' + cls + '"><summary><span class="tesis-ico">' + (cls === "alc" ? "▲" : "▼") + "</span>" + tit + ' <span class="meta">(' + lista.length + " argumentos)</span></summary><ol>" +
       lista.map((x) => "<li><b>" + esc(x.titulo) + "</b><p>" + esc(x.texto) + "</p>" + (x.fuentes || []).filter((f) => /^https:\/\//.test(f.url || "")).map((f) => '<a class="tesis-fuente" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + " ↗</a>").join(" ") + "</li>").join("") + "</ol></details>";
     if (t.resumen) h += '<p class="tesis-res">' + esc(t.resumen) + "</p>";
