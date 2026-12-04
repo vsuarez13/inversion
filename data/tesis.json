@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T16:35+01:00",
+ "actualizado": "2026-12-04T16:43+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -2030,6 +2030,562 @@
     "El precio del mineral de hierro (unos 670 CNY por tonelada el 2/12/2026) y el resultado de las negociaciones de China (CMRG) con las mineras australianas.",
     "Los próximos resultados de Commonwealth Bank y los demás grandes bancos australianos: crecimiento del crédito, morosidad y margen de intereses.",
     "La cotización del euro frente al dólar (Morgan Stanley y Deutsche Bank prevén 1,08 dólares por euro en 2027) y frente al dólar australiano."
+   ]
+  },
+  "FR0010655746": {
+   "nombre": "Amundi IBEX 35 UCITS ETF Acc",
+   "fecha": "2026-12-04",
+   "resumen": "Este ETF copia el IBEX 35, las 35 empresas más líquidas de la bolsa española, y reinvierte sus dividendos. Tras subir casi un 50 % en 2025 y otro doble dígito en 2026, el debate es si la bolsa española sigue barata gracias a una banca en récord y una economía que crece más que Europa, o si ya descuenta lo mejor justo cuando depende tanto de los tipos del BCE, de unos pocos valores y del precio de la energía.",
+   "alcista": [
+    {
+     "titulo": "Partía de una valoración por debajo de su media histórica",
+     "texto": "Según BME, el mercado español cerró 2025 con un PER de 13 veces (el PER es el precio dividido entre el beneficio anual: cuántos años de beneficios pagas), 2,3 puntos por debajo de su media de los últimos 37 años (unas 15,3 veces). Como referencia, en enero de 2026 el PER de la bolsa mundial era de 18,1. Aunque el índice ha subido desde entonces, los beneficios de sus grandes empresas también han crecido, lo que frena el encarecimiento.",
+     "fuentes": [
+      {
+       "nombre": "BME · Informe de Mercado 2025",
+       "url": "https://www.bolsasymercados.es/dam/descargas/informes-de-mercado/informe-mercado-bme-2025-es.pdf"
+      },
+      {
+       "nombre": "OCU (21/01/2026)",
+       "url": "https://www.ocu.org/inversiones/invertir/acciones/articulos/2026/01/cuales-son-las-bolsas-mas-baratas"
+      }
+     ]
+    },
+    {
+     "titulo": "La banca, que pesa más del 40 %, gana más que nunca",
+     "texto": "Hasta septiembre de 2026 la gran banca española ganó unos 29.200 M€, un nuevo récord. Santander, el mayor valor del índice, ganó 12.405 M€ en nueve meses (+20 %), con una rentabilidad sobre el capital tangible (RoTE) del 16 %, y aspira a más de 20.000 M€ de beneficio en 2028. Que el BCE haya vuelto a subir tipos (la facilidad de depósito está en el 2,50 %) favorece su margen de intereses, que es la diferencia entre lo que cobran por los préstamos y lo que pagan por los depósitos.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (19/10/2026)",
+       "url": "https://www.merca2.es/2026/10/19/beneficio-record-banca-espanola-2476439/"
+      },
+      {
+       "nombre": "Banco Santander · resultados 3T 2026 (28/10/2026)",
+       "url": "https://www.santander.com/es/sala-de-comunicacion/notas-de-prensa/2026/10/resultados-banco-santander-3t-2026"
+      },
+      {
+       "nombre": "BCE · decisión de política monetaria (29/10/2026)",
+       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html"
+      }
+     ]
+    },
+    {
+     "titulo": "La economía española sigue creciendo por encima de Europa",
+     "texto": "En octubre de 2026 el Banco de España elevó su previsión de crecimiento del PIB al 2,6 % para 2026 y al 2,2 % para 2027 (frente al 2,3 % y 1,7 % que preveía en junio), con un empleo creciendo un 2 % este año. Bankinter, en junio, preveía solo un 0,8 % para Europa en 2026. Más actividad suele traducirse en más crédito para los bancos y más ingresos para aeropuertos, constructoras o eléctricas, que dominan el índice.",
+     "fuentes": [
+      {
+       "nombre": "Demócrata (09/10/2026)",
+       "url": "https://www.democrata.es/economia/el-banco-de-espana-eleva-el-pib-al-2-6-este-ano-y-al-2-2-en-2027-pero-revisa-al-alza-la-inflacion/"
+      },
+      {
+       "nombre": "Banco de España · nota de prensa",
+       "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-94.pdf"
+      },
+      {
+       "nombre": "Business People (30/06/2026)",
+       "url": "https://business-people.es/economia/bankinter-ve-al-ibex-35-en-22-328-puntos-en-2027/"
+      }
+     ]
+    },
+    {
+     "titulo": "Dividendos altos que el ETF reinvierte solo",
+     "texto": "La bolsa española es muy generosa: en el primer semestre de 2026 las cotizadas pagaron 26.399 M€ en dividendos, un 21,65 % más que un año antes, y en 2025 el IBEX 35 con dividendos subió un 55,33 % frente al 49,27 % del índice solo de precios. Al ser de acumulación (Acc), este ETF no reparte esos dividendos: los reinvierte dentro del fondo, de modo que el efecto bola de nieve trabaja sin que tengas que hacer nada.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 con datos de BME (12/07/2026)",
+       "url": "https://www.merca2.es/2026/07/12/bolsa-espanola-dividendos-26399-millones-2415996/"
+      },
+      {
+       "nombre": "BME · Informe de Mercado 2025",
+       "url": "https://www.bolsasymercados.es/dam/descargas/informes-de-mercado/informe-mercado-bme-2025-es.pdf"
+      },
+      {
+       "nombre": "Amundi · ficha mensual (31/08/2026)",
+       "url": "https://www.amundietf.fr/pdfDocuments/download/1ce4df5a-5fbd-464b-b010-cb14c7e6a973/MonthlyFactsheet_4710068_CL113619_FRA_FRA_ETF_INSTITUTIONNEL_20260831.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Vehículo barato, grande y que copia bien el índice",
+     "texto": "Según Amundi, el fondo tiene unos gastos corrientes (TER, lo que cobra cada año sobre lo invertido) del 0,30 %, compra directamente las acciones del índice (réplica física, no mediante un contrato swap) y gestiona 935 M€ a 31/08/2026. Su error de seguimiento (cuánto se desvía del índice) fue del 0,16 % en un año, y en 2025 ganó un 54,77 % frente al 54,16 % de su índice de referencia.",
+     "fuentes": [
+      {
+       "nombre": "Amundi · ficha mensual (31/08/2026)",
+       "url": "https://www.amundietf.fr/pdfDocuments/download/1ce4df5a-5fbd-464b-b010-cb14c7e6a973/MonthlyFactsheet_4710068_CL113619_FRA_FRA_ETF_INSTITUTIONNEL_20260831.pdf"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Cinco empresas son casi dos tercios del fondo",
+     "texto": "A 31/08/2026, Santander (18,18 %), BBVA (13,74 %), Iberdrola (13,35 %), Inditex (10,62 %) y CaixaBank (7,15 %) sumaban el 63 % del índice, y los diez mayores el 77,9 %. Por sectores, finanzas pesa un 43,8 % y eléctricas (utilities) un 19,2 %; tecnología apenas un 1,1 %. Es una apuesta concentrada en la banca española, no una cesta diversificada.",
+     "fuentes": [
+      {
+       "nombre": "Amundi · ficha mensual (31/08/2026)",
+       "url": "https://www.amundietf.fr/pdfDocuments/download/1ce4df5a-5fbd-464b-b010-cb14c7e6a973/MonthlyFactsheet_4710068_CL113619_FRA_FRA_ETF_INSTITUTIONNEL_20260831.pdf"
+      },
+      {
+       "nombre": "Yahoo Finance · composición (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/CS1.PA/holdings"
+      }
+     ]
+    },
+    {
+     "titulo": "El récord de la banca depende de los tipos, no solo de la gestión",
+     "texto": "La propia prensa económica señala que buena parte del beneficio récord viene de que el dinero se ha mantenido caro más tiempo del previsto y de liberar provisiones (reservas para impagos) de la época de tipos cero, algo que se acaba si el empleo se enfría. Ya se vio en el tercer trimestre de 2025, cuando el BCE bajaba tipos: el beneficio trimestral de CaixaBank cayó un 8,1 % y el de BBVA un 3,7 %. Además, el impuesto a la banca sigue vigente, prorrogado hasta 2028.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (19/10/2026)",
+       "url": "https://www.merca2.es/2026/10/19/beneficio-record-banca-espanola-2476439/"
+      },
+      {
+       "nombre": "VilaWeb (14/11/2025)",
+       "url": "https://www.vilaweb.cat/noticies/canvi-descenari-cau-el-benefici-interanual-de-tres-bancs-en-el-tercer-trimestre/"
+      },
+      {
+       "nombre": "Emol (30/11/2026)",
+       "url": "https://www.emol.com/noticias/Economia/2026/11/30/1218574/bolsa-espanola-post-elecciones.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Shock energético: más inflación y menos crecimiento",
+     "texto": "El Banco de España prevé una inflación del 3,9 % en 2026 y del 3,7 % en 2027 por la crisis energética ligada a Oriente Próximo, y en su escenario adverso el crecimiento de 2027 caería seis décimas. El BCE avisó el 29/10/2026 de que la subida de la energía supone riesgos al alza para la inflación y a la baja para el crecimiento, y de que las condiciones de financiación se han endurecido. El Brent estaba en 92 dólares el 30/11/2026.",
+     "fuentes": [
+      {
+       "nombre": "Demócrata (09/10/2026)",
+       "url": "https://www.democrata.es/economia/el-banco-de-espana-eleva-el-pib-al-2-6-este-ano-y-al-2-2-en-2027-pero-revisa-al-alza-la-inflacion/"
+      },
+      {
+       "nombre": "BCE · decisión de política monetaria (29/10/2026)",
+       "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.es.html"
+      },
+      {
+       "nombre": "Demócrata (30/11/2026)",
+       "url": "https://www.democrata.es/en/economy/the-ibex-35-overlooks-the-pp-vox-victory-on-29n-and-ends-nearly-flat-alongside-the-19-400-point-mark/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucho de lo bueno ya está en el precio",
+     "texto": "El IBEX subió un 49,27 % en 2025 y los bancos del índice un 112,55 %; a cierre de 2025 el PER del mercado era ya de 13 veces según BME, así que el descuento se ha ido cerrando. A mediados de noviembre de 2026 el índice acumulaba un 15,4 % en el año y rozaba los 20.000 puntos, que los analistas ven como resistencia; el 30/11 cerró en 19.394. Si los beneficios no siguen creciendo, la subida tiene menos colchón.",
+     "fuentes": [
+      {
+       "nombre": "BME · Informe de Mercado 2025",
+       "url": "https://www.bolsasymercados.es/dam/descargas/informes-de-mercado/informe-mercado-bme-2025-es.pdf"
+      },
+      {
+       "nombre": "ESdiario (14/11/2026)",
+       "url": "https://www.esdiario.com/economia/261114/202917/ibex-espera-rally-navidad.html"
+      },
+      {
+       "nombre": "Demócrata (30/11/2026)",
+       "url": "https://www.democrata.es/en/economy/the-ibex-35-overlooks-the-pp-vox-victory-on-29n-and-ends-nearly-flat-alongside-the-19-400-point-mark/"
+      }
+     ]
+    },
+    {
+     "titulo": "Incertidumbre política y monetaria a la vez",
+     "texto": "Tras las elecciones del 29/11/2026, con mayoría absoluta de PP y Vox, la bolsa apenas se movió (+0,04 % el 30/11). Aberdeen advirtió de que una agenda contra la inmigración podría frenar uno de los motores de la economía, ya que el crecimiento de la población es uno de los apoyos que cita el Banco de España. Al mismo tiempo, Lagarde dejará el BCE a principios de febrero de 2027, y su sucesor heredará decisiones de tipos clave para la banca.",
+     "fuentes": [
+      {
+       "nombre": "Demócrata (30/11/2026)",
+       "url": "https://www.democrata.es/en/economy/the-ibex-35-overlooks-the-pp-vox-victory-on-29n-and-ends-nearly-flat-alongside-the-19-400-point-mark/"
+      },
+      {
+       "nombre": "Banco de España · nota de prensa",
+       "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-94.pdf"
+      },
+      {
+       "nombre": "CaixaBank Research (29/10/2026)",
+       "url": "https://www.caixabankresearch.com/es/publicaciones/notas-breves-actualidad-economica-y-financiera/observatorio-bancos-centrales-122"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "La reunión del BCE de diciembre de 2026: tras la del 29/10 el mercado daba un 80 % de probabilidad a subir la facilidad de depósito al 2,75 %, y otra subida al 3,00 % en marzo de 2027.",
+    "Qué hace el nuevo Gobierno con el impuesto a la banca, prorrogado hasta 2028: su retirada elevaría el beneficio de casi la mitad del índice.",
+    "Los resultados anuales de 2026 de Santander, BBVA y CaixaBank a comienzos de 2027: si el margen de intereses aguanta mientras se encarecen los depósitos.",
+    "El precio de la energía (Brent en torno a 92 $ a finales de noviembre) y la inflación española frente al 3,9 % previsto por el Banco de España para 2026.",
+    "Quién sustituye a Lagarde, que deja el BCE a principios de febrero de 2027, y si el IBEX logra consolidarse por encima de los 20.000 puntos."
+   ]
+  },
+  "IE000QAZP7L2": {
+   "nombre": "iShares Emerging Markets Index Fund (IE) S Acc EUR",
+   "fecha": "2026-12-04",
+   "resumen": "Este fondo indexado replica el MSCI Emerging Markets: unas 1.165 empresas de países emergentes, aunque en la práctica casi la mitad del dinero está en Taiwán y Corea y gran parte en chips para inteligencia artificial. El debate es si el fuerte crecimiento de beneficios esperado justifica asumir esa concentración, la volatilidad de los últimos meses y el riesgo de divisa para un inversor en euros.",
+   "alcista": [
+    {
+     "titulo": "Beneficios creciendo a un ritmo poco habitual",
+     "texto": "Según Eastspring (abril de 2026), el consenso esperaba un crecimiento del beneficio por acción (BPA, el beneficio dividido entre el número de acciones) del 33 % en 2026 y otro 15 % en 2027, la mayor expansión en 25 años. UBS es aún más optimista: el 15/11/2026 preveía un +27 % en 2027 y un +18 % en 2028, con un objetivo para el índice de 1.780 puntos a finales de 2027 y una rentabilidad total esperada del 15 %.",
+     "fuentes": [
+      {
+       "nombre": "Eastspring (abril 2026)",
+       "url": "https://www.eastspring.us/offshoreadvisor/insights/thought-leadership/will-higher-energy-prices-derail-ems-strongest-earnings-growth-in-25-years"
+      },
+      {
+       "nombre": "Yahoo Finance · previsiones de UBS (15/11/2026)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/ubs-says-emerging-markets-more-231535916.html"
+      }
+     ]
+    },
+    {
+     "titulo": "La corrección reciente ha abaratado el índice",
+     "texto": "El índice cayó un 10,9 % en dólares en los tres meses hasta el 30/11/2026, en plena venta de valores de chips. UBS señala que la valoración de los emergentes ha caído al ritmo más rápido desde la crisis financiera mientras subían las estimaciones de beneficio. En octubre UBS calculaba que cotizaban con un descuento del 34 % en PER (precio entre beneficio: cuántos años de beneficio pagas) frente a EE. UU., y Corea a 9,5 veces beneficios esperados frente a una media de 12,6 en 10 años.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI Emerging Markets (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+      },
+      {
+       "nombre": "Yahoo Finance · UBS (15/11/2026)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/ubs-says-emerging-markets-more-231535916.html"
+      },
+      {
+       "nombre": "Exencial · resumen de la estrategia de UBS (10/10/2026)",
+       "url": "https://exencialrp.substack.com/p/ubs-sets-msci-em-target-of-2010-for"
+      }
+     ]
+    },
+    {
+     "titulo": "Acceso barato y bien replicado",
+     "texto": "El KID de BlackRock (9/2/2026) fija unos gastos corrientes (TER, el coste anual que se descuenta del fondo) del 0,16 %, sin comisión de entrada ni de salida. La réplica es fiel: hasta el 31/10/2026 la clase ganó un 19,79 % en el año en euros frente al 19,36 % de su índice. Es un fondo grande, con unos 8.600 M$ de patrimonio (2/12/2026).",
+     "fuentes": [
+      {
+       "nombre": "BlackRock · KID clase S Acc EUR (9/2/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-emerging-markets-index-fund-ie-s-acc-eur-gb-ie000qazp7l2-en.pdf"
+      },
+      {
+       "nombre": "BlackRock · factsheet clase S EUR (31/10/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/fact-sheet/ishares-emerging-markets-index-fund-ie-class-s-eur-factsheet-ie000qazp7l2-gb-en-individual.pdf"
+      },
+      {
+       "nombre": "BlackRock · ficha del fondo",
+       "url": "https://www.blackrock.com/uk/individual/products/345276/ishares-emerging-markets-index-fund-ie"
+      }
+     ]
+    },
+    {
+     "titulo": "Grandes gestoras siguen sobreponderando emergentes",
+     "texto": "BlackRock Investment Institute mantenía en noviembre de 2026 una posición sobreponderada (más peso del neutral) en bolsa emergente, citando buenas perspectivas de beneficios y valoraciones relativamente atractivas, sobre todo en Asia y Latinoamérica. Goldman Sachs (16/11/2026) proyectaba un 21 % de rentabilidad total del MSCI EM en 12 meses.",
+     "fuentes": [
+      {
+       "nombre": "Citywire (11/11/2026)",
+       "url": "https://citywire.com/americas/news/blackrock-favors-emerging-market-equities-as-ai-investment-enters-a-new-phase/a2503136"
+      },
+      {
+       "nombre": "Goldman Sachs (16/11/2026)",
+       "url": "https://www.goldmansachs.com/insights/articles/global-stocks-expected-to-rally-in-2027-as-earnings-growth-slows"
+      }
+     ]
+    },
+    {
+     "titulo": "El euro débil ha jugado a favor",
+     "texto": "Para un inversor en euros, el fondo gana cuando las divisas en que cotizan sus acciones se aprecian frente al euro. El 11/11/2026 el euro cayó a 1,109 dólares, su mínimo desde mayo de 2025, presionado por la crisis energética (inflación en la eurozona del 4,0 % en octubre) y una Fed más dura que el BCE. Por eso la clase en euros subía un 19,8 % en el año a 31 de octubre, bastante más que el índice en dólares.",
+     "fuentes": [
+      {
+       "nombre": "TradingNews (11/11/2026)",
+       "url": "https://www.tradingnews.com/news/euro-slides-11091-lowest-since-may-2025-as-fed-out-hikes-ecb"
+      },
+      {
+       "nombre": "BlackRock · factsheet clase S EUR (31/10/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/fact-sheet/ishares-emerging-markets-index-fund-ie-class-s-eur-factsheet-ie000qazp7l2-gb-en-individual.pdf"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Muy concentrado: más una apuesta por chips que por «emergentes»",
+     "texto": "A 30/11/2026 TSMC pesa el 15,5 % del índice, Samsung (sumando su acción preferente) cerca del 7 % y SK Hynix el 4,7 %; las 10 mayores suman el 36 %. Tecnología es el 39 % y Taiwán y Corea juntos el 45 %. UBS calcula que esos dos países aportarán cerca del 75 % del crecimiento de beneficios: si falla el ciclo de chips, falla buena parte de la tesis.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI Emerging Markets (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+      },
+      {
+       "nombre": "Yahoo Finance · UBS (15/11/2026)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/ubs-says-emerging-markets-more-231535916.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Volatilidad extrema en Asia en noviembre",
+     "texto": "El 20/11/2026 el Kospi coreano cayó un 5,2 % y el Taiex taiwanés un 6,6 % en una sola sesión por dudas sobre el gasto en IA y los controles de exportación de chips; el Kospi acumulaba una caída del 48 % desde su máximo de junio. Los extranjeros vendieron 1,13 billones de wones ese día. En la historia del índice la peor caída desde máximos fue del 65 % (2007–2008).",
+     "fuentes": [
+      {
+       "nombre": "Aju Press (20/11/2026)",
+       "url": "https://www.ajupress.com/view/20261120161654316"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI Emerging Markets (30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+      }
+     ]
+    },
+    {
+     "titulo": "Ya no es barato en todas partes",
+     "texto": "BlackRock calculaba para el fondo un PER de 18,4 veces y un precio/valor contable de 2,5 veces (30/10/2026), lejos de la imagen de «mercado barato». Según UBS (octubre), Taiwán cotizaba a 21,6 veces beneficios esperados frente a 17,2 de media e India a 28 veces, y el descuento frente a EE. UU. (34 %) era menor que su media de 10 años (36 %): la tesis depende de que se cumplan los beneficios, no de la valoración.",
+     "fuentes": [
+      {
+       "nombre": "BlackRock · factsheet clase S EUR (31/10/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/fact-sheet/ishares-emerging-markets-index-fund-ie-class-s-eur-factsheet-ie000qazp7l2-gb-en-individual.pdf"
+      },
+      {
+       "nombre": "Exencial · resumen de la estrategia de UBS (10/10/2026)",
+       "url": "https://exencialrp.substack.com/p/ubs-sets-msci-em-target-of-2010-for"
+      }
+     ]
+    },
+    {
+     "titulo": "China e India, los otros pilares, renquean",
+     "texto": "China (20 % del índice) e India (14 %) suman un tercio del fondo. El MSCI China perdía un 11 % en dólares en 2026 hasta el 21/9, con consumo débil, problemas inmobiliarios y tensiones comerciales; BlackRock es neutral. India caía un 14,7 % en dólares en el año según UBS (octubre), que la infrapondera por cara y por su dependencia de la energía importada.",
+     "fuentes": [
+      {
+       "nombre": "BlackRock Investment Institute (28/9/2026)",
+       "url": "https://www.blackrock.com/us/individual/literature/market-commentary/weekly-investment-commentary-en-us-20260928-china-up-the-value-chain.pdf"
+      },
+      {
+       "nombre": "Exencial · resumen de la estrategia de UBS (10/10/2026)",
+       "url": "https://exencialrp.substack.com/p/ubs-sets-msci-em-target-of-2010-for"
+      },
+      {
+       "nombre": "MSCI · factsheet (pesos por país, 30/11/2026)",
+       "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+      }
+     ]
+    },
+    {
+     "titulo": "Riesgo de divisa y de tipos de la Fed, sin cobertura",
+     "texto": "La clase no cubre la divisa: el KID advierte que los tipos de cambio afectan al valor. Si el euro se recupera, parte de la ganancia en euros de 2026 se puede revertir. Además, el mercado daba por segura una subida de tipos de la Fed en diciembre; UBS recuerda que el final de los ciclos de subidas suele ser difícil para los emergentes y espera que sus divisas caigan un 2–3 % frente al dólar hasta el segundo trimestre de 2027. Y el historial es irregular: el índice quedó por detrás del MSCI ACWI (bolsa mundial) cada año de 2021 a 2024.",
+     "fuentes": [
+      {
+       "nombre": "BlackRock · KID clase S Acc EUR (9/2/2026)",
+       "url": "https://www.blackrock.com/gls-download/literature/kiid/ucits_kiid-ishares-emerging-markets-index-fund-ie-s-acc-eur-gb-ie000qazp7l2-en.pdf"
+      },
+      {
+       "nombre": "TradingNews (11/11/2026)",
+       "url": "https://www.tradingnews.com/news/euro-slides-11091-lowest-since-may-2025-as-fed-out-hikes-ecb"
+      },
+      {
+       "nombre": "Yahoo Finance · UBS (15/11/2026)",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/ubs-says-emerging-markets-more-231535916.html"
+      },
+      {
+       "nombre": "MSCI · factsheet (rentabilidades anuales)",
+       "url": "https://www.msci.com/documents/10199/c0db0a48-01f2-4ba9-ad01-226fd5678111"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reunión de la Fed de diciembre de 2026: una subida de tipos daría fuerza al dólar y presionaría a los emergentes; una pausa los aliviaría.",
+    "Resultados del cuarto trimestre de TSMC, Samsung y SK Hynix (enero de 2027) y la evolución del precio de la memoria: confirmarán o no el crecimiento de beneficios del 15–27 % esperado para 2027.",
+    "El cambio euro/dólar: por debajo de 1,10 el efecto divisa sigue a favor para el inversor en euros; una recuperación del euro restaría rentabilidad.",
+    "Flujos de inversores extranjeros en Corea y Taiwán tras la caída de noviembre de 2026 y cualquier novedad sobre controles de exportación de chips a China.",
+    "Precio del petróleo: UBS cita un barril por debajo de 70 $ como catalizador positivo; la energía cara perjudica a importadores como India."
+   ]
+  },
+  "IE00BYX5N771": {
+   "nombre": "Fidelity MSCI Japan Index Fund EUR P Acc",
+   "fecha": "2026-12-04",
+   "resumen": "El fondo replica el MSCI Japan (167 grandes y medianas empresas japonesas) por un 0,10 % anual y sin cubrir el yen, así que quien lo tiene en euros asume también la divisa. El debate es si el descuento de valoración frente a la bolsa mundial, la reforma del gobierno corporativo y la salida de la deflación compensan un yen débil, la exposición al ciclo de la inteligencia artificial y un Banco de Japón que retira estímulos.",
+   "alcista": [
+    {
+     "titulo": "Más barato que la bolsa mundial",
+     "texto": "A 30/11/2026 el MSCI Japan cotizaba a un PER (precio dividido entre beneficio por acción) de 18 veces y a 13,8 veces el beneficio esperado, frente a 21,2 y 16,5 veces del MSCI World. Su precio/valor contable (P/VC: cuánto se paga por cada euro de patrimonio neto) es de 1,87 frente a 3,91, y la rentabilidad por dividendo, del 2,03 % frente al 1,58 %. Japón ofrece un descuento de alrededor del 16 % sobre beneficios esperados.",
+     "fuentes": [
+      {
+       "nombre": "MSCI · factsheet MSCI Japan Index (EUR), 30/11/2026",
+       "url": "https://www.msci.com/documents/10199/255599/msci-japan-index-eur-net.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Reforma del gobierno corporativo y recompras récord",
+     "texto": "Las empresas japonesas no financieras acumulan caja equivalente al 20,8 % de sus activos, frente al 7,9 % en EE. UU. y el 8,7 % en Europa, y la presión para devolverla al accionista sigue. Las recompras de acciones (la empresa compra sus propios títulos y reparte el beneficio entre menos acciones) alcanzaron un récord de 22,32 billones de yenes en 2025. El 21/07/2026 el regulador (FSA) aprobó la revisión del Código de Gobierno Corporativo, que pide a las empresas objetivos de rentabilidad ligados a su coste de capital; deben explicar cómo lo cumplen antes de finales de julio de 2027.",
+     "fuentes": [
+      {
+       "nombre": "Professional Pensions (27/02/2026)",
+       "url": "https://www.professionalpensions.com/news/4526433/japan-pushes-end-corporate-cash-hoarding-bid-increase-investment"
+      },
+      {
+       "nombre": "MarketScreener (16/06/2026)",
+       "url": "https://www.marketscreener.com/news/the-renewed-appeal-of-japanese-equities-ce7f5cdfdf80f222"
+      },
+      {
+       "nombre": "FSA · versión final del Código (21/07/2026)",
+       "url": "https://www.fsa.go.jp/en/news/2026/20260721-2.html"
+      },
+      {
+       "nombre": "Harvard Law School Forum on Corporate Governance (29/09/2026)",
+       "url": "https://corpgov.law.harvard.edu/2026/09/29/the-2026-revision-of-japans-corporate-governance-code-toward-sustainable-growth-and-medium-to-long-term-corporate-value-enhancement/"
+      }
+     ]
+    },
+    {
+     "titulo": "Salida de la deflación: buena para los bancos y, a la larga, para el yen",
+     "texto": "El 30/10/2026 el Banco de Japón (BoJ) dijo que la inflación subyacente se ha alineado con su objetivo del 2 % por primera vez desde 2013. Mantuvo el tipo en el 1,25 %, el más alto desde 1995 tras subidas en junio y septiembre, con un consejero que pedía ya el 1,5 %. Los tipos más altos ensanchan el margen de los bancos (MUFG, SMFG y Mizuho suman cerca del 9,6 % del índice), y un diferencial de tipos menor con el exterior podría sostener el yen, lo que en una clase sin cubrir sumaría rentabilidad en euros.",
+     "fuentes": [
+      {
+       "nombre": "Banco de Japón · Statement on Monetary Policy (30/10/2026)",
+       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf"
+      },
+      {
+       "nombre": "Banco de Japón · subida de tipos (18/09/2026)",
+       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf"
+      },
+      {
+       "nombre": "Trading Economics (30/10/2026)",
+       "url": "https://tradingeconomics.com/japan/interest-rate/news/596555"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI Japan Index (EUR), 30/11/2026",
+       "url": "https://www.msci.com/documents/10199/255599/msci-japan-index-eur-net.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Los beneficios empresariales siguen al alza",
+     "texto": "En el semestre de abril a septiembre de 2026, 690 de 967 empresas del TOPIX revisadas por SMBC Nikko aumentaron su beneficio ordinario. 369 subieron su previsión de beneficio neto anual y solo 74 la recortaron. Advantest y Panasonic marcaron récords y los bancos se beneficiaron de los tipos más altos. Toyota, la segunda mayor posición, subió un 16,7 % en bolsa el 05/11/2026 tras elevar su previsión.",
+     "fuentes": [
+      {
+       "nombre": "The Nation / Yomiuri (15/11/2026)",
+       "url": "https://www.nationthailand.com/news/world/40073540"
+      },
+      {
+       "nombre": "The Star / Reuters (05/11/2026)",
+       "url": "https://www.thestar.com.my/business/business-news/2026/11/05/japan039s-nikkei-tumbles-on-tech-rout-despite-strength-in-wider-market"
+      }
+     ]
+    },
+    {
+     "titulo": "Vehículo barato y que replica con fidelidad",
+     "texto": "Los gastos corrientes (OCF/TER: lo que el fondo cobra cada año sobre el patrimonio) son del 0,10 %. El fondo tiene 168 valores y su rentabilidad anual se ha separado del índice entre 0 y 0,2 puntos (en 2025, 9,7 % frente a 9,86 %). En lo que va de 2026 el índice en euros sube un 21,95 % hasta el 30/11, frente al 15,97 % del MSCI World. Según Yahoo Finance, la clase acumula un 23,56 % en el año a 04/12/2026.",
+     "fuentes": [
+      {
+       "nombre": "Fidelity · ficha mensual P-ACC-EUR (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BYX5N771.pdf"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI Japan Index (EUR), 30/11/2026",
+       "url": "https://www.msci.com/documents/10199/255599/msci-japan-index-eur-net.pdf"
+      },
+      {
+       "nombre": "Yahoo Finance · ficha del fondo (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Riesgo divisa: esta clase no cubre el yen",
+     "texto": "La ficha de Fidelity no dice expresamente si la clase cubre la divisa. Sin embargo, la versión cubierta es otra (EUR P Acc Hedged, IE00BYX5NH74), y las rentabilidades anuales de esta clase coinciden con las del índice en euros sin cubrir (2024: 15,5 % frente a 15,54 %). Por eso la debilidad del yen resta directamente: en 10 años el MSCI Japan en euros rinde un 8,52 % anual frente al 12,14 % del MSCI World. El yen llegó a 163,99 por dólar el 23/07/2026 pese a intervenciones récord (7,98 billones de yenes el 30/07). El 01/12/2026 el euro cotizaba a unos 174,5 yenes, con el BCE también esperando subir tipos el 17/12, lo que limita que se cierre el diferencial de tipos.",
+     "fuentes": [
+      {
+       "nombre": "Fidelity · ficha mensual P-ACC-EUR (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BYX5N771.pdf"
+      },
+      {
+       "nombre": "DivvyDiary · clase cubierta IE00BYX5NH74",
+       "url": "https://divvydiary.com/en/fidelity-msci-japan-index-fund-eur-p-acc-hedged-fund-IE00BYX5NH74"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI Japan Index (EUR), 30/11/2026",
+       "url": "https://www.msci.com/documents/10199/255599/msci-japan-index-eur-net.pdf"
+      },
+      {
+       "nombre": "Adnkronos / Jiji (07/08/2026)",
+       "url": "https://english.adnkronos.com/2026/08/07/japan-bought-record-6-27-t-yen-in-april-30-intervention-2/"
+      },
+      {
+       "nombre": "Bernama / Kyodo (09/11/2026)",
+       "url": "https://www.bernama.com/en/news.php?id=2631883"
+      },
+      {
+       "nombre": "Mitrade / FXStreet (01/12/2026)",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-1-2288119-20261201"
+      }
+     ]
+    },
+    {
+     "titulo": "Más dependiente de la IA de lo que parece",
+     "texto": "Advantest, Tokyo Electron y SoftBank Group suman alrededor del 7,8 % del fondo, y los 10 mayores valores, el 30 %. El 05/11/2026, tras la victoria demócrata en las legislativas de EE. UU. y el temor a frenos a los centros de datos, Advantest cayó un 14,7 % y Tokyo Electron un 9,4 % en una sola sesión. En los tres meses hasta el 30/11 el índice cedió un 0,21 % en euros, mientras el MSCI World subía un 1,41 %. Varias empresas japonesas advierten de que el ritmo de beneficios ligado a la IA podría no mantenerse.",
+     "fuentes": [
+      {
+       "nombre": "Fidelity · ficha mensual P-ACC-EUR (31/10/2026)",
+       "url": "https://www.fidelityinternational.com/FILPS/Documents/de/current/ret.de.xx.IE00BYX5N771.pdf"
+      },
+      {
+       "nombre": "The Star / Reuters (05/11/2026)",
+       "url": "https://www.thestar.com.my/business/business-news/2026/11/05/japan039s-nikkei-tumbles-on-tech-rout-despite-strength-in-wider-market"
+      },
+      {
+       "nombre": "MSCI · factsheet MSCI Japan Index (EUR), 30/11/2026",
+       "url": "https://www.msci.com/documents/10199/255599/msci-japan-index-eur-net.pdf"
+      },
+      {
+       "nombre": "The Nation / Yomiuri (15/11/2026)",
+       "url": "https://www.nationthailand.com/news/world/40073540"
+      }
+     ]
+    },
+    {
+     "titulo": "El Banco de Japón retira apoyos a la bolsa",
+     "texto": "El 30/10/2026 el BoJ decidió casi triplicar el ritmo de venta de los fondos cotizados (ETF) de acciones que compró durante años: de unos 330.000 millones de yenes anuales (a valor contable) a unos 860.000 millones, unos 2,46 billones a precio de mercado, a partir de enero de 2027. El mercado espera además otra subida de tipos al 1,5 % en diciembre. Tipos más altos encarecen la financiación y, si el yen se revaloriza, recortan el beneficio de exportadoras como Toyota o Sony, que pesan mucho en el índice.",
+     "fuentes": [
+      {
+       "nombre": "Banco de Japón · ritmo de venta de ETF (30/10/2026)",
+       "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030c.pdf"
+      },
+      {
+       "nombre": "Mitrade / FXStreet (01/12/2026)",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-1-2288119-20261201"
+      }
+     ]
+    },
+    {
+     "titulo": "Dudas fiscales y bonos más caros",
+     "texto": "La primera ministra Sanae Takaichi impulsa una política fiscal expansiva, con una rebaja del IVA japonés (impuesto al consumo) sobre los alimentos. El 06/10/2026 el bono a 10 años rozaba el 3,12 %, cerca de máximos de tres décadas, aunque a finales de noviembre bajó hacia el 2,6–2,7 %. Una rentabilidad de los bonos más alta sube la tasa con la que se descuentan los beneficios futuros y resta atractivo a las acciones frente a la renta fija.",
+     "fuentes": [
+      {
+       "nombre": "Trading Economics (06/10/2026 y 24–26/11/2026)",
+       "url": "https://tradingeconomics.com/japan/government-bond-yield/news/589704"
+      },
+      {
+       "nombre": "Banco de Japón · Informe de Perspectivas (30/10/2026)",
+       "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf"
+      }
+     ]
+    },
+    {
+     "titulo": "Economía de crecimiento lento y dependiente de la energía",
+     "texto": "El BoJ prevé un crecimiento real del PIB de solo el 0,7 % en los ejercicios fiscales 2026 y 2027 y cita como riesgos Oriente Medio, el petróleo y la demanda ligada a la IA. Japón importa casi toda su energía, sobre todo de Oriente Medio. Además, el número de programas de recompra anunciados bajó en el ejercicio cerrado en marzo de 2026 (1.365 frente a 1.399), el primer descenso desde 2020: con las cotizaciones altas, algunas empresas prefieren guardar caja.",
+     "fuentes": [
+      {
+       "nombre": "Banco de Japón · Informe de Perspectivas (30/10/2026)",
+       "url": "https://www.boj.or.jp/en/mopo/outlook/gor2610a.pdf"
+      },
+      {
+       "nombre": "The Star / Reuters (05/11/2026)",
+       "url": "https://www.thestar.com.my/business/business-news/2026/11/05/japan039s-nikkei-tumbles-on-tech-rout-despite-strength-in-wider-market"
+      },
+      {
+       "nombre": "Bloomberg (02/04/2026)",
+       "url": "https://www.bloomberg.com/news/articles/2026-04-02/japanese-firms-reduce-share-buybacks-for-first-time-since-2020"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Reunión del Banco de Japón del 18/12/2026: si sube al 1,5 % y qué ritmo de subidas da a entender para 2027.",
+    "Tipo de cambio euro/yen (unos 174,5 el 01/12/2026) y posibles nuevas intervenciones de Tokio: en esta clase sin cubrir, cada movimiento del yen se traslada a la rentabilidad en euros.",
+    "Inicio de las ventas de ETF del BoJ a mayor ritmo desde enero de 2027 y su efecto sobre la bolsa.",
+    "Resultados del ejercicio fiscal que cierra en marzo de 2027 (publicados en abril–mayo de 2027) y anuncios de recompras, frente a un PER esperado de 13,8 veces.",
+    "Informes de gobierno corporativo adaptados al nuevo Código antes de finales de julio de 2027, y la política de EE. UU. sobre centros de datos de IA, que mueve a Advantest, Tokyo Electron y SoftBank."
    ]
   }
  }
