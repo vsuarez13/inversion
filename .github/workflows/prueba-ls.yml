@@ -6,10 +6,9 @@ jobs:
     steps:
       - run: |
           set +e
-          for par in "america SYML:SP;SPX" "america SYML:NASDAQ;NDX" "germany SYML:XETR;DAX" "spain SYML:BME;IBC" "global SYML:TVC;SX5E" "japan SYML:TVC;NI225" "hongkong SYML:TVC;HSI"; do
+          for par in "hongkong SYML:HSI;HSI" "global SYML:HSI;HSI" "hongkong SYML:TVC;HSI" "global SYML:TVC;HSI" "spain SYML:BME;IBC"; do
             set -- $par
             echo "== $1 $2"
             curl -s -m 25 -A "Mozilla/5.0" -H "Content-Type: application/json" -X POST "https://scanner.tradingview.com/$1/scan" \
-              -d "{\"columns\":[\"name\",\"description\",\"close\",\"change\",\"market_cap_basic\",\"sector\",\"currency\"],\"symbols\":{\"symbolset\":[\"$2\"]},\"sort\":{\"sortBy\":\"market_cap_basic\",\"sortOrder\":\"desc\"},\"range\":[0,600]}" \
-              | python3 -c "import json,sys;d=json.load(sys.stdin);r=d.get('data',[]);print('total',d.get('totalCount'),'filas',len(r));[print(x['s'],x['d']) for x in r[:4]];[print(x['s'],x['d']) for x in r if x['s'].endswith(':NVDA')]" 2>&1 | head -8
+              -d "{\"columns\":[\"name\",\"description\",\"change\",\"market_cap_basic\",\"sector\",\"isin\",\"logoid\",\"update_mode\"],\"symbols\":{\"symbolset\":[\"$2\"]},\"sort\":{\"sortBy\":\"market_cap_basic\",\"sortOrder\":\"desc\"},\"range\":[0,3]}" | head -c 700; echo
           done
