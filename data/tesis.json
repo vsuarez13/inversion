@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:24+01:00",
+ "actualizado": "2026-12-04T19:42+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -4020,6 +4020,198 @@
     "Capex por encima de 50.000 M$ en el trimestre y unos 170.000 M$ en el año natural 2026, frente a la caja operativa: si el flujo de caja libre sigue en positivo como promete la empresa.",
     "Margen bruto de Microsoft Cloud, cuya guía apunta hacia el 65 %, y evolución de los usuarios de pago de Copilot frente a las alternativas de AWS y Anthropic.",
     "Novedades sobre OpenAI (financiación, contratos con otras nubes) y sobre la investigación de la FTC."
+   ]
+  },
+  "FR0004186856": {
+   "nombre": "Vetoquinol",
+   "fecha": "2026-12-04",
+   "resumen": "Vetoquinol, laboratorio veterinario francés controlado por la familia Frechin, ha vuelto a crecer en 2026 tras un 2025 plano, apoyado en su gama prioritaria «Essentials» y en EE. UU., y tiene más de 200 M€ de caja neta sin usar. El debate es si esta recuperación es duradera o se debe sobre todo a una base de comparación fácil en un mercado de mascotas que se enfría, y si el descuento de valoración frente al sector es una oportunidad o el precio justo de una acción con poco crecimiento, poca liquidez y un accionista de control.",
+   "alcista": [
+    {
+     "titulo": "Crecimiento que se acelera trimestre a trimestre",
+     "texto": "Las ventas pasaron de caer un 4,3 % en el 1T 2026 a subir un 5,7 % en el 2T y un 10,4 % en el 3T (139,7 M€; +9,6 % a tipo de cambio constante, es decir, quitando el efecto de las divisas). En nueve meses facturó 399 M€ (+5,4 % a tipo constante) y EE. UU., ya su primer mercado, sube un 12,4 %. La acción subió un 9 % el 29/10/2026 tras publicar estas cifras.",
+     "fuentes": [
+      {
+       "nombre": "Vetoquinol · ventas a fin de septiembre 2026 (finanznachrichten, 28/10/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69963966-vetoquinol-sales-at-end-september-2026-004.htm"
+      },
+      {
+       "nombre": "Fortuneo/Cercle Finance (28/10/2026)",
+       "url": "https://bourse.fortuneo.fr/actualites/l-acceleration-se-poursuit-pour-vetoquinol-au-troisieme-trimestre-464661"
+      },
+      {
+       "nombre": "Fortuneo (29/10/2026)",
+       "url": "https://bourse.fortuneo.fr/actualites/pour-vetoquinol-le-succes-se-concentre-sur-l-essentiel-8396425"
+      }
+     ]
+    },
+    {
+     "titulo": "La gama «Essentials» mejora la mezcla y los márgenes",
+     "texto": "Vetoquinol concentra el esfuerzo en sus productos «Essentials» (las marcas prioritarias y más rentables) y recorta las gamas complementarias. Ya son el 64,9 % de las ventas a septiembre (63,6 % un año antes) y crecieron un 12,9 % a tipo constante en el 3T. En el 1S 2026 el margen bruto (lo que queda tras pagar las materias y la fabricación) subió a 77,1 % desde 75,8 %, y el beneficio neto creció un 22 % hasta 30,5 M€; el margen EBITDA (beneficio antes de intereses, impuestos y amortizaciones sobre ventas) fue del 20,8 %.",
+     "fuentes": [
+      {
+       "nombre": "Vetoquinol · ventas a fin de septiembre 2026 (finanznachrichten, 28/10/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69963966-vetoquinol-sales-at-end-september-2026-004.htm"
+      },
+      {
+       "nombre": "ABC Bourse (resultados 1S 2026, 10/09/2026)",
+       "url": "https://www.abcbourse.com/marches/vetoquinol-renoue-avec-la-croissance-au-premier-semestre-2026-et-hausse-son-resu_702359"
+      }
+     ]
+    },
+    {
+     "titulo": "Felpreva abre la puerta a un gran mercado en EE. UU.",
+     "texto": "El 16/11/2026 la FDA autorizó en EE. UU. Felpreva, un antiparasitario tópico para gatos que protege tres meses por aplicación (los rivales suelen ser mensuales o bimensuales). Los analistas sitúan el mercado de antiparasitarios felinos en EE. UU. en torno a 1.000 M$ y Stifel calcula que podría aportar 25–30 M de ventas en cinco años si la adopción comercial funciona, algo relevante para una empresa que factura unos 526 M€ al año.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (17/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/vetoquinol-obtient-le-feu-vert-de-la-fda-pour-son-antiparasitaire-felpreva-aux-etats-unis/29439.html"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse (17/11/2026)",
+       "url": "https://www.tradingsat.com/vetoquinol-FR0004186856/actualites/vetoquinol-pas-de-reaction-pour-vetoquinol-malgre-une-bonne-nouvelle-aux-etats-unis-1173901.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance con mucha caja: margen para comprar o devolver dinero",
+     "texto": "A 30/06/2026 tenía 223 M€ de caja neta (más efectivo que deuda), 17 M€ más que a inicio de año tras pagar dividendo y recomprar acciones; la deuda equivale a solo 0,12 veces el EBITDA. Por eso su valor de empresa (EV: capitalización menos caja neta, 813 M€) es menor que su capitalización (1.040 M€). Esa caja permitiría adquisiciones en territorios de alto potencial, que la propia empresa cita como vía de crecimiento, o más retribución al accionista.",
+     "fuentes": [
+      {
+       "nombre": "ABC Bourse (resultados 1S 2026, 10/09/2026)",
+       "url": "https://www.abcbourse.com/marches/vetoquinol-renoue-avec-la-croissance-au-premier-semestre-2026-et-hausse-son-resu_702359"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Múltiplos por debajo del sector y de su propia historia",
+     "texto": "Cotiza a un PER (precio dividido entre beneficio anual) de 16,4 veces y a un EV/EBITDA (valor de empresa entre beneficio operativo antes de amortizaciones) de 7,0 veces, frente a 20,6 y 12,0 veces de media de las farmacéuticas europeas según Damodaran (enero 2026). Stifel calculaba en septiembre de 2026 un descuento de cerca del 50 % frente a comparables y del 40 % frente a su media de 20 años. Con el EV de Yahoo y el EBIT ajustado de 95 M€ que Stifel espera para 2026, sale un EV/EBIT de unas 8,6 veces, frente a las ~11 veces que Stifel atribuye a Virbac.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por industria (enero 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse (11/09/2026)",
+       "url": "https://www.tradingsat.com/vetoquinol-FR0004186856/actualites/vetoquinol-l-etat-de-forme-du-laboratoire-veterinaire-vetoquinol-au-premier-semestre-surprend-le-marche-l-action-bondit-de-17-1170019.html"
+      },
+      {
+       "nombre": "Fortuneo (29/10/2026)",
+       "url": "https://bourse.fortuneo.fr/actualites/pour-vetoquinol-le-succes-se-concentre-sur-l-essentiel-8396425"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse · Virbac (20/10/2026)",
+       "url": "https://www.tradingsat.com/virbac-FR0000031577/actualites/virbac-apres-un-troisieme-trimestre-dynamique-virbac-vise-toujours-le-haut-de-ses-objectifs-mais-la-bourse-reste-impassible-1172065.html"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Parte del rebote es efecto base, y el 4T lo tiene difícil",
+     "texto": "En 2025 las ventas cayeron un 2,5 % (525,7 M€; +0,2 % a tipo constante), así que 2026 se compara con un año flojo; la propia empresa atribuye el buen 3T en parte a una base favorable. Stifel advirtió en septiembre que era pronto para hablar de recuperación estructural y espera que el 4T caiga alrededor de un 3 % por una comparación más exigente (el 4T 2025 creció un 4,5 % a tipo constante).",
+     "fuentes": [
+      {
+       "nombre": "Vetoquinol · resultados 2025 (finanznachrichten, 27/03/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-03/68055651-vetoquinol-2025-annual-results-004.htm"
+      },
+      {
+       "nombre": "Fortuneo (29/10/2026)",
+       "url": "https://bourse.fortuneo.fr/actualites/pour-vetoquinol-le-succes-se-concentre-sur-l-essentiel-8396425"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse (11/09/2026)",
+       "url": "https://www.tradingsat.com/vetoquinol-FR0004186856/actualites/vetoquinol-l-etat-de-forme-du-laboratoire-veterinaire-vetoquinol-au-premier-semestre-surprend-le-marche-l-action-bondit-de-17-1170019.html"
+      }
+     ]
+    },
+    {
+     "titulo": "El mercado de mascotas se enfría y la competencia aprieta",
+     "texto": "Las mascotas son el 72 % de sus ventas. Zoetis, líder mundial, dijo el 05/11/2026 que las visitas al veterinario en EE. UU. cayeron un 3 % en los nueve primeros meses de 2026, que los dueños son más sensibles al precio y que sus ventas de animales de compañía en EE. UU. bajaron un 8 % por genéricos y competencia. Felpreva llegará a ese mercado frente a gigantes con mucho más músculo comercial, y Virbac, su rival francés, crece más rápido (+7,9 % comparable a septiembre).",
+     "fuentes": [
+      {
+       "nombre": "Finimize (05/11/2026)",
+       "url": "https://finimize.com/content/zoetis-sees-pet-owners-getting-more-price-sensitive"
+      },
+      {
+       "nombre": "24/7 Wall St. (Zoetis 3T 2026)",
+       "url": "https://247wallst.com/cards/zoetis-q3-2026-earnings-zts-01m6nt56jy1mqmcbr1xtc6vxhb"
+      },
+      {
+       "nombre": "Vetoquinol · resultados 2025 (finanznachrichten, 27/03/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-03/68055651-vetoquinol-2025-annual-results-004.htm"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse · Virbac (20/10/2026)",
+       "url": "https://www.tradingsat.com/virbac-FR0000031577/actualites/virbac-apres-un-troisieme-trimestre-dynamique-virbac-vise-toujours-le-haut-de-ses-objectifs-mais-la-bourse-reste-impassible-1172065.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Las divisas restan, y no da objetivos",
+     "texto": "Como vende fuera de la zona euro (EE. UU. es su primer mercado), la subida del euro se come ventas al convertirlas: el efecto divisa restó 14,8 M€ en 2025 y 6,1 M€ en los nueve meses de 2026, y la dirección habló de un entorno «extremadamente volátil». Además, Vetoquinol no publica guía (objetivos anuales), así que el inversor depende de estimaciones de solo cuatro analistas.",
+     "fuentes": [
+      {
+       "nombre": "Vetoquinol · resultados 2025 (finanznachrichten, 27/03/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-03/68055651-vetoquinol-2025-annual-results-004.htm"
+      },
+      {
+       "nombre": "Vetoquinol · ventas a fin de septiembre 2026 (finanznachrichten, 28/10/2026)",
+       "url": "https://www.finanznachrichten.de/nachrichten-2026-10/69963966-vetoquinol-sales-at-end-september-2026-004.htm"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VETO.PA/analysis"
+      }
+     ]
+    },
+    {
+     "titulo": "Accionista de control y poca liquidez",
+     "texto": "Soparfin SCA (vehículo de la familia Frechin) tiene el 63,09 % del capital y la familia otro 3,92 %; el capital flotante (acciones que realmente cotizan libremente) es solo del 30,8 %. Eso significa pocas acciones negociadas, precios que pueden moverse con brusquedad (subió un 17 % en un día el 11/09/2026) y que los minoritarios tienen poco peso en decisiones como qué hacer con la caja. Una OPA hostil es prácticamente imposible.",
+     "fuentes": [
+      {
+       "nombre": "ABC Bourse · ficha y accionariado",
+       "url": "https://www.abcbourse.com/analyses/chiffres/VETOp"
+      },
+      {
+       "nombre": "Tradingsat/BFM Bourse (11/09/2026)",
+       "url": "https://www.tradingsat.com/vetoquinol-FR0004186856/actualites/vetoquinol-l-etat-de-forme-du-laboratoire-veterinaire-vetoquinol-au-premier-semestre-surprend-le-marche-l-action-bondit-de-17-1170019.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Tras subir un 24 %, el descuento ya se ha reducido",
+     "texto": "La acción ha subido un 23,8 % en 52 semanas hasta 90,6 €, y el precio objetivo medio de los analistas (92,25 €; horquilla 80–110 €) queda ya muy cerca de la cotización; el número de recomendaciones de compra bajó de 3 a 2 en el último mes. Además, el descuento frente a las grandes farmacéuticas tiene explicación: su margen neto (11,9 %) y su ROE (rentabilidad sobre fondos propios, 10,7 %, lastrada por la caja ociosa) están por debajo de la media europea del sector (16,1 % y 20,7 % según Damodaran).",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (04/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/VETO.PA/analysis"
+      },
+      {
+       "nombre": "Damodaran, NYU Stern · múltiplos por industria (enero 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "14/01/2027: ventas anuales de 2026, sobre todo el 4T (Stifel espera una caída de ~3 %) y si las «Essentials» mantienen el crecimiento.",
+    "Fecha y precio del lanzamiento de Felpreva en EE. UU. y primeras ventas a lo largo de 2027.",
+    "Uso de los más de 220 M€ de caja neta: adquisiciones, recompras o un dividendo mayor (el de 2025 fue de 0,93 €/acción).",
+    "Visitas al veterinario y precios en EE. UU. en los próximos resultados de Zoetis y Elanco, como termómetro del mercado de mascotas.",
+    "Evolución del euro frente al dólar y otras divisas, que en 2025 restó 14,8 M€ de ventas."
    ]
   }
  }
