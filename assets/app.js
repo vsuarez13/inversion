@@ -216,7 +216,7 @@
     const pesos = emp.map((e) => Math.pow(e[3], ex)), tot = pesos.reduce((a, b) => a + b, 0), minF = Math.min(...pesos) / tot;
     const ratio = movil ? 1.1 : 1.7, baseH = movil ? 520 : 620;
     let area = caja * baseH;
-    if (mapaModo === "legible") area = Math.max(area, (2300 / minF) * 1.35);
+    if (mapaModo === "legible") area = Math.max(area, (1500 / minF) * 1.3);
     area *= mapaZoom * mapaZoom;
     let W = Math.max(caja, Math.sqrt(area * ratio)), H = area / W;
     W = Math.round(W); H = Math.round(Math.max(H, 300));
