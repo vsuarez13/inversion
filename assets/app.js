@@ -20,6 +20,7 @@
     fetch("data/competidores.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({})),
     fetch("data/industrias_es.json").then((r) => r.json()).catch(() => ({}))
   ]).then(([d, m, c, es]) => { DAM = d; DMAP = m; COMP = c || {}; IND_ES = es || {}; }));
+  let TES = {};
   const cargarDatos = Promise.all([
     fetch("data/empresas.json").then((r) => r.json()),
     fetch("data/ratios.json").then((r) => r.json()),
@@ -27,8 +28,9 @@
     fetch("data/empresas_auto.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({ empresas: {} })),
     fetch("data/universo.json").then((r) => r.json()),
     fetch("data/analistas.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({})),
-    fetch("data/ratios_yahoo.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({}))
-  ]).then(([e, r, s, a, u, an, ry]) => { ANA = an || {}; RY = ry || {}; DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
+    fetch("data/ratios_yahoo.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({})),
+    fetch("data/tesis.json", { cache: "no-store" }).then((r) => r.json()).catch(() => ({}))
+  ]).then(([e, r, s, a, u, an, ry, te]) => { ANA = an || {}; RY = ry || {}; TES = (te && te.tesis) || {}; DB = e; RATIOS = r; SECT = s; UNI = u; Object.keys(a.empresas || {}).forEach((k) => { if (!DB.empresas[k]) DB.empresas[k] = a.empresas[k]; }); });
 
   /* ---------- Conversión a euros ---------- */
   let FXR = { EUR: 1 };
@@ -375,6 +377,22 @@
   function botonGuardar(isin, nombre) {
     return '<a class="btn" href="' + urlPeticion(isin, nombre) + '" target="_blank" rel="noopener">Guardar en mi base</a>';
   }
+  /* ---------- Tesis alcista y bajista (las escribe Claude con fuentes; data/tesis.json) ---------- */
+  function tesisHTML(e) {
+    const t = TES[e.isin];
+    const pedir = "https://github.com/" + (C.repo || "") + "/issues/new?title=" + encodeURIComponent("Tesis: " + e.nombre + " (" + e.isin + ")") +
+      "&body=" + encodeURIComponent("Por favor, escribe (o actualiza) la tesis alcista y bajista de " + e.nombre + " con ISIN " + e.isin + ".");
+    const btn = (txt) => '<a class="btn sec btn-tesis" href="' + esc(pedir) + '" target="_blank" rel="noopener">' + txt + "</a>";
+    let h = '<section class="grupo tesis"><h2>Tesis alcista y bajista</h2>';
+    if (!t) return h + '<p class="meta">Aún no hay tesis para este activo. ' + btn("Pedir tesis") + " Se abrirá GitHub con la petición escrita: pulsa «Create». Claude la escribe con fuentes en la siguiente revisión (cada día laborable a las 14:00 aprox.).</p></section>";
+    const lado = (cls, tit, lista) => '<details class="tesis-lado ' + cls + '"><summary><span class="tesis-ico">' + (cls === "alc" ? "▲" : "▼") + "</span>" + tit + ' <span class="meta">(' + lista.length + " argumentos)</span></summary><ol>" +
+      lista.map((x) => "<li><b>" + esc(x.titulo) + "</b><p>" + esc(x.texto) + "</p>" + (x.fuentes || []).filter((f) => /^https:\/\//.test(f.url || "")).map((f) => '<a class="tesis-fuente" href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nombre) + " ↗</a>").join(" ") + "</li>").join("") + "</ol></details>";
+    if (t.resumen) h += '<p class="tesis-res">' + esc(t.resumen) + "</p>";
+    h += lado("alc", "Tesis alcista", t.alcista || []) + lado("baj", "Tesis bajista", t.bajista || []);
+    if (t.vigilar && t.vigilar.length) h += '<details class="tesis-lado vig"><summary><span class="tesis-ico">◎</span>Qué vigilar para saber quién tiene razón</summary><ul>' + t.vigilar.map((v) => "<li>" + esc(v) + "</li>").join("") + "</ul></details>";
+    h += '<p class="meta">Escrita por Claude el ' + esc(fechaES(t.fecha)) + " con los datos de esta ficha y las fuentes enlazadas. Es un análisis de argumentos a favor y en contra, no una recomendación de compra o venta ni asesoramiento personalizado. " + btn("Pedir que la actualice") + "</p></section>";
+    return h;
+  }
   function urlPeticion(isin, nombre, modo) {
     const t = (modo === "actualizar" ? "Actualizar: " : "Añadir a mi base: ") + nombre + " (" + isin + ")";
     const b = (modo === "actualizar" ? "Por favor, actualiza la ficha de " : "Por favor, añade a la base la empresa ") + nombre + " con ISIN " + isin + ".";
@@ -559,6 +577,7 @@
         '<div class="kpi"><div class="k">Índice que replica</div><div class="v" style="font-size:18px">' + esc(idx ? idx.nombre : (x.categoria || "—")) + "</div></div></div>" +
         '<p class="meta">Fuente: <a href="' + esc((e.fuentes.yf || {}).url) + '" target="_blank" rel="noopener">Yahoo Finance ↗</a></p></section>';
       h += composicionHTML(e);
+      h += tesisHTML(e);
       if (esETF) h += '<div class="explica"><h3>¿Por qué tu bróker muestra otra variación que el índice?</h3>' +
         "<p>El índice se mide desde el cierre oficial de su bolsa (en España, a las 17:30). Trade Republic mide el ETF desde su último precio en LS Exchange, que cotiza hasta las 23:00 y sigue moviéndose con los futuros cuando la bolsa ya ha cerrado. Si el mercado sube o baja por la tarde-noche, el ETF se lo apunta ese mismo día y el índice al día siguiente.</p>" +
         "<p>En pocos días se compensan: compara periodos de 1 mes o más y verás que el ETF y su índice (línea gris) casi coinciden. La pequeña diferencia restante es la comisión, los dividendos (en los ETF de acumulación) y el tipo de cambio.</p></div>";
@@ -568,6 +587,7 @@
       return trasPintar(e);
     }
     h += analistasHTML(e);
+    h += tesisHTML(e);
     const S = sectorDam(e);
     if (S) h += cajaSector(e, S, sec);
     else h += '<div class="sector-caja"><h3>Cómo se valora este sector: ' + esc(sec.nombre) + "</h3><p>" + esc(sec.claves) + "</p>" +

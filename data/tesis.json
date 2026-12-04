@@ -1,0 +1,148 @@
+{
+ "actualizado": "2026-12-04T16:30+01:00",
+ "tesis": {
+  "ES0118594417": {
+   "nombre": "Indra Sistemas",
+   "fecha": "2026-12-04",
+   "resumen": "Indra ha pasado de integradora tecnológica a contratista de defensa con una cartera de pedidos récord y un plan que duplica ventas hasta 2030. El debate es si sabrá convertir esos pedidos en margen y caja sin depender de anticipos ni de decisiones políticas, y cuánto de eso ya está en el precio.",
+   "alcista": [
+    {
+     "titulo": "Cartera de pedidos récord: más de 4 años de ventas asegurados",
+     "texto": "A septiembre de 2026 la cartera de pedidos era de 22.165 M€, más del doble que un año antes (9.512 M€). Con unas ventas de 5.457 M€ en 2025, equivale a unos 4 años de facturación ya contratada, algo poco habitual y que da mucha visibilidad.",
+     "fuentes": [
+      {
+       "nombre": "Vozpópuli (resultados 9M 2026)",
+       "url": "https://www.vozpopuli.com/economia/empresas/los-anticipos-de-defensa-disparan-la-caja-de-indra-a-1692-millones-antes-de-presentar-su-nuevo-plan-estrategico.html"
+      },
+      {
+       "nombre": "Euronews (ventas 2025)",
+       "url": "https://es.euronews.com/2026/11/25/indra-lanza-liderar-defensa-espacio-europa-con-un-plan-para-facturar-12000-millones-2030"
+      }
+     ]
+    },
+    {
+     "titulo": "Plan Forward2030: duplicar ventas y mejorar márgenes",
+     "texto": "El plan presentado el 25/11/2026 apunta a más de 12.000 M€ de ingresos y más de 1.500 M€ de EBIT en 2030 (margen superior al 12,5 %), con más de 3.100 M€ de caja generada entre 2026 y 2030 sin contar los anticipos de los programas de modernización. Mejora el plan anterior, que pedía 10.000 M€ y un 12 % de margen. La bolsa lo recibió con subidas de más del 7 %.",
+     "fuentes": [
+      {
+       "nombre": "Euronews",
+       "url": "https://es.euronews.com/2026/11/25/indra-lanza-liderar-defensa-espacio-europa-con-un-plan-para-facturar-12000-millones-2030"
+      },
+      {
+       "nombre": "Artículo14",
+       "url": "https://www.articulo14.es/economia/indra-se-dispara-mas-de-un-7-en-bolsa-tras-anunciar-su-nuevo-plan-estrategico-para-2030-20261125.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Crecimiento a buen precio si se cumple",
+     "texto": "Cotiza a un PER esperado de 17,2 veces y un EV/EBITDA de 10 veces, con un PEG de 0,39 (PER dividido entre el crecimiento esperado de beneficios): el mercado paga poco por cada punto de crecimiento. Los grandes grupos europeos de defensa suelen cotizar a múltiplos más altos; en octubre de 2025 un análisis citaba 7 veces EV/EBITDA para Indra frente a 16 veces el sector.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/"
+      },
+      {
+       "nombre": "Merca2 (comparación con el sector, oct. 2025)",
+       "url": "https://www.merca2.es/2025/10/31/indra-resultados-guias-2300997/"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance sin presión de deuda",
+     "texto": "Su valor de empresa (9.970 M€) es menor que su capitalización (10.850 M€): tiene más caja que deuda. Eso le da margen para invertir los 1.000 M€ en producto propio que prevé el plan sin ampliar capital.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Los analistas siguen mayoritariamente a favor",
+     "texto": "De 16 analistas, 12 recomiendan comprar y 4 mantener (ninguno vender). Su precio objetivo medio es de 71,32 €, alrededor de un 11 % por encima del precio de 64,38 € del 3 de diciembre.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · analistas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "La caja récord es sobre todo de anticipos",
+     "texto": "Los 1.692 M€ de caja generada en nueve meses (frente a 57 M€ un año antes) proceden en gran parte de anticipos de grandes programas de defensa: dinero cobrado por trabajos que aún hay que hacer. En los últimos 12 meses su margen de flujo de caja libre fue del −1,6 %. El propio plan mide su objetivo de caja sin esos anticipos.",
+     "fuentes": [
+      {
+       "nombre": "Vozpópuli",
+       "url": "https://www.vozpopuli.com/economia/empresas/los-anticipos-de-defensa-disparan-la-caja-de-indra-a-1692-millones-antes-de-presentar-su-nuevo-plan-estrategico.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Mucho depende del Estado y de la política",
+     "texto": "El Estado (SEPI) tiene un 28 % del capital y el Ministerio de Defensa es su gran cliente. El plan se presentó cuatro días antes de las elecciones generales del 29 de noviembre, que pueden cambiar la política industrial de defensa. Un recorte o retraso del gasto español afectaría directamente a sus pedidos.",
+     "fuentes": [
+      {
+       "nombre": "Escudo Digital",
+       "url": "https://www.escudodigital.com/empresas/indra-se-marca-el-objetivo-de-duplicar-su-tamano-y-convertirse-en-un-gigante-tecnologico-europeo.html"
+      },
+      {
+       "nombre": "Ara (SEPI 28 %)",
+       "url": "https://es.ara.cat/economia/indra-dispara-ganancias-gracias-contratos-publicos-defensa_1_5659582.amp.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Parte del crecimiento viene de compras, no del negocio propio",
+     "texto": "De los 4.645 M€ de ventas de los nueve primeros meses de 2026 (+29 %), 529 M€ los aportaron empresas compradas (TESS Defence, Hispasat, Hisdesat, Micronav y Global ATS). Integrar tantas adquisiciones a la vez y sacarles el margen prometido es un riesgo de ejecución.",
+     "fuentes": [
+      {
+       "nombre": "Portal Innova (resultados 9M 2026)",
+       "url": "https://portalinnova.cl/indra-group-resultados-nueve-meses-2026/"
+      }
+     ]
+    },
+    {
+     "titulo": "Historial de quedarse por debajo de lo esperado",
+     "texto": "Pese a la cartera, varios trimestres recientes quedaron por debajo del consenso (el 1T 2026 y el 3T 2025, por ejemplo). Hoy su margen operativo es del 10 %; el plan exige llegar a más del 12,5 % mientras duplica su tamaño.",
+     "fuentes": [
+      {
+       "nombre": "Renta 4 (1T 2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/indra-resultados-1t26-en-linea-con-nuestras-estimaciones-aunque-incumplen-las-del-consenso-mantienen-guia-2026e-fuerte-aumento-de-la-contratacion-y-cartera-de-pedidos"
+      },
+      {
+       "nombre": "Merca2 (3T 2025)",
+       "url": "https://www.merca2.es/2025/10/31/indra-resultados-guias-2300997/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Parte del optimismo ya está en el precio",
+     "texto": "La acción ha subido un 31 % en un año y cotiza a 5,2 veces su valor contable. Si los resultados no acompañan al plan, la caída puede ser rápida: en defensa, las expectativas de gasto mueven la cotización más que los beneficios del trimestre.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (03/12/2026)",
+       "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Que los ingresos y el margen EBIT trimestral avancen hacia el 12,5 % (resultados anuales 2026, a finales de febrero).",
+    "El flujo de caja libre sin anticipos: si no mejora, la caja récord es prestada.",
+    "Las decisiones del nuevo Gobierno sobre gasto en defensa y los programas especiales de modernización.",
+    "Cuánto crecen las ventas sin contar adquisiciones (crecimiento orgánico)."
+   ]
+  }
+ }
+}
