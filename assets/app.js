@@ -177,7 +177,8 @@
   /* ---------- Mapa de calor de cada índice (widget de TradingView) ---------- */
   // dataSource del widget «Stock Heatmap» de TradingView para cada índice de la portada
   // (comprobado el 04/12/2026: el widget no tiene Euro Stoxx 50, Nikkei 225 ni Hang Seng; con un código desconocido muestra el S&P 500 sin avisar)
-  const MAPAS = { sp500: "SPX500", nasdaq100: "NASDAQ100", ibex35: "IBEX35", dax: "DAX" };
+  // 04/12/2026: retirado. El widget enseñaba la variación de otro día (NVIDIA −0,76 % con la acción a −8 %): no es fiable.
+  const MAPAS = {};
   let mapaAct = null;
   function pintarMapaChips() {
     const cont = $("#mc-chips"); if (!cont) return;
