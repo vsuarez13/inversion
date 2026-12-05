@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T08:19+01:00",
+ "actualizado": "2026-12-05T22:20+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -4380,6 +4380,198 @@
     "Aprobación y lanzamiento de Cytopoint de acción prolongada, Simparica Duo y Convenia RTU (1T 2027).",
     "Noticias regulatorias sobre la seguridad de Librela y avance de la demanda colectiva presentada en mayo de 2026.",
     "Consenso de analistas en Yahoo (05/12/2026): mayoría de recomendaciones «mantener» (10 de 16) y precio objetivo medio de 89,7 $ (rango 73–115 $)."
+   ]
+  },
+  "US0079031078": {
+   "nombre": "Advanced Micro Devices (AMD)",
+   "fecha": "2026-12-05",
+   "resumen": "AMD se ha convertido en la principal alternativa a Nvidia en chips para inteligencia artificial: su negocio de centros de datos casi se duplicó en el tercer trimestre de 2026 y empieza a entregar sus sistemas Helios a OpenAI, Meta, Microsoft, Oracle y Anthropic. El debate es si podrá cumplir unos objetivos muy ambiciosos (más del 35 % de crecimiento anual) con suministro limitado, competencia feroz y una valoración que ya descuenta mucho éxito, además de la dilución que suponen los warrants entregados a sus clientes.",
+   "alcista": [
+    {
+     "titulo": "Centros de datos: casi el doble en un año",
+     "texto": "En el 3T 2026 (publicado el 03/11/2026) AMD facturó 13.377 M$, un 45 % más que un año antes, y su división de centros de datos (chips EPYC para servidores y aceleradores Instinct para IA) vendió 8.546 M$, un 97 % más. Ya supone el 64 % de las ventas, frente al 47 % un año antes, y su margen operativo (beneficio del negocio antes de intereses e impuestos sobre ventas) ronda el 34 %. Batió además la previsión de los analistas (2,09 $ de BPA ajustado frente a 1,94 $ esperados).",
+     "fuentes": [
+      {
+       "nombre": "Constellation Research (resultados 3T 2026, 03/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      }
+     ]
+    },
+    {
+     "titulo": "Guía muy fuerte para el cuarto trimestre",
+     "texto": "AMD prevé unos ingresos de unos 17.000 M$ (±3 %) en el 4T 2026, un 66 % más que un año antes y un 27 % más que el trimestre anterior, con un margen bruto ajustado cercano al 55 %. Lisa Su, su consejera delegada, afirmó que «la demanda es mayor que la oferta», y la compañía está ampliando capacidad con sus proveedores.",
+     "fuentes": [
+      {
+       "nombre": "Constellation Research (resultados 3T 2026, 03/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      }
+     ]
+    },
+    {
+     "titulo": "Clientes de primer nivel para Helios",
+     "texto": "Helios es el sistema «a escala de rack» de AMD (un armario completo con GPU MI455X y CPU EPYC «Venice») para competir con los de Nvidia. Empezó a enviarse en volumen en el 3T 2026 y Anthropic, Meta, Microsoft, OpenAI y Oracle ya tienen los primeros racks funcionando; en el 4T se suman HPE, Dell, Lenovo y Supermicro como distribuidores. Con OpenAI hay un acuerdo de 6 gigavatios para varias generaciones de GPU que, según la directora financiera, aportará «decenas de miles de millones de dólares» de ingresos.",
+     "fuentes": [
+      {
+       "nombre": "Constellation Research (resultados 3T 2026, 03/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+      },
+      {
+       "nombre": "AMD · nota de prensa acuerdo con OpenAI (06/10/2025)",
+       "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership"
+      },
+      {
+       "nombre": "AMD Newsroom · actualización OpenAI (23/07/2026)",
+       "url": "https://newsroom.amd.com/news/aai-2026-openai-update/"
+      }
+     ]
+    },
+    {
+     "titulo": "Objetivos a 3–5 años muy ambiciosos",
+     "texto": "En su Día del Inversor (11/11/2025) AMD se marcó para los próximos 3–5 años crecer en ingresos más de un 35 % anual (más del 60 % en centros de datos y más del 80 % en IA para centros de datos), un margen operativo ajustado superior al 35 % y un beneficio por acción (BPA) de más de 20 $. Con un BPA de 4,68 $ en los últimos 12 meses, cumplirlo supondría multiplicar el beneficio por más de cuatro.",
+     "fuentes": [
+      {
+       "nombre": "AMD · Financial Analyst Day (11/11/2025)",
+       "url": "https://newsroom.amd.com/news/amd-unveils-strategy-to-lead-the-1-trillion-compu/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMD/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Valoración razonable si se mira el beneficio futuro",
+     "texto": "Aunque el PER de los últimos 12 meses (precio dividido entre beneficio por acción) es de 105 veces, el PER esperado para el próximo año baja a 26,2 veces, por debajo de la media de 37,3 veces de los semiconductores de EE. UU. según Damodaran. Además, el balance es sólido: deuda/EBITDA de 0,83 veces y 15.776 M$ en caja e inversiones frente a 7.079 M$ de deuda. De 54 recomendaciones recogidas por Yahoo, 47 son de compra y 7 de mantener; el precio objetivo medio de 49 analistas es 646,8 $, un 43 % por encima de los 451,14 $ del 05/12/2026.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMD/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · analistas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMD/analysis"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · semiconductores EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Valoración exigente y acción muy volátil",
+     "texto": "AMD vale unos 812.000 M$ en bolsa, cotiza a 17,9 veces sus ventas y a 67,6 veces su EV/EBITDA (valor de empresa —capitalización más deuda neta— dividido entre beneficio operativo antes de amortizaciones), casi el doble que la media del sector en EE. UU. (34,8 veces). El PEG (PER dividido entre crecimiento esperado) de Yahoo es 13,9. La acción ha subido un 104 % en un año y tiene una beta de 2,57: tiende a moverse más del doble que el mercado, en ambas direcciones; Finimize señalaba una caída de alrededor del 15 % en el último mes.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMD/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · semiconductores EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Finimize (actualizado 01/12/2026)",
+       "url": "https://finimize.com/content/amd-asset-snapshot"
+      }
+     ]
+    },
+    {
+     "titulo": "Dilución: el precio de ganar a OpenAI",
+     "texto": "Para cerrar el acuerdo, AMD dio a OpenAI un warrant (derecho a recibir acciones a 0,01 $) por hasta 160 millones de acciones, que se liberan por tramos según se instalen los 6 GW y la acción alcance ciertos precios. Según The Motley Fool, OpenAI podría llegar a tener cerca del 9 % de AMD; Finimize menciona también warrants ligados a objetivos con Meta. En el 3T estos warrants ya restaron 1.097 M$ al beneficio contable por su revalorización.",
+     "fuentes": [
+      {
+       "nombre": "AMD · nota de prensa acuerdo con OpenAI (06/10/2025)",
+       "url": "https://ir.amd.com/news-events/press-releases/detail/1260/amd-and-openai-announce-strategic-partnership"
+      },
+      {
+       "nombre": "The Motley Fool vía Yahoo (07/10/2025)",
+       "url": "https://finance.yahoo.com/news/amd-pays-high-price-blockbuster-104500982.html"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      },
+      {
+       "nombre": "Finimize (actualizado 01/12/2026)",
+       "url": "https://finimize.com/content/amd-asset-snapshot"
+      }
+     ]
+    },
+    {
+     "titulo": "El beneficio no se está convirtiendo en caja",
+     "texto": "En el 3T 2026 el flujo de caja libre (caja generada menos inversiones) fue de solo 554 M$, frente a 1.530 M$ un año antes, porque AMD acumuló inventario (consumió 3.000 M$) y triplicó las inversiones. Los inventarios llegaron a 11.463 M$, un 35 % más que en junio. Si los envíos de Helios se retrasan, ese inventario podría pesar en márgenes.",
+     "fuentes": [
+      {
+       "nombre": "Unite.AI (resultados 3T 2026, 03/11/2026)",
+       "url": "https://www.unite.ai/amds-record-13-4-billion-quarter-lifts-operating-profit-123"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      }
+     ]
+    },
+    {
+     "titulo": "Competencia: Nvidia, chips a medida e Intel",
+     "texto": "Nvidia sigue dominando la IA gracias a su ecosistema de software CUDA, y los grandes clientes desarrollan chips propios (como las TPU de Google, que Morgan Stanley ve como amenaza a largo plazo). En procesadores, AMD advirtió en su informe trimestral de noviembre de 2025 de la presión competitiva y en precios que supone la alianza entre Nvidia e Intel. Los márgenes de AMD (margen operativo del 17,8 %) están lejos de la media del sector (35 %).",
+     "fuentes": [
+      {
+       "nombre": "Finimize (actualizado 01/12/2026)",
+       "url": "https://finimize.com/content/amd-asset-snapshot"
+      },
+      {
+       "nombre": "Tom's Hardware (08/11/2025)",
+       "url": "https://www.tomshardware.com/tech-industry/amd-warns-intel-nvidia-partnership-is-a-business-risk-quarterly-report-outlines-risk-from-increased-competition-and-pricing-pressure"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/AMD/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · semiconductores EE. UU.",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Cuellos de botella de suministro y negocio de consumo débil",
+     "texto": "La escasez de memoria HBM (la memoria ultrarrápida que llevan los chips de IA) y de capacidad de encapsulado avanzado limita lo que AMD puede entregar y encarece sus costes; su margen bruto ajustado bajaría al 55 % en el 4T frente al 56 % del 3T. Mientras, la división de videojuegos cayó un 40 % en el 3T y Finimize recoge previsiones de caída de dos dígitos en ventas de PC el próximo año.",
+     "fuentes": [
+      {
+       "nombre": "Finimize (actualizado 01/12/2026)",
+       "url": "https://finimize.com/content/amd-asset-snapshot"
+      },
+      {
+       "nombre": "Jon Peddie Research (resultados 3T 2026)",
+       "url": "https://www.jonpeddie.com/news/amd-reports-third-quarter-revenue-of-13-4-billion-up-45-y-y/"
+      },
+      {
+       "nombre": "Constellation Research (resultados 3T 2026, 03/11/2026)",
+       "url": "https://www.constellationr.com/insights/news/amd-q3-shines-data-center-revenue-nearly-doubles"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados del 4T 2026 (previsiblemente a principios de 2027): si cumplen los ~17.000 M$ previstos y qué guía dan para 2027.",
+    "Ritmo de despliegue de Helios con OpenAI (primer gigavatio, 2.º semestre de 2026) y el resto de clientes; de ello dependen ingresos y tramos de los warrants.",
+    "Flujo de caja libre e inventarios: si vuelven a acompañar al beneficio cuando se entreguen los racks.",
+    "Margen bruto frente al coste de la memoria HBM y la llegada de la siguiente generación MI500, prevista para 2027.",
+    "Nuevos lanzamientos de Nvidia y de los chips propios de Google y otros, y cualquier cambio en las restricciones de exportación a China."
    ]
   }
  }
