@@ -1596,6 +1596,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US0079031078": {
+   "nombre": "Advanced Micro Devices, Inc.",
+   "ticker": "AMD",
+   "yahoo": "AMD",
+   "bolsa": "NasdaqGS",
+   "tv": "AMD",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "semiconductores",
+   "industria": "Semiconductors",
+   "descripcion": "",
+   "precio": {
+    "v": 451.14,
+    "fecha": "2026-12-05",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 811690.0,
+    "ev": 739810.0,
+    "per_ttm": 104.79,
+    "per_fwd": 26.21,
+    "peg": 13.85,
+    "ev_ebitda": 67.63,
+    "ev_ventas": 16.52,
+    "p_ventas": 17.86,
+    "p_vc": 11.76,
+    "deuda_ebitda": 0.83,
+    "deuda_patrimonio": 0.1347,
+    "liquidez": 2.72,
+    "margen_bruto": 55.986,
+    "margen_operativo": 17.82,
+    "margen_ebitda": 24.516,
+    "margen_neto": 16.77,
+    "margen_fcf": 16.197,
+    "roe": 11.96,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": 2.57,
+    "var_52s": 104.03
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 49,
+    "objetivo": 646.8245,
+    "potencial": 43.38,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/AMD/key-statistics/",
+     "fecha": "2026-12-05",
+     "hora": "2026-12-05T20:56+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 105.01,
+    "cap": 811690000000.0,
+    "beneficio": 7730000000.0,
+    "bpa": 4.68,
+    "moneda": "USD"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }

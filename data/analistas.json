@@ -850,5 +850,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/ZTS/analysis"
   }
+ },
+ "US0079031078": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 5,
+   "buy": 42,
+   "hold": 7,
+   "sell": 0,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 5,
+    "buy": 42,
+    "hold": 7,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 6,
+    "buy": 42,
+    "hold": 6,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 5,
+    "buy": 39,
+    "hold": 11,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 5,
+    "buy": 40,
+    "hold": 11,
+    "sell": 0,
+    "strongSell": 0
+   }
+  ],
+  "n": 49,
+  "media": 1.33333,
+  "clave": "strong_buy",
+  "objetivo": {
+   "media": 646.82446,
+   "alto": 1250.0,
+   "bajo": 500.0,
+   "mediana": 650.0,
+   "moneda": "USD"
+  },
+  "precio": 451.14,
+  "fecha": "2026-12-05T20:57+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/AMD/analysis"
+  }
  }
 }
