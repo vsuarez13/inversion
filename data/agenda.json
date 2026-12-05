@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T22:14+00:00",
+ "actualizado": "2026-12-05T01:02+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -320,9 +320,9 @@
    "historico": [
     {
      "fecha": "2026-11-17T21:00+00:00",
-     "bpa_est": 2.47,
+     "bpa_est": 2.48,
      "bpa_real": 2.68,
-     "sorpresa": 8.36
+     "sorpresa": 8.27
     },
     {
      "fecha": "2026-08-26T20:00+00:00",
@@ -343,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
+     "resumen": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
+     "fecha": "2026-12-04T22:23:14Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -490,11 +498,11 @@
    ],
    "noticias": [
     {
-     "titulo": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal",
-     "resumen": "Snowflake shares popped in after hours trading Wednesday thanks to solid revenue and an expansion of its deal with Microsoft.",
-     "fecha": "2026-12-02T22:00:11Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html"
+     "titulo": "OpenAI's miss exposes the AI trade's concentration problem",
+     "resumen": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, ",
+     "fecha": "2026-12-04T22:11:48Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
     }
    ],
    "fuente": {
@@ -510,12 +518,12 @@
     {
      "tipo": "ex_dividendo",
      "fecha": "2026-12-03",
-     "dividendo": 0.05
+     "dividendo": 0.13
     },
     {
      "tipo": "pago_dividendo",
      "fecha": "2026-07-09",
-     "dividendo": 0.05
+     "dividendo": 0.13
     }
    ],
    "historico": [],
@@ -620,6 +628,112 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/AMP.MC/"
+   }
+  },
+  "US88160R1014": {
+   "nombre": "Tesla, Inc.",
+   "yahoo": "TSLA",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-01-27T21:00+00:00",
+     "bpa_est": 0.5,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 29097152960,
+     "bpa_alto": 0.88,
+     "bpa_bajo": 0.36
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-10-21T20:00+00:00",
+     "bpa_est": 0.45,
+     "bpa_real": 0.48,
+     "sorpresa": 6.4
+    },
+    {
+     "fecha": "2026-07-22T20:00+00:00",
+     "bpa_est": 0.54,
+     "bpa_real": 0.33,
+     "sorpresa": -39.15
+    },
+    {
+     "fecha": "2026-04-22T20:00+00:00",
+     "bpa_est": 0.35,
+     "bpa_real": 0.41,
+     "sorpresa": 17.15
+    },
+    {
+     "fecha": "2026-01-28T21:00+00:00",
+     "bpa_est": 0.45,
+     "bpa_real": 0.5,
+     "sorpresa": 10.96
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "What a combined Tesla and SpaceX would look like in one chart",
+     "resumen": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge.\nTheir latest results show what Tesla shareholders would be buying into.",
+     "fecha": "2026-12-04T16:21:56Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
+    }
+   ],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/TSLA/"
+   }
+  },
+  "US9264001028": {
+   "nombre": "Victorias Secret & Co.",
+   "yahoo": "VSXY",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-03-04T13:00+00:00",
+     "bpa_est": 2.53,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 2421067770,
+     "bpa_alto": 3.24,
+     "bpa_bajo": 3.11
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-09-03T11:00+00:00",
+     "bpa_est": 0.77,
+     "bpa_real": 0.95,
+     "sorpresa": 22.69
+    },
+    {
+     "fecha": "2026-06-02T11:00+00:00",
+     "bpa_est": 0.32,
+     "bpa_real": 0.6,
+     "sorpresa": 90.15
+    },
+    {
+     "fecha": "2026-03-05T12:00+00:00",
+     "bpa_est": 2.53,
+     "bpa_real": 2.77,
+     "sorpresa": 9.7
+    },
+    {
+     "fecha": "2025-12-05T12:00+00:00",
+     "bpa_est": -0.59,
+     "bpa_real": -0.27,
+     "sorpresa": 53.98
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/VSXY/"
    }
   }
  }
