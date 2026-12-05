@@ -1522,6 +1522,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US98978V1035": {
+   "nombre": "Zoetis Inc.",
+   "ticker": "ZTS",
+   "yahoo": "ZTS",
+   "bolsa": "NYSE",
+   "tv": "ZTS",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "salud",
+   "industria": "Drug Manufacturers - Specialty & Generic",
+   "descripcion": "",
+   "precio": {
+    "v": 81.5,
+    "fecha": "2026-12-05",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 31690.0,
+    "ev": 39640.0,
+    "per_ttm": 13.37,
+    "per_fwd": 11.87,
+    "peg": 1.85,
+    "ev_ebitda": 10.55,
+    "ev_ventas": 4.14,
+    "p_ventas": 3.49,
+    "p_vc": 9.7,
+    "deuda_ebitda": 2.3,
+    "deuda_patrimonio": 2.8026,
+    "liquidez": 2.35,
+    "margen_bruto": 71.654,
+    "margen_operativo": 37.91,
+    "margen_ebitda": 42.466,
+    "margen_neto": 26.41,
+    "margen_fcf": 21.602,
+    "roe": 57.63,
+    "roic": null,
+    "rent_dividendo": 2.66,
+    "payout": 35.24,
+    "beta": 0.66,
+    "var_52s": -33.76
+   },
+   "analistas": {
+    "consenso": "Comprar",
+    "n": 13,
+    "objetivo": 89.6923,
+    "potencial": 10.05,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/",
+     "fecha": "2026-12-05",
+     "hora": "2026-12-05T01:34+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 12.63,
+    "cap": 31690000000.0,
+    "beneficio": 2510000000.0,
+    "bpa": 5.88,
+    "moneda": "USD"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }

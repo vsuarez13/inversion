@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-05T01:02+00:00",
+ "fecha": "2026-12-05T01:35+00:00",
  "comprobados": {
-  "series": 33,
-  "fichas": 15
+  "series": 34,
+  "fichas": 16
  },
  "errores": [
   "IE000W8WMSL2 (IE000W8WMSL2.SG): sin datos diarios"
