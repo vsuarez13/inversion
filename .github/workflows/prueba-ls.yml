@@ -1,0 +1,12 @@
+name: Prueba Finnhub (temporal)
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          set +e
+          K=dc4afshr01qsbokh9gg0dc4afshr01qsbokh9ggg
+          for r in "quote?symbol=AAPL" "search?q=US0378331005" "stock/profile2?isin=US0378331005"; do
+            echo "== $r"; curl -s -m 20 -i -H "Origin: https://vsuarez13.github.io" "https://finnhub.io/api/v1/$r&token=$K" | grep -iE "^HTTP|access-control-allow-origin|x-ratelimit|^\{" | head -6
+          done
