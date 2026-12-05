@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-05T01:35+00:00",
+ "fecha": "2026-12-05T12:03+00:00",
  "comprobados": {
   "series": 34,
   "fichas": 16
@@ -8,9 +8,6 @@
   "IE000W8WMSL2 (IE000W8WMSL2.SG): sin datos diarios"
  ],
  "avisos": {
-  "hangseng": [
-   "El % del día no coincide con Yahoo: aquí -1,72 %, en Yahoo -1,17 %."
-  ],
   "US3984382008": [
    "El precio en LS Exchange se aleja un -13,6 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
   ],
