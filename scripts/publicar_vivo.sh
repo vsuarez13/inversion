@@ -7,6 +7,10 @@ tmp=$(mktemp -d)
 mkdir -p "$tmp/data"
 cp -r data/precios "$tmp/data/"
 for f in verificacion.json cartera_calc.json cartera.json mapas.json; do [ -f "data/$f" ] && cp "data/$f" "$tmp/data/"; done
+# lo que este workflow no genera (p. ej. mapas.json fuera del bucle de precios) se conserva de la versión publicada
+if [ ! -f "$tmp/data/mapas.json" ]; then
+  curl -sf -m 20 "https://raw.githubusercontent.com/${repo}/vivo/data/mapas.json" -o "$tmp/data/mapas.json" || rm -f "$tmp/data/mapas.json"
+fi
 cd "$tmp"
 git init -q
 git checkout -q -b vivo
