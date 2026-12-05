@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T19:42+01:00",
+ "actualizado": "2026-12-05T08:19+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -4212,6 +4212,174 @@
     "Uso de los más de 220 M€ de caja neta: adquisiciones, recompras o un dividendo mayor (el de 2025 fue de 0,93 €/acción).",
     "Visitas al veterinario y precios en EE. UU. en los próximos resultados de Zoetis y Elanco, como termómetro del mercado de mascotas.",
     "Evolución del euro frente al dólar y otras divisas, que en 2025 restó 14,8 M€ de ventas."
+   ]
+  },
+  "US98978V1035": {
+   "nombre": "Zoetis Inc.",
+   "fecha": "2026-12-05",
+   "resumen": "Zoetis es la mayor farmacéutica de salud animal del mundo (medicamentos y vacunas para mascotas y ganado). Tras un 2026 en el que ha perdido ventas en su negocio estrella —perros y gatos en EE. UU.— por la llegada de competidores y genéricos y por dudas de seguridad sobre Librela, cotiza a múltiplos de empresa madura. El debate es si es un bache temporal que el precio ya refleja o el inicio de una pérdida de cuota duradera.",
+   "alcista": [
+    {
+     "titulo": "Márgenes y rentabilidad de primera línea, incluso en un mal año",
+     "texto": "Según Yahoo Finance (05/12/2026), Zoetis tiene un margen operativo del 37,9 % (lo que queda de cada euro vendido tras pagar costes de producción y estructura) y un margen neto del 26,4 %, frente al 29,5 % y 18,5 % de media de las farmacéuticas de EE. UU. según Damodaran (datos de enero de 2026). En el tercer trimestre de 2026 mantuvo un margen bruto ajustado del 71 %, solo 0,3 puntos menos que un año antes, pese a vender menos.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · datos por industria",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      }
+     ]
+    },
+    {
+     "titulo": "Valoración muy por debajo del sector y de su propia historia",
+     "texto": "A 81,5 $ cotiza a un PER esperado de 11,9 veces (precio entre el beneficio por acción previsto para los próximos 12 meses) y a un EV/EBITDA de 10,6 veces (valor de la empresa incluida la deuda, entre el beneficio antes de intereses, impuestos y amortizaciones). La media de las farmacéuticas de EE. UU. de Damodaran es de 24,2 veces y 15,2 veces, y su rival Elanco cotiza a 21 veces beneficios esperados. Tras caer un 34 % en 52 semanas, el precio ya descuenta bastante pesimismo.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · datos por industria",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Ganado, diagnóstico e internacional compensan parte del golpe",
+     "texto": "En el tercer trimestre de 2026 (publicado el 05/11/2026) el negocio de ganado creció un 7 % hasta 797 M$, con acuicultura +23 % y vacuno +6 %, y el negocio internacional subió un 4 %. Diagnóstico creció un 13 % (sobre todo por compras de empresas). Esta diversificación explica que las ventas totales solo cayeran un 1 % (2.391 M$) cuando las mascotas en EE. UU. caían un 8 %.",
+     "fuentes": [
+      {
+       "nombre": "Zoetis · nota de resultados 3T 2026 (SEC, 05/11/2026)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+      },
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      }
+     ]
+    },
+    {
+     "titulo": "La guía dejó de empeorar en noviembre",
+     "texto": "Después de recortar previsiones en mayo y agosto, el 05/11/2026 Zoetis estrechó al alza la guía de ventas de 2026 (9.220–9.320 M$, antes 9.120–9.320 M$) y subió la de beneficio por acción ajustado a 6,25–6,35 $ (antes 6,15–6,25 $). El BPA ajustado del trimestre, 1,75 $, superó el 1,51 $ que esperaba el consenso según Zacks. La dirección dice que con promociones dirigidas ha reducido la pérdida de cuota en dermatología en EE. UU. de 7 a 4 puntos.",
+     "fuentes": [
+      {
+       "nombre": "Zoetis · nota de resultados 3T 2026 (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+      },
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      }
+     ]
+    },
+    {
+     "titulo": "Cartera de nuevos productos y retribución al accionista",
+     "texto": "En octubre de 2026 la FDA aprobó Convenia RTU para perros (a la venta en el 1T 2027), y la empresa espera aprobaciones de un Cytopoint de acción prolongada y de Simparica Duo; Lenivia y Portela (dolor por artrosis) ya se lanzan fuera de EE. UU. Además, recompró 3.240 M$ de acciones en 2025 y 1.190 M$ en el primer semestre de 2026, y paga un dividendo trimestral de 0,53 $ (rentabilidad del 2,7 % con un payout —parte del beneficio que reparte— del 35 %).",
+     "fuentes": [
+      {
+       "nombre": "Zoetis · nota de resultados 3T 2026 (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+      },
+      {
+       "nombre": "sec-api.io (análisis de los informes, 05/11/2026)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El motor del crecimiento, mascotas en EE. UU., está en retroceso",
+     "texto": "Las ventas para perros y gatos en EE. UU. —el negocio más rentable— cayeron un 11 % en el 1T, un 11 % en el 2T y un 8 % en el 3T de 2026 (980 M$). Dermatología (Apoquel y Cytopoint, contra el picor) cayó un 16 % en el trimestre hasta 396 M$. La empresa espera además una caída de ventas de un dígito alto en el 4T respecto al 3T y planifica 2027 sin suponer mejora del consumo ni de la competencia.",
+     "fuentes": [
+      {
+       "nombre": "Zoetis · nota de resultados 3T 2026 (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+      },
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      },
+      {
+       "nombre": "sec-api.io (05/11/2026)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      }
+     ]
+    },
+    {
+     "titulo": "Competencia directa contra sus superventas y genéricos",
+     "texto": "Elanco ha lanzado Zenrelia (rival de Apoquel), Befrena (mismo mecanismo que Cytopoint) y Credelio Quattro (rival de Simparica Trio), y los genéricos de Convenia y Cerenia han restado ventas en EE. UU. Es un riesgo de concentración: los cinco mayores productos de Zoetis supusieron el 42 % de sus ingresos de 2025.",
+     "fuentes": [
+      {
+       "nombre": "sec-api.io (análisis de informes SEC, 05/11/2026)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      },
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      }
+     ]
+    },
+    {
+     "titulo": "Dudas de seguridad sobre Librela y demanda colectiva",
+     "texto": "La propia dirección atribuye parte de la debilidad del dolor por artrosis en EE. UU. a las «percepciones sobre la seguridad de Librela». El 27/05/2026 se presentó en Nueva York una demanda colectiva de accionistas por sus declaraciones sobre la seguridad y la posición competitiva de Librela, Simparica Trio, Apoquel y Cytopoint (compradores entre el 14/01/2025 y el 06/05/2026). El informe anual ya menciona cartas a veterinarios y nuevos efectos secundarios como riesgo.",
+     "fuentes": [
+      {
+       "nombre": "Zacks (llamada de resultados 3T 2026)",
+       "url": "https://zacks.com/stock/news/3026485/zts-q3-earnings-call-highlights-competitive-pressures-and-outlook"
+      },
+      {
+       "nombre": "sec-api.io (05/11/2026)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      }
+     ]
+    },
+    {
+     "titulo": "Previsiones recortadas con fuerza en el año",
+     "texto": "En febrero de 2026 Zoetis esperaba vender 9.825–10.025 M$ y ganar 7,00–7,10 $ por acción ajustado; en noviembre la guía es 9.220–9.320 M$ y 6,25–6,35 $: el punto medio de ventas ha bajado 655 M$ (un 6,6 %). El crecimiento orgánico previsto para 2026 es negativo (−2 % a −1 %). La subida del BPA del 3T (+3 %) se apoya más en recortes de gastos (I+D incluida) y en recompras que en ventas.",
+     "fuentes": [
+      {
+       "nombre": "sec-api.io (evolución de la guía, 05/11/2026)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      },
+      {
+       "nombre": "Zoetis · nota de resultados 3T 2026 (SEC)",
+       "url": "https://www.sec.gov/Archives/edgar/data/0001555280/000155528026000048/exhibit99q32026.htm"
+      }
+     ]
+    },
+    {
+     "titulo": "Más deuda tras años de recompras",
+     "texto": "La deuda total era de unos 9.050 M$ a junio de 2026 (deuda neta de 7.370 M$), con 750 M$ que vencen en 2027 y 1.350 M$ en 2028; en diciembre de 2025 emitió 2.000 M$ en bonos convertibles. Yahoo calcula una deuda/patrimonio de 2,8 veces (el ROE del 58 % está inflado por ese patrimonio pequeño) y una deuda/EBITDA de 2,3 veces, similar al sector pero con menos colchón si siguen bajando las ventas.",
+     "fuentes": [
+      {
+       "nombre": "sec-api.io (deuda y vencimientos)",
+       "url": "https://sec-api.io/insights/zoetis-zts-q3-2026-earnings-sec-filing-analysis-fy2026-revenue-guidance-midpoint-down-655m-since-february-as-us-companion-animal-falls-8"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (05/12/2026)",
+       "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados del 4T 2026 y guía de 2027 (habitualmente a mediados de febrero): si la caída de mascotas en EE. UU. se modera o se acelera.",
+    "Cuota de Apoquel/Cytopoint y Simparica Trio (22,5 % en EE. UU. en el 3T) frente a Zenrelia, Befrena y Credelio Quattro de Elanco.",
+    "Aprobación y lanzamiento de Cytopoint de acción prolongada, Simparica Duo y Convenia RTU (1T 2027).",
+    "Noticias regulatorias sobre la seguridad de Librela y avance de la demanda colectiva presentada en mayo de 2026.",
+    "Consenso de analistas en Yahoo (05/12/2026): mayoría de recomendaciones «mantener» (10 de 16) y precio objetivo medio de 89,7 $ (rango 73–115 $)."
    ]
   }
  }
