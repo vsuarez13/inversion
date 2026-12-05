@@ -480,7 +480,11 @@
       }
       pintarBasica(isin, r);
     } catch (e) {
-      cont.innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">No se pudo consultar</h1><p class="intro">Finnhub no respondió (' + esc(e.message || e) + "). Prueba de nuevo en un momento.</p>";
+      const red = /fetch|network|load failed/i.test(String(e.message || e));
+      cont.innerHTML = '<a class="volver" href="#/">← Volver</a><h1 class="tit">No se pudo consultar</h1><p class="intro">' +
+        (red ? "Tu conexión no llega ahora a Finnhub, el servicio que identifica los ISIN que aún no están en tu base. Suele ser un bloqueo de tu operador (por ejemplo, los de LaLiga en días de partido), no un fallo de la web: con datos del móvil o más tarde debería funcionar."
+             : "Finnhub no respondió (" + esc(e.message || e) + "). Prueba de nuevo en un momento.") + "</p>" +
+        '<p>Mientras tanto, puedes pedir que GitHub cree su ficha (allí no hay bloqueo): ' + '<a class="btn" href="' + esc(urlPeticion(isin, isin)) + '" target="_blank" rel="noopener">Añadir ' + esc(isin) + ' a mi base</a></p><p class="meta">Se abrirá GitHub con la petición escrita: pulsa «Create». En unos minutos tendrás la ficha completa, con su tesis en menos de una hora.</p>';
     }
   }
 
