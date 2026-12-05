@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-04T23:22+00:00",
+ "actualizado": "2026-12-05T14:33+00:00",
  "universo": 2245,
  "destacadas": [
   {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Tesla leaves shareholders in the dark on potential SpaceX merger",
-   "resumen": "Tesla shareholders tuning in Thursday to hear what Elon Musk had to say about a potential SpaceX merger came away very disappointed. Musk didn't say a word about it.",
+   "titulo": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+   "resumen": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html",
-   "fecha": "2026-12-03T22:58+00:00",
-   "tipo": "operacion",
-   "cambio": -3.32,
-   "puntos": 12.98
+   "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+   "fecha": "2026-12-05T00:26+00:00",
+   "tipo": "legal",
+   "cambio": -7.81,
+   "puntos": 13.41
   },
   {
    "empresa": "Samsung Electronics Co., Ltd.",
@@ -30,22 +30,7 @@
    "fecha": "2026-12-04T21:51+00:00",
    "tipo": "operacion",
    "cambio": -6.07,
-   "puntos": 12.94
-  },
-  {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
-   "base": true,
-   "tam": 6,
-   "titulo": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-   "resumen": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html",
-   "fecha": "2026-12-04T22:23+00:00",
-   "tipo": "resultados",
-   "cambio": -7.81,
-   "puntos": 11.76
+   "puntos": 12.3
   },
   {
    "empresa": "Freedom Holding Corp.",
@@ -60,22 +45,22 @@
    "fecha": "2026-12-04T14:22+00:00",
    "tipo": "legal",
    "cambio": -25.4,
-   "puntos": 11.12
+   "puntos": 10.49
   },
   {
-   "empresa": "STMicroelectronics N.V.",
-   "isin": "NL0000226223",
-   "simbolo": "SGM.DE",
+   "empresa": "JPMorgan Chase & Co.",
+   "isin": "US46625H1005",
+   "simbolo": "JPM",
    "base": false,
-   "tam": 5,
-   "titulo": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
-   "resumen": "The European chip maker said that the agreement would expand its semiconductor production capabilities to meet surging demand for artificial-intelligence infrastructure.",
+   "tam": 6,
+   "titulo": "The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another",
+   "resumen": "Four lawyers have stopped working with the accuser, Chirayu Rana, and two witnesses admitted they lied under oath.",
    "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-03T09:22+00:00",
-   "tipo": "operacion",
-   "cambio": 5.65,
-   "puntos": 10.92
+   "url": "https://www.wsj.com/business/the-jpmorgan-sexual-assault-lawsuit-is-having-one-problem-after-another-be2c686e?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-05T10:30+00:00",
+   "tipo": "legal",
+   "cambio": -0.95,
+   "puntos": 9.83
   },
   {
    "empresa": "DocuSign, Inc.",
@@ -90,7 +75,7 @@
    "fecha": "2026-12-04T20:41+00:00",
    "tipo": "resultados",
    "cambio": 15.07,
-   "puntos": 10.39
+   "puntos": 9.75
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -105,7 +90,7 @@
    "fecha": "2026-12-04T12:43+00:00",
    "tipo": "operacion",
    "cambio": -3.03,
-   "puntos": 10.05
+   "puntos": 9.42
   },
   {
    "empresa": "Alimentation Couche-Tard Inc.",
@@ -120,7 +105,7 @@
    "fecha": "2026-12-04T17:36+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 9.26
+   "puntos": 8.63
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -134,8 +119,23 @@
    "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html",
    "fecha": "2026-12-04T17:31+00:00",
    "tipo": "aviso",
-   "cambio": -1.94,
-   "puntos": 9.25
+   "cambio": null,
+   "puntos": 8.62
+  },
+  {
+   "empresa": "STMicroelectronics N.V.",
+   "isin": "NL0000226223",
+   "simbolo": "SGM.DE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
+   "resumen": "The European chip maker said that the agreement would expand its semiconductor production capabilities to meet surging demand for artificial-intelligence infrastructure.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-03T09:22+00:00",
+   "tipo": "operacion",
+   "cambio": null,
+   "puntos": 8.28
   },
   {
    "empresa": "Safran SA",
@@ -149,23 +149,8 @@
    "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-03T07:28+00:00",
    "tipo": "operacion",
-   "cambio": 1.95,
-   "puntos": 8.84
-  },
-  {
-   "empresa": "Ford Motor Company",
-   "isin": "US3453708600",
-   "simbolo": "F",
-   "base": false,
-   "tam": 5,
-   "titulo": "Ford Stock Jumps. It Can Be a 2027 Winner, Says Morgan Stanley.",
-   "resumen": "Morgan Stanley analyst Andrew Percoco has published his 2027 automotive outlook. He upgraded Ford stock to Buy from Hold.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/ford-stock-general-motors-autos-50ee9fc3?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T16:22+00:00",
-   "tipo": "operacion",
-   "cambio": 5.83,
-   "puntos": 8.81
+   "cambio": -1.34,
+   "puntos": 8.2
   },
   {
    "empresa": "Cintas Corporation",
@@ -180,7 +165,7 @@
    "fecha": "2026-12-02T22:15+00:00",
    "tipo": "operacion",
    "cambio": 1.83,
-   "puntos": 8.45
+   "puntos": 7.82
   },
   {
    "empresa": "CoreWeave Inc.",
@@ -195,7 +180,7 @@
    "fecha": "2026-12-04T21:29+00:00",
    "tipo": "movimiento",
    "cambio": -12.23,
-   "puntos": 8.42
+   "puntos": 7.79
   },
   {
    "empresa": "Rheinmetall AG",
@@ -209,8 +194,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/rheinmetall-bull-bear-valuation-split-131402269.html",
    "fecha": "2026-12-03T13:14+00:00",
    "tipo": "operacion",
-   "cambio": -0.48,
-   "puntos": 8.08
+   "cambio": 4.55,
+   "puntos": 7.44
   },
   {
    "empresa": "SK hynix Inc.",
@@ -219,43 +204,13 @@
    "base": false,
    "tam": 6,
    "titulo": "SK Hynix drops plans for $45 billion chip factory in New York",
-   "resumen": "By Karen Freifeld and Hyunjoo Jin NEW YORK/SEOUL, Dec 4 (Reuters) - South Korean chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in upstate New York, state",
+   "resumen": "NEW YORK/SEOUL, Dec 4 (Reuters) - South Korean chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in upstate New York, state officials said on Friday, after the company struggled to win Washington's approval to ship US equipment to expand its factory ‌in China. Solidigm, the US subsidiary, had made building the ",
    "medio": "Reuters",
    "url": "https://finance.yahoo.com/technology/articles/sk-hynix-drops-plans-45-231830288.html",
    "fecha": "2026-12-04T23:18+00:00",
    "tipo": "movimiento",
    "cambio": -6.28,
-   "puntos": 8.0
-  },
-  {
-   "empresa": "Gold Fields Limited",
-   "isin": "US38059T1060",
-   "simbolo": "GFI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
-   "resumen": "Gold Fields sweetened its offer to buy Northern Star Resources by hiking the cash component of the deal, valuing the Australian miner at $25.23 billion.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-02T09:08+00:00",
-   "tipo": "operacion",
-   "cambio": 1.51,
-   "puntos": 7.91
-  },
-  {
-   "empresa": "The Cooper Companies, Inc.",
-   "isin": "US2166485019",
-   "simbolo": "COO",
-   "base": false,
-   "tam": 5,
-   "titulo": "The Cooper Companies: Fiscal Q4 Earnings Snapshot",
-   "resumen": "(AP) — The Cooper Companies (COO) on Thursday reported fiscal fourth-quarter profit of $110.On a per-share basis, the San Ramon, California-based company said it had net income of 58 cents.",
-   "medio": "Associated Press",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cooper-companies-fiscal-q4-earnings-213954767.html",
-   "fecha": "2026-12-03T21:39+00:00",
-   "tipo": "resultados",
-   "cambio": 5.68,
-   "puntos": 7.43
+   "puntos": 7.36
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -270,7 +225,7 @@
    "fecha": "2026-12-04T16:13+00:00",
    "tipo": "rating",
    "cambio": -6.68,
-   "puntos": 7.2
+   "puntos": 6.57
   },
   {
    "empresa": "Marathon Petroleum Corporation",
@@ -285,22 +240,22 @@
    "fecha": "2026-12-02T15:34+00:00",
    "tipo": "operacion",
    "cambio": 0.11,
-   "puntos": 7.17
+   "puntos": 6.54
   },
   {
-   "empresa": "DoorDash, Inc.",
-   "isin": "US25809K1051",
-   "simbolo": "DASH",
+   "empresa": "Super Micro Computer, Inc.",
+   "isin": "US86800U1043",
+   "simbolo": "SMCI",
    "base": false,
    "tam": 5,
-   "titulo": "DoorDash-Instacart deal appears illegal, top Senate Democrats tell DOJ  ",
-   "resumen": "Dec 3 (Reuters) - DoorDash's proposed $17 billion acquisition of Instacart appears ‌to violate US antitrust law, four ‌Democratic US senators said in a letter seen by ​Reuters, urging the Department of Justice to probe the deal.",
-   "medio": "Reuters",
-   "url": "https://finance.yahoo.com/small-business/articles/doordash-instacart-deal-appears-illegal-205653515.html",
-   "fecha": "2026-12-03T20:56+00:00",
-   "tipo": "operacion",
-   "cambio": -1.8,
-   "puntos": 7.0
+   "titulo": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
+   "resumen": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond the CEO’s relationship with former Megaspeed executive Alice Huang.",
+   "medio": "Fortune",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html",
+   "fecha": "2026-12-05T00:45+00:00",
+   "tipo": "legal",
+   "cambio": -5.4,
+   "puntos": 6.32
   },
   {
    "empresa": "MiniMax Group Inc",
@@ -315,7 +270,22 @@
    "fecha": "2026-12-04T04:01+00:00",
    "tipo": "movimiento",
    "cambio": 17.19,
-   "puntos": 6.69
+   "puntos": 6.06
+  },
+  {
+   "empresa": "Bank of America Corporation",
+   "isin": "US0605051046",
+   "simbolo": "BAC",
+   "base": false,
+   "tam": 6,
+   "titulo": "Bank of America Investors Privately Question CEO’s Future",
+   "resumen": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-05T11:56+00:00",
+   "tipo": "noticia",
+   "cambio": -1.45,
+   "puntos": 5.89
   },
   {
    "empresa": "Samsara Inc.",
@@ -330,7 +300,22 @@
    "fecha": "2026-12-03T22:24+00:00",
    "tipo": "previsiones",
    "cambio": 2.87,
-   "puntos": 6.46
+   "puntos": 5.83
+  },
+  {
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
+   "base": false,
+   "tam": 6,
+   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
+   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-05T13:00+00:00",
+   "tipo": "resultados",
+   "cambio": -1.59,
+   "puntos": 5.73
   },
   {
    "empresa": "Arm Holdings plc",
@@ -345,7 +330,7 @@
    "fecha": "2026-12-03T19:02+00:00",
    "tipo": "movimiento",
    "cambio": -10.15,
-   "puntos": 6.32
+   "puntos": 5.69
   },
   {
    "empresa": "Guidewire Software, Inc.",
@@ -360,7 +345,7 @@
    "fecha": "2026-12-03T22:14+00:00",
    "tipo": "resultados",
    "cambio": -7.95,
-   "puntos": 6.25
+   "puntos": 5.62
   },
   {
    "empresa": "Bank of Montreal",
@@ -375,22 +360,7 @@
    "fecha": "2026-12-03T12:47+00:00",
    "tipo": "dividendo",
    "cambio": -0.73,
-   "puntos": 6.06
-  },
-  {
-   "empresa": "Halliburton Company",
-   "isin": "US4062161017",
-   "simbolo": "HAL",
-   "base": false,
-   "tam": 5,
-   "titulo": "Halliburton Names Shannon Slocum to Succeed Jeff Miller as President, CEO",
-   "resumen": "Halliburton said Slocum, currently executive vice president and chief operating officer, will become president and chief operating officer on Jan. 1 and succeed Miller as chief executive of the Houston company on Feb. 10.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/c-suite/halliburton-names-shannon-slocum-to-succeed-jeff-miller-as-president-ceo-8f30878e?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-02T11:57+00:00",
-   "tipo": "directivo",
-   "cambio": 0.29,
-   "puntos": 6.02
+   "puntos": 5.42
   },
   {
    "empresa": "National Bank of Canada",
@@ -405,7 +375,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "resultados",
    "cambio": 2.41,
-   "puntos": 6.02
+   "puntos": 5.39
   },
   {
    "empresa": "Quanta Services, Inc.",
@@ -420,22 +390,22 @@
    "fecha": "2026-12-04T20:42+00:00",
    "tipo": "operacion",
    "cambio": -3.74,
-   "puntos": 5.99
+   "puntos": 5.35
   },
   {
-   "empresa": "Intesa Sanpaolo S.p.A.",
-   "isin": "IT0000072618",
-   "simbolo": "ISP.MI",
+   "empresa": "DoorDash, Inc.",
+   "isin": "US25809K1051",
+   "simbolo": "DASH",
    "base": false,
    "tam": 5,
-   "titulo": "Italian antitrust clears Intesa Sanpaolo's takeover of Monte dei Paschi with strict conditions",
-   "resumen": "Intesa Sanpaolo will have to sell numerous MPS bank branches to third parties and adopt detailed measures to preserve Generali's competitive autonomy and prevent the flow of commercially sensitive information between the two groups.View on euronews",
-   "medio": "Euronews",
-   "url": "https://www.euronews.com/2026/12/02/italian-antitrust-clears-intesa-sanpaolos-takeover-of-monte-dei-paschi-with-strict-conditi",
-   "fecha": "2026-12-02T10:38+00:00",
-   "tipo": "operacion",
-   "cambio": -1.61,
-   "puntos": 5.97
+   "titulo": "DoorDash Says AI Was Used in November Data Breach; Launches Probe",
+   "resumen": "DoorDash (DASH) found out last month that \"unauthorized actors\" used artificial intelligence tools t",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/technology/ai/articles/doordash-says-ai-used-november-100044583.html",
+   "fecha": "2026-12-04T10:00+00:00",
+   "tipo": "legal",
+   "cambio": -1.8,
+   "puntos": 5.31
   },
   {
    "empresa": "Lululemon Athletica Inc.",
@@ -450,7 +420,37 @@
    "fecha": "2026-12-04T10:00+00:00",
    "tipo": "resultados",
    "cambio": -0.56,
-   "puntos": 5.94
+   "puntos": 5.31
+  },
+  {
+   "empresa": "LPP S.A. Inhaber-Aktien ZY 2",
+   "isin": "PLLPP0000011",
+   "simbolo": "1RY.F",
+   "base": false,
+   "tam": 5,
+   "titulo": "LPP shares jump 8% after record third-quarter revenue and profit",
+   "resumen": "Investing.com -- Shares in Polish fashion retailer LPP jumped more than 8% a day after the company reported record third-quarter revenue of 7.4 billion zlotys, up 21% year on year, driven by strong demand for its autumn collections and growth in like-for-like store and online sales.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lpp-shares-jump-8-record-085232296.html",
+   "fecha": "2026-12-04T08:52+00:00",
+   "tipo": "resultados",
+   "cambio": -2.27,
+   "puntos": 5.26
+  },
+  {
+   "empresa": "National Bank of Canada Preferred Shares (NA.PR.C)",
+   "isin": "CA6330672289",
+   "simbolo": "NA-PC.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "National Bank Profit Beats as Lender Eyes 18.5% Return Target",
+   "resumen": "National Bank of Canada reported better-than-expected fiscal fourth-quarter profit as the lender said it’s aiming for a return on equity toward the high-end of its outlook range.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/national-bank-profit-beats-lender-110758975.html",
+   "fecha": "2026-12-04T11:07+00:00",
+   "tipo": "resultados",
+   "cambio": 0.55,
+   "puntos": 5.16
   }
  ],
  "movimientos": [
@@ -553,18 +553,25 @@
  ],
  "generales": [
   {
+   "titulo": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+   "resumen": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+   "fecha": "2026-12-05T09:10+00:00"
+  },
+  {
+   "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+   "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "fecha": "2026-12-05T07:49+00:00"
+  },
+  {
    "titulo": "CFTC finalizes rules for reviewing prediction-market event contracts",
    "resumen": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
    "fecha": "2026-12-04T20:42+00:00"
-  },
-  {
-   "titulo": "Oil falls after US employment declines, crude inventories build",
-   "resumen": "Oil falls after US employment declines, crude inventories build  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
-   "fecha": "2026-12-04T20:16+00:00"
   },
   {
    "titulo": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
@@ -614,13 +621,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html",
    "fecha": "2026-12-04T14:20+00:00"
-  },
-  {
-   "titulo": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say",
-   "resumen": "EXCLUSIVE: Chinese AI firms halt IPO plans after Shanghai party chief's downfall, sources say  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFh6MVpqTWs3T19nWS1tUjV3TzQxdWN6WDJCTExWWG5UUzkxdDdVR2dZV2Z3NzZfZ082SnRmUXJ0ZndXNHRVXzRYdkNUZExZODhWdFd4dGl1WUZ1VnhmT3h3RXNBYVVGSDNaLTVYMEtlanVXaVB4YmUzaGFzTFBacUY1d3dVeGhsVGd6andfZS1IdTJRTVRjd1VnRTVVem9kWWtodzVTV2NIODIyOHVTV1J5NFhfMzNfckg3NVdORVJZUTd0TWZN?oc=5",
-   "fecha": "2026-12-04T10:50+00:00"
   }
  ],
  "fuentes": {
