@@ -51,12 +51,14 @@ jobs:
         run: |
           python scripts/actualizar_precios.py
           python scripts/cartera.py calcular || true
+          python scripts/mapas.py || true   # mapas de calor (también fines de semana); solo van a la rama vivo
 
       - name: Guardar cambios
         run: |
           git config user.name "datos-bot"
           git config user.email "datos-bot@users.noreply.github.com"
           GH_TOKEN=${{ secrets.GITHUB_TOKEN }} bash scripts/publicar_vivo.sh || true
+          rm -f data/mapas.json
           git add data
           # los precios van a la rama «vivo»; en main solo se guarda una copia al día (y en las peticiones), para no hacer crecer el repositorio
           if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" != "21" ]; then git reset -q -- data/precios; fi
