@@ -59,13 +59,50 @@ def buscar_simbolo(isin):
     # si el ISIN tiene ficha de fondo (valor liquidativo), se usa esa y no una cotización en una bolsa alemana
     fondos = [q for q in acciones if q.get("quoteType") == "MUTUALFUND"]
     if fondos and all(q.get("quoteType") in ("MUTUALFUND", "ETF") for q in acciones) and not any(q.get("quoteType") == "ETF" and not re.search(r"\.(MU|DU|BE|HM|HA|SG|F|DE)$", q["symbol"]) for q in acciones):
-        return fondos[0]["symbol"], fondos[0]
+        f0 = fondos[0]
+        # A veces Yahoo solo devuelve una pseudo-ficha «<ISIN>.SG» sin histórico (le pasó al ETF WisdomTree Quantum Computing):
+        # entonces se busca el ETF por su nombre en una bolsa en euros (Xetra, Milán, París, Ámsterdam) o en Londres.
+        if f0["symbol"].upper().startswith(isin) and isin[:2] in ("IE", "LU"):
+            alt = etf_por_nombre(f0.get("longname") or f0.get("shortname") or "")
+            if alt:
+                return alt["symbol"], alt
+        return f0["symbol"], f0
     if pais == "US":
         elegido = next((q for q in acciones if "." not in q["symbol"]), None)
     elif suf:
         elegido = next((q for q in acciones if q["symbol"].endswith("." + suf)), None)
     elegido = elegido or acciones[0]
     return elegido["symbol"], elegido
+
+
+def etf_por_nombre(nombre):
+    """Cotización del ETF con más histórico entre sus bolsas, buscando por nombre (preferencia: euros)."""
+    nombre = re.sub(r"\s+(UC|UCITS.*)$", "", nombre.strip(), flags=re.I)
+    if len(nombre) < 6:
+        return None
+    try:
+        res = yf.Search(nombre + " UCITS ETF", max_results=20).quotes or []
+    except Exception:
+        return None
+    clave = nombre.lower()[:20]
+    cands = [q for q in res if q.get("quoteType") == "ETF" and clave in (q.get("longname") or q.get("shortname") or "").lower()]
+    for suf in ("DE", "MI", "PA", "AS", "L", "SW"):
+        for q in cands:
+            if q["symbol"].endswith("." + suf):
+                try:
+                    if len(yf.Ticker(q["symbol"]).history(period="1mo")) > 5:
+                        return q
+                except Exception:
+                    pass
+    return None
+
+
+def conservar_notas(nueva, vieja):
+    """Al renovar una ficha automática se mantienen las notas añadidas en la revisión semanal (las que no son el texto fijo del bot)."""
+    extra = [n for n in (vieja or {}).get("notas", []) if not n.startswith("Ficha automática")]
+    if extra:
+        nueva["notas"] = (nueva.get("notas") or []) + [n for n in extra if n not in (nueva.get("notas") or [])]
+    return nueva
 
 
 INDICES = [("ibex", "ibex35"), ("s&p 500", "sp500"), ("s&p500", "sp500"), ("nasdaq", "nasdaq100"), ("stoxx 50", "eurostoxx50"),
@@ -265,7 +302,7 @@ def main():
     if isin in base:  # petición de actualizar una ficha revisada: solo se refrescan precio y ratios no revisados
         open(res, "w").write(f"{isin} es una ficha revisada; la actualizo en la próxima revisión manual.")
         return
-    auto["empresas"][isin] = f
+    auto["empresas"][isin] = conservar_notas(f, auto["empresas"].get(isin))
     json.dump(auto, open(ruta_auto, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(res, "w").write(f"Ficha automática creada para {f['nombre']} ({sym}). En unos minutos estará en la web con su gráfico.")
 

@@ -340,7 +340,7 @@ FORZAR = os.environ.get("FORZAR") == "1"   # botón «Actualizar todo» de la we
 def refrescar_fichas():
     """Renueva cada día (o al pulsar «Actualizar todo») los ratios de las fichas automáticas."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from anadir_empresa import ficha
+    from anadir_empresa import ficha, conservar_notas
     ruta = os.path.join(DATOS, "empresas_auto.json")
     auto = leer("empresas_auto.json", {"empresas": {}})
     hoy, hechas = datetime.now(timezone.utc).date(), []
@@ -349,7 +349,7 @@ def refrescar_fichas():
         if not FORZAR and f0 and f0 >= hoy.isoformat():   # una vez al día, como la tabla de Yahoo
             continue
         try:
-            n = ficha(isin, e["yahoo"])
+            n = conservar_notas(ficha(isin, e["yahoo"]), e)
             if e.get("composicion") and not n.get("composicion"):
                 n["composicion"] = e["composicion"]
             auto["empresas"][isin] = n
