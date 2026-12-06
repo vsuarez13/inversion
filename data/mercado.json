@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:44+00:00",
+ "actualizado": "2026-12-06T14:33+00:00",
  "universo": 2245,
  "destacadas": [
   {
@@ -8,29 +8,14 @@
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
-   "resumen": "House lawmakers say the Nvidia CEO showed \"willful blindness\" to his role in national security.",
+   "titulo": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+   "resumen": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
-   "fecha": "2026-12-05T00:26+00:00",
-   "tipo": "legal",
+   "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
+   "fecha": "2026-12-06T11:08+00:00",
+   "tipo": "resultados",
    "cambio": -7.81,
-   "puntos": 13.07
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Modexus shares surge on rumored $15b takeover by Samsung",
-   "resumen": "Investing.com -- Shares of Modexus Solutions surged more than 62% in after-hours trading Friday after Bloomberg reported that Samsung Electronics is in advanced talks to acquire the cooling-systems maker for approximately $15 billion.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/modexus-shares-surge-rumored-15b-215158770.html",
-   "fecha": "2026-12-04T21:51+00:00",
-   "tipo": "operacion",
-   "cambio": -6.07,
-   "puntos": 11.96
+   "puntos": 12.86
   },
   {
    "empresa": "Freedom Holding Corp.",
@@ -45,7 +30,7 @@
    "fecha": "2026-12-04T14:22+00:00",
    "tipo": "legal",
    "cambio": -25.4,
-   "puntos": 10.15
+   "puntos": 9.49
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -60,7 +45,7 @@
    "fecha": "2026-12-05T10:30+00:00",
    "tipo": "legal",
    "cambio": -0.95,
-   "puntos": 9.49
+   "puntos": 8.83
   },
   {
    "empresa": "DocuSign, Inc.",
@@ -75,7 +60,7 @@
    "fecha": "2026-12-04T20:41+00:00",
    "tipo": "resultados",
    "cambio": 15.07,
-   "puntos": 9.41
+   "puntos": 8.75
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -90,7 +75,7 @@
    "fecha": "2026-12-04T12:43+00:00",
    "tipo": "operacion",
    "cambio": -3.03,
-   "puntos": 9.08
+   "puntos": 8.42
   },
   {
    "empresa": "Alimentation Couche-Tard Inc.",
@@ -105,7 +90,7 @@
    "fecha": "2026-12-04T17:36+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 8.29
+   "puntos": 7.63
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -120,67 +105,7 @@
    "fecha": "2026-12-04T17:31+00:00",
    "tipo": "aviso",
    "cambio": null,
-   "puntos": 8.28
-  },
-  {
-   "empresa": "STMicroelectronics N.V.",
-   "isin": "NL0000226223",
-   "simbolo": "SGM.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand",
-   "resumen": "The European chip maker said that the agreement would expand its semiconductor production capabilities to meet surging demand for artificial-intelligence infrastructure.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-03T09:22+00:00",
-   "tipo": "operacion",
-   "cambio": -4.15,
-   "puntos": 7.94
-  },
-  {
-   "empresa": "Safran SA",
-   "isin": "FR0000073272",
-   "simbolo": "SAF.PA",
-   "base": false,
-   "tam": 5,
-   "titulo": "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle Maker Theon",
-   "resumen": "The French aerospace company said that it will pay $50.95 a share in cash for the 70.1% stake held by Theon Founder and CEO Christian Hadjiminas through holding companies.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/deals/safran-agrees-to-4-billion-deal-to-buy-night-vision-goggle-maker-theon-40798522?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-03T07:28+00:00",
-   "tipo": "operacion",
-   "cambio": -1.34,
-   "puntos": 7.86
-  },
-  {
-   "empresa": "CoreWeave Inc.",
-   "isin": "US21873S1087",
-   "simbolo": "CRWV",
-   "base": false,
-   "tam": 5,
-   "titulo": "Stocks to Watch Recap: Nvidia, CoreWeave, Strategy",
-   "resumen": "↘️ Nvidia (NVDA): The chip designer's stock fell 7.8% after WSJ's report of slowing growth at key customer OpenAI and continued fallout from CEO Jensen Huang's congressional grilling.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026/card/stocks-to-watch-nvidia-sandisk-coreweave-strategy-2yYNOrMOyITZc8bOfuPj?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T21:29+00:00",
-   "tipo": "movimiento",
-   "cambio": -12.23,
-   "puntos": 7.45
-  },
-  {
-   "empresa": "Rheinmetall AG",
-   "isin": "DE0007030009",
-   "simbolo": "RHM.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Rheinmetall bull-bear valuation split: Is it now time to buy this stock?",
-   "resumen": "Investing.com --We are breaking down the Citi’s central valuation case on Rheinmetall stock. Citi’s framework implies:",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rheinmetall-bull-bear-valuation-split-131402269.html",
-   "fecha": "2026-12-03T13:14+00:00",
-   "tipo": "operacion",
-   "cambio": 4.55,
-   "puntos": 7.1
+   "puntos": 7.62
   },
   {
    "empresa": "SK hynix Inc.",
@@ -195,7 +120,22 @@
    "fecha": "2026-12-04T23:18+00:00",
    "tipo": "movimiento",
    "cambio": -6.28,
-   "puntos": 7.02
+   "puntos": 6.36
+  },
+  {
+   "empresa": "HSBC Holdings Plc",
+   "isin": "GB0005405286",
+   "simbolo": "HSBA.L",
+   "base": false,
+   "tam": 6,
+   "titulo": "These 4 drivers will support European stocks in 2027: HSBC",
+   "resumen": "Investing.com -- European stocks could rally approximately 18% in 2027, according to HSBC, which identified four key drivers supporting valuations and corporate earnings growth.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/4-drivers-support-european-stocks-002847982.html",
+   "fecha": "2026-12-06T00:28+00:00",
+   "tipo": "resultados",
+   "cambio": -1.07,
+   "puntos": 6.21
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -210,22 +150,37 @@
    "fecha": "2026-12-04T16:13+00:00",
    "tipo": "rating",
    "cambio": -6.68,
-   "puntos": 6.23
+   "puntos": 5.57
   },
   {
-   "empresa": "Super Micro Computer, Inc.",
-   "isin": "US86800U1043",
-   "simbolo": "SMCI",
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
+   "resumen": "Modexus makes cooling systems for hyperscalers.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-04T22:41+00:00",
+   "tipo": "movimiento",
+   "cambio": -6.07,
+   "puntos": 5.34
+  },
+  {
+   "empresa": "Ulta Beauty Inc.",
+   "isin": "US90384S3031",
+   "simbolo": "ULTA",
    "base": false,
    "tam": 5,
-   "titulo": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
-   "resumen": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond the CEO’s relationship with former Megaspeed executive Alice Huang.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html",
-   "fecha": "2026-12-05T00:45+00:00",
-   "tipo": "legal",
-   "cambio": -5.4,
-   "puntos": 5.98
+   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
+   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-05T13:00+00:00",
+   "tipo": "resultados",
+   "cambio": 5.88,
+   "puntos": 5.23
   },
   {
    "empresa": "MiniMax Group Inc",
@@ -240,7 +195,7 @@
    "fecha": "2026-12-04T04:01+00:00",
    "tipo": "movimiento",
    "cambio": 17.19,
-   "puntos": 5.72
+   "puntos": 5.06
   },
   {
    "empresa": "Bank of America Corporation",
@@ -255,7 +210,7 @@
    "fecha": "2026-12-05T11:56+00:00",
    "tipo": "noticia",
    "cambio": -1.45,
-   "puntos": 5.55
+   "puntos": 4.89
   },
   {
    "empresa": "Samsara Inc.",
@@ -270,37 +225,7 @@
    "fecha": "2026-12-03T22:24+00:00",
    "tipo": "previsiones",
    "cambio": 2.87,
-   "puntos": 5.49
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
-   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-05T13:00+00:00",
-   "tipo": "resultados",
-   "cambio": -1.59,
-   "puntos": 5.39
-  },
-  {
-   "empresa": "Bank of Montreal",
-   "isin": "CA0636711016",
-   "simbolo": "BMO.TO",
-   "base": false,
-   "tam": 5,
-   "titulo": "Royal Bank of Canada Raises Dividend as Profit Rises, Capital Remains Strong",
-   "resumen": "Royal Bank of Canada joined several of the country’s other big banks in lifting its dividend payout as capital levels remained strong and earnings continued to climb in the latest quarter.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/finance/banking/royal-bank-of-canada-raises-dividend-as-profit-rises-capital-remains-strong-2d7bbf3a?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-03T12:47+00:00",
-   "tipo": "dividendo",
-   "cambio": -0.73,
-   "puntos": 5.08
+   "puntos": 4.83
   },
   {
    "empresa": "National Bank of Canada",
@@ -315,7 +240,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "resultados",
    "cambio": 2.41,
-   "puntos": 5.05
+   "puntos": 4.39
   },
   {
    "empresa": "Quanta Services, Inc.",
@@ -329,23 +254,8 @@
    "url": "https://www.investors.com/news/quanta-services-tutor-perini-sky-harbour-api-group-ai-data-centers/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-04T20:42+00:00",
    "tipo": "operacion",
-   "cambio": -3.74,
-   "puntos": 5.01
-  },
-  {
-   "empresa": "DoorDash, Inc.",
-   "isin": "US25809K1051",
-   "simbolo": "DASH",
-   "base": false,
-   "tam": 5,
-   "titulo": "DoorDash Says AI Was Used in November Data Breach; Launches Probe",
-   "resumen": "DoorDash (DASH) found out last month that \"unauthorized actors\" used artificial intelligence tools t",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/ai/articles/doordash-says-ai-used-november-100044583.html",
-   "fecha": "2026-12-04T10:00+00:00",
-   "tipo": "legal",
-   "cambio": -1.8,
-   "puntos": 4.97
+   "cambio": null,
+   "puntos": 4.36
   },
   {
    "empresa": "Lululemon Athletica Inc.",
@@ -360,22 +270,7 @@
    "fecha": "2026-12-04T10:00+00:00",
    "tipo": "resultados",
    "cambio": -0.56,
-   "puntos": 4.97
-  },
-  {
-   "empresa": "Swiss Re AG",
-   "isin": "CH0126881561",
-   "simbolo": "SREN.SW",
-   "base": false,
-   "tam": 5,
-   "titulo": "Swiss Re Shares Fall After Profit Outlook Disappoints",
-   "resumen": "The Zurich-based reinsurer’s shares fell after it set a net profit target for next year that was weaker than analysts anticipated.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/earnings/swiss-re-expects-profit-to-fall-next-year-on-pricing-pressures-e981bc25?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T09:22+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.77,
-   "puntos": 4.94
+   "puntos": 4.31
   },
   {
    "empresa": "LPP S.A. Inhaber-Aktien ZY 2",
@@ -390,7 +285,7 @@
    "fecha": "2026-12-04T08:52+00:00",
    "tipo": "resultados",
    "cambio": -2.27,
-   "puntos": 4.92
+   "puntos": 4.26
   },
   {
    "empresa": "National Bank of Canada Preferred Shares (NA.PR.C)",
@@ -405,7 +300,7 @@
    "fecha": "2026-12-04T11:07+00:00",
    "tipo": "resultados",
    "cambio": 0.55,
-   "puntos": 4.82
+   "puntos": 4.16
   },
   {
    "empresa": "Carvana Co.",
@@ -420,7 +315,7 @@
    "fecha": "2026-12-04T22:13+00:00",
    "tipo": "rating",
    "cambio": 3.01,
-   "puntos": 4.48
+   "puntos": 3.82
   },
   {
    "empresa": "Fortinet, Inc.",
@@ -435,22 +330,127 @@
    "fecha": "2026-12-04T22:04+00:00",
    "tipo": "movimiento",
    "cambio": 8.31,
-   "puntos": 4.47
+   "puntos": 3.81
   },
   {
-   "empresa": "Northern Star Resources Limited",
-   "isin": "AU000000NST8",
-   "simbolo": "NST.AX",
+   "empresa": "Bunge Limited",
+   "isin": "CH1300646267",
+   "simbolo": "Q23.DE",
    "base": false,
    "tam": 5,
-   "titulo": "Northern Star jumps to near three-week high after revised Gold Fields offer",
-   "resumen": "Investing.com -- Northern Star Resources shares climbed to their highest level since November 13 on Thursday after the Australian gold miner disclosed that it was still assessing a revised takeover proposal from South Africa’s Gold Fields and had yet to form a view on whether to engage with the bidder.",
+   "titulo": "Bunge to wind down sugar-trading unit to focus on core grains, Bloomberg reports",
+   "resumen": "Investing.com -- Bunge Global SA (NYSE:BG) is winding down its sugar-trading operations, accelerating a broader strategic retreat from a commodity that has weighed on earnings amid depressed prices and muted demand. The St. Louis-based agribusiness giant plans to shutter the desk in the coming months, according to a Friday report from Bloomberg cit",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-jumps-near-three-053237395.html",
-   "fecha": "2026-12-03T05:32+00:00",
-   "tipo": "operacion",
-   "cambio": 1.61,
-   "puntos": 4.38
+   "url": "https://finance.yahoo.com/markets/commodities/articles/bunge-wind-down-sugar-trading-211319401.html",
+   "fecha": "2026-12-04T21:13+00:00",
+   "tipo": "resultados",
+   "cambio": 0.24,
+   "puntos": 3.58
+  },
+  {
+   "empresa": "The Toronto-Dominion Bank",
+   "isin": "CA8911605092",
+   "simbolo": "TD.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Toronto-Dominion Bank's Higher Cost-Savings Target Boosts Earnings Outlook, RBC Says",
+   "resumen": "Toronto-Dominion Bank (TD) could see stronger earnings through 2029 as higher structural cost saving",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/toronto-dominion-bank-apos-higher-161012496.html",
+   "fecha": "2026-12-04T16:10+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 3.57
+  },
+  {
+   "empresa": "National Bank of Canada Preferred Shares (NA.PR.E)",
+   "isin": "CA6330671943",
+   "simbolo": "NA-PE.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Update: National Bank of Canada Reports Higher Q4 Adjusted EPS, Revenue; Raises Dividend by 8%",
+   "resumen": "(Updates with banking segment results and increased dividend from third paragraph.) National Bank",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/national-bank-canada-reports-higher-115628952.html",
+   "fecha": "2026-12-04T11:56+00:00",
+   "tipo": "dividendo",
+   "cambio": 0.36,
+   "puntos": 3.39
+  },
+  {
+   "empresa": "Truist Financial Corporation",
+   "isin": "US89832Q1094",
+   "simbolo": "TFC",
+   "base": false,
+   "tam": 5,
+   "titulo": "UiPath Growth Trajectory Uncertain Despite Upbeat Quarterly Results, Truist Says",
+   "resumen": "UiPath's (PATH) growth trajectory faces uncertainty despite better-than-expected fiscal third-quarte",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/technology/articles/uipath-growth-trajectory-uncertain-despite-113918862.html",
+   "fecha": "2026-12-04T11:39+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 3.38
+  },
+  {
+   "empresa": "Super Micro Computer, Inc.",
+   "isin": "US86800U1043",
+   "simbolo": "SMCI",
+   "base": false,
+   "tam": 5,
+   "titulo": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
+   "resumen": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond the CEO’s relationship with former Megaspeed executive Alice Huang.",
+   "medio": "Fortune",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html",
+   "fecha": "2026-12-05T00:45+00:00",
+   "tipo": "legal",
+   "cambio": null,
+   "puntos": 3.32
+  },
+  {
+   "empresa": "Insmed Incorporated",
+   "isin": "US4576693075",
+   "simbolo": "INSM",
+   "base": false,
+   "tam": 5,
+   "titulo": "Berenberg downgrades Sanofi to Hold as Insmed deal poses near-term execution risks",
+   "resumen": "Investing.com -- Berenberg downgraded Sanofi SA (EPA:SASY) to \"hold\" from \"buy\", saying the pharmaceutical group must demonstrate progress in its research and development turnaround and successfully integrate its recently acquired Insmed business before investors can fully assess the deal's contribution to long-term growth.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/healthcare/articles/berenberg-downgrades-sanofi-hold-insmed-084056899.html",
+   "fecha": "2026-12-04T08:40+00:00",
+   "tipo": "rating",
+   "cambio": 0.0,
+   "puntos": 3.25
+  },
+  {
+   "empresa": "Carlsberg A/S",
+   "isin": "DK0010181759",
+   "simbolo": "CARL-B.CO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Citi names Carlsberg, Diageo and BAT as top beverage stocks for 2027",
+   "resumen": "Investing.com -- Citi named Carlsberg, Diageo and British American Tobacco among its top stock picks in European beverages and tobacco for 2027, favouring beer for its stronger earnings visibility and emerging-market exposure while identifying opportunities in spirits and tobacco through improving execution, cost savings and shareholder returns.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-names-carlsberg-diageo-bat-100152371.html",
+   "fecha": "2026-12-04T10:01+00:00",
+   "tipo": "resultados",
+   "cambio": 1.47,
+   "puntos": 3.11
+  },
+  {
+   "empresa": "The Cooper Companies, Inc.",
+   "isin": "US2166485019",
+   "simbolo": "COO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
+   "resumen": "The company has had a zig-zag experience after being named a Barron’s stock pick in August.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/cooper-cos-earnings-stock-price-54da3781?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-04T00:15+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.68,
+   "puntos": 2.9
   }
  ],
  "movimientos": [
@@ -560,18 +560,25 @@
    "fecha": "2026-12-05T19:16+00:00"
   },
   {
-   "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-   "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-   "fecha": "2026-12-05T15:23+00:00"
-  },
-  {
    "titulo": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
    "resumen": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
    "fecha": "2026-12-05T09:10+00:00"
+  },
+  {
+   "titulo": "Nvidia slides after OpenAI fears, slow 10-Q add to anxiety",
+   "resumen": "The stock fell as much as 9.3 per cent to $136.51 in New York on Friday, marking the biggest intraday drop since Nov. 20, before the return of Jensen Huang as the company’s CEO",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+   "fecha": "2026-12-05T05:56+00:00"
+  },
+  {
+   "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+   "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "fecha": "2026-12-04T23:11+00:00"
   },
   {
    "titulo": "CFTC finalizes rules for reviewing prediction-market event contracts",
@@ -614,13 +621,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
    "fecha": "2026-12-04T15:53+00:00"
-  },
-  {
-   "titulo": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-   "resumen": "Between record U.S. production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-   "fecha": "2026-12-04T15:15+00:00"
   }
  ],
  "fuentes": {
