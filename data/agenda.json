@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T01:02+00:00",
+ "actualizado": "2026-12-06T02:24+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -243,7 +243,7 @@
    "proximos": [
     {
      "fecha": "2027-02-10T10:00+00:00",
-     "bpa_est": 3.85,
+     "bpa_est": 3.9,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
@@ -343,15 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Nvidia delays quarterly filing, citing CEO Jensen Huang's affairs with employees",
-     "resumen": "Nvidia is delaying filing its quarterly results, citing Huang's affairs.",
-     "fecha": "2026-12-04T22:23:14Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-delays-quarterly-filing-citing-ceo-jensen-huangs-affairs-with-employees-222314847.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -461,7 +453,7 @@
     },
     {
      "tipo": "ex_dividendo",
-     "fecha": "2026-11-19",
+     "fecha": "2027-02-18",
      "dividendo": 3.92
     },
     {
@@ -496,15 +488,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "OpenAI's miss exposes the AI trade's concentration problem",
-     "resumen": "Stocks are selling off on a report that OpenAI's annualized revenue stalled at $50 billion, nearly 20% below its own target. Deirdre Bosa explains why a noisy, unaudited run-rate number can still rattle the entire market: Microsoft, Oracle, Amazon, and the neoclouds are spending hundreds of billions as \"AI landlords,\" and roughly a third of the hyperscaler backlog is rented by one private tenant, ",
-     "fecha": "2026-12-04T22:11:48Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/openais-miss-exposes-the-ai-trades-concentration-problem-221148274.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -673,15 +657,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "What a combined Tesla and SpaceX would look like in one chart",
-     "resumen": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge.\nTheir latest results show what Tesla shareholders would be buying into.",
-     "fecha": "2026-12-04T16:21:56Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
@@ -699,9 +675,9 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 2421067770,
+     "ingresos_est": 2427016850,
      "bpa_alto": 3.24,
-     "bpa_bajo": 3.11
+     "bpa_bajo": 3.09
     }
    ],
    "historico": [
@@ -734,6 +710,119 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/VSXY/"
+   }
+  },
+  "US98978V1035": {
+   "nombre": "Zoetis Inc.",
+   "yahoo": "ZTS",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-02-11T13:00+00:00",
+     "bpa_est": 1.18,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 2172149010,
+     "bpa_alto": 1.303,
+     "bpa_bajo": 1.14
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-10-30",
+     "dividendo": 2.12
+    },
+    {
+     "tipo": "pago_dividendo",
+     "fecha": "2026-12-01",
+     "dividendo": 2.12
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-05T12:00+00:00",
+     "bpa_est": 1.51,
+     "bpa_real": 1.75,
+     "sorpresa": 15.81
+    },
+    {
+     "fecha": "2026-08-06T11:00+00:00",
+     "bpa_est": 1.85,
+     "bpa_real": 1.87,
+     "sorpresa": 0.95
+    },
+    {
+     "fecha": "2026-05-07T11:00+00:00",
+     "bpa_est": 1.62,
+     "bpa_real": 1.53,
+     "sorpresa": -5.28
+    },
+    {
+     "fecha": "2026-02-12T12:00+00:00",
+     "bpa_est": 1.4,
+     "bpa_real": 1.48,
+     "sorpresa": 5.48
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/ZTS/"
+   }
+  },
+  "US0079031078": {
+   "nombre": "Advanced Micro Devices, Inc.",
+   "yahoo": "AMD",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-02-02T21:00+00:00",
+     "bpa_est": 2.93,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 17056738549,
+     "bpa_alto": 3.05,
+     "bpa_bajo": 2.72
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "1995-04-27",
+     "dividendo": null
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-03T21:00+00:00",
+     "bpa_est": 1.95,
+     "bpa_real": 2.09,
+     "sorpresa": 7.44
+    },
+    {
+     "fecha": "2026-08-04T20:00+00:00",
+     "bpa_est": 1.61,
+     "bpa_real": 1.66,
+     "sorpresa": 3.21
+    },
+    {
+     "fecha": "2026-05-05T20:00+00:00",
+     "bpa_est": 1.29,
+     "bpa_real": 1.37,
+     "sorpresa": 5.82
+    },
+    {
+     "fecha": "2026-02-03T21:00+00:00",
+     "bpa_est": 1.32,
+     "bpa_real": 1.53,
+     "sorpresa": 15.53
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/AMD/"
    }
   }
  }
