@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:33+00:00",
+ "actualizado": "2026-12-06T22:50+00:00",
  "universo": 2245,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-06T11:08+00:00",
    "tipo": "resultados",
    "cambio": -7.81,
-   "puntos": 12.86
+   "puntos": 12.51
   },
   {
    "empresa": "Freedom Holding Corp.",
@@ -30,7 +30,22 @@
    "fecha": "2026-12-04T14:22+00:00",
    "tipo": "legal",
    "cambio": -25.4,
-   "puntos": 9.49
+   "puntos": 9.15
+  },
+  {
+   "empresa": "Broadcom Inc.",
+   "isin": "US11135F1012",
+   "simbolo": "AVGO",
+   "base": false,
+   "tam": 6,
+   "titulo": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+   "resumen": "Gamestop, Adobe, Planet Labs, and Campbell’s will also report earnings. Economic data releases this week will also include the consumer price index and a survey of small businesses.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/fed-interest-rates-home-sales-broadcom-costco-toll-brothers-lululemon-stocks-088711b8?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-06T19:00+00:00",
+   "tipo": "resultados",
+   "cambio": -7.82,
+   "puntos": 8.64
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -45,7 +60,7 @@
    "fecha": "2026-12-05T10:30+00:00",
    "tipo": "legal",
    "cambio": -0.95,
-   "puntos": 8.83
+   "puntos": 8.49
   },
   {
    "empresa": "DocuSign, Inc.",
@@ -60,7 +75,7 @@
    "fecha": "2026-12-04T20:41+00:00",
    "tipo": "resultados",
    "cambio": 15.07,
-   "puntos": 8.75
+   "puntos": 8.41
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -75,7 +90,7 @@
    "fecha": "2026-12-04T12:43+00:00",
    "tipo": "operacion",
    "cambio": -3.03,
-   "puntos": 8.42
+   "puntos": 8.08
   },
   {
    "empresa": "Alimentation Couche-Tard Inc.",
@@ -90,7 +105,7 @@
    "fecha": "2026-12-04T17:36+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 7.63
+   "puntos": 7.28
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -104,8 +119,8 @@
    "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html",
    "fecha": "2026-12-04T17:31+00:00",
    "tipo": "aviso",
-   "cambio": null,
-   "puntos": 7.62
+   "cambio": -1.94,
+   "puntos": 7.28
   },
   {
    "empresa": "SK hynix Inc.",
@@ -120,7 +135,7 @@
    "fecha": "2026-12-04T23:18+00:00",
    "tipo": "movimiento",
    "cambio": -6.28,
-   "puntos": 6.36
+   "puntos": 6.02
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -135,7 +150,7 @@
    "fecha": "2026-12-06T00:28+00:00",
    "tipo": "resultados",
    "cambio": -1.07,
-   "puntos": 6.21
+   "puntos": 5.87
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -150,7 +165,7 @@
    "fecha": "2026-12-04T16:13+00:00",
    "tipo": "rating",
    "cambio": -6.68,
-   "puntos": 5.57
+   "puntos": 5.22
   },
   {
    "empresa": "Samsung Electronics Co., Ltd.",
@@ -165,22 +180,7 @@
    "fecha": "2026-12-04T22:41+00:00",
    "tipo": "movimiento",
    "cambio": -6.07,
-   "puntos": 5.34
-  },
-  {
-   "empresa": "Ulta Beauty Inc.",
-   "isin": "US90384S3031",
-   "simbolo": "ULTA",
-   "base": false,
-   "tam": 5,
-   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
-   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-05T13:00+00:00",
-   "tipo": "resultados",
-   "cambio": 5.88,
-   "puntos": 5.23
+   "puntos": 4.99
   },
   {
    "empresa": "MiniMax Group Inc",
@@ -195,7 +195,7 @@
    "fecha": "2026-12-04T04:01+00:00",
    "tipo": "movimiento",
    "cambio": 17.19,
-   "puntos": 5.06
+   "puntos": 4.72
   },
   {
    "empresa": "Bank of America Corporation",
@@ -210,22 +210,22 @@
    "fecha": "2026-12-05T11:56+00:00",
    "tipo": "noticia",
    "cambio": -1.45,
-   "puntos": 4.89
+   "puntos": 4.54
   },
   {
-   "empresa": "Samsara Inc.",
-   "isin": "US79589L1061",
-   "simbolo": "IOT",
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
    "base": false,
-   "tam": 5,
-   "titulo": "Samsara stock rises as results beat estimates, record customers added",
-   "resumen": "Investing.com -- Samsara Inc (NYSE:IOT) reported third-quarter fiscal year 2027 results Thursday, posting adjusted earnings and revenue that exceeded analyst expectations, sending shares up around 2% in after-hours trading.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-stock-rises-results-beat-222438627.html",
-   "fecha": "2026-12-03T22:24+00:00",
-   "tipo": "previsiones",
-   "cambio": 2.87,
-   "puntos": 4.83
+   "tam": 6,
+   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
+   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-05T13:00+00:00",
+   "tipo": "resultados",
+   "cambio": -1.59,
+   "puntos": 4.39
   },
   {
    "empresa": "National Bank of Canada",
@@ -240,7 +240,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "resultados",
    "cambio": 2.41,
-   "puntos": 4.39
+   "puntos": 4.04
   },
   {
    "empresa": "Quanta Services, Inc.",
@@ -254,23 +254,8 @@
    "url": "https://www.investors.com/news/quanta-services-tutor-perini-sky-harbour-api-group-ai-data-centers/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-04T20:42+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 4.36
-  },
-  {
-   "empresa": "Lululemon Athletica Inc.",
-   "isin": "US5500211090",
-   "simbolo": "LULU",
-   "base": false,
-   "tam": 5,
-   "titulo": "Lululemon Looks Tempting Ahead of Earnings. Don’t Fall for the Trap.",
-   "resumen": "Lululemon, once trendy, is now passé. Wall Street hates the stock, with a mere 3% of analysts calling it a Buy.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/lululemon-tempting-earnings-stock-trap-6ad487d3?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T10:00+00:00",
-   "tipo": "resultados",
-   "cambio": -0.56,
-   "puntos": 4.31
+   "cambio": -3.74,
+   "puntos": 4.01
   },
   {
    "empresa": "LPP S.A. Inhaber-Aktien ZY 2",
@@ -285,7 +270,7 @@
    "fecha": "2026-12-04T08:52+00:00",
    "tipo": "resultados",
    "cambio": -2.27,
-   "puntos": 4.26
+   "puntos": 3.92
   },
   {
    "empresa": "National Bank of Canada Preferred Shares (NA.PR.C)",
@@ -300,7 +285,7 @@
    "fecha": "2026-12-04T11:07+00:00",
    "tipo": "resultados",
    "cambio": 0.55,
-   "puntos": 4.16
+   "puntos": 3.81
   },
   {
    "empresa": "Carvana Co.",
@@ -315,7 +300,7 @@
    "fecha": "2026-12-04T22:13+00:00",
    "tipo": "rating",
    "cambio": 3.01,
-   "puntos": 3.82
+   "puntos": 3.47
   },
   {
    "empresa": "Fortinet, Inc.",
@@ -330,7 +315,7 @@
    "fecha": "2026-12-04T22:04+00:00",
    "tipo": "movimiento",
    "cambio": 8.31,
-   "puntos": 3.81
+   "puntos": 3.47
   },
   {
    "empresa": "Bunge Limited",
@@ -345,7 +330,22 @@
    "fecha": "2026-12-04T21:13+00:00",
    "tipo": "resultados",
    "cambio": 0.24,
-   "puntos": 3.58
+   "puntos": 3.23
+  },
+  {
+   "empresa": "Samsara Inc.",
+   "isin": "US79589L1061",
+   "simbolo": "IOT",
+   "base": false,
+   "tam": 5,
+   "titulo": "Samsara Seen Benefiting From Strong Demand Following Solid Q3 Results, BofA Says",
+   "resumen": "Samsara (IOT) is expected to benefit from solid demand for its software and internet-connected opera",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/samsara-seen-benefiting-strong-demand-160606698.html",
+   "fecha": "2026-12-04T16:06+00:00",
+   "tipo": "resultados",
+   "cambio": 2.87,
+   "puntos": 3.22
   },
   {
    "empresa": "The Toronto-Dominion Bank",
@@ -360,7 +360,7 @@
    "fecha": "2026-12-04T16:10+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.57
+   "puntos": 3.22
   },
   {
    "empresa": "National Bank of Canada Preferred Shares (NA.PR.E)",
@@ -375,7 +375,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "dividendo",
    "cambio": 0.36,
-   "puntos": 3.39
+   "puntos": 3.05
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -390,7 +390,7 @@
    "fecha": "2026-12-04T11:39+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.38
+   "puntos": 3.03
   },
   {
    "empresa": "Super Micro Computer, Inc.",
@@ -405,7 +405,7 @@
    "fecha": "2026-12-05T00:45+00:00",
    "tipo": "legal",
    "cambio": null,
-   "puntos": 3.32
+   "puntos": 2.98
   },
   {
    "empresa": "Insmed Incorporated",
@@ -420,7 +420,7 @@
    "fecha": "2026-12-04T08:40+00:00",
    "tipo": "rating",
    "cambio": 0.0,
-   "puntos": 3.25
+   "puntos": 2.91
   },
   {
    "empresa": "Carlsberg A/S",
@@ -435,7 +435,7 @@
    "fecha": "2026-12-04T10:01+00:00",
    "tipo": "resultados",
    "cambio": 1.47,
-   "puntos": 3.11
+   "puntos": 2.77
   },
   {
    "empresa": "The Cooper Companies, Inc.",
@@ -450,7 +450,7 @@
    "fecha": "2026-12-04T00:15+00:00",
    "tipo": "movimiento",
    "cambio": 5.68,
-   "puntos": 2.9
+   "puntos": 2.56
   }
  ],
  "movimientos": [
@@ -553,11 +553,46 @@
  ],
  "generales": [
   {
+   "titulo": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+   "resumen": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+   "fecha": "2026-12-06T21:40+00:00"
+  },
+  {
+   "titulo": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+   "resumen": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+   "fecha": "2026-12-06T20:36+00:00"
+  },
+  {
+   "titulo": "5 big things we're watching in the stock market in the week ahead",
+   "resumen": "Eli Lilly and J&J hold investor days. Costco reports earnings. Plus, the Fed's last rate decision of 2026.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "fecha": "2026-12-06T16:09+00:00"
+  },
+  {
+   "titulo": "Saudi-Houthi hostilities weigh on most Gulf markets",
+   "resumen": "Saudi-Houthi hostilities weigh on most Gulf markets  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXpEd2hwQ1BXenNYTm54V0VtTGEyRl9tTU5kN1RJdUJIM09vYlYtZlY4Z1pQNHNUZnR5ZlhqcXpVdl9KQW9mVHRVYUdUVUlLWU1jVmtSNmN6dXZsV2ZLOHFjd1dQVE1xVEQ0aDJTZnBPVEw2aEpGU3cwRWNpc1hwdWRiQzFsU3VvOE5yUkh6UWx0NVhQQ1FWSUJBbFk3WXJ1T0tGdw?oc=5",
+   "fecha": "2026-12-06T13:19+00:00"
+  },
+  {
    "titulo": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
    "resumen": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
    "fecha": "2026-12-05T19:16+00:00"
+  },
+  {
+   "titulo": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+   "resumen": "Bitcoin crash highlights crypto’s security risks and AI-fueled tech volatility impacting Wall Street’s fragile digital-economy outlook.",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+   "fecha": "2026-12-05T16:28+00:00"
   },
   {
    "titulo": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
@@ -574,53 +609,18 @@
    "fecha": "2026-12-05T05:56+00:00"
   },
   {
+   "titulo": "Recount confirms Labour as winner in tightly contested NZ electorate",
+   "resumen": "Recount confirms Labour as winner in tightly contested NZ electorate  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMncwN1NSay1xOVNQeDNTVnZMQldHazBCRU9LMmFXVGtWckJRS1VaTkVxMWNwSHJSLTZGVFg0LXI5VElqVG5kY243b0ttanZUUEpSWkpIcUpfWjRZcjVrQXd4dExBUXdhTGpmU2w4NG9LQU9vRlhLemxDWG9PR2tnNzNuNlhGOXVBVWxtOEs1OFBaSFdKVE1ydUxvbmdaeFRVWTROclhiX0Y1MF9HUGN3bmJIc2NQSXdV?oc=5",
+   "fecha": "2026-12-05T04:38+00:00"
+  },
+  {
    "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
    "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
    "fecha": "2026-12-04T23:11+00:00"
-  },
-  {
-   "titulo": "CFTC finalizes rules for reviewing prediction-market event contracts",
-   "resumen": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
-   "fecha": "2026-12-04T20:42+00:00"
-  },
-  {
-   "titulo": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
-   "fecha": "2026-12-04T19:49+00:00"
-  },
-  {
-   "titulo": "Government shutdown threat could derail holiday travel",
-   "resumen": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-   "fecha": "2026-12-04T18:37+00:00"
-  },
-  {
-   "titulo": "We're ringing the register on our biggest winner this week",
-   "resumen": "Our discipline calls for us to trim stocks after extreme outperformance.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
-   "fecha": "2026-12-04T16:05+00:00"
-  },
-  {
-   "titulo": "Connecticut attorney general asks Yale to disclose prediction market ties",
-   "resumen": "Connecticut Attorney General William Tong urged Yale to disclose prediction market holdings and avoid investments in companies he said violate state law.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
-   "fecha": "2026-12-04T16:03+00:00"
-  },
-  {
-   "titulo": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-   "resumen": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-   "fecha": "2026-12-04T15:53+00:00"
   }
  ],
  "fuentes": {
