@@ -1,0 +1,40 @@
+name: Prueba (temporal)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet yfinance
+      - run: |
+          python - <<'PY'
+          import yfinance as yf, json, sys
+          sys.path.insert(0, "scripts")
+          try:
+              s = yf.Search("IE000W8WMSL2", max_results=15)
+              for q in s.quotes: print("SEARCH", q.get("symbol"), q.get("exchange"), q.get("quoteType"), q.get("longname") or q.get("shortname"))
+          except Exception as ex: print("search err", ex)
+          for sym in ["IE000W8WMSL2.SG","WQTM.DE","WQTM.MI","WQTM.L","QNTM.L","WQTM.AS","WQTM.SW","WQTM.F","QBIT.L"]:
+              try:
+                  t = yf.Ticker(sym); h = t.history(period="1mo")
+                  i = t.info or {}
+                  print("SYM", sym, len(h), h["Close"].tail(2).round(3).tolist() if len(h) else None, h["Volume"].tail(5).tolist() if len(h) else None, i.get("currency"), i.get("quoteType"), i.get("longName"), i.get("regularMarketPrice"))
+              except Exception as ex: print("SYM", sym, "err", ex)
+          for sym in ["GIKLY","GRF.MC","GRFS"]:
+              i = yf.Ticker(sym).info or {}
+              print("Q", sym, {k: i.get(k) for k in ["regularMarketPrice","regularMarketPreviousClose","regularMarketChangePercent","regularMarketTime","regularMarketVolume","averageVolume","currency"]})
+          from anadir_empresa import pagina_yahoo
+          for sym in ["IDR.MC","VIE.PA","ZTS","AMP.MC","GRF.MC"]:
+              try:
+                  i = yf.Ticker(sym).info or {}
+                  print("Q", sym, {k: i.get(k) for k in ["regularMarketPrice","regularMarketPreviousClose","regularMarketChangePercent","trailingPE","forwardPE","enterpriseToEbitda","priceToBook","priceToSalesTrailing12Months","profitMargins","operatingMargins","trailingEps","netIncomeToCommon","marketCap","sharesOutstanding","dividendRate","trailingAnnualDividendYield"]})
+                  print("PG", sym, json.dumps(pagina_yahoo(sym), default=str))
+              except Exception as ex: print("err", sym, ex)
+          PY
