@@ -895,7 +895,7 @@
    }
   ],
   "n": 49,
-  "media": 1.33333,
+  "media": 1.35185,
   "clave": "strong_buy",
   "objetivo": {
    "media": 646.82446,
@@ -905,7 +905,7 @@
    "moneda": "USD"
   },
   "precio": 451.14,
-  "fecha": "2026-12-05T20:57+00:00",
+  "fecha": "2026-12-06T20:37+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/AMD/analysis"
