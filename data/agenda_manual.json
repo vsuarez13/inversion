@@ -2,6 +2,39 @@
  "_nota": "Eventos añadidos y verificados a mano en la revisión semanal (Capital Markets Day, juntas, fechas de resultados confirmadas por la empresa). Cada uno con su fuente oficial.",
  "eventos": [
   {
+   "isin": "US5949181045",
+   "nombre": "Microsoft Corporation",
+   "tipo": "evento",
+   "fecha": "2026-12-08",
+   "titulo": "Junta general anual de accionistas 2026 (virtual)",
+   "fuente": {
+    "nombre": "Microsoft · nota de prensa del 15/09/2026",
+    "url": "https://news.microsoft.com/source/2026/09/15/microsoft-announces-quarterly-dividend-increase-7/"
+   }
+  },
+  {
+   "isin": "US5949181045",
+   "nombre": "Microsoft Corporation",
+   "tipo": "pago_dividendo",
+   "fecha": "2026-12-10",
+   "titulo": "Pago del dividendo trimestral (0,98 $ por acción)",
+   "fuente": {
+    "nombre": "Microsoft · nota de prensa del 15/09/2026",
+    "url": "https://news.microsoft.com/source/2026/09/15/microsoft-announces-quarterly-dividend-increase-7/"
+   }
+  },
+  {
+   "isin": "US67066G1040",
+   "nombre": "NVIDIA Corporation",
+   "tipo": "pago_dividendo",
+   "fecha": "2026-12-23",
+   "titulo": "Pago del dividendo trimestral",
+   "fuente": {
+    "nombre": "NVIDIA · resultados del 3T del año fiscal 2027",
+    "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+   }
+  },
+  {
    "isin": "FR0000120271",
    "nombre": "TotalEnergies",
    "tipo": "ex_dividendo",
@@ -13,6 +46,17 @@
    }
   },
   {
+   "isin": "FR0004186856",
+   "nombre": "Vetoquinol",
+   "tipo": "resultados",
+   "fecha": "2027-01-14",
+   "titulo": "Ventas anuales de 2026 (tras el cierre de la bolsa)",
+   "fuente": {
+    "nombre": "Vetoquinol · comunicado de ventas del 3T 2026 (vía ABC Bourse)",
+    "url": "https://www.abcbourse.com/marches/vetoquinol-affiche-une-croissance-de-10-4-de-son-chiffre-daffaires-au-troisiem_705078"
+   }
+  },
+  {
    "isin": "FR0000120271",
    "nombre": "TotalEnergies",
    "tipo": "resultados",
@@ -21,6 +65,50 @@
    "fuente": {
     "nombre": "TotalEnergies · calendario financiero",
     "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "FR0000124141",
+   "nombre": "Veolia Environnement",
+   "tipo": "resultados",
+   "fecha": "2027-02-17",
+   "titulo": "Resultados anuales de 2026",
+   "fuente": {
+    "nombre": "Veolia · nota de prensa de las cifras clave a 9 meses de 2026 (calendario)",
+    "url": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures"
+   }
+  },
+  {
+   "isin": "US5949181045",
+   "nombre": "Microsoft Corporation",
+   "tipo": "ex_dividendo",
+   "fecha": "2027-02-18",
+   "titulo": "Fecha de registro (y ex-dividendo) del dividendo de 0,98 $",
+   "fuente": {
+    "nombre": "Microsoft · nota de prensa del 02/12/2026",
+    "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
+   }
+  },
+  {
+   "isin": "GB0002074580",
+   "nombre": "Genus",
+   "tipo": "resultados",
+   "fecha": "2027-02-25",
+   "titulo": "Resultados del primer semestre (año fiscal 2027)",
+   "fuente": {
+    "nombre": "Genus · calendario financiero (web oficial)",
+    "url": "https://www.genusplc.com/"
+   }
+  },
+  {
+   "isin": "US5949181045",
+   "nombre": "Microsoft Corporation",
+   "tipo": "pago_dividendo",
+   "fecha": "2027-03-11",
+   "titulo": "Pago del dividendo trimestral (0,98 $ por acción)",
+   "fuente": {
+    "nombre": "Microsoft · nota de prensa del 02/12/2026",
+    "url": "https://news.microsoft.com/source/2026/12/02/microsoft-announces-quarterly-dividend-30/"
    }
   },
   {
@@ -79,6 +167,17 @@
    }
   },
   {
+   "isin": "GB0002074580",
+   "nombre": "Genus",
+   "tipo": "resultados",
+   "fecha": "2027-09-16",
+   "titulo": "Resultados del año fiscal 2027",
+   "fuente": {
+    "nombre": "Genus · calendario financiero (web oficial)",
+    "url": "https://www.genusplc.com/"
+   }
+  },
+  {
    "isin": "FR0000120271",
    "nombre": "TotalEnergies",
    "tipo": "evento",
@@ -92,45 +191,12 @@
   {
    "isin": "GB0002074580",
    "nombre": "Genus",
-   "tipo": "resultados",
-   "fecha": "2027-02-25",
-   "titulo": "Resultados del primer semestre (año fiscal 2027)",
-   "fuente": {
-    "nombre": "Genus · calendario financiero (web oficial)",
-    "url": "https://www.genusplc.com/"
-   }
-  },
-  {
-   "isin": "GB0002074580",
-   "nombre": "Genus",
-   "tipo": "resultados",
-   "fecha": "2027-09-16",
-   "titulo": "Resultados del año fiscal 2027",
-   "fuente": {
-    "nombre": "Genus · calendario financiero (web oficial)",
-    "url": "https://www.genusplc.com/"
-   }
-  },
-  {
-   "isin": "GB0002074580",
-   "nombre": "Genus",
    "tipo": "evento",
    "fecha": "2027-11-17",
    "titulo": "Junta general de accionistas",
    "fuente": {
     "nombre": "Genus · calendario financiero (web oficial)",
     "url": "https://www.genusplc.com/"
-   }
-  },
-  {
-   "isin": "FR0004186856",
-   "nombre": "Vetoquinol",
-   "tipo": "resultados",
-   "fecha": "2027-01-14",
-   "titulo": "Ventas anuales de 2026 (tras el cierre de la bolsa)",
-   "fuente": {
-    "nombre": "Vetoquinol · comunicado de ventas del 3T 2026 (vía ABC Bourse)",
-    "url": "https://www.abcbourse.com/marches/vetoquinol-affiche-une-croissance-de-10-4-de-son-chiffre-daffaires-au-troisiem_705078"
    }
   }
  ]

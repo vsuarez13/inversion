@@ -1169,7 +1169,8 @@
     "fuente": "yf"
    },
    "notas": [
-    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
+    "Este ISIN es el ADR de nivel I de Grifols (GIKLY, mercado OTC de EE. UU.): 2 ADR equivalen a 1 acción de clase A. Se negocia muy poco (2 títulos en la sesión del 4/12/2026 y una media de unos 6 al día, según Yahoo), así que su último precio en Yahoo (5,95 $) se queda anticuado: con la acción A a 9,594 € en Madrid, un ADR debería valer unos 4,80 € (unos 5,20 $). El precio de LS Exchange (4,745 €) sí refleja ese valor, y por eso la comprobación automática ve una diferencia del −13,6 %. El ADR con liquidez de Grifols es otro (GRFS, en el Nasdaq, que representa acciones de clase B). Los ratios son los de la empresa, iguales que en la ficha de GRF.MC. Fuente: Grifols · programa ADR de nivel I (https://www.grifols.com/en/adr-level-i)."
    ],
    "fuentes": {
     "yf": {
@@ -1237,7 +1238,8 @@
     "fuente": "yf"
    },
    "notas": [
-    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
+    "PER: Yahoo publica 13,5x (precio de la acción A entre su BPA de 0,71 €), pero su capitalización (5.690 M€) entre el beneficio neto de 12 meses (489 M€) da 11,6x. No es un error de cálculo: Grifols tiene dos clases de acciones y la B (sin voto) cotiza bastante más barata que la A; la capitalización suma cada clase a su propio precio, mientras que el BPA se reparte entre todas las acciones. El beneficio de 12 meses cuadra con las cuentas oficiales: 402 M€ de 2025 + 390 M€ de enero–septiembre de 2026 − 304 M€ de enero–septiembre de 2025 ≈ 488 M€. Fuentes: Grifols, resultados del 3T 2026 (https://www.grifols.com/en/view-news/-/news/grifols-increases-revenue-by-8-4-to-eur-2040-million-and-grows-net-profit-by-28-to-eur-162m-in-q326) y de 2025 (https://www.grifols.com/documents/6155530/8323736/260226-NP-ES.pdf/7b488345-b13a-097a-5433-e641d1a9ff3d?t=1772121486052)."
    ],
    "fuentes": {
     "yf": {
@@ -1311,7 +1313,8 @@
     "fuente": "yf"
    },
    "notas": [
-    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
+    "PER poco significativo: el beneficio neto de 12 meses es casi nulo (2,1 M€ según Yahoo, con el BPA redondeado a 0,02 €), así que cualquier pequeño cambio lo dispara: Yahoo publica 186,7x, con su capitalización y su beneficio sale 216x y con el BPA redondeado 231x. La propia tabla de Yahoo marca además un margen neto negativo (−0,46 %). En el primer semestre de 2026 Amper ganó 1,0 M€, frente a 4,3 M€ un año antes (que incluían una plusvalía de 7,1 M€ por la venta de su negocio de servicios industriales), con un EBITDA de 24,8 M€ (+53 %). Para esta empresa dicen más el EV/EBITDA o el PER forward. Fuente: Forbes España, resultados del 1S 2026 de Amper (https://forbes.es/?p=991959)."
    ],
    "fuentes": {
     "yf": {
@@ -1337,38 +1340,39 @@
    ]
   },
   "IE000W8WMSL2": {
-   "tipo": "fondo",
-   "nombre": "WisdomTree Quantum Computing UC",
-   "ticker": "IE000W8WMSL2",
-   "yahoo": "IE000W8WMSL2.SG",
-   "bolsa": "Stuttgart",
-   "tv": "IE000W8WMSL2",
+   "tipo": "etf",
+   "nombre": "WisdomTree Quantum Computing UCITS ETF - USD Acc",
+   "ticker": "WQTM",
+   "yahoo": "WQTM.DE",
+   "bolsa": "XETRA",
+   "tv": "XETR:WQTM",
    "pais": "IE",
    "divisa": "EUR",
    "sector": "general",
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 28.875,
+    "v": 29.565,
     "fecha": "2026-12-06",
     "fuente": "yf"
    },
    "etf": {
-    "ter": null,
-    "patrimonio": null,
+    "ter": 0.5,
+    "patrimonio": 305.6328,
     "categoria": "",
-    "gestora": "",
+    "gestora": "WisdomTree Management Limited",
     "rent_ytd": null
    },
    "ratios": {},
    "analistas": null,
    "notas": [
-    "Ficha automática de fondo con datos de Yahoo Finance."
+    "Ficha automática de ETF con datos de Yahoo Finance.",
+    "Cotización de Xetra (WQTM.DE, en euros). Con el ISIN, Yahoo solo daba una ficha de la bolsa de Stuttgart (IE000W8WMSL2.SG) sin histórico de precios, así que el gráfico no se podía dibujar; desde el 6/12/2026 se usa la cotización de Xetra del mismo ETF (clase USD Acc)."
    ],
    "fuentes": {
     "yf": {
-     "nombre": "Yahoo Finance · ficha del fondo (automática)",
-     "url": "https://finance.yahoo.com/quote/IE000W8WMSL2.SG/",
+     "nombre": "Yahoo Finance · ficha del ETF (automática)",
+     "url": "https://finance.yahoo.com/quote/WQTM.DE/",
      "fecha": "2026-12-06"
     }
    },

@@ -1,7 +1,14 @@
 {
- "fecha": "2026-11-30T00:55:00+01:00",
- "tipo": "Actualización",
- "resumen": "Cada ficha se compara ahora con su industria exacta según Damodaran (95 industrias) y con las empresas de su región (Europa, EE. UU., Japón…): en cada ratio ves la cifra del sector y cuánto se aleja en %. Nueva tabla «Frente a sus competidores» con las mayores empresas de su industria. Además, una comprobación automática vigila que precios y ratios cuadren con Yahoo.",
- "actualizadas": [],
+ "fecha": "2026-12-06T10:10:00+01:00",
+ "tipo": "Revisión semanal",
+ "resumen": "Avisos de la comprobación automática: (1) el ETF WisdomTree Quantum Computing no tenía histórico en Yahoo con su ISIN (IE000W8WMSL2.SG): ahora usa su cotización de Xetra (WQTM.DE) y el bot busca solo la cotización alternativa cuando le pase con otro ETF. (2) Grifols ADR (GIKLY): la diferencia del −13,6 % con LS Exchange es real; el ADR casi no se negocia y su precio en Yahoo está anticuado (nota en la ficha). (3) PER incoherente de Yahoo en Indra (20,1x frente a 23,1x según las cuentas oficiales), Grifols (13,5x de la acción A frente a 11,6x de la empresa, por sus dos clases de acciones) y Amper (beneficio casi nulo): explicado con notas y fuentes; los datos de Yahoo no se cambian. Las fichas automáticas ya conservan estas notas al renovarse cada día. Muestreo frente a Yahoo (Indra, Veolia, Zoetis): ratios y % del día coinciden. Comparación sectorial: Grifols ADR y Victoria's Secret no tenían industria de Damodaran; el bot ahora las cruza por nombre. Notas nuevas sobre la clasificación de Indra y Genus. Agenda: fechas oficiales de Veolia, Microsoft y NVIDIA añadidas. Workflows sin fallos y precios en vivo funcionando toda la semana.",
+ "actualizadas": [
+  "ES0118594417",
+  "GB0002074580",
+  "ES0171996087",
+  "US3984382008",
+  "ES0109260531",
+  "IE000W8WMSL2"
+ ],
  "nuevas": []
 }

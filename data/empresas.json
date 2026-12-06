@@ -48,8 +48,11 @@
     "fuente": "sa"
    },
    "notas": [
-    "Tiene más caja que deuda: según la tabla de Yahoo su valor de empresa (9.150 M€) es inferior a su capitalización (10.030 M€), así que el riesgo de la deuda es menor de lo que sugiere Deuda/EBITDA (calculado con deuda bruta).",
-    "El flujo de caja libre de los últimos 12 meses es ligeramente negativo (margen FCF −1,6 %): en defensa los cobros dependen mucho de los anticipos de grandes contratos y varían bastante de un año a otro."
+    "Tiene más caja que deuda: según la tabla de Yahoo su valor de empresa (10.650 M€) es inferior a su capitalización (11.530 M€), así que el riesgo de la deuda es menor de lo que sugiere Deuda/EBITDA (calculado con deuda bruta).",
+    "El flujo de caja libre de los últimos 12 meses es ligeramente negativo (margen FCF −1,6 %): en defensa los cobros dependen mucho de los anticipos de grandes contratos y varían bastante de un año a otro.",
+    "PER: Yahoo publica 20,1x con un BPA de 3,28 €, pero con su propia capitalización (11.530 M€) y su beneficio neto de 12 meses (500 M€) sale 23,1x. Con las cuentas oficiales de Indra el beneficio de 12 meses es de 500 M€ (436 M€ de 2025 + 355 M€ de enero–septiembre de 2026 − 291 M€ de enero–septiembre de 2025), unos 2,84 € por acción, así que el PER ronda las 23 veces: el BPA de 3,28 € de Yahoo no cuadra con las cuentas publicadas. Además, 2025 incluye unos 75 M€ de plusvalía puntual por la revalorización de TESS; sin ella el PER sería de unas 27 veces. Fuentes: Indra, resultados del 3T 2026 (https://www.indragroup.com/cms-content/2026/10/261029-PR-Indra-Group-3Q2026-Indra-Group-Results.pdf) y de 2025 (https://www.indragroup.com/cms-content/2026/02/260225-NP-Indra-Group-Resultados-2025-1.pdf).",
+    "Rentabilidad por dividendo: Yahoo muestra un 0 %, pero Indra propuso un dividendo de 0,30 € brutos por acción con cargo a 2025, pagadero en julio de 2026 (un 0,5 % al precio actual). Fuente: Indra, resultados de 2025 (https://www.indragroup.com/cms-content/2026/02/260225-NP-Indra-Group-Resultados-2025-1.pdf).",
+    "Comparación sectorial: Damodaran la clasifica en «Computer Services» (servicios informáticos, por Minsait), pero hoy buena parte de su crecimiento y de su valoración viene de la defensa; frente a las empresas de defensa europeas sus múltiplos se verían de otra forma."
    ],
    "fuentes": {
     "sa": {
@@ -178,7 +181,8 @@
    },
    "notas": [
     "El PER de los últimos 12 meses (4,9), el margen neto (43 %) y el ROE (46 %) están inflados por un beneficio extraordinario, y el EV/EBITDA (3,9) también: el EBITDA que usa Yahoo para ese ratio parece incluir ese ingreso puntual. Con el EBITDA de la propia tabla de Yahoo (margen del 15,6 % sobre ventas) el EV/EBITDA sería de unas 14 veces. Estas cifras no reflejan el negocio recurrente. Es más representativo el PER forward (20,9). Con el beneficio ajustado del año fiscal 2026 (110,3 peniques por acción) y la cotización actual (2.132 peniques) sale un PER de unas 19 veces.",
-    "Cotiza en peniques; la web muestra el precio convertido."
+    "Cotiza en peniques; la web muestra el precio convertido.",
+    "Comparación sectorial: Damodaran la incluye en «Drugs (Biotechnology)», pero Genus se dedica a la genética animal (porcino y bovino) para ganaderos; sus comparables naturales son de agroalimentación y salud animal, no farmacéuticas biotecnológicas."
    ],
    "fuentes": {
     "sa": {

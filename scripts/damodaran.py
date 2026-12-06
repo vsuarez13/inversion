@@ -196,6 +196,30 @@ def main():
         mapa[isin] = [inds.index(ind), regs.index(reg)]
         nombre = re.sub(r"\s*\([^)]*:[^)]*\)\s*$", "", str(r[0]))
         pares.setdefault(ind + "|" + reg, []).append([nombre, isin, sym, hit[2] if hit else 0])
+    # Fichas de la base que no se han cruzado por símbolo (ADR con otro ticker, cambios de ticker…): se buscan por el nombre de la empresa
+    def norma(t):
+        t = re.sub(r"\s*\([^)]*\)\s*$", "", str(t)).lower().replace("'", "").replace("’", "")
+        t = re.sub(r"[^a-z0-9 ]", " ", t)
+        t = re.sub(r"\b(inc|corp|corporation|co|company|sa|s a|plc|se|nv|ag|ltd|limited|group|holdings?|the|and)\b", " ", t)
+        return re.sub(r"\s+", "", t)
+    por_nombre = {}
+    for r in df.itertuples(index=False):
+        if str(r[2]) != "nan":
+            por_nombre.setdefault(norma(r[0]), (str(r[2]), region_de(r[6], r[7])))
+    for archivo in ("empresas.json", "empresas_auto.json"):
+        try:
+            emp = json.load(open(os.path.join(DATOS, archivo), encoding="utf-8"))["empresas"]
+        except Exception:
+            continue
+        for isin, e in emp.items():
+            if isin in mapa or e.get("tipo"):
+                continue
+            hit = por_nombre.get(norma(e.get("nombre", "")))
+            if hit:
+                mapa[isin] = [inds.index(hit[0]), regs.index(hit[1])]
+                print("  por nombre:", isin, e.get("nombre"), "->", hit)
+            else:
+                print("  SIN INDUSTRIA:", isin, e.get("nombre"))
     for k in pares:
         pares[k] = sorted(pares[k], key=lambda p: -p[3])[:15]
     with open(os.path.join(DATOS, "damodaran_mapa.json"), "w", encoding="utf-8") as f:
