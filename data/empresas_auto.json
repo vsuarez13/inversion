@@ -1377,7 +1377,71 @@
     }
    },
    "automatica": true,
-   "composicion": null
+   "composicion": {
+    "top": [
+     {
+      "simbolo": "IONQ",
+      "nombre": "IonQ Inc",
+      "peso": 4.41
+     },
+     {
+      "simbolo": "RGTI",
+      "nombre": "Rigetti Computing Inc",
+      "peso": 3.99
+     },
+     {
+      "simbolo": "IBM",
+      "nombre": "International Business Machines Corp",
+      "peso": 3.86
+     },
+     {
+      "simbolo": "MSFT",
+      "nombre": "Microsoft Corp",
+      "peso": 3.73
+     },
+     {
+      "simbolo": "INFQ",
+      "nombre": "Infleqtion Inc Ordinary Shares - Class A",
+      "peso": 3.7
+     },
+     {
+      "simbolo": "QUBT",
+      "nombre": "Quantum Computing Inc",
+      "peso": 3.61
+     },
+     {
+      "simbolo": "6702.T",
+      "nombre": "Fujitsu Ltd",
+      "peso": 3.47
+     },
+     {
+      "simbolo": "QBTS",
+      "nombre": "D-Wave Quantum Inc",
+      "peso": 3.36
+     },
+     {
+      "simbolo": "QNT",
+      "nombre": "Quantinuum Inc Class A",
+      "peso": 3.24
+     },
+     {
+      "simbolo": "NVDA",
+      "nombre": "NVIDIA Corp",
+      "peso": 3.23
+     }
+    ],
+    "sectores": {
+     "Tecnología": 80.29,
+     "Comunicaciones": 12.13,
+     "Industria": 4.36,
+     "Consumo cíclico": 3.23
+    },
+    "fecha": "2026-12-06",
+    "fuente": {
+     "nombre": "Yahoo Finance · composición (top 10)",
+     "url": "https://finance.yahoo.com/quote/WQTM.DE/holdings"
+    }
+   }
   },
   "US88160R1014": {
    "nombre": "Tesla, Inc.",

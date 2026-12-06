@@ -1,12 +1,10 @@
 {
- "fecha": "2026-12-06T02:25+00:00",
+ "fecha": "2026-12-06T12:01+00:00",
  "comprobados": {
-  "series": 35,
+  "series": 36,
   "fichas": 17
  },
- "errores": [
-  "IE000W8WMSL2 (IE000W8WMSL2.SG): sin datos diarios"
- ],
+ "errores": [],
  "avisos": {
   "US3984382008": [
    "El precio en LS Exchange se aleja un -13,6 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
