@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-07T19:49:55+00:00",
+ "actualizado": "2026-12-07T19:52:08+00:00",
  "eur_a": {
-  "USD": 1.0872,
-  "GBP": 0.8363,
-  "JPY": 174.27,
-  "HKD": 8.5152,
-  "CHF": 0.9268,
-  "SEK": 11.2178,
-  "DKK": 7.473,
+  "USD": 1.0873,
+  "GBP": 0.8364,
+  "JPY": 174.28,
+  "HKD": 8.5159,
+  "CHF": 0.9269,
+  "SEK": 11.218,
+  "DKK": 7.4731,
   "NOK": 10.7577,
-  "CAD": 1.5493,
+  "CAD": 1.5495,
   "AUD": 1.6509
  },
  "nota": "Unidades de cada moneda por 1 euro (Yahoo Finance)"
