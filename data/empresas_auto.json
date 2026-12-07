@@ -1738,6 +1738,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "ES0142090317": {
+   "nombre": "Obrascón Huarte Lain, S.A.",
+   "ticker": "OHLA",
+   "yahoo": "OHLA.MC",
+   "bolsa": "MCE",
+   "tv": "BME:OHLA",
+   "pais": "Spain",
+   "divisa": "EUR",
+   "sector": "industria",
+   "industria": "Engineering & Construction",
+   "descripcion": "",
+   "precio": {
+    "v": 0.346,
+    "fecha": "2026-12-07",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 471.41,
+    "ev": 117.61,
+    "per_ttm": 9.64,
+    "per_fwd": null,
+    "peg": 0.66,
+    "ev_ebitda": 0.57,
+    "ev_ventas": 0.03,
+    "p_ventas": 0.14,
+    "p_vc": 0.77,
+    "deuda_ebitda": 2.23,
+    "deuda_patrimonio": 0.7052,
+    "liquidez": 1.27,
+    "margen_bruto": 44.29,
+    "margen_operativo": 4.22,
+    "margen_ebitda": 5.594,
+    "margen_neto": 1.34,
+    "margen_fcf": 0.706,
+    "roe": 9.98,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": 1.07,
+    "var_52s": -6.96
+   },
+   "analistas": {
+    "consenso": "Sin dato",
+    "n": 3,
+    "objetivo": 0.6283,
+    "potencial": 81.59,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/OHLA.MC/key-statistics/",
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T19:48+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 11.24,
+    "cap": 471410000.0,
+    "beneficio": 41950000.0,
+    "bpa": 0.04,
+    "moneda": "EUR"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
