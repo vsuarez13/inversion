@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:50+00:00",
+ "actualizado": "2026-12-07T06:50+00:00",
  "universo": 2245,
  "destacadas": [
   {
@@ -8,14 +8,14 @@
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-   "resumen": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html",
-   "fecha": "2026-12-06T11:08+00:00",
-   "tipo": "resultados",
+   "titulo": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
+   "resumen": "A look at the day ahead in European and global markets from Wayne Cole. It's been a tense and twitchy start to the week in Asia as a parade of headlines waves red flags over AI and Nvidia.",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-great-now-watch-053840307.html",
+   "fecha": "2026-12-07T06:16+00:00",
+   "tipo": "movimiento",
    "cambio": -7.81,
-   "puntos": 12.51
+   "puntos": 11.98
   },
   {
    "empresa": "Freedom Holding Corp.",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-04T14:22+00:00",
    "tipo": "legal",
    "cambio": -25.4,
-   "puntos": 9.15
+   "puntos": 8.81
   },
   {
    "empresa": "Broadcom Inc.",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-06T19:00+00:00",
    "tipo": "resultados",
    "cambio": -7.82,
-   "puntos": 8.64
+   "puntos": 8.31
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-05T10:30+00:00",
    "tipo": "legal",
    "cambio": -0.95,
-   "puntos": 8.49
+   "puntos": 8.15
   },
   {
    "empresa": "DocuSign, Inc.",
@@ -75,7 +75,22 @@
    "fecha": "2026-12-04T20:41+00:00",
    "tipo": "resultados",
    "cambio": 15.07,
-   "puntos": 8.41
+   "puntos": 8.08
+  },
+  {
+   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
+   "isin": "TW0002330008",
+   "simbolo": "2330.TW",
+   "base": false,
+   "tam": 6,
+   "titulo": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "resumen": "The Taiex Index tumbled Monday after Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with the US law.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html",
+   "fecha": "2026-12-07T01:31+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.31,
+   "puntos": 7.78
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -90,7 +105,22 @@
    "fecha": "2026-12-04T12:43+00:00",
    "tipo": "operacion",
    "cambio": -3.03,
-   "puntos": 8.08
+   "puntos": 7.74
+  },
+  {
+   "empresa": "OmniVision Integrated Circuits Group, Inc.",
+   "isin": "CNE100007DG1",
+   "simbolo": "0501.HK",
+   "base": false,
+   "tam": 5,
+   "titulo": "OmniVision shares slide on regulatory enquiry into $1.3 bln deal",
+   "resumen": "Investing.com-- Shares of Chinese semiconductor maker OmniVision (SS:603501) fell on Monday after the Shanghai Stock Exchange sought further information about its proposed acquisition of a photonics business.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/omnivision-shares-slide-regulatory-enquiry-043829356.html",
+   "fecha": "2026-12-07T04:38+00:00",
+   "tipo": "operacion",
+   "cambio": null,
+   "puntos": 7.01
   },
   {
    "empresa": "Alimentation Couche-Tard Inc.",
@@ -105,7 +135,7 @@
    "fecha": "2026-12-04T17:36+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 7.28
+   "puntos": 6.95
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -119,23 +149,23 @@
    "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html",
    "fecha": "2026-12-04T17:31+00:00",
    "tipo": "aviso",
-   "cambio": -1.94,
-   "puntos": 7.28
+   "cambio": null,
+   "puntos": 6.94
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
    "base": false,
    "tam": 6,
-   "titulo": "SK Hynix drops plans for $45 billion chip factory in New York",
-   "resumen": "NEW YORK/SEOUL, Dec 4 (Reuters) - South Korean chipmaker SK Hynix's US subsidiary dropped plans to build a memory chip factory complex in upstate New York, state officials said on Friday, after the company struggled to win Washington's approval to ship US equipment to expand its factory ‌in China. Solidigm, the US subsidiary, had made building the ",
-   "medio": "Reuters",
-   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-drops-plans-45-231830288.html",
-   "fecha": "2026-12-04T23:18+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.28,
-   "puntos": 6.02
+   "titulo": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns",
+   "resumen": "SoftBank Group Corp.’s credit risk has surged to its highest level since 2009 as slowing revenue growth at OpenAI raises fresh concerns about the Japanese technology investor’s ability to recoup its massive bets on artificial intelligence.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-highest-015016377.html",
+   "fecha": "2026-12-07T01:50+00:00",
+   "tipo": "noticia",
+   "cambio": -1.33,
+   "puntos": 5.79
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -150,7 +180,7 @@
    "fecha": "2026-12-06T00:28+00:00",
    "tipo": "resultados",
    "cambio": -1.07,
-   "puntos": 5.87
+   "puntos": 5.53
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -165,67 +195,7 @@
    "fecha": "2026-12-04T16:13+00:00",
    "tipo": "rating",
    "cambio": -6.68,
-   "puntos": 5.22
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Samsung Weighs Buying AI Cooling Firm Modexus for $15 Billion, Report Says",
-   "resumen": "Modexus makes cooling systems for hyperscalers.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/samsung-modexus-ai-cooling-5a50ca8c?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T22:41+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.07,
-   "puntos": 4.99
-  },
-  {
-   "empresa": "MiniMax Group Inc",
-   "isin": "KYG6181S1093",
-   "simbolo": "0100.HK",
-   "base": false,
-   "tam": 5,
-   "titulo": "China’s MiniMax surges after release of new M4 AI model",
-   "resumen": "Investing.com-- MiniMax shares rose sharply on Friday after the Chinese artificial intelligence company released a new flagship model, M4, which it said also ran faster on locally made chips than offerings from Nvidia.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html",
-   "fecha": "2026-12-04T04:01+00:00",
-   "tipo": "movimiento",
-   "cambio": 17.19,
-   "puntos": 4.72
-  },
-  {
-   "empresa": "Bank of America Corporation",
-   "isin": "US0605051046",
-   "simbolo": "BAC",
-   "base": false,
-   "tam": 6,
-   "titulo": "Bank of America Investors Privately Question CEO’s Future",
-   "resumen": "Plus, an F-16 jet fighter went down near the Strait of Hormuz and what our columnist learned from years of conversations with Warren Buffett.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/finance/investing/bank-of-america-investors-privately-question-ceos-future-3749ccc0?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-05T11:56+00:00",
-   "tipo": "noticia",
-   "cambio": -1.45,
-   "puntos": 4.54
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
-   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-05T13:00+00:00",
-   "tipo": "resultados",
-   "cambio": -1.59,
-   "puntos": 4.39
+   "puntos": 4.89
   },
   {
    "empresa": "National Bank of Canada",
@@ -240,7 +210,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "resultados",
    "cambio": 2.41,
-   "puntos": 4.04
+   "puntos": 3.71
   },
   {
    "empresa": "Quanta Services, Inc.",
@@ -254,8 +224,8 @@
    "url": "https://www.investors.com/news/quanta-services-tutor-perini-sky-harbour-api-group-ai-data-centers/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-04T20:42+00:00",
    "tipo": "operacion",
-   "cambio": -3.74,
-   "puntos": 4.01
+   "cambio": null,
+   "puntos": 3.68
   },
   {
    "empresa": "LPP S.A. Inhaber-Aktien ZY 2",
@@ -270,7 +240,7 @@
    "fecha": "2026-12-04T08:52+00:00",
    "tipo": "resultados",
    "cambio": -2.27,
-   "puntos": 3.92
+   "puntos": 3.58
   },
   {
    "empresa": "National Bank of Canada Preferred Shares (NA.PR.C)",
@@ -285,7 +255,7 @@
    "fecha": "2026-12-04T11:07+00:00",
    "tipo": "resultados",
    "cambio": 0.55,
-   "puntos": 3.81
+   "puntos": 3.48
   },
   {
    "empresa": "Carvana Co.",
@@ -300,7 +270,7 @@
    "fecha": "2026-12-04T22:13+00:00",
    "tipo": "rating",
    "cambio": 3.01,
-   "puntos": 3.47
+   "puntos": 3.14
   },
   {
    "empresa": "Fortinet, Inc.",
@@ -315,7 +285,7 @@
    "fecha": "2026-12-04T22:04+00:00",
    "tipo": "movimiento",
    "cambio": 8.31,
-   "puntos": 3.47
+   "puntos": 3.13
   },
   {
    "empresa": "Bunge Limited",
@@ -330,7 +300,7 @@
    "fecha": "2026-12-04T21:13+00:00",
    "tipo": "resultados",
    "cambio": 0.24,
-   "puntos": 3.23
+   "puntos": 2.9
   },
   {
    "empresa": "Samsara Inc.",
@@ -345,7 +315,7 @@
    "fecha": "2026-12-04T16:06+00:00",
    "tipo": "resultados",
    "cambio": 2.87,
-   "puntos": 3.22
+   "puntos": 2.89
   },
   {
    "empresa": "The Toronto-Dominion Bank",
@@ -360,7 +330,7 @@
    "fecha": "2026-12-04T16:10+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.22
+   "puntos": 2.89
   },
   {
    "empresa": "National Bank of Canada Preferred Shares (NA.PR.E)",
@@ -375,7 +345,7 @@
    "fecha": "2026-12-04T11:56+00:00",
    "tipo": "dividendo",
    "cambio": 0.36,
-   "puntos": 3.05
+   "puntos": 2.71
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -390,22 +360,7 @@
    "fecha": "2026-12-04T11:39+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.03
-  },
-  {
-   "empresa": "Super Micro Computer, Inc.",
-   "isin": "US86800U1043",
-   "simbolo": "SMCI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Nvidia is probing its ex-sales chief for his relationship with a Super Micro exec, and delays 10-Q filing due to weaknesses in internal controls",
-   "resumen": "Nvidia told investors on Friday that it will be late filing quarterly financials and that its internal investigation has broadened beyond the CEO’s relationship with former Megaspeed executive Alice Huang.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-probing-ex-sales-chief-004515866.html",
-   "fecha": "2026-12-05T00:45+00:00",
-   "tipo": "legal",
-   "cambio": null,
-   "puntos": 2.98
+   "puntos": 2.7
   },
   {
    "empresa": "Insmed Incorporated",
@@ -420,7 +375,22 @@
    "fecha": "2026-12-04T08:40+00:00",
    "tipo": "rating",
    "cambio": 0.0,
-   "puntos": 2.91
+   "puntos": 2.58
+  },
+  {
+   "empresa": "Ulta Beauty Inc.",
+   "isin": "US90384S3031",
+   "simbolo": "ULTA",
+   "base": false,
+   "tam": 5,
+   "titulo": "CrowdStrike, Ulta Beauty Lead Five Stocks Near Buy Points After Tough Week",
+   "resumen": "Ulta Beauty broke out on earnings. CrowdStrike surged on security threats.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/crowdstrike-ulta-beauty-stock-buy-points/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-05T13:00+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 2.56
   },
   {
    "empresa": "Carlsberg A/S",
@@ -435,22 +405,37 @@
    "fecha": "2026-12-04T10:01+00:00",
    "tipo": "resultados",
    "cambio": 1.47,
-   "puntos": 2.77
+   "puntos": 2.43
   },
   {
-   "empresa": "The Cooper Companies, Inc.",
-   "isin": "US2166485019",
-   "simbolo": "COO",
+   "empresa": "Toll Brothers, Inc.",
+   "isin": "US8894781033",
+   "simbolo": "TOL",
    "base": false,
    "tam": 5,
-   "titulo": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
-   "resumen": "The company has had a zig-zag experience after being named a Barron’s stock pick in August.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/cooper-cos-earnings-stock-price-54da3781?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-04T00:15+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.68,
-   "puntos": 2.56
+   "titulo": "Toll Brothers' Quarterly Orders Could Miss Street Views Amid Housing Demand Weakness, RBC Says",
+   "resumen": "Toll Brothers' (TOL) fiscal fourth-quarter orders are expected to fall short of Wall Street's estima",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/real-estate/articles/toll-brothers-apos-quarterly-orders-200514737.html",
+   "fecha": "2026-12-04T20:05+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 1.85
+  },
+  {
+   "empresa": "BCE Inc.",
+   "isin": "CA05534B7604",
+   "simbolo": "BCE.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Morgan Stanley Upgrades Rogers, Telus to Equal-Weight, Raises Price Targets; Maintains BCE Rating",
+   "resumen": "Morgan Stanley upgraded Rogers Communications (RCI-B.TO, RCI-A.TO, RCI) and TELUS (T.TO) to Equal-We",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-upgrades-rogers-telus-145434187.html",
+   "fecha": "2026-12-04T14:54+00:00",
+   "tipo": "rating",
+   "cambio": 1.23,
+   "puntos": 1.84
   }
  ],
  "movimientos": [
@@ -503,14 +488,6 @@
    "dia": "2026-12-04"
   },
   {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": -7.04,
-   "dia": "2026-12-04"
-  },
-  {
    "empresa": "Applied Materials, Inc.",
    "isin": "US0382221051",
    "simbolo": "AMAT",
@@ -519,28 +496,12 @@
    "dia": "2026-12-04"
   },
   {
-   "empresa": "Contemporary Amperex Technology Co., Limited",
-   "isin": "CNE100006WS8",
-   "simbolo": "3750.HK",
+   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
+   "isin": "TW0002330008",
+   "simbolo": "2330.TW",
    "base": false,
-   "cambio": -6.31,
-   "dia": "2026-12-04"
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "cambio": -6.28,
-   "dia": "2026-12-04"
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
-   "base": false,
-   "cambio": -6.07,
-   "dia": "2026-12-04"
+   "cambio": -5.31,
+   "dia": "2026-12-07"
   },
   {
    "empresa": "Space Exploration Technologies Corp.",
@@ -549,15 +510,46 @@
    "base": false,
    "cambio": -4.85,
    "dia": "2026-12-04"
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "cambio": -4.47,
+   "dia": "2026-12-04"
+  },
+  {
+   "empresa": "Texas Instruments Incorporated",
+   "isin": "US8825081040",
+   "simbolo": "TXN",
+   "base": false,
+   "cambio": -4.22,
+   "dia": "2026-12-04"
+  },
+  {
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
+   "base": false,
+   "cambio": -4.1,
+   "dia": "2026-12-07"
   }
  ],
  "generales": [
+  {
+   "titulo": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
+   "resumen": "Oil rises over $1 a barrel on supply concerns, tanker attacks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+   "fecha": "2026-12-07T05:17+00:00"
+  },
   {
    "titulo": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
    "resumen": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-   "fecha": "2026-12-06T21:40+00:00"
+   "fecha": "2026-12-07T02:28+00:00"
   },
   {
    "titulo": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -602,25 +594,18 @@
    "fecha": "2026-12-05T09:10+00:00"
   },
   {
+   "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+   "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
+   "fecha": "2026-12-05T07:39+00:00"
+  },
+  {
    "titulo": "Nvidia slides after OpenAI fears, slow 10-Q add to anxiety",
    "resumen": "The stock fell as much as 9.3 per cent to $136.51 in New York on Friday, marking the biggest intraday drop since Nov. 20, before the return of Jensen Huang as the company’s CEO",
    "medio": "Bloomberg",
    "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
    "fecha": "2026-12-05T05:56+00:00"
-  },
-  {
-   "titulo": "Recount confirms Labour as winner in tightly contested NZ electorate",
-   "resumen": "Recount confirms Labour as winner in tightly contested NZ electorate  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMncwN1NSay1xOVNQeDNTVnZMQldHazBCRU9LMmFXVGtWckJRS1VaTkVxMWNwSHJSLTZGVFg0LXI5VElqVG5kY243b0ttanZUUEpSWkpIcUpfWjRZcjVrQXd4dExBUXdhTGpmU2w4NG9LQU9vRlhLemxDWG9PR2tnNzNuNlhGOXVBVWxtOEs1OFBaSFdKVE1ydUxvbmdaeFRVWTROclhiX0Y1MF9HUGN3bmJIc2NQSXdV?oc=5",
-   "fecha": "2026-12-05T04:38+00:00"
-  },
-  {
-   "titulo": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
-   "resumen": "US F-16 pilot in good condition after fighter downed near Iran, US military says  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
-   "fecha": "2026-12-04T23:11+00:00"
   }
  ],
  "fuentes": {
