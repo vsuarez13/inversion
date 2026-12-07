@@ -13,17 +13,17 @@
    "descripcion": "",
    "precio": {
     "v": 138.81,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 3640000.0,
+    "cap_bursatil": 3350000.0,
     "ev": 3290000.0,
     "per_ttm": 16.17,
     "per_fwd": 8.21,
     "peg": 0.17,
-    "ev_ebitda": 13.1,
-    "ev_ventas": 9.96,
+    "ev_ebitda": 11.97,
+    "ev_ventas": 9.1,
     "p_ventas": 10.12,
     "p_vc": 13.63,
     "deuda_ebitda": 0.16,
@@ -55,14 +55,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:36+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 16.09,
-    "cap": 3640000000000.0,
+    "per": 14.81,
+    "cap": 3350000000000.0,
     "beneficio": 226260000000.0,
     "bpa": 9.31,
     "moneda": "USD"
@@ -88,7 +88,7 @@
    "indice": "ibex35",
    "precio": {
     "v": 507.6,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -107,7 +107,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -177,7 +177,7 @@
      "Salud": 0.67,
      "Consumo básico": 0.35
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/holdings"
@@ -198,7 +198,7 @@
    "indice": null,
    "precio": {
     "v": 12.558,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -217,7 +217,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -236,7 +236,7 @@
      "Inmobiliario": 1.88,
      "Materiales": 1.62
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/holdings"
@@ -256,7 +256,7 @@
    "descripcion": "",
    "precio": {
     "v": 0.939,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -298,8 +298,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -330,7 +330,7 @@
    "descripcion": "",
    "precio": {
     "v": 102.46,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -372,8 +372,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -404,17 +404,17 @@
    "descripcion": "",
    "precio": {
     "v": 450.0,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 3470000.0,
+    "cap_bursatil": 3340000.0,
     "ev": 3330000.0,
     "per_ttm": 24.38,
     "per_fwd": 22.51,
     "peg": 1.48,
-    "ev_ebitda": 16.06,
-    "ev_ventas": 10.19,
+    "ev_ebitda": 15.17,
+    "ev_ventas": 9.63,
     "p_ventas": 10.04,
     "p_vc": 7.37,
     "deuda_ebitda": 0.65,
@@ -446,14 +446,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 24.33,
-    "cap": 3470000000000.0,
+    "per": 23.42,
+    "cap": 3340000000000.0,
     "beneficio": 142630000000.0,
     "bpa": 19.16,
     "moneda": "USD"
@@ -479,7 +479,7 @@
    "indice": null,
    "precio": {
     "v": 12.486,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -498,7 +498,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -568,7 +568,7 @@
      "Inmobiliario": 1.82,
      "Utilities": 1.78
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/holdings"
@@ -589,7 +589,7 @@
    "indice": null,
    "precio": {
     "v": 13.4,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -608,7 +608,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -673,7 +673,7 @@
      "Utilities": 1.87,
      "Inmobiliario": 1.02
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/holdings"
@@ -694,7 +694,7 @@
    "indice": null,
    "precio": {
     "v": 10.6671,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -713,7 +713,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -783,7 +783,7 @@
      "Energía": 1.03,
      "Utilities": 0.99
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/holdings"
@@ -804,7 +804,7 @@
    "indice": null,
    "precio": {
     "v": 11.0992,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -823,7 +823,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -893,7 +893,7 @@
      "Comunicaciones": 3.36,
      "Inmobiliario": 0.64
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/holdings"
@@ -914,7 +914,7 @@
    "indice": null,
    "precio": {
     "v": 50.665,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -933,7 +933,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -1003,7 +1003,7 @@
      "Inmobiliario": 1.8,
      "Materiales": 1.59
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/holdings"
@@ -1024,7 +1024,7 @@
    "indice": null,
    "precio": {
     "v": 8.1711,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -1043,7 +1043,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -1113,7 +1113,7 @@
      "Comunicaciones": 2.16,
      "Tecnología": 0.85
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/holdings"
@@ -1133,7 +1133,7 @@
    "descripcion": "",
    "precio": {
     "v": 5.95,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1142,8 +1142,8 @@
     "per_ttm": 14.38,
     "per_fwd": 11.92,
     "peg": 0.48,
-    "ev_ebitda": 10.07,
-    "ev_ventas": 2.13,
+    "ev_ebitda": 9.98,
+    "ev_ventas": 2.11,
     "p_ventas": 0.93,
     "p_vc": 1.23,
     "deuda_ebitda": 5.31,
@@ -1176,8 +1176,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GIKLY/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1202,7 +1202,7 @@
    "descripcion": "",
    "precio": {
     "v": 9.594,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1245,8 +1245,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1277,7 +1277,7 @@
    "descripcion": "",
    "precio": {
     "v": 4.62,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1320,8 +1320,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1345,7 +1345,7 @@
    "ticker": "WQTM",
    "yahoo": "WQTM.DE",
    "bolsa": "XETRA",
-   "tv": "XETR:WQTM",
+   "tv": "WQTM",
    "pais": "IE",
    "divisa": "EUR",
    "sector": "general",
@@ -1353,7 +1353,7 @@
    "indice": null,
    "precio": {
     "v": 29.565,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "etf": {
@@ -1373,7 +1373,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
      "url": "https://finance.yahoo.com/quote/WQTM.DE/",
-     "fecha": "2026-12-06"
+     "fecha": "2026-12-07"
     }
    },
    "automatica": true,
@@ -1436,7 +1436,7 @@
      "Industria": 4.36,
      "Consumo cíclico": 3.23
     },
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/WQTM.DE/holdings"
@@ -1456,7 +1456,7 @@
    "descripcion": "",
    "precio": {
     "v": 410.65,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1498,8 +1498,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1530,7 +1530,7 @@
    "descripcion": "",
    "precio": {
     "v": 75.92,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1572,8 +1572,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1604,7 +1604,7 @@
    "descripcion": "",
    "precio": {
     "v": 81.5,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1646,8 +1646,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,
@@ -1678,7 +1678,7 @@
    "descripcion": "",
    "precio": {
     "v": 451.14,
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "fuente": "yf"
    },
    "ratios": {
@@ -1720,8 +1720,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMD/key-statistics/",
-     "fecha": "2026-12-06",
-     "hora": "2026-12-06T02:24+00:00"
+     "fecha": "2026-12-07",
+     "hora": "2026-12-07T02:37+00:00"
     }
    },
    "automatica": true,

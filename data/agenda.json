@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T02:24+00:00",
+ "actualizado": "2026-12-07T02:37+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+     "resumen": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
+     "fecha": "2026-12-06T11:08:00Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -458,7 +466,7 @@
     },
     {
      "tipo": "pago_dividendo",
-     "fecha": "2026-12-10",
+     "fecha": "2027-03-11",
      "dividendo": 3.92
     }
    ],

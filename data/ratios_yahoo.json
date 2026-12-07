@@ -34,10 +34,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": {
    "per": 23.06,
    "cap": 11530000000.0,
@@ -48,15 +48,15 @@
  },
  "FR0004186856": {
   "ratios": {
-   "cap_bursatil": 1050.0,
-   "ev": 830.41,
-   "per_ttm": 16.65,
+   "cap_bursatil": 1070.0,
+   "ev": 845.52,
+   "per_ttm": 16.89,
    "per_fwd": null,
-   "peg": 1.7,
-   "ev_ebitda": 6.95,
-   "ev_ventas": 1.54,
-   "p_ventas": 1.98,
-   "p_vc": 1.73,
+   "peg": 1.72,
+   "ev_ebitda": 7.22,
+   "ev_ventas": 1.6,
+   "p_ventas": 2.01,
+   "p_vc": 1.75,
    "deuda_ebitda": 0.12,
    "deuda_patrimonio": 0.0203,
    "liquidez": 3.35,
@@ -81,13 +81,13 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": {
-   "per": 16.71,
-   "cap": 1050000000.0,
+   "per": 17.03,
+   "cap": 1070000000.0000001,
    "beneficio": 62830000.0,
    "bpa": 5.43,
    "moneda": "EUR"
@@ -128,10 +128,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": {
    "per": 4.63,
    "cap": 1320000000.0,
@@ -142,15 +142,15 @@
  },
  "FR0000124141": {
   "ratios": {
-   "cap_bursatil": 26080.0,
-   "ev": 47300.0,
-   "per_ttm": 20.72,
+   "cap_bursatil": 26140.0,
+   "ev": 47350.0,
+   "per_ttm": 20.76,
    "per_fwd": 13.32,
    "peg": 1.57,
-   "ev_ebitda": 7.39,
+   "ev_ebitda": 7.42,
    "ev_ventas": 1.06,
    "p_ventas": 0.55,
-   "p_vc": 3.66,
+   "p_vc": 3.67,
    "deuda_ebitda": 5.85,
    "deuda_patrimonio": 2.5026,
    "liquidez": 0.82,
@@ -175,13 +175,13 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": {
-   "per": 20.86,
-   "cap": 26080000000.0,
+   "per": 20.91,
+   "cap": 26140000000.0,
    "beneficio": 1250000000.0,
    "bpa": 1.72,
    "moneda": "EUR"
@@ -222,10 +222,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": {
    "per": 17.94,
    "cap": 9130000000.0,
@@ -236,15 +236,15 @@
  },
  "FR0000120271": {
   "ratios": {
-   "cap_bursatil": 177060.0,
-   "ev": 203040.0,
-   "per_ttm": 9.38,
+   "cap_bursatil": 176250.0,
+   "ev": 202230.0,
+   "per_ttm": 9.34,
    "per_fwd": 7.59,
    "peg": 0.47,
-   "ev_ebitda": 4.36,
-   "ev_ventas": 1.09,
+   "ev_ebitda": 4.37,
+   "ev_ventas": 1.1,
    "p_ventas": 0.96,
-   "p_vc": 1.53,
+   "p_vc": 1.52,
    "deuda_ebitda": 1.3,
    "deuda_patrimonio": 0.4612,
    "liquidez": 1.11,
@@ -269,10 +269,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
-   "fecha": "2026-12-06",
-   "hora": "2026-12-06T02:24+00:00"
+   "fecha": "2026-12-07",
+   "hora": "2026-12-07T02:37+00:00"
   },
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "control_per": null
  }
 }
