@@ -1,207 +1,215 @@
 {
- "fecha": "2026-12-04T08:05:00+01:00",
- "titular": "Grifols se hunde por la salida de su consejero delegado, NVIDIA sigue en el punto de mira de Washington y la ciberseguridad se dispara en Wall Street mientras SoftBank y los chips coreanos caen en Asia.",
- "claves": [
-  {
-   "titulo": "Grifols cae casi un 10% en dos sesiones por la salida de su consejero delegado",
-   "texto": "Grifols anunció el martes por la noche que su consejero delegado, José Ignacio Abia, dejará el cargo el 31 de marzo; el consejo dice que ha cumplido los objetivos y que buscará un perfil que impulse el crecimiento. La acción ya venía de caer el martes tras una rebaja de recomendación de Bank of America y el miércoles fue la que más bajó del Ibex (−9,2% al cierre según nuestros datos), borrando la subida del año. Para ti, como accionista, supone más incertidumbre hasta que se conozca el sustituto; analistas como JPMorgan y Renta 4 lo ven como una noticia negativa porque Abia estaba bien valorado por el mercado.",
-   "empresas": [
+  "fecha": "2026-12-07T08:05:46+01:00",
+  "titular": "Las dudas sobre la IA golpean a Nvidia y a los chips en Asia, en una semana marcada por la Reserva Federal y la tensión en Ormuz",
+  "claves": [
     {
-     "nombre": "Grifols, S.A.",
-     "isin": "ES0171996087"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Press Digital (Europa Press)",
-     "url": "https://www.pressdigital.es/articulo/economia/2026-12-02/6117704-grifols-deploma-5-anunciar-salida-consejero-delegado-jose-ignacio-abia"
+      "titulo": "Nvidia, en el centro de las dudas sobre la inteligencia artificial",
+      "texto": "Nvidia cayó un 7,81 % el viernes; según Bloomberg llegó a bajar un 9,3 % durante la sesión, hasta 136,51 $, por los temores sobre los ingresos de OpenAI y su informe trimestral (10-Q). Este lunes, según Reuters, Asia arranca tensa por una serie de titulares que vuelven a encender alarmas sobre la IA y Nvidia, y la compañía ha dicho que revisa algunos envíos de productos en Taiwán para cumplir la ley de EE. UU. Te afecta directamente porque la tienes en tu base y además pesa mucho en tus fondos indexados de EE. UU. y mundiales. (No hemos podido abrir los artículos completos: los datos salen de titulares y resúmenes).",
+      "empresas": [
+        {
+          "nombre": "NVIDIA Corporation",
+          "isin": "US67066G1040"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-great-now-watch-053840307.html"
+        },
+        {
+          "nombre": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
+        },
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "Merca2",
-     "url": "https://www.merca2.es/2026/12/02/grifols-caida-bolsa-revalorizacion-2561585/"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "NVIDIA sigue bajo la lupa de Washington",
-   "texto": "Jensen Huang, consejero delegado de NVIDIA, volvió el jueves al Congreso de EE. UU., esta vez en una audiencia pública, tras las entrevistas a puerta cerrada del lunes, en las que varios congresistas le acusaron de «ceguera voluntaria» en materia de seguridad nacional por su relación con una exdirectiva de Megaspeed sospechosa de colaborar con la inteligencia china. El Wall Street Journal señaló la acción como bajista en la sesión, aunque no hemos podido verificar cuánto cayó. Para ti, como accionista, el riesgo es regulatorio y de reputación más que de negocio, pero puede pesar en la cotización mientras dure la investigación.",
-   "empresas": [
-    {
-     "nombre": "NVIDIA Corporation",
-     "isin": "US67066G1040"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg Government",
-     "url": "https://news.bgov.com/bloomberg-government-news/nvidias-jensen-huang-arrives-at-us-capitol-for-questioning-1"
+      "titulo": "Los chips arrastran a Taiwán; AMD cayó un 8 %",
+      "texto": "El viernes se vendieron con fuerza los fabricantes de semiconductores (chips): AMD −8,01 %, Broadcom −7,82 %, Intel −7,22 %, Applied Materials −6,53 % y Micron −4,47 %. Este lunes, según Bloomberg, la bolsa de Taiwán (índice Taiex) se desploma un 5 % tras el anuncio de Nvidia sobre sus envíos, y TSMC, el mayor fabricante de chips del mundo, cae un 5,31 %. AMD está en tu base, y también el fondo de computación cuántica, muy expuesto a tecnológicas.",
+      "empresas": [
+        {
+          "nombre": "Advanced Micro Devices, Inc.",
+          "isin": "US0079031078"
+        },
+        {
+          "nombre": "Taiwan Semiconductor Manufacturing Company Limited",
+          "isin": "TW0002330008"
+        },
+        {
+          "nombre": "Broadcom Inc.",
+          "isin": "US11135F1012"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Bloomberg (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-03-2026/card/stocks-to-watch-nvidia-strategy-palo-alto-v5wKPENh4o85mt3a71mB?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Tesla: Musk no dice nada sobre una posible fusión con SpaceX",
-   "texto": "Los accionistas de Tesla esperaban el jueves alguna pista sobre una posible fusión con SpaceX, la empresa espacial de Elon Musk, y se quedaron sin respuesta: Musk no mencionó el tema, según Yahoo Finance. La acción apenas se movió (+0,04%). Como accionista, la incógnita sigue abierta: una fusión cambiaría por completo qué empresa tienes, pero de momento no hay nada anunciado (solo hemos podido leer el titular y el resumen de la noticia).",
-   "empresas": [
-    {
-     "nombre": "Tesla, Inc.",
-     "isin": "US88160R1014"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "La ciberseguridad se dispara en Wall Street por los temores a ataques con IA",
-   "texto": "Palo Alto Networks (+14,2%) y CrowdStrike (+13,5%) lideraron el jueves una fuerte subida del sector de ciberseguridad ante el temor a nuevos ataques informáticos apoyados en inteligencia artificial, que obligarían a las empresas a gastar más en protegerse. Netskope se disparó un 30,8% tras presentar unas pérdidas menores de lo previsto y unos ingresos por encima de lo esperado. Es un buen ejemplo de cómo una idea (la IA como amenaza) puede mover un sector entero en un día; no hemos podido abrir los artículos completos, así que nos quedamos con titulares y cifras de cotización.",
-   "empresas": [
-    {
-     "nombre": "Palo Alto Networks, Inc.",
-     "isin": "US6974351057"
+      "titulo": "Viernes rojo en Wall Street y Japón; Europa aguanta mejor",
+      "texto": "En la última sesión el S&P 500 cayó un 1,47 % (7.297 puntos) y el Nasdaq 100, el índice de las grandes tecnológicas, un 2,59 %. El Nikkei japonés bajó un 2,70 % y el Hang Seng de Hong Kong un 1,17 %, mientras que en Europa el Euro Stoxx 50 cedió un 0,31 %, el Ibex 35 un 0,63 % y el DAX alemán subió un 0,40 %. Tus fondos indexados de EE. UU., del mundo desarrollado y de Japón reflejan estos movimientos; medido en euros el S&P 500 cayó algo más (−1,63 %) porque el dólar también se debilitó.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finance · S&P 500",
+          "url": "https://finance.yahoo.com/quote/^GSPC"
+        },
+        {
+          "nombre": "Yahoo Finance · Nasdaq 100",
+          "url": "https://finance.yahoo.com/quote/^NDX"
+        },
+        {
+          "nombre": "Yahoo Finance · Nikkei 225",
+          "url": "https://finance.yahoo.com/quote/^N225"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "CrowdStrike Holdings, Inc.",
-     "isin": "US22788C1053"
+      "titulo": "Semana de la Reserva Federal y del dato de inflación de EE. UU.",
+      "texto": "Según CNBC y Barron's, esta semana la Reserva Federal (el banco central de EE. UU.) toma su última decisión de tipos de interés de 2026, y se publica el IPC, el índice de precios que mide la inflación. Los tipos de interés influyen en todo el mercado: si bajan, abaratan la financiación y suelen favorecer a la bolsa. No hemos podido verificar el día exacto de cada cita ni qué espera el mercado.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
+        },
+        {
+          "nombre": "Barron's",
+          "url": "https://www.barrons.com/articles/fed-interest-rates-home-sales-broadcom-costco-toll-brothers-lululemon-stocks-088711b8?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Netskope Inc.",
-     "isin": "US64119N6085"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html"
+      "titulo": "El petróleo sube por los ataques a petroleros cerca de Ormuz",
+      "texto": "Según Reuters, el crudo sube más de 1 dólar por barril por el temor a problemas de suministro tras ataques a petroleros. EE. UU. informa del derribo de un F-16 cerca del estrecho de Ormuz, por donde pasa buena parte del petróleo mundial; el ejército iraní lo atribuye a «fuego amigo» y las hostilidades entre Arabia Saudí y los hutíes pesan en las bolsas del Golfo. Un petróleo más caro suele beneficiar a petroleras como TotalEnergies (en tu base), pero puede alimentar la inflación.",
+      "empresas": [
+        {
+          "nombre": "TotalEnergies",
+          "isin": "FR0000120271"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Investor's Business Daily",
-     "url": "https://www.investors.com/news/technology/netskope-stock-earnings-ntsk-q32026/?src=A00220&yptr=yahoo"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Wall Street cierra plano, pero los chips y la gran tecnología tiran del Nasdaq",
-   "texto": "El S&P 500 apenas subió un 0,06% el jueves, mientras que el Nasdaq 100, más cargado de tecnología, ganó un 0,89%, con fuertes subidas de IBM (+8,7%), Cisco (+7,5%), AMD (+7,1%), Micron (+5,8%) e Intel (+4,2%). Micron se benefició de una mejora de recomendación de Goldman Sachs, que cree que el auge de precios de la memoria seguirá un tiempo, algo relevante también para Sandisk, otra fabricante de memoria de tu base. En Europa, el Euro Stoxx 50 subió un 0,17%, el DAX un 0,04% y el Ibex 35 cedió un 0,29%.",
-   "empresas": [
-    {
-     "nombre": "Micron Technology, Inc.",
-     "isin": "US5951121038"
+      "titulo": "El riesgo de crédito de SoftBank, en máximos desde 2009",
+      "texto": "Según Bloomberg, el mercado exige a SoftBank la mayor prima por riesgo de impago desde 2009 porque el menor crecimiento de los ingresos de OpenAI genera dudas sobre si recuperará sus enormes apuestas en inteligencia artificial. Es otra señal de que los inversores empiezan a cuestionar cuánto dinero puede generar la IA, el motor de la bolsa en los últimos años.",
+      "empresas": [
+        {
+          "nombre": "SoftBank Group Corp.",
+          "isin": "JP3436100006"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Bloomberg (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-highest-015016377.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Advanced Micro Devices, Inc.",
-     "isin": "US0079031078"
+      "titulo": "Victoria's Secret se disparó un 9,6 %",
+      "texto": "Victoria's Secret subió un 9,62 % el viernes 4 de diciembre, coincidiendo, según los titulares, con la publicación de sus resultados del tercer trimestre de 2026. No hemos podido abrir la noticia, así que no podemos confirmar las cifras ni el motivo exacto de la subida. La tienes en tu base.",
+      "empresas": [
+        {
+          "nombre": "Victorias Secret & Co.",
+          "isin": "US9264001028"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Finviz",
+          "url": "https://finviz.com/news/429609/victorias-secret-co-reports-third-quarter-2026-results"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "International Business Machines Corporation",
-     "isin": "US4592001014"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Barron's",
-     "url": "https://www.barrons.com/articles/micron-stock-memory-prices-859441c2?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Asia: caen los chips coreanos y SoftBank se hunde un 9%",
-   "texto": "Este viernes, SK hynix (−6,3%) y Samsung (−5,6%) caen con fuerza en Seúl y SoftBank se desploma un 9% en Tokio después de que Hunterbrook Media y The Bear Cave, dos publicaciones vinculadas a inversores bajistas (que ganan si la acción cae), le acusen de sostener artificialmente a Arm en plena tensión por la deuda ligada a la IA. A la vez, la china MiniMax sube un 14,6% tras lanzar su modelo M4, que según la empresa funciona más rápido en chips chinos que en los de NVIDIA. No hemos podido confirmar la causa concreta de la caída de los chips coreanos; son cifras de la sesión en curso y pueden cambiar.",
-   "empresas": [
-    {
-     "nombre": "SoftBank Group Corp.",
-     "isin": "JP3436100006"
+      "titulo": "Grandes compras: Capital Power y Cumberland Farms",
+      "texto": "Según The Wall Street Journal, Apollo y el fondo de pensiones canadiense CPP Investments comprarán la eléctrica Capital Power por 9.800 millones de dólares. Además, según Reuters, Alimentation Couche-Tard (dueña de Circle K) negocia en exclusiva comprar la cadena de gasolineras y tiendas Cumberland Farms por unos 8.000 millones. Muestran que el capital privado sigue apostando por la energía y el consumo.",
+      "empresas": [
+        {
+          "nombre": "Apollo Global Management, Inc.",
+          "isin": "US03769M1062"
+        },
+        {
+          "nombre": "Alimentation Couche-Tard Inc.",
+          "isin": "CA01626P1484"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Wall Street Journal",
+          "url": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "nombre": "Investing.com (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/alimentation-couche-tard-talks-buy-173655305.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "SK hynix Inc.",
-     "isin": "KR7000660001"
+      "titulo": "Bitcoin, bajo presión",
+      "texto": "Standard Chartered ha recortado sus previsiones de precio del bitcoin hasta 2030 porque los avances en IA y computación cuántica ponen en duda la seguridad de su cifrado. Bloomberg ve en el desplome de las criptomonedas un aviso para el auge tecnológico de Wall Street. Interesa por tu fondo de computación cuántica: es el mismo avance tecnológico, visto desde el lado del riesgo.",
+      "empresas": [
+        {
+          "nombre": "Standard Chartered PLC",
+          "isin": "GB0004082847"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Investing.com (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html"
+        },
+        {
+          "nombre": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Samsung Electronics Co., Ltd.",
-     "isin": "KR7005930003"
-    },
-    {
-     "nombre": "MiniMax Group Inc",
-     "isin": "KYG6181S1093"
+      "titulo": "HSBC ve a la bolsa europea subiendo un 18 % en 2027",
+      "texto": "HSBC calcula que las acciones europeas podrían subir alrededor de un 18 % en 2027 y señala cuatro factores que apoyarían las valoraciones y el crecimiento de los beneficios. Es una previsión de un banco, no una certeza, pero es relevante porque tienes un fondo indexado europeo y varias acciones europeas.",
+      "empresas": [
+        {
+          "nombre": "HSBC Holdings Plc",
+          "isin": "GB0005405286"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Investing.com (vía Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/4-drivers-support-european-stocks-002847982.html"
+        }
+      ],
+      "tuyo": false
     }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/hunterbrook-bear-cave-allege-softbank-190246951.html"
-    },
-    {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/china-minimax-surges-release-m4-040149086.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "El petróleo sigue bajando por el aumento de la oferta de EE. UU.",
-   "texto": "Según Reuters, el crudo prolonga su caída porque la mayor producción de EE. UU. compensa las interrupciones de suministro en Oriente Medio. Un petróleo más barato ayuda a contener la inflación (y con ello presiona menos a los bancos centrales para subir tipos), pero resta ingresos a las petroleras como TotalEnergies, de tu base. Solo hemos podido leer el titular, así que no damos cifras de precio.",
-   "empresas": [
-    {
-     "nombre": "TotalEnergies",
-     "isin": "FR0000120271"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "EE. UU. busca un acuerdo para evitar el cierre del Gobierno",
-   "texto": "Los senadores estadounidenses ven un camino hacia un acuerdo para evitar un cierre del Gobierno federal (el llamado «shutdown», cuando se paraliza parte de la administración por falta de presupuesto), según Reuters. Un cierre suele retrasar la publicación de datos económicos y añadir nervios al mercado; de momento solo hay negociaciones, no un acuerdo cerrado.",
-   "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWExGZl85Z1hvRFZPUDlfbVk3NFJ5UXRJLXhvdWZlQ2R5V0tJdkVFaWNTVVg3Tml5Z29BaTZsclJZZU9RalZTZUtadFowdmowWjVSTEZNYUlaYTNPRGpfcHhhSnZFZnJKZVhydHdVeVNrcUlDcWlfQVBGSXFSbW1JcnVJZWxudWNLREh4a2VnV3AtUUZBVHNsNVRlMWNaa0E4a2l1RlhMQTBLX2hIRHAydDdCUzdTMkdMT3c?oc=5"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Compras con la IA y la energía de fondo: STMicro y Capital Power",
-   "texto": "La europea STMicroelectronics comprará PICadvanced, especialista en fotónica (chips que transmiten datos con luz), para ampliar su producción y atender la demanda de infraestructura de IA; no se ha publicado el precio en lo que hemos podido leer. En Canadá, la eléctrica Capital Power acepta ser comprada por Apollo y el fondo de pensiones CPP Investments por 9.800 millones de dólares. Son señales de que el dinero sigue fluyendo hacia todo lo que rodea a los centros de datos: chips y electricidad.",
-   "empresas": [
-    {
-     "nombre": "STMicroelectronics N.V.",
-     "isin": "NL0000226223"
-    },
-    {
-     "nombre": "Apollo Global Management, Inc.",
-     "isin": "US03769M1062"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/tech/chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-2378843f?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/business/deals/capital-power-agrees-to-9-8-billion-takeover-by-apollo-cpp-investments-f8e59a02?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
-   "tuyo": false
-  }
- ],
- "proximos": "Hoy publica National Bank of Canada; el lunes 7, Toll Brothers; el martes 8, Synopsys, Lululemon, AutoZone y GameStop; el miércoles 9, Broadcom y Adobe (la misma semana en que la Fed anuncia su decisión de tipos), y el jueves 10, Costco y Ciena (fechas de Yahoo Finance, pueden ser estimadas). Ninguna empresa de tu base presenta resultados estos 7 días; según tu agenda, Microsoft paga dividendo el 10 de diciembre."
+  ],
+  "proximos": "Resultados esta semana (fechas de Yahoo Finance, pueden cambiar): Toll Brothers hoy; AutoZone, Lululemon, Synopsys y GameStop el martes 8; Broadcom y Adobe el miércoles 9; Costco el jueves 10, y Oracle el lunes 14. De tu base: junta de accionistas de Microsoft el 8 de diciembre y pago de su dividendo (0,98 $) el 10; ninguna de tus empresas publica resultados estos días."
 }
