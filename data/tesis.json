@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T22:20+01:00",
+ "actualizado": "2026-12-07T21:20+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -4572,6 +4572,166 @@
     "Flujo de caja libre e inventarios: si vuelven a acompañar al beneficio cuando se entreguen los racks.",
     "Margen bruto frente al coste de la memoria HBM y la llegada de la siguiente generación MI500, prevista para 2027.",
     "Nuevos lanzamientos de Nvidia y de los chips propios de Google y otros, y cualquier cambio en las restricciones de exportación a China."
+   ]
+  },
+  "ES0142090317": {
+   "nombre": "OHLA (Obrascón Huarte Lain)",
+   "fecha": "2026-12-07",
+   "resumen": "OHLA es una constructora que estuvo al borde de la quiebra y que, tras recapitalizarse en 2025, ha vuelto a ganar dinero y prepara ventas de activos y una refinanciación de su deuda. El debate es si esa recuperación es sólida y se convierte en caja, o si los márgenes tan finos, los litigios y una contratación que se frena la dejan otra vez expuesta; mientras tanto, la acción cotiza muy por debajo de su valor contable.",
+   "alcista": [
+    {
+     "titulo": "Vuelta a beneficios y EBITDA en fuerte subida",
+     "texto": "En los nueve primeros meses de 2026 ingresó 3.134 M€ (+4,8 %) y su EBITDA (beneficio antes de intereses, impuestos y amortizaciones, una medida del resultado del negocio) subió un 26,9 %, hasta 152 M€. Ganó 0,8 M€ frente a una pérdida de 45,6 M€ un año antes, y sin el litigio laboral de su filial en Nueva York el beneficio habría sido de 27,4 M€. En 2025 ya había cerrado en positivo (1,7 M€) tras perder 49,9 M€ en 2024.",
+     "fuentes": [
+      {
+       "nombre": "OHLA · nota de prensa 9M 2026 (17/11/2026)",
+       "url": "https://www.ohla-group.com/en/ohla-closes-the-first-nine-months-of-2026-in-profit-and-increases-ebitda-to-e152-million-26-9/"
+      },
+      {
+       "nombre": "Merca2 (guía 2026 y cifras 2025, 30/06/2026)",
+       "url": "https://www.merca2.es/2026/06/30/ohla-guidance-2026-cnmv-2408431/"
+      }
+     ]
+    },
+    {
+     "titulo": "Cotiza muy por debajo de su valor en libros y del sector",
+     "texto": "Según Yahoo Finance (07/12/2026), vale 0,77 veces su valor contable (P/VC: precio entre patrimonio neto) y 0,14 veces sus ventas, con un PER (precio entre beneficio) de 9,6 veces. La media europea de ingeniería y construcción que calcula Damodaran es de 2,3 veces el valor contable, 0,67 veces ventas y un PER de unas 15 veces. Si la recuperación se consolida, el margen para que el mercado le aplique múltiplos más normales es amplio.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (07/12/2026)",
+       "url": "https://finance.yahoo.com/quote/OHLA.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · datos por industria, Europa (ene. 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Ventas de activos que pueden reducir deuda",
+     "texto": "Tiene en marcha la venta de su filial de servicios Ingesan (valorada en la prensa en unos 100 M€, aunque otras fuentes hablan de 70–80 M€), del centro comercial y aparcamiento de Canalejas en Madrid, de la prefabricadora Pacadar y de su filial checa, que facturó 528 M€ en 2025. A septiembre tenía 208 M€ de activos netos clasificados como mantenidos para la venta. Con la venta de Ingesan, la deuda corporativa (unos 325 M€ en bonos) bajaría a unos 225 M€, según Merca2.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (venta de Servicios, 03/06/2026)",
+       "url": "https://www.merca2.es/2026/06/03/venta-ohla-servicios-100-millones-2388912/"
+      },
+      {
+       "nombre": "Alimarket (filial checa, 15/09/2026)",
+       "url": "https://www.alimarket.es/construccion/noticia/431040/ohla-pone-en-venta-su-filial-checa--que-facturo-528-m--en-2025"
+      },
+      {
+       "nombre": "Bolsamanía (18/11/2026)",
+       "url": "https://www.bolsamania.com/capitalbolsa/noticias/empresas/ohla-vuelve-a-beneficios-y-afronta-la-prueba-de-la-caja-en-el-cuarto-trimestre--24214928.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Se quita de encima un riesgo de 300 M€ y prepara la refinanciación",
+     "texto": "Una resolución favorable sobre los sobrecostes de la obra de la M-12 evita que tenga que pagar reclamaciones de unos 300 M€ con intereses. Además, quiere renegociar sus bonos para eliminar las restricciones operativas y la prohibición de dividendos pactadas en la reestructuración de febrero de 2025; su presidente, Luis Amodio, ha dicho que un dividendo podría llegar «quizás ya con cargo al ejercicio 2027», siempre después de refinanciar.",
+     "fuentes": [
+      {
+       "nombre": "Bolsamanía (18/11/2026)",
+       "url": "https://www.bolsamania.com/capitalbolsa/noticias/empresas/ohla-vuelve-a-beneficios-y-afronta-la-prueba-de-la-caja-en-el-cuarto-trimestre--24214928.html"
+      },
+      {
+       "nombre": "Merca2 (renegociación de deuda, 02/06/2026)",
+       "url": "https://www.merca2.es/2026/06/02/ohla-renegociacion-deuda-verano-2388435/"
+      }
+     ]
+    },
+    {
+     "titulo": "Cartera de dos años y analistas con mucho potencial",
+     "texto": "A 30/09/2026 tenía 9.523 M€ en cartera de obras pendientes (+2,6 % frente a final de 2025), unos 24,7 meses de ventas. Los 3 analistas que la siguen en Yahoo recomiendan comprar (1 «compra fuerte» y 2 «compra») y su precio objetivo medio es de 0,628 €, un 82 % por encima de los 0,346 € del 7 de diciembre. Con tan pocos analistas, ese consenso es poco representativo.",
+     "fuentes": [
+      {
+       "nombre": "El Demócrata (17/11/2026)",
+       "url": "https://www.democrata.es/economia/ohla-logra-0-8-millones-hasta-septiembre-y-abandona-las-perdidas-tras-impulsar-su-ebitda-y-elevar-un-5-los-ingresos/"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis (07/12/2026)",
+       "url": "https://finance.yahoo.com/quote/OHLA.MC/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Márgenes muy finos: cualquier tropiezo se come el beneficio",
+     "texto": "Según Yahoo, su margen neto (lo que queda de beneficio por cada euro vendido) es del 1,3 % y el operativo del 4,2 %, por debajo de la media europea del sector según Damodaran (4,3 % y 5,9 %). En 9M 2026 un solo litigio dejó el beneficio en 0,8 M€ sobre más de 3.100 M€ de ventas. En construcción, un par de obras con sobrecostes bastan para volver a pérdidas.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (07/12/2026)",
+       "url": "https://finance.yahoo.com/quote/OHLA.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern) · datos por industria, Europa (ene. 2026)",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Litigios que siguen apareciendo",
+     "texto": "Su filial estadounidense Judlau fue condenada en junio de 2026 a pagar 43,9 M$ (38,6 M€) en un caso laboral en el estado de Nueva York (el caso «Flaggers»), lo que restó 20,8 M€ al EBITDA de 9M. En una constructora con obras grandes en varios países, las disputas por sobrecostes son recurrentes (la de la M-12 llegó a suponer reclamaciones de unos 300 M€), y cada nuevo contencioso es un riesgo difícil de anticipar.",
+     "fuentes": [
+      {
+       "nombre": "El Demócrata (17/11/2026)",
+       "url": "https://www.democrata.es/economia/ohla-logra-0-8-millones-hasta-septiembre-y-abandona-las-perdidas-tras-impulsar-su-ebitda-y-elevar-un-5-los-ingresos/"
+      },
+      {
+       "nombre": "Bolsamanía (18/11/2026)",
+       "url": "https://www.bolsamania.com/capitalbolsa/noticias/empresas/ohla-vuelve-a-beneficios-y-afronta-la-prueba-de-la-caja-en-el-cuarto-trimestre--24214928.html"
+      }
+     ]
+    },
+    {
+     "titulo": "La caja no acompaña y la contratación se frena",
+     "texto": "En 9M 2026 el empeoramiento del capital circulante (el dinero atrapado en obras pendientes de cobro) hizo caer más de un 40 % la caja neta con recurso, y la nueva contratación bajó un 14,8 %: firma 0,9 € de obra nueva por cada euro que factura. La cartera cubre 24,7 meses de ventas frente a 25,7 un año antes, y la empresa se había marcado 4.400 M€ de contratación para 2026. Renta 4 señala que el cuarto trimestre es la prueba para convertir beneficio en caja.",
+     "fuentes": [
+      {
+       "nombre": "Bolsamanía (18/11/2026)",
+       "url": "https://www.bolsamania.com/capitalbolsa/noticias/empresas/ohla-vuelve-a-beneficios-y-afronta-la-prueba-de-la-caja-en-el-cuarto-trimestre--24214928.html"
+      },
+      {
+       "nombre": "Merca2 (guía 2026, 30/06/2026)",
+       "url": "https://www.merca2.es/2026/06/30/ohla-guidance-2026-cnmv-2408431/"
+      }
+     ]
+    },
+    {
+     "titulo": "Bonos cada vez más caros y sin dividendo desde 2018",
+     "texto": "Sus bonos (unos 327 M€) pagan un 4,65 % hasta enero de 2027, un 6,15 % hasta enero de 2028 y un 8,95 % hasta su vencimiento a finales de 2029. Si la refinanciación no sale bien, el coste de la deuda sube con fuerza y siguen las restricciones al dividendo, que no reparte desde mayo de 2018. La negociación con bonistas debía empezar en agosto de 2026 y no está cerrada.",
+     "fuentes": [
+      {
+       "nombre": "Merca2 (renegociación de deuda, 02/06/2026)",
+       "url": "https://www.merca2.es/2026/06/02/ohla-renegociacion-deuda-verano-2388435/"
+      }
+     ]
+    },
+    {
+     "titulo": "Historial de destrucción de valor y acción muy especulativa",
+     "texto": "La acción cayó un 10,3 % en 2024 y un 11,4 % en 2025, y en octubre de 2026 estaba un tercio por debajo de su máximo de mayo. Cotiza por debajo de 0,35 € y la junta del 17/11/2026 aprobó agrupar 10 acciones en 1 (contrasplit), que cambia el precio pero no el valor. Los objetivos del plan 2025-2029 (más de 5.000 M€ de ventas y 300 M€ de EBITDA en 2029) exigen crecer mucho más que el 4,8 % actual.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza (16/10/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/ohla-se-encomienda-al-contrasplit-para-tratar-de-ganar-valor-en-plena-correccion-bursatil"
+      },
+      {
+       "nombre": "Bolsamanía (plan 2025-2029, 06/05/2025)",
+       "url": "https://www.bolsamania.com/noticias/empresas/ohla-aspira-ingresos-5000-millones-ebitda-300-millones-2029--19563356.html"
+      },
+      {
+       "nombre": "OHLA · nota de prensa 9M 2026 (17/11/2026)",
+       "url": "https://www.ohla-group.com/en/ohla-closes-the-first-nine-months-of-2026-in-profit-and-increases-ebitda-to-e152-million-26-9/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de 2026 (previsiblemente en febrero–marzo de 2027): si cumple la guía de más de 4.100 M€ de ventas y más de 215 M€ de EBITDA, y sobre todo si recupera caja en el cuarto trimestre.",
+    "Refinanciación de los bonos antes del salto del cupón al 6,15 % en enero de 2028 (y del 4,65 % actual, que dura hasta enero de 2027): condiciones y si levanta la prohibición de dividendo.",
+    "Cierre y precio de las ventas de Ingesan, Canalejas, Pacadar y la filial checa, y a qué se destina el dinero.",
+    "Nueva contratación frente a ventas (por encima o por debajo de 1 vez) y meses de cartera.",
+    "Nuevos litigios o laudos, y la ejecución del contrasplit 10×1 aprobado el 17/11/2026."
    ]
   }
  }
