@@ -9,6 +9,14 @@ on:
         description: "ISIN a añadir (opcional)"
         required: false
         default: ""
+      issue:
+        description: "Número de la petición a cerrar al terminar (lo usa scripts/peticiones_perdidas.sh)"
+        required: false
+        default: ""
+      modo:
+        description: "anadir o actualizar"
+        required: false
+        default: "anadir"
       todo:
         description: "Actualizar todo (ratios, analistas y composiciones)"
         type: boolean
@@ -19,6 +27,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: datos
@@ -47,7 +56,7 @@ jobs:
 
       - name: Actualizar precios
         env:
-          FORZAR: ${{ (github.event.inputs.todo == 'true' || startsWith(github.event.issue.title, 'Actualizar')) && '1' || '0' }}
+          FORZAR: ${{ (github.event.inputs.todo == 'true' || github.event.inputs.modo == 'actualizar' || startsWith(github.event.issue.title, 'Actualizar')) && '1' || '0' }}
         run: |
           python scripts/actualizar_precios.py
           python scripts/cartera.py calcular || true
@@ -58,6 +67,7 @@ jobs:
           git config user.name "datos-bot"
           git config user.email "datos-bot@users.noreply.github.com"
           GH_TOKEN=${{ secrets.GITHUB_TOKEN }} bash scripts/publicar_vivo.sh || true
+          GH_TOKEN=${{ secrets.GITHUB_TOKEN }} bash scripts/peticiones_perdidas.sh || true
           rm -f data/mapas.json
           git add data
           # los precios van a la rama «vivo»; en main solo se guarda una copia al día (y en las peticiones), para no hacer crecer el repositorio
@@ -68,11 +78,11 @@ jobs:
           git push
 
       - name: Responder a la petición
-        if: github.event_name == 'issues'
+        if: github.event_name == 'issues' || github.event.inputs.issue != ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NUM: ${{ github.event.issue.number }}
-          TITULO: ${{ github.event.issue.title }}   # las peticiones «Tesis: …» se quedan abiertas: las cierra la tarea de Claude que escribe la tesis
+          NUM: ${{ github.event.issue.number || github.event.inputs.issue }}
+          TITULO: ${{ github.event.issue.title || 'Petición recuperada' }}   # las peticiones «Tesis: …» se quedan abiertas: las cierra la tarea de Claude que escribe la tesis
         run: |
           # Sin comentarios para no generar correos: solo se cierra la petición si salió bien
           cat resultado.txt 2>/dev/null || true
