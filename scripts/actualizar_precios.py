@@ -250,8 +250,12 @@ def ls_descargar(isin, ids):
         return None
     j = ls_json("/_rpc/json/instrument/chart/dataForInstrument?instrumentId=%s&marketId=1&quotetype=mid&series=intraday,history&localeId=2" % info["id"])
     ser = j.get("series") or {}
-    intradia = [[int(t // 1000), round(float(v), 4)] for t, v in (ser.get("intraday") or {}).get("data", []) if v is not None]
-    diario = [[int(t // 1000), round(float(v), 4)] for t, v in (ser.get("history") or {}).get("data", []) if v is not None]
+    # LS da las horas como «hora de Alemania escrita como si fuera UTC» (19:51 cuando en Madrid son las 18:51): se pasan a UTC real
+    from zoneinfo import ZoneInfo
+    berlin = ZoneInfo("Europe/Berlin")
+    real = lambda ms: int(datetime.fromtimestamp(ms / 1000, timezone.utc).replace(tzinfo=berlin).timestamp())
+    intradia = [[real(t), round(float(v), 4)] for t, v in (ser.get("intraday") or {}).get("data", []) if v is not None]
+    diario = [[real(t), round(float(v), 4)] for t, v in (ser.get("history") or {}).get("data", []) if v is not None]
     if not diario and not intradia:
         return None
     previo = next((p.get("value") for p in (j.get("info") or {}).get("plotlines", []) if p.get("id") == "previousDay"), None)
