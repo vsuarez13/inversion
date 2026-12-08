@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T04:28+00:00",
+ "actualizado": "2026-12-08T16:48+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,15 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Wall Street is sorting the AI trade by who can pay for it",
-     "resumen": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's b",
-     "fecha": "2026-12-07T22:22:10Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -437,7 +429,15 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Is Wall Street starting to lose faith in the memory chip trade?",
+     "resumen": "Both Stifel and Bernstein analysts have cut their respective price targets on memory chipmaker Micron Technology (MU), the latter slashing its target by nearly 42%.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at Wall Street's latest sentiments around the memory chip trade, which also includes Sandisk (SNDK).",
+     "fecha": "2026-12-08T15:06:24Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/is-wall-street-starting-to-lose-faith-in-the-memory-chip-trade-150624305.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -496,22 +496,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Wall Street is sorting the AI trade by who can pay for it",
-     "resumen": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's b",
-     "fecha": "2026-12-07T22:22:10Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
-    },
-    {
-     "titulo": "Why OpenAI's growth rate is becoming Microsoft's problem",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake.",
-     "fecha": "2026-12-07T15:23:50Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -680,15 +665,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
-     "resumen": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Submaranian break down the latest headlines of the trading day, including a merger of Tesla (TSLA) and SpaceX (SPCX) that is no longer on the table, Bitcoin (BTC-USD) prices stabilized after falling below $41,000 per token over the weekend, and Nvidia (NVDA) stock is under significant pressure due to the company's delayed quarterly SEC filing and t",
-     "fecha": "2026-12-07T14:52:22Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
