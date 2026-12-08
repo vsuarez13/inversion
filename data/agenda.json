@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T02:37+00:00",
+ "actualizado": "2026-12-08T04:28+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -243,14 +243,14 @@
    "proximos": [
     {
      "fecha": "2027-02-10T10:00+00:00",
-     "bpa_est": 3.9,
+     "bpa_est": 4.03,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
      "ingresos_est": 62714588000,
      "bpa_alto": 4.71,
-     "bpa_bajo": 3.16201
+     "bpa_bajo": 3.35629
     },
     {
      "tipo": "ex_dividendo",
@@ -297,14 +297,14 @@
    "proximos": [
     {
      "fecha": "2027-02-24T21:00+00:00",
-     "bpa_est": 2.88,
+     "bpa_est": 2.87,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 130826074070,
+     "ingresos_est": 130267793180,
      "bpa_alto": 3.11,
-     "bpa_bajo": 2.8
+     "bpa_bajo": 2.54
     },
     {
      "tipo": "ex_dividendo",
@@ -322,7 +322,7 @@
      "fecha": "2026-11-17T21:00+00:00",
      "bpa_est": 2.48,
      "bpa_real": 2.68,
-     "sorpresa": 8.27
+     "sorpresa": 8.28
     },
     {
      "fecha": "2026-08-26T20:00+00:00",
@@ -345,11 +345,11 @@
    ],
    "noticias": [
     {
-     "titulo": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-     "resumen": "Broadcom earnings and the Federal Reserve's December rate-setting decision will pull focus this week.",
-     "fecha": "2026-12-06T11:08:00Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html"
+     "titulo": "Wall Street is sorting the AI trade by who can pay for it",
+     "resumen": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's b",
+     "fecha": "2026-12-07T22:22:10Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
     }
    ],
    "fuente": {
@@ -496,7 +496,22 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Wall Street is sorting the AI trade by who can pay for it",
+     "resumen": "Microsoft, Amazon, Google and Meta held up today while CoreWeave, Oracle, Nebius and IREN sold off. Deirdre Bosa explains why that split is about to get wider. With the Fed set to hike again this week, the neoclouds that borrow billions to buy Nvidia chips before they have customers are getting squeezed: Bloomberg Intelligence just cut its 2027-2030 neocloud spending forecast by 40%, CoreWeave's b",
+     "fecha": "2026-12-07T22:22:10Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html"
+    },
+    {
+     "titulo": "Why OpenAI's growth rate is becoming Microsoft's problem",
+     "resumen": "Yahoo Finance Executive Editor Brian Sozzi examines how OpenAI's (OPAI.PVT) revenue slowdown is weighing on Microsoft (MSFT) stock, highlighting the tech giant's exposure to OpenAI through its roughly 24% ownership stake.",
+     "fecha": "2026-12-07T15:23:50Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/why-openais-growth-rate-is-becoming-microsofts-problem-152350032.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -634,7 +649,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29097152960,
+     "ingresos_est": 29096601230,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -665,7 +680,15 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Tesla ends merger talks with SpaceX, Bitcoin swings in volatile trading, Nvidia's stock slides",
+     "resumen": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Submaranian break down the latest headlines of the trading day, including a merger of Tesla (TSLA) and SpaceX (SPCX) that is no longer on the table, Bitcoin (BTC-USD) prices stabilized after falling below $41,000 per token over the weekend, and Nvidia (NVDA) stock is under significant pressure due to the company's delayed quarterly SEC filing and t",
+     "fecha": "2026-12-07T14:52:22Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/tesla-ends-merger-talks-with-spacex-bitcoin-swings-in-volatile-trading-nvidias-stock-slides-145222254.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
@@ -831,6 +854,49 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/AMD/"
+   }
+  },
+  "ES0142090317": {
+   "nombre": "Obrascón Huarte Lain, S.A.",
+   "yahoo": "OHLA.MC",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2016-07-04",
+     "dividendo": 0.035942
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2012-07-31T21:00+00:00",
+     "bpa_est": 0.75,
+     "bpa_real": 0.39,
+     "sorpresa": -48.0
+    },
+    {
+     "fecha": "2010-02-23T07:00+00:00",
+     "bpa_est": 0.62,
+     "bpa_real": 0.72,
+     "sorpresa": 16.13
+    },
+    {
+     "fecha": "2009-11-12T07:00+00:00",
+     "bpa_est": 0.53,
+     "bpa_real": 0.56,
+     "sorpresa": 6.22
+    },
+    {
+     "fecha": "2009-07-31T06:00+00:00",
+     "bpa_est": 0.45,
+     "bpa_real": 0.38,
+     "sorpresa": -16.67
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/OHLA.MC/"
    }
   }
  }
