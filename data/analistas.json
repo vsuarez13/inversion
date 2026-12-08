@@ -954,5 +954,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/OHLA.MC/analysis"
   }
+ },
+ "US00217D1000": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 1,
+   "buy": 4,
+   "hold": 7,
+   "sell": 1,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 1,
+    "buy": 4,
+    "hold": 7,
+    "sell": 1,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 1,
+    "buy": 4,
+    "hold": 7,
+    "sell": 1,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 1,
+    "buy": 4,
+    "hold": 6,
+    "sell": 1,
+    "strongSell": 1
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 1,
+    "buy": 4,
+    "hold": 7,
+    "sell": 1,
+    "strongSell": 1
+   }
+  ],
+  "n": 12,
+  "media": 2.46154,
+  "clave": "buy",
+  "objetivo": {
+   "media": 55.68333,
+   "alto": 108.0,
+   "bajo": 30.0,
+   "mediana": 44.5,
+   "moneda": "USD"
+  },
+  "precio": 26.085,
+  "fecha": "2026-12-08T16:54+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/ASTS/analysis"
+  }
  }
 }

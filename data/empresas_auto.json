@@ -1812,6 +1812,74 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "US00217D1000": {
+   "nombre": "AST SpaceMobile, Inc.",
+   "ticker": "ASTS",
+   "yahoo": "ASTS",
+   "bolsa": "NasdaqGS",
+   "tv": "ASTS",
+   "pais": "United States",
+   "divisa": "USD",
+   "sector": "tecnologia",
+   "industria": "Communication Equipment",
+   "descripcion": "",
+   "precio": {
+    "v": 26.14,
+    "fecha": "2026-12-08",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 8700.0,
+    "ev": 10450.0,
+    "per_ttm": null,
+    "per_fwd": null,
+    "peg": null,
+    "ev_ebitda": null,
+    "ev_ventas": 73.17,
+    "p_ventas": 62.45,
+    "p_vc": 5.29,
+    "deuda_ebitda": null,
+    "deuda_patrimonio": 1.9045,
+    "liquidez": 13.65,
+    "margen_bruto": 37.052,
+    "margen_operativo": -393.35,
+    "margen_ebitda": -338.004,
+    "margen_neto": 0.0,
+    "margen_fcf": -1322.788,
+    "roe": -43.23,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": null,
+    "beta": 2.94,
+    "var_52s": -63.08
+   },
+   "analistas": {
+    "consenso": "Comprar",
+    "n": 12,
+    "objetivo": 55.6833,
+    "potencial": 113.02,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/ASTS/key-statistics/",
+     "fecha": "2026-12-08",
+     "hora": "2026-12-08T16:52+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": null,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
