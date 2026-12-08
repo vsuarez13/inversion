@@ -1,215 +1,230 @@
 {
-  "fecha": "2026-12-07T08:05:46+01:00",
-  "titular": "Las dudas sobre la IA golpean a Nvidia y a los chips en Asia, en una semana marcada por la Reserva Federal y la tensión en Ormuz",
-  "claves": [
+ "fecha": "2026-12-08T08:07+01:00",
+ "titular": "La tecnología arrastra a Wall Street: Tesla se hunde tras romper con SpaceX, Nvidia y los chips caen y el mercado mira a la Fed",
+ "claves": [
+  {
+   "titulo": "Wall Street cae arrastrada por la tecnología",
+   "texto": "El lunes el S&P 500 bajó un 1,28 % y el Nasdaq 100 un 1,94 %, con Tesla y Nvidia a la cabeza de las caídas; según Investor's Business Daily, el Nasdaq estuvo cerca de dar una «señal bajista» (un patrón técnico que algunos inversores leen como aviso de más caídas). Europa aguantó mejor: Euro Stoxx 50 −0,21 %, DAX −0,45 % e IBEX 35 +0,16 %. Si tienes fondos indexados globales o de EE. UU., la parte estadounidense es la que más pesa en este movimiento.",
+   "empresas": [],
+   "fuentes": [
     {
-      "titulo": "Nvidia, en el centro de las dudas sobre la inteligencia artificial",
-      "texto": "Nvidia cayó un 7,81 % el viernes; según Bloomberg llegó a bajar un 9,3 % durante la sesión, hasta 136,51 $, por los temores sobre los ingresos de OpenAI y su informe trimestral (10-Q). Este lunes, según Reuters, Asia arranca tensa por una serie de titulares que vuelven a encender alarmas sobre la IA y Nvidia, y la compañía ha dicho que revisa algunos envíos de productos en Taiwán para cumplir la ley de EE. UU. Te afecta directamente porque la tienes en tu base y además pesa mucho en tus fondos indexados de EE. UU. y mundiales. (No hemos podido abrir los artículos completos: los datos salen de titulares y resúmenes).",
-      "empresas": [
-        {
-          "nombre": "NVIDIA Corporation",
-          "isin": "US67066G1040"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/morning-bid-great-now-watch-053840307.html"
-        },
-        {
-          "nombre": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
-        },
-        {
-          "nombre": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html"
-        }
-      ],
-      "tuyo": true
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
     },
     {
-      "titulo": "Los chips arrastran a Taiwán; AMD cayó un 8 %",
-      "texto": "El viernes se vendieron con fuerza los fabricantes de semiconductores (chips): AMD −8,01 %, Broadcom −7,82 %, Intel −7,22 %, Applied Materials −6,53 % y Micron −4,47 %. Este lunes, según Bloomberg, la bolsa de Taiwán (índice Taiex) se desploma un 5 % tras el anuncio de Nvidia sobre sus envíos, y TSMC, el mayor fabricante de chips del mundo, cae un 5,31 %. AMD está en tu base, y también el fondo de computación cuántica, muy expuesto a tecnológicas.",
-      "empresas": [
-        {
-          "nombre": "Advanced Micro Devices, Inc.",
-          "isin": "US0079031078"
-        },
-        {
-          "nombre": "Taiwan Semiconductor Manufacturing Company Limited",
-          "isin": "TW0002330008"
-        },
-        {
-          "nombre": "Broadcom Inc.",
-          "isin": "US11135F1012"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Bloomberg (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-tumble-5-nvidia-013108846.html"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Viernes rojo en Wall Street y Japón; Europa aguanta mejor",
-      "texto": "En la última sesión el S&P 500 cayó un 1,47 % (7.297 puntos) y el Nasdaq 100, el índice de las grandes tecnológicas, un 2,59 %. El Nikkei japonés bajó un 2,70 % y el Hang Seng de Hong Kong un 1,17 %, mientras que en Europa el Euro Stoxx 50 cedió un 0,31 %, el Ibex 35 un 0,63 % y el DAX alemán subió un 0,40 %. Tus fondos indexados de EE. UU., del mundo desarrollado y de Japón reflejan estos movimientos; medido en euros el S&P 500 cayó algo más (−1,63 %) porque el dólar también se debilitó.",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "Yahoo Finance · S&P 500",
-          "url": "https://finance.yahoo.com/quote/^GSPC"
-        },
-        {
-          "nombre": "Yahoo Finance · Nasdaq 100",
-          "url": "https://finance.yahoo.com/quote/^NDX"
-        },
-        {
-          "nombre": "Yahoo Finance · Nikkei 225",
-          "url": "https://finance.yahoo.com/quote/^N225"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Semana de la Reserva Federal y del dato de inflación de EE. UU.",
-      "texto": "Según CNBC y Barron's, esta semana la Reserva Federal (el banco central de EE. UU.) toma su última decisión de tipos de interés de 2026, y se publica el IPC, el índice de precios que mide la inflación. Los tipos de interés influyen en todo el mercado: si bajan, abaratan la financiación y suelen favorecer a la bolsa. No hemos podido verificar el día exacto de cada cita ni qué espera el mercado.",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/06/5-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
-        },
-        {
-          "nombre": "Barron's",
-          "url": "https://www.barrons.com/articles/fed-interest-rates-home-sales-broadcom-costco-toll-brothers-lululemon-stocks-088711b8?siteid=yhoof2&yptr=yahoo"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "El petróleo sube por los ataques a petroleros cerca de Ormuz",
-      "texto": "Según Reuters, el crudo sube más de 1 dólar por barril por el temor a problemas de suministro tras ataques a petroleros. EE. UU. informa del derribo de un F-16 cerca del estrecho de Ormuz, por donde pasa buena parte del petróleo mundial; el ejército iraní lo atribuye a «fuego amigo» y las hostilidades entre Arabia Saudí y los hutíes pesan en las bolsas del Golfo. Un petróleo más caro suele beneficiar a petroleras como TotalEnergies (en tu base), pero puede alimentar la inflación.",
-      "empresas": [
-        {
-          "nombre": "TotalEnergies",
-          "isin": "FR0000120271"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "El riesgo de crédito de SoftBank, en máximos desde 2009",
-      "texto": "Según Bloomberg, el mercado exige a SoftBank la mayor prima por riesgo de impago desde 2009 porque el menor crecimiento de los ingresos de OpenAI genera dudas sobre si recuperará sus enormes apuestas en inteligencia artificial. Es otra señal de que los inversores empiezan a cuestionar cuánto dinero puede generar la IA, el motor de la bolsa en los últimos años.",
-      "empresas": [
-        {
-          "nombre": "SoftBank Group Corp.",
-          "isin": "JP3436100006"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Bloomberg (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-highest-015016377.html"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Victoria's Secret se disparó un 9,6 %",
-      "texto": "Victoria's Secret subió un 9,62 % el viernes 4 de diciembre, coincidiendo, según los titulares, con la publicación de sus resultados del tercer trimestre de 2026. No hemos podido abrir la noticia, así que no podemos confirmar las cifras ni el motivo exacto de la subida. La tienes en tu base.",
-      "empresas": [
-        {
-          "nombre": "Victorias Secret & Co.",
-          "isin": "US9264001028"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Finviz",
-          "url": "https://finviz.com/news/429609/victorias-secret-co-reports-third-quarter-2026-results"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Grandes compras: Capital Power y Cumberland Farms",
-      "texto": "Según The Wall Street Journal, Apollo y el fondo de pensiones canadiense CPP Investments comprarán la eléctrica Capital Power por 9.800 millones de dólares. Además, según Reuters, Alimentation Couche-Tard (dueña de Circle K) negocia en exclusiva comprar la cadena de gasolineras y tiendas Cumberland Farms por unos 8.000 millones. Muestran que el capital privado sigue apostando por la energía y el consumo.",
-      "empresas": [
-        {
-          "nombre": "Apollo Global Management, Inc.",
-          "isin": "US03769M1062"
-        },
-        {
-          "nombre": "Alimentation Couche-Tard Inc.",
-          "isin": "CA01626P1484"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "The Wall Street Journal",
-          "url": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34?siteid=yhoof2&yptr=yahoo"
-        },
-        {
-          "nombre": "Investing.com (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alimentation-couche-tard-talks-buy-173655305.html"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Bitcoin, bajo presión",
-      "texto": "Standard Chartered ha recortado sus previsiones de precio del bitcoin hasta 2030 porque los avances en IA y computación cuántica ponen en duda la seguridad de su cifrado. Bloomberg ve en el desplome de las criptomonedas un aviso para el auge tecnológico de Wall Street. Interesa por tu fondo de computación cuántica: es el mismo avance tecnológico, visto desde el lado del riesgo.",
-      "empresas": [
-        {
-          "nombre": "Standard Chartered PLC",
-          "isin": "GB0004082847"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/standard-chartered-warns-bitcoin-vulnerabilities-173104704.html"
-        },
-        {
-          "nombre": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "HSBC ve a la bolsa europea subiendo un 18 % en 2027",
-      "texto": "HSBC calcula que las acciones europeas podrían subir alrededor de un 18 % en 2027 y señala cuatro factores que apoyarían las valoraciones y el crecimiento de los beneficios. Es una previsión de un banco, no una certeza, pero es relevante porque tienes un fondo indexado europeo y varias acciones europeas.",
-      "empresas": [
-        {
-          "nombre": "HSBC Holdings Plc",
-          "isin": "GB0005405286"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com (vía Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/4-drivers-support-european-stocks-002847982.html"
-        }
-      ],
-      "tuyo": false
+     "nombre": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo"
     }
-  ],
-  "proximos": "Resultados esta semana (fechas de Yahoo Finance, pueden cambiar): Toll Brothers hoy; AutoZone, Lululemon, Synopsys y GameStop el martes 8; Broadcom y Adobe el miércoles 9; Costco el jueves 10, y Oracle el lunes 14. De tu base: junta de accionistas de Microsoft el 8 de diciembre y pago de su dividendo (0,98 $) el 10; ninguna de tus empresas publica resultados estos días."
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Tesla sufre su mayor caída en un día al romperse las conversaciones con SpaceX",
+   "texto": "Tesla cayó un 10,36 % el lunes después de que se rompieran las conversaciones para fusionarse con SpaceX; Yahoo Finance lo describe como la mayor pérdida de valor en bolsa de su historia en un solo día (unos 168.000 millones de dólares, según el titular). Así se borró toda la subida que había acumulado con la idea de la fusión. Es una de tus acciones, así que esta caída te afecta directamente. Detalles de la ruptura no verificados: la fuente no se pudo abrir.",
+   "empresas": [
+    {
+     "nombre": "Tesla, Inc.",
+     "isin": "US88160R1014"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
+    },
+    {
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/stock-movers-f82f4495?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Nvidia baja por un «acuerdo secreto» y una demanda de accionistas",
+   "texto": "Nvidia cayó un 5,72 %. Según el titular de Yahoo Finance, el motivo fue un «acuerdo secreto» del que no se conocen más detalles y una demanda colectiva de accionistas, es decir, una reclamación judicial de inversores que se consideran perjudicados. El artículo no se pudo abrir, así que no podemos confirmar en qué consiste el acuerdo. Es una de tus acciones y también pesa mucho en los índices de EE. UU. de tus fondos.",
+   "empresas": [
+    {
+     "nombre": "NVIDIA Corporation",
+     "isin": "US67066G1040"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidias-secret-agreement-shareholder-lawsuit-send-stock-lower-211322549.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Los chips se hunden: Sandisk −11 %, AMD −5 % y rebaja a Micron",
+   "texto": "Todo el sector de semiconductores bajó con Nvidia, y además un analista rebajó su recomendación sobre Micron (−6,73 %), que fabrica memorias. Entre tus valores, Sandisk (memoria flash) cayó un 11,35 % y AMD un 4,98 %. No hemos encontrado una noticia propia de ninguna de las dos: todo apunta a que les arrastró el sector, porque el mercado duda de cuánto durará el auge de la memoria para IA.",
+   "empresas": [
+    {
+     "nombre": "Sandisk Corporation",
+     "isin": "US80004C2008"
+    },
+    {
+     "nombre": "Advanced Micro Devices, Inc.",
+     "isin": "US0079031078"
+    },
+    {
+     "nombre": "Micron Technology, Inc.",
+     "isin": "US5951121038"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-micron-gets-a-downgrade-132823818.html"
+    },
+    {
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "La Fed podría subir los tipos esta semana",
+   "texto": "Según un titular de Reuters, se espera que la Reserva Federal (el banco central de EE. UU.) suba los tipos de interés esta semana, y el dólar y la rentabilidad de los bonos bajaron antes de la reunión. Subir los tipos encarece el crédito y suele presionar a la bolsa, sobre todo a las tecnológicas. No hemos podido verificar ni la fecha exacta de la reunión ni el tamaño de la subida que se espera. Además, en Washington la Cámara de Representantes y el Senado siguen sin ponerse de acuerdo sobre cómo financiar la Administración, y se acerca el plazo de un posible cierre del Gobierno.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Tensión con Irán en Ormuz; el petróleo baja casi un 2 %",
+   "texto": "Tras el derribo de un avión cerca del estrecho de Ormuz, el vicepresidente estadounidense J. D. Vance aseguró que EE. UU. no está en «operaciones de combate importantes» con Irán. Por ese estrecho pasa buena parte del petróleo del mundo. Aun así, el crudo cerró con una bajada cercana al 2 % porque las previsiones de oferta son mixtas. A las petroleras, como TotalEnergies, que está en tu base, les afecta el precio del crudo, aunque no hay noticia concreta sobre ella.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcVBFelBqcDlKaHg3Uk1DaHBnYndfYkZIQnZFTHBqdjE1NTJLazRCNnZ6ZE1kcm1WYlNnR0NsV2ZrSEFTQWVfN0Y3dXlvWDhCT0toV2djN2Z0blpBT3pnSjRQUGdkMU15dWIxWjNZZUpKU2lqWGs0RkprOXVoRlg0OWhBN0xEY2s2bkhjWHZpYm9Db2lDN3RUWVZvSXlvQUpUdU96Z2x0b3A4NGptNjRKWkNlX0VhSmhf?oc=5"
+    },
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Crecen las dudas sobre cómo se financia la IA: SoftBank y Oracle",
+   "texto": "El riesgo de crédito de SoftBank (lo que cuesta asegurarse contra su impago) ha subido a su nivel más alto desde 2009, porque OpenAI, en la que ha invertido mucho, está creciendo menos de lo previsto. Por el mismo motivo siguen bajando los bonos de Oracle, y GE Vernova, que fabrica equipos eléctricos para centros de datos, cayó un 6,85 % tras otra rebaja de recomendación. Si los inversores ven que la IA rinde menos de lo esperado, puede pesar sobre muchos valores tecnológicos.",
+   "empresas": [
+    {
+     "nombre": "SoftBank Group Corp.",
+     "isin": "JP3436100006"
+    },
+    {
+     "nombre": "Oracle Corporation",
+     "isin": "US68389X1054"
+    },
+    {
+     "nombre": "GE Vernova Inc.",
+     "isin": "US36828A1016"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Bloomberg vía Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/softbank-credit-risk-hits-highest-015016377.html"
+    },
+    {
+     "nombre": "The Wall Street Journal",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/oracle-bonds-remain-under-pressure-ocaeK1jCSp33wVrMLf6x?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Grandes operaciones: Samsung, Gold Fields y Verizon",
+   "texto": "Samsung está a punto de comprar Modexus por unos 15.000 millones de dólares para reforzarse en centros de datos, y su acción subió con fuerza. La minera australiana Northern Star ha rechazado una oferta mejorada de compra de Gold Fields valorada en 39.500 millones de dólares australianos (unos 25.900 millones de dólares estadounidenses) porque la considera baja. Verizon, por su parte, cierra compras por 8.000 millones de dólares en fibra (Fidium) y espectro (las frecuencias que usan las redes móviles).",
+   "empresas": [
+    {
+     "nombre": "Samsung Electronics Co., Ltd.",
+     "isin": "KR7005930003"
+    },
+    {
+     "nombre": "Gold Fields Limited",
+     "isin": "US38059T1060"
+    },
+    {
+     "nombre": "Northern Star Resources Limited",
+     "isin": "AU000000NST8"
+    },
+    {
+     "nombre": "Verizon Communications Inc.",
+     "isin": "US92343V1044"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investor's Business Daily",
+     "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/?src=A00220&yptr=yahoo"
+    },
+    {
+     "nombre": "Investing.com",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html"
+    },
+    {
+     "nombre": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/articles/verizon-strikes-8-billion-deals-155806073.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Países Bajos presiona contra una ley de EE. UU. que afecta a ASML",
+   "texto": "El ministro de Comercio neerlandés, Sjoerd Sjoerdsma, viaja a Washington para hablar con legisladores estadounidenses y frenar el proyecto de ley MATCH, que podría restringir todavía más las ventas de ASML. Esta empresa fabrica las máquinas con las que se producen los chips más avanzados. ASML es una de las mayores empresas de Europa y tiene mucho peso en los fondos indexados europeos.",
+   "empresas": [
+    {
+     "nombre": "ASML Holding N.V.",
+     "isin": "NL0010273215"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://ca.finance.yahoo.com/news/dutch-trade-minister-travels-us-121956978.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Victoria's Secret sube un 5 % y Microsoft celebra hoy su junta",
+   "texto": "Victoria's Secret subió un 5,45 % el lunes, a contracorriente del mercado. No hemos encontrado ninguna noticia que lo explique, así que no sabemos el motivo. Microsoft celebra hoy, 8 de diciembre, su junta general anual de accionistas (en formato virtual), y el 10 de diciembre pagará su dividendo trimestral de 0,98 $ por acción. Las dos están en tu base.",
+   "empresas": [
+    {
+     "nombre": "Victorias Secret & Co.",
+     "isin": "US9264001028"
+    },
+    {
+     "nombre": "Microsoft Corporation",
+     "isin": "US5949181045"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Microsoft",
+     "url": "https://news.microsoft.com/source/2026/09/15/microsoft-announces-quarterly-dividend-increase-7/"
+    }
+   ],
+   "tuyo": true
+  }
+ ],
+ "proximos": "Hoy presentan resultados Synopsys, AutoZone, Lululemon y GameStop; el miércoles 9 lo hacen Broadcom y Adobe, el jueves 10 Costco y el lunes 14 Oracle, que será clave para el debate sobre la IA (son las fechas del calendario y no figuran como estimadas). Ninguna empresa de tu base presenta resultados en los próximos 7 días; en tu agenda están la junta de Microsoft (hoy) y el pago de su dividendo el día 10."
 }
