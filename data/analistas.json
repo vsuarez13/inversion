@@ -1014,5 +1014,57 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/ASTS/analysis"
   }
+ },
+ "BM78669Q1007": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 3,
+   "buy": 1,
+   "hold": 0,
+   "sell": 0,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 3,
+    "buy": 1,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 3,
+    "buy": 1,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 3,
+    "buy": 1,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   }
+  ],
+  "n": 4,
+  "media": 1.75,
+  "clave": "buy",
+  "objetivo": {
+   "media": 12.4375,
+   "alto": 13.0,
+   "bajo": 11.0,
+   "mediana": 12.875,
+   "moneda": "CAD"
+  },
+  "precio": 8.77,
+  "fecha": "2026-12-08T21:20+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/SFC.TO/analysis"
+  }
  }
 }

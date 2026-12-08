@@ -1880,6 +1880,74 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "BM78669Q1007": {
+   "nombre": "Sagicor Financial Company Ltd.",
+   "ticker": "SFC",
+   "yahoo": "SFC.TO",
+   "bolsa": "Toronto",
+   "tv": "SFC",
+   "pais": "Barbados",
+   "divisa": "CAD",
+   "sector": "reaseguros",
+   "industria": "Insurance - Life",
+   "descripcion": "",
+   "precio": {
+    "v": 8.77,
+    "fecha": "2026-12-08",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 1190.0,
+    "ev": 7650.0,
+    "per_ttm": 60.2,
+    "per_fwd": 6.04,
+    "peg": 4.48,
+    "ev_ebitda": 16.42,
+    "ev_ventas": 2.71,
+    "p_ventas": 0.45,
+    "p_vc": 0.86,
+    "deuda_ebitda": 8.85,
+    "deuda_patrimonio": 2.2278,
+    "liquidez": 0.44,
+    "margen_bruto": 49.459,
+    "margen_operativo": 22.04,
+    "margen_ebitda": 23.499,
+    "margen_neto": 1.01,
+    "margen_fcf": 13.567,
+    "roe": 3.56,
+    "roic": null,
+    "rent_dividendo": 3.34,
+    "payout": 273.36,
+    "beta": 0.02,
+    "var_52s": 1.86
+   },
+   "analistas": {
+    "consenso": "Comprar",
+    "n": 4,
+    "objetivo": 12.4375,
+    "potencial": 41.82,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/SFC.TO/key-statistics/",
+     "fecha": "2026-12-08",
+     "hora": "2026-12-08T21:19+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": null,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
