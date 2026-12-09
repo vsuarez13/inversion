@@ -1097,7 +1097,7 @@
         const mes = f.toLocaleDateString("es-ES", { month: "long", year: "numeric" });
         const cab = mes !== mesAnt ? '<li class="cal-mes">' + esc(mes) + "</li>" : ""; mesAnt = mes;
         return cab + '<li class="cal-it' + (x.base ? " base" : "") + '"><span class="cal-f"><b>' + f.getDate() + "</b> " + esc(f.toLocaleDateString("es-ES", { weekday: "short" })) + '</span><a href="#/empresa/' + esc(x.isin) + '">' + esc(x.empresa) + "</a>" +
-          (x.base ? ' <span class="s-base">en tu base</span>' : "") + '<span class="cal-d">' + (dias === 0 ? "hoy" : dias === 1 ? "mañana" : "en " + dias + " días") + (x.hora === "bmo" ? " · antes de la apertura" : x.hora === "amc" ? " · tras el cierre" : "") + (x.confirmado ? " · confirmada" : x.rango ? " · fecha aproximada" : x.discrepa ? " · Yahoo y Finnhub no coinciden: la más próxima" : "") + "</span></li>";
+          (x.base ? ' <span class="s-base">en tu base</span>' : "") + '<span class="cal-d">' + (dias === 0 ? "hoy" : dias === 1 ? "mañana" : "en " + dias + " días") + (x.hora === "bmo" ? " · antes de la apertura" : x.hora === "amc" ? " · tras el cierre" : "") + (x.confirmado ? " · confirmada" : (x.rango || x.discrepa) ? " · fecha aproximada" : (x.fuentes || []).length > 1 ? " · Yahoo y Finnhub coinciden" : "") + "</span></li>";
       }).join("") + "</ol>" + (xs.length > 250 ? '<p class="meta">Se muestran las 250 primeras; filtra por región o nombre para ver el resto.</p>' : "");
     };
     $("#cal-reg").onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; reg = b.dataset.r; marcar("#cal-reg", b); pinta(); };
