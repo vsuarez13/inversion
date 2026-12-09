@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-08T16:57+00:00",
- "universo": 2257,
+ "actualizado": "2026-12-09T06:48+00:00",
+ "universo": 2258,
  "destacadas": [
   {
    "empresa": "Tesla, Inc.",
@@ -8,29 +8,74 @@
    "simbolo": "TSLA",
    "base": true,
    "tam": 6,
-   "titulo": "Tesla's Fundamentals Back in Focus as SpaceX Merger Talks End, Deutsche Bank Says",
-   "resumen": "Tesla's (TSLA) fundamentals are back in focus after the electric vehicle maker and SpaceX (SPCX) cal",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-fundamentals-back-focus-160822093.html",
-   "fecha": "2026-12-08T16:08+00:00",
+   "titulo": "Why Tesla was so hard to value in the SpaceX merger talks",
+   "resumen": "\"Tesla's valuation is based on a belief that they will create entirely new trillion dollar markets in robotics and self-driving cars — places where they're not necessarily the market leader,\" Gautam Mukunda, an executive fellow at the Yale School of Management, told Yahoo Finance's Brian Sozzi.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/technology/article/why-tesla-was-so-hard-to-value-in-the-spacex-merger-talks-195819140.html",
+   "fecha": "2026-12-08T19:58+00:00",
    "tipo": "operacion",
-   "cambio": -3.32,
-   "puntos": 13.97
+   "cambio": -0.93,
+   "puntos": 13.55
   },
   {
-   "empresa": "Space Exploration Technologies Corp.",
-   "isin": "US84615Q1031",
-   "simbolo": "SPCX",
+   "empresa": "Northern Star Resources Limited",
+   "isin": "AU000000NST8",
+   "simbolo": "NST.AX",
+   "base": false,
+   "tam": 5,
+   "titulo": "Northern Star shares slide after Gold Fields withdraws $25.9 bln takeover bid",
+   "resumen": "Investing.com-- Shares in Australia's Northern Star Resources (ASX:NST) fell on Wednesday after South African miner Gold Fields (JO:GFIJ) withdrew its A$39.3 billion ($25.9 billion) takeover proposal, ending its latest attempt to acquire the country's biggest gold producer.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html",
+   "fecha": "2026-12-09T00:53+00:00",
+   "tipo": "operacion",
+   "cambio": -9.16,
+   "puntos": 11.25
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
    "base": false,
    "tam": 6,
-   "titulo": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-   "resumen": "Elon Musk makes light of canceled merger. Space Force taps SpaceX, Rocket Lab for mission. Cathie Wood's ARK buys SPCX stock.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-08T15:42+00:00",
+   "titulo": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+   "resumen": "Investing.com -- Samsung Electronics Co Ltd (KS:005930) has entered into a definitive agreement to acquire Modexus Solutions (NYSE:MOD) in an all-cash transaction valued at approximately $14.5 billion, marking a major expansion of the South Korean technology giant’s commercial heating, ventilation, and air conditioning footprint. Shares of Modexus ",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/ai/articles/samsung-acquire-modexus-solutions-14-235310343.html",
+   "fecha": "2026-12-08T23:53+00:00",
    "tipo": "operacion",
-   "cambio": 2.28,
-   "puntos": 9.95
+   "cambio": -2.57,
+   "puntos": 10.71
+  },
+  {
+   "empresa": "Lululemon Athletica Inc.",
+   "isin": "US5500211090",
+   "simbolo": "LULU",
+   "base": false,
+   "tam": 5,
+   "titulo": "Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales",
+   "resumen": "The sportwear company now expects revenue to be $10.26 billion to $10.36 billion for the full year after another quarter of declining performance.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-08T23:12+00:00",
+   "tipo": "aviso",
+   "cambio": -0.79,
+   "puntos": 10.18
+  },
+  {
+   "empresa": "Applied Materials, Inc.",
+   "isin": "US0382221051",
+   "simbolo": "AMAT",
+   "base": false,
+   "tam": 6,
+   "titulo": "Applied Materials CEO Addresses $250 Million Export-Control Fine",
+   "resumen": "Applied Materials agreed in February 2026 to pay a $252.5 million penalty over shipments of chipmaking equipment to China. Gary Dickerson attributed the violations to “mistakes made at lower levels of the organization” and said the company had corrected them.",
+   "medio": "WSJ",
+   "url": "https://finance.yahoo.com/video/applied-materials-ceo-addresses-250-221900958.html",
+   "fecha": "2026-12-08T22:19+00:00",
+   "tipo": "legal",
+   "cambio": 1.38,
+   "puntos": 9.65
   },
   {
    "empresa": "BNP Paribas",
@@ -44,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-cuts-tesla-underperform-145132198.html",
    "fecha": "2026-12-08T14:51+00:00",
    "tipo": "operacion",
-   "cambio": -0.38,
-   "puntos": 9.41
+   "cambio": 0.86,
+   "puntos": 8.83
   },
   {
    "empresa": "New York Times Company Class A",
@@ -59,8 +104,8 @@
    "url": "https://www.wsj.com/business/media/new-york-times-signs-330-million-deal-to-buy-letterboxd-8cf5fce7?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-07T14:42+00:00",
    "tipo": "operacion",
-   "cambio": 0.03,
-   "puntos": 9.41
+   "cambio": 0.3,
+   "puntos": 8.83
   },
   {
    "empresa": "Stifel Financial Corp.",
@@ -75,7 +120,7 @@
    "fecha": "2026-12-08T12:06+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 9.3
+   "puntos": 8.72
   },
   {
    "empresa": "Freedom Holding Corp.",
@@ -89,23 +134,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-freedom-holding-ceo-095451407.html",
    "fecha": "2026-12-07T09:54+00:00",
    "tipo": "legal",
-   "cambio": 14.54,
-   "puntos": 9.21
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars",
-   "resumen": "Samsung is spending big to bolster its internal data center capabilities.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/samsung-modexus-modine-manufacturing-ai-data-center/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-07T21:04+00:00",
-   "tipo": "operacion",
-   "cambio": -1.75,
-   "puntos": 9.17
+   "cambio": 20.68,
+   "puntos": 8.63
   },
   {
    "empresa": "Deutsche Bank Aktiengesellschaft",
@@ -119,8 +149,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-names-five-european-074220984.html",
    "fecha": "2026-12-08T07:42+00:00",
    "tipo": "operacion",
-   "cambio": 0.13,
-   "puntos": 9.11
+   "cambio": 0.61,
+   "puntos": 8.54
   },
   {
    "empresa": "Gold Fields Limited",
@@ -134,8 +164,53 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html",
    "fecha": "2026-12-08T02:05+00:00",
    "tipo": "operacion",
-   "cambio": 2.08,
-   "puntos": 8.88
+   "cambio": 2.29,
+   "puntos": 8.3
+  },
+  {
+   "empresa": "Rocket Lab USA Inc.",
+   "isin": "US7731211089",
+   "simbolo": "RKLB",
+   "base": false,
+   "tam": 5,
+   "titulo": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
+   "resumen": "Elon Musk makes light of canceled merger. Space Force taps SpaceX, Rocket Lab for mission. Cathie Wood's ARK buys SPCX stock.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/elon-musk-comments-spacex-telsa-merger-snuffed-ussf-mission/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-08T21:16+00:00",
+   "tipo": "operacion",
+   "cambio": 4.86,
+   "puntos": 8.1
+  },
+  {
+   "empresa": "AutoZone, Inc.",
+   "isin": "US0533321024",
+   "simbolo": "AZO",
+   "base": false,
+   "tam": 5,
+   "titulo": "AutoZone earnings analysis: questions answered and next catalysts",
+   "resumen": "Investing.com -- AutoZone Inc (AZO) beat on fiscal Q1 2027 and the stock still fell. Shares were at $3,068.26 (-5.21%) as of Dec 8, 2:21 PM EST. They had opened near $3,352 and the 52-week range is $2,730.65–$3,887.03. The beat didn’t help because investors are focused on costs, margins and what the company will say going forward.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-earnings-analysis-questions-answered-200025959.html",
+   "fecha": "2026-12-08T20:00+00:00",
+   "tipo": "resultados",
+   "cambio": -6.74,
+   "puntos": 8.05
+  },
+  {
+   "empresa": "GFL Environmental Inc.",
+   "isin": "CA36168Q1046",
+   "simbolo": "GFL.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Canada’s Antitrust Watchdog Eyes GFL Deal for Secure Waste",
+   "resumen": "Canada’s antitrust watchdog said it secured a court order to expand a probe of GFL Environmental’s $4.5 billion purchase of Secure Waste Infrastructure.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/world/americas/canadas-antitrust-watchdog-eyes-gfl-deal-for-secure-waste-2de467d1?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-08T16:29+00:00",
+   "tipo": "legal",
+   "cambio": -1.18,
+   "puntos": 7.9
   },
   {
    "empresa": "Dominion Energy, Inc.",
@@ -149,23 +224,68 @@
    "url": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-sign-deal-152909588.html",
    "fecha": "2026-12-08T15:29+00:00",
    "tipo": "operacion",
-   "cambio": -0.87,
-   "puntos": 8.44
+   "cambio": -1.5,
+   "puntos": 7.86
   },
   {
-   "empresa": "Toll Brothers, Inc.",
-   "isin": "US8894781033",
-   "simbolo": "TOL",
+   "empresa": "Charter Communications, Inc. Class A",
+   "isin": "US16119P1084",
+   "simbolo": "CHTR",
    "base": false,
    "tam": 5,
-   "titulo": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
-   "resumen": "SpaceX rises as relief from the shelved Tesla merger spreads.",
+   "titulo": "Cable vs. Fiber: Why Charter, Comcast Are Suddenly Winning Over Wall Street",
+   "resumen": "AT&T falls after issuing a disappointing update to a key fiber metric, while Charter Communications stock leads the S&P 500.",
    "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/nvidia-amd-bloom-spacex-gamestop-and-more-stocks-that-explain-todays-market-d7807206?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-08T14:17+00:00",
-   "tipo": "operacion",
+   "url": "https://www.barrons.com/articles/cable-vs-fiber-charter-comcast-att-tmobile-ubs-conference-dd170ef8?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-08T20:39+00:00",
+   "tipo": "movimiento",
+   "cambio": 11.48,
+   "puntos": 7.08
+  },
+  {
+   "empresa": "AppLovin Corp. Class A",
+   "isin": "US03831W1080",
+   "simbolo": "APP",
+   "base": false,
+   "tam": 5,
+   "titulo": "AppLovin shares volatile after Culper Research short report",
+   "resumen": "Investing.com -- Shares of AppLovin Corp briefly fell as much as 5% from day's highs Tuesday, after short-seller Culper Research disclosed a short position in the company and published a report questioning the quality of its e-commerce growth.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/applovin-shares-volatile-culper-research-190739927.html",
+   "fecha": "2026-12-08T19:07+00:00",
+   "tipo": "movimiento",
+   "cambio": 11.4,
+   "puntos": 7.01
+  },
+  {
+   "empresa": "Vestas Wind Systems A/S",
+   "isin": "DK0061539921",
+   "simbolo": "VWS.CO",
+   "base": false,
+   "tam": 5,
+   "titulo": "European shares retreat as RENK, Vestas slide; Fed in focus",
+   "resumen": "By Utkarsh Hathi Dec 7 (Reuters) - European shares fell on Monday, with Germany's defense contractor RENK and Danish wind turbine firm Vestas leading declines, as investors awaited the Federal",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-edge-lower-tech-082525154.html",
+   "fecha": "2026-12-07T17:28+00:00",
+   "tipo": "movimiento",
+   "cambio": -18.5,
+   "puntos": 6.94
+  },
+  {
+   "empresa": "Mastercard Incorporated",
+   "isin": "CA57637G1054",
+   "simbolo": "MA.NE",
+   "base": false,
+   "tam": 6,
+   "titulo": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+   "resumen": "Investing.com -- Neither stock is cheap, and the value edge is split. Visa Inc (V) is cheaper on forward earnings. Mastercard Inc (MA) scores better on quality and on the fair-value gap. Both trade near 52-week highs after rallies of roughly 25–34% over the past year.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-pairs-trade-201027409.html",
+   "fecha": "2026-12-08T20:10+00:00",
+   "tipo": "resultados",
    "cambio": null,
-   "puntos": 6.99
+   "puntos": 6.36
   },
   {
    "empresa": "Oracle Corporation",
@@ -173,29 +293,59 @@
    "simbolo": "ORCL",
    "base": false,
    "tam": 6,
-   "titulo": "Oracle Faces Data Center Execution, Regulatory Risks Ahead of Fiscal Q2 Results, RBC Says",
-   "resumen": "Oracle (ORCL) is facing data center execution risks and a tougher regulatory backdrop ahead of its f",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/articles/oracle-faces-data-center-execution-155218172.html",
-   "fecha": "2026-12-08T15:52+00:00",
+   "titulo": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
+   "resumen": "Citi cut its price target on Oracle (ORCL) to $270 from $330 on Tuesday, saying higher financing costs will eat into earnings as the company builds out its AI data centers. The bank kept its \"buy\" rating. RBC and Cantor Fitzgerald also lowered price targets.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/citi-rbc-and-cantor-cut-oracle-price-targets-ahead-of-earnings-150015074.html",
+   "fecha": "2026-12-08T15:00+00:00",
    "tipo": "resultados",
-   "cambio": -0.04,
-   "puntos": 6.95
+   "cambio": 2.51,
+   "puntos": 6.34
   },
   {
-   "empresa": "Lululemon Athletica Inc.",
-   "isin": "US5500211090",
-   "simbolo": "LULU",
+   "empresa": "Casey's General Stores, Inc.",
+   "isin": "US1475281036",
+   "simbolo": "CASY",
    "base": false,
    "tam": 5,
-   "titulo": "Lululemon earnings setup: low bar, weak technicals, and key levels to watch",
-   "resumen": "Investing.com -- Lululemon Athletica (LULU) reports fiscal Q3 today after the close (4:05 PM ET). The stock goes in weak: it fell 5.53% on Dec 7 to $96.89, and pre-market at 9:24 AM EST is flat at $96.90. The 52-week range is $90.38 to $225.98. The stock is down 53.38% YTD and 47.07% over one year.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lululemon-earnings-setup-low-bar-153229151.html",
-   "fecha": "2026-12-08T15:32+00:00",
+   "titulo": "Casey's: Fiscal Q2 Earnings Snapshot",
+   "resumen": "ANKENY, Iowa (AP) — ANKENY, Iowa (AP) — Casey's General Stores Inc. (CASY) on Tuesday reported fiscal second-quarter net income of $220.",
+   "medio": "Associated Press",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/caseys-fiscal-q2-earnings-snapshot-213719084.html",
+   "fecha": "2026-12-08T21:37+00:00",
    "tipo": "resultados",
-   "cambio": 0.41,
-   "puntos": 6.44
+   "cambio": 0.27,
+   "puntos": 6.12
+  },
+  {
+   "empresa": "GameStop Corp.",
+   "isin": "US36467W1099",
+   "simbolo": "GME",
+   "base": false,
+   "tam": 5,
+   "titulo": "GameStop: Fiscal Q3 Earnings Snapshot",
+   "resumen": "GRAPEVINE, Texas (AP) — GRAPEVINE, Texas (AP) — GameStop Corp. (GME) on Tuesday reported profit of $33.",
+   "medio": "Associated Press",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gamestop-fiscal-q3-earnings-snapshot-214503528.html",
+   "fecha": "2026-12-08T21:45+00:00",
+   "tipo": "resultados",
+   "cambio": -1.13,
+   "puntos": 6.12
+  },
+  {
+   "empresa": "Morgan Stanley",
+   "isin": "US6174464486",
+   "simbolo": "MS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+   "resumen": "Morgan Stanley trimmed its price outlook for Brent crude by $5 a barrel for the first quarter, citing a probable return to global surplus next year.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/energy/articles/morgan-stanley-cuts-brent-crude-025415919.html",
+   "fecha": "2026-12-09T02:54+00:00",
+   "tipo": "noticia",
+   "cambio": 0.72,
+   "puntos": 5.84
   },
   {
    "empresa": "Glencore plc",
@@ -209,8 +359,8 @@
    "url": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-07T12:32+00:00",
    "tipo": "resultados",
-   "cambio": 1.29,
-   "puntos": 6.31
+   "cambio": 1.86,
+   "puntos": 5.74
   },
   {
    "empresa": "Sunbelt Rentals Holdings Inc.",
@@ -224,8 +374,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-fiscal-q2-earnings-121916623.html",
    "fecha": "2026-12-08T12:19+00:00",
    "tipo": "resultados",
-   "cambio": 4.7,
-   "puntos": 6.31
+   "cambio": null,
+   "puntos": 5.73
   },
   {
    "empresa": "UBS Group AG",
@@ -240,7 +390,7 @@
    "fecha": "2026-12-08T10:59+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 6.25
+   "puntos": 5.67
   },
   {
    "empresa": "Tyler Technologies, Inc.",
@@ -255,97 +405,37 @@
    "fecha": "2026-12-08T08:55+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 6.16
+   "puntos": 5.59
   },
   {
-   "empresa": "GE Vernova Inc.",
-   "isin": "US36828A1016",
-   "simbolo": "GEV",
+   "empresa": "Cisco Systems, Inc.",
+   "isin": "US17275R1023",
+   "simbolo": "CSCO",
    "base": false,
    "tam": 6,
-   "titulo": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
-   "resumen": "Analysts question where the power equipment maker is in its business cycle.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/ge-vernova-stock-downgrade-rating-ai-f074032e?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-07T19:48+00:00",
-   "tipo": "rating",
-   "cambio": -1.3,
-   "puntos": 6.12
-  },
-  {
-   "empresa": "Stellantis N.V.",
-   "isin": "NL00150001Q9",
-   "simbolo": "8TI.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Can Stellantis revive its fallen 'crown jewel' Maserati?",
-   "resumen": "By Giulio Piovaccari MILAN, Dec 8 (Reuters) - Italy's Maserati was once hailed as Stellantis' crown jewel, but with sales tumbling, the carmaker will announce on Thursday a major overhaul for its 112-",
-   "medio": "Reuters",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-revive-fallen-crown-jewel-070218397.html",
-   "fecha": "2026-12-08T07:09+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.58,
-   "puntos": 6.09
-  },
-  {
-   "empresa": "Chevron Corporation",
-   "isin": "US1667641005",
-   "simbolo": "CVX",
-   "base": false,
-   "tam": 6,
-   "titulo": "Chevron CEO Wirth on Blue Texas, Permitting Reform, Oil Market",
-   "resumen": "Chevron CEO Mike Wirth discusses the potential business impact of the blue wave in Texas, passage of the permitting reform bill, and the company's expected capex spend for 2027. Wirth also offers insight into the global oil market, succession plans, and cybersecurity threats on \"Bloomberg Surveillance.\"",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/chevron-ceo-wirth-blue-texas-134137644.html",
-   "fecha": "2026-12-08T13:41+00:00",
-   "tipo": "noticia",
-   "cambio": 0.04,
-   "puntos": 5.86
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-   "resumen": "The Nasdaq nearly triggered a highly bearish market signal Monday as Tesla, Nvidia, Anthropic and CrowdStrike led big losers.",
+   "titulo": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+   "resumen": "Dow Jones networking giant Cisco Systems, along with CrowdStrike stock, Lionsgate and Toast, are among the stocks to watch.",
    "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-bearish-signal-tesla-nvidia-anthropic-crowdstrike-big-losers/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-08T13:05+00:00",
+   "url": "https://www.investors.com/stock-lists/stocks-near-a-buy-zone/dow-jones-cisco-stock-csco-crowdstrike-stock-crwd/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-08T18:26+00:00",
    "tipo": "movimiento",
-   "cambio": 7.55,
-   "puntos": 5.84
+   "cambio": 5.76,
+   "puntos": 5.48
   },
   {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "One of Micron's biggest bulls just slashed his price target by 33%. Wall Street is losing faith in the AI chip star",
-   "resumen": "Micron is losing Wall Street support.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/one-of-microns-biggest-bulls-just-slashed-his-price-target-by-33-wall-street-is-losing-faith-in-the-ai-chip-star-110329281.html",
-   "fecha": "2026-12-08T11:03+00:00",
-   "tipo": "rating",
-   "cambio": -2.13,
-   "puntos": 5.75
-  },
-  {
-   "empresa": "Adobe Inc.",
-   "isin": "US00724F1012",
-   "simbolo": "ADBE",
+   "empresa": "AltaGas Ltd.",
+   "isin": "CA0213611001",
+   "simbolo": "ALA.TO",
    "base": false,
    "tam": 5,
-   "titulo": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-   "resumen": "Investing.com -- The high-importance US calendar for Dec 7–11, 2026 holds 7 reports. Two stand out: AI-chip bellwether Broadcom (AVGO) and software heavyweight Adobe (ADBE), both on Dec 9. Consensus figures come from the calendar and may be revised before the reports.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html",
-   "fecha": "2026-12-07T21:22+00:00",
-   "tipo": "resultados",
-   "cambio": 2.24,
-   "puntos": 5.68
+   "titulo": "AltaGas Sets 2027 Guidance and Increases Annual Dividend by 6%",
+   "resumen": "AltaGas (ALA.TO) increased its annual dividend by 6% to CA$1.42 per share for 2027, and announced it",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altagas-sets-2027-guidance-increases-191158972.html",
+   "fecha": "2026-12-08T19:11+00:00",
+   "tipo": "dividendo",
+   "cambio": 1.44,
+   "puntos": 5.02
   },
   {
    "empresa": "OmniVision Integrated Circuits Group, Inc.",
@@ -360,106 +450,16 @@
    "fecha": "2026-12-07T04:38+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 5.59
-  },
-  {
-   "empresa": "CSX Corporation",
-   "isin": "US1264081035",
-   "simbolo": "CSX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Jefferies cuts CSX, Canadian Pacific Kansas City to Hold, upgrades Landstar",
-   "resumen": "Investing.com -- Jefferies downgraded CSX and Canadian Pacific Kansas City to Hold and upgraded Landstar System to Buy in its 2027 transportation and logistics outlook note, telling investors it expects stock selection to matter more as the freight recovery continues.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jefferies-cuts-csx-canadian-pacific-163225678.html",
-   "fecha": "2026-12-08T16:32+00:00",
-   "tipo": "rating",
-   "cambio": -2.35,
-   "puntos": 5.48
-  },
-  {
-   "empresa": "Darden Restaurants, Inc.",
-   "isin": "US2371941053",
-   "simbolo": "DRI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Darden Restaurants Seen With Earnings Upside as Olive Garden Sales, Margins Improve, Oppenheimer Says",
-   "resumen": "Darden Restaurants (DRI) could see stronger same store sales at Olive Garden and improving margins o",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-seen-earnings-upside-163259673.html",
-   "fecha": "2026-12-08T16:32+00:00",
-   "tipo": "resultados",
-   "cambio": 0.34,
-   "puntos": 5.48
-  },
-  {
-   "empresa": "Paychex, Inc.",
-   "isin": "US7043261079",
-   "simbolo": "PAYX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Paychex Q2 Results Likely to Beat Analyst Estimates, RBC Says",
-   "resumen": "Paychex's (PAYX) Q2 results will likely be ahead of consensus estimates, with potential upside to RB",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-q2-results-likely-beat-160907133.html",
-   "fecha": "2026-12-08T16:09+00:00",
-   "tipo": "resultados",
-   "cambio": -0.11,
-   "puntos": 5.47
-  },
-  {
-   "empresa": "AutoZone, Inc.",
-   "isin": "US0533321024",
-   "simbolo": "AZO",
-   "base": false,
-   "tam": 5,
-   "titulo": "AutoZone Fiscal First-Quarter Results Top Street Views",
-   "resumen": "AutoZone (AZO) reported better-than-expected fiscal first-quarter results Tuesday as the auto parts",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/autozone-fiscal-first-quarter-results-145540283.html",
-   "fecha": "2026-12-08T14:55+00:00",
-   "tipo": "resultados",
-   "cambio": -4.18,
-   "puntos": 5.41
-  },
-  {
-   "empresa": "Neste Oyj",
-   "isin": "FI0009013296",
-   "simbolo": "NESTE.HE",
-   "base": false,
-   "tam": 5,
-   "titulo": "BofA double-upgrades Neste as share slump overstates growth and margin risks",
-   "resumen": "Investing.com -- BofA Securities double-upgraded energy company Neste to \"buy\" from \"underperform\" and raised its price target to €29 from €25 after rolling forward its sum-of-the-parts valuation, which leaves about 20% upside to the share price.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-double-upgrades-neste-share-122131072.html",
-   "fecha": "2026-12-08T12:21+00:00",
-   "tipo": "rating",
-   "cambio": -4.46,
-   "puntos": 5.31
-  },
-  {
-   "empresa": "Flutter Entertainment plc",
-   "isin": "IE00BWT6H894",
-   "simbolo": "FLUT",
-   "base": false,
-   "tam": 5,
-   "titulo": "Moody’s downgrades Flutter Entertainment to Ba2 on weaker 2026 earnings outlook",
-   "resumen": "Investing.com -- Moody’s Ratings downgraded Flutter Entertainment PLC's (NYSE:FLUT) long-term corporate family rating to Ba2 from Ba1 on Monday, citing weaker-than-expected 2026 earnings and persistently elevated leverage. Concurrently, the agency lowered the probability of default rating to Ba2-PD from Ba1-PD and downgraded the senior secured debt",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/moody-downgrades-flutter-entertainment-ba2-182057867.html",
-   "fecha": "2026-12-07T18:20+00:00",
-   "tipo": "rating",
-   "cambio": -1.27,
-   "puntos": 4.56
+   "puntos": 5.01
   }
  ],
  "movimientos": [
   {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
+   "empresa": "International Business Machines Corporation",
+   "isin": "US4592001014",
+   "simbolo": "IBM",
    "base": false,
-   "cambio": 7.55,
+   "cambio": 6.76,
    "dia": "2026-12-08"
   },
   {
@@ -467,63 +467,23 @@
    "isin": "US17275R1023",
    "simbolo": "CSCO",
    "base": false,
-   "cambio": 7.02,
+   "cambio": 5.76,
    "dia": "2026-12-08"
   },
   {
-   "empresa": "International Business Machines Corporation",
-   "isin": "US4592001014",
-   "simbolo": "IBM",
+   "empresa": "Space Exploration Technologies Corp.",
+   "isin": "US84615Q1031",
+   "simbolo": "SPCX",
    "base": false,
-   "cambio": 5.6,
+   "cambio": 5.41,
    "dia": "2026-12-08"
   },
   {
-   "empresa": "Palo Alto Networks, Inc.",
-   "isin": "US6974351057",
-   "simbolo": "PANW",
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
    "base": false,
-   "cambio": 5.58,
-   "dia": "2026-12-08"
-  },
-  {
-   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
-   "isin": "TW0002330008",
-   "simbolo": "2330.TW",
-   "base": false,
-   "cambio": -5.31,
-   "dia": "2026-12-07"
-  },
-  {
-   "empresa": "Palantir Technologies Inc. Class A",
-   "isin": "US69608A1088",
-   "simbolo": "PLTR",
-   "base": false,
-   "cambio": 3.92,
-   "dia": "2026-12-08"
-  },
-  {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "cambio": -3.39,
-   "dia": "2026-12-08"
-  },
-  {
-   "empresa": "Palantir Technologies Inc.",
-   "isin": "CA7269161096",
-   "simbolo": "PLTR.NE",
-   "base": false,
-   "cambio": 3.38,
-   "dia": "2026-12-08"
-  },
-  {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
-   "cambio": -3.32,
+   "cambio": 4.79,
    "dia": "2026-12-08"
   },
   {
@@ -531,96 +491,136 @@
    "isin": "TW0002454006",
    "simbolo": "2454.TW",
    "base": false,
-   "cambio": -3.25,
-   "dia": "2026-12-07"
+   "cambio": -4.5,
+   "dia": "2026-12-09"
   },
   {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
+   "empresa": "Microsoft Corporation",
+   "isin": "US5949181045",
+   "simbolo": "MSFT",
    "base": true,
-   "cambio": -2.94,
+   "cambio": 3.99,
    "dia": "2026-12-08"
   },
   {
-   "empresa": "Contemporary Amperex Technology Co., Limited",
-   "isin": "CNE100006WS8",
-   "simbolo": "3750.HK",
+   "empresa": "Palantir Technologies Inc. Class A",
+   "isin": "US69608A1088",
+   "simbolo": "PLTR",
    "base": false,
-   "cambio": 2.64,
-   "dia": "2026-12-07"
+   "cambio": 3.86,
+   "dia": "2026-12-08"
+  },
+  {
+   "empresa": "Palantir Technologies Inc.",
+   "isin": "CA7269161096",
+   "simbolo": "PLTR.NE",
+   "base": false,
+   "cambio": 3.83,
+   "dia": "2026-12-08"
+  },
+  {
+   "empresa": "Palo Alto Networks, Inc.",
+   "isin": "US6974351057",
+   "simbolo": "PANW",
+   "base": false,
+   "cambio": 3.51,
+   "dia": "2026-12-08"
+  },
+  {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": -3.31,
+   "dia": "2026-12-09"
+  },
+  {
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
+   "base": false,
+   "cambio": -2.95,
+   "dia": "2026-12-09"
+  },
+  {
+   "empresa": "Mitsubishi UFJ Financial Group, Inc.",
+   "isin": "JP3902900004",
+   "simbolo": "8306.T",
+   "base": false,
+   "cambio": -2.76,
+   "dia": "2026-12-09"
   }
  ],
  "generales": [
   {
-   "titulo": "Amazon testing four-legged delivery robots in Austin",
-   "resumen": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-   "fecha": "2026-12-08T15:45+00:00"
+   "titulo": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+   "resumen": "Oil prices inch up amid shipping risks, even as US crude stocks rise  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+   "fecha": "2026-12-09T04:36+00:00"
   },
   {
-   "titulo": "We're taking more profits in one of the market's biggest winners this year",
-   "resumen": "This is our second sale of the week.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
-   "fecha": "2026-12-08T15:16+00:00"
+   "titulo": "China's producer price inflation eases in November amid lower oil prices, soft demand",
+   "resumen": "China's producer price inflation eases in November amid lower oil prices, soft demand  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+   "fecha": "2026-12-09T04:30+00:00"
   },
   {
-   "titulo": "US sanctions shipping network it says transported oil for Iran",
-   "resumen": "US sanctions shipping network it says transported oil for Iran  Reuters",
+   "titulo": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+   "resumen": "India allows refiners to use Chinese ships for Gulf oil, gas imports  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+   "fecha": "2026-12-09T04:13+00:00"
+  },
+  {
+   "titulo": "US House tees up Wednesday vote to extend government funding and avert shutdown",
+   "resumen": "US House tees up Wednesday vote to extend government funding and avert shutdown  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5",
+   "fecha": "2026-12-08T23:56+00:00"
+  },
+  {
+   "titulo": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "resumen": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "fecha": "2026-12-08T23:26+00:00"
+  },
+  {
+   "titulo": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
+   "resumen": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-   "fecha": "2026-12-08T14:52+00:00"
+   "fecha": "2026-12-08T20:54+00:00"
   },
   {
-   "titulo": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-   "resumen": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding  sports futures offerings.",
+   "titulo": "Syrians brave winter cold to celebrate two years since Assad's fall",
+   "resumen": "Syrians brave winter cold to celebrate two years since Assad's fall  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXVOdkVTVFBJU3NTUGJ6bkFIZmR2Q2t2ZjVzSHRhaFg4NGIyWEw2elpRamJRdUtYREZVdGR4NXJ3OTBBXzJEajhPTFNBc0RWaWc4NmVxV205bzdZRUtNNGtJdF9wR0JhYlJVaXVlc0QwR1NYckRpSTZNclBRQ05EcUlMVjNBX3dZSEVoZVNPYXV3QVJjcDF6VldINXk0SjhLaU9GZkhoQnl5R0NVcUxKQjk2RWlQSW1a?oc=5",
+   "fecha": "2026-12-08T20:48+00:00"
+  },
+  {
+   "titulo": "We're buying more shares of this chipmaker ahead of a key catalyst",
+   "resumen": "We're nibbling on shares ahead of a date we've long pointed to as part of our broader investment thesis.",
    "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-   "fecha": "2026-12-08T14:40+00:00"
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+   "fecha": "2026-12-08T19:52+00:00"
   },
   {
-   "titulo": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-   "resumen": "Stock futures are bouncing back, and Johnson & Johnson holds an investor day.",
+   "titulo": "White House communications director Steven Cheung to step down",
+   "resumen": "Cheung's announcement adds to a series of recent changes to Trump's White House staff.",
    "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "fecha": "2026-12-08T14:08+00:00"
+   "url": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+   "fecha": "2026-12-08T19:52+00:00"
   },
   {
-   "titulo": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat",
-   "resumen": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
-   "fecha": "2026-12-08T13:32+00:00"
-  },
-  {
-   "titulo": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout",
-   "resumen": "Zelenskiy says US troops in Europe vital to deter Russia after Trump threatens pullout  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV0VZVU14VUZuNkQzUk1ubDRzRk1WTjZPTzZqMXVGbmNwQTlQRUVBZ1JHcTRNU3JwVVUtWUV3SHpRd2FUdWd3c25EbkpRWF9DY3puandjWTJxME5Iazlwcm5SSW9fa2x2WmJTSUFNWHVSRDgxNDZVNUN5emYwclZKUl9pUTA2X2Rham9VVU54VlpudXRTTUdORFdTVVl0U1Z2b1hKWFFOUk8?oc=5",
-   "fecha": "2026-12-08T13:14+00:00"
-  },
-  {
-   "titulo": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-   "resumen": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
-   "fecha": "2026-12-08T13:07+00:00"
-  },
-  {
-   "titulo": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January",
-   "resumen": "COMMENTARY: China's crude oil imports roar in November, but may whimper by January  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGdkRmVmMUlmdnNCUkNqVUdiQzVsTGRDVjNHak1PNzVIUW9sUFhIUTZGWmszTlVuYnpnWkZNblNZVmxoamdpY1hEZFY1eEJsUVE2TXZQb0FjdUgxc3drbXRmdFFsMGJaUFUxNFlIc3B3S3dtMzhndTl6X2pqXy1FZURwbHpZWXVKS0I5bVlYcFY5V3hjbnBhcGVDb1YtZmNzcFlLaWs4ZXZfbUJIYVlBd0NSOEttbGRaTFRlX0x1UkZCSzFBMmU5S2FB?oc=5",
-   "fecha": "2026-12-08T13:00+00:00"
-  },
-  {
-   "titulo": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop",
-   "resumen": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYS1VRzVhVTJOYlBhQTd2R0ZXdWg3OVJDcFA5UWlwNHBVS2FMQjFNRWt6WkJGSGk3MmQyZFA1TXVFbXJ0Z3ZiRjgtNUxhVW5uaHBQWTA4YXhBaUc5bHQ5WE1RZkt2MGFwM0JoemczZkRMZVNsazU5WGhWbmVleVNZUE96OWlYZkFGYzluMUxtb0dZUGxIclcxN3FR?oc=5",
-   "fecha": "2026-12-08T10:27+00:00"
+   "titulo": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+   "fecha": "2026-12-08T16:54+00:00"
   }
  ],
  "fuentes": {
