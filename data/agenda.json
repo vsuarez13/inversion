@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T16:48+00:00",
+ "actualizado": "2026-12-09T21:10+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -250,7 +250,7 @@
      "hora_estimada": false,
      "ingresos_est": 62714588000,
      "bpa_alto": 4.71,
-     "bpa_bajo": 3.35629
+     "bpa_bajo": 3.36
     },
     {
      "tipo": "ex_dividendo",
@@ -343,7 +343,29 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
+     "resumen": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing.\n\nToday's panel includes ETF.com president Dave Nadig, J.P. Morgan Asset Management associate director of US equity research and portfolio manager Danielle Hines, Baird Investment Strategist Ross Mayf",
+     "fecha": "2026-12-09T18:33:39Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html"
+    },
+    {
+     "titulo": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
+     "resumen": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look.",
+     "fecha": "2026-12-09T15:40:05Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html"
+    },
+    {
+     "titulo": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+     "resumen": "Yahoo Finance Executive Editor tackles the biggest stories from today's market headlines, including what's on tap for the FOMC decision at 2:00 p.m. Wednesday and its potential impact on markets, and Nvidia (NVDA) faces another hurdle Wednesday as its 5:30 p.m. ET deadline approaches to submit its 10-Q. \n\nSailpoint CEO &amp; Founder Mark McLane joins Brian for a 1-on-1 to chat company earnings, AI",
+     "fecha": "2026-12-09T15:08:28Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -429,15 +451,7 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Is Wall Street starting to lose faith in the memory chip trade?",
-     "resumen": "Both Stifel and Bernstein analysts have cut their respective price targets on memory chipmaker Micron Technology (MU), the latter slashing its target by nearly 42%.\n\nYahoo Finance Executive Editor Brian Sozzi takes a closer look at Wall Street's latest sentiments around the memory chip trade, which also includes Sandisk (SNDK).",
-     "fecha": "2026-12-08T15:06:24Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/is-wall-street-starting-to-lose-faith-in-the-memory-chip-trade-150624305.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -455,7 +469,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 96677730320,
+     "ingresos_est": 96690198770,
      "bpa_alto": 4.97073,
      "bpa_bajo": 4.78
     },
@@ -727,13 +741,13 @@
    "proximos": [
     {
      "fecha": "2027-02-11T13:00+00:00",
-     "bpa_est": 1.18,
+     "bpa_est": 1.19,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
      "ingresos_est": 2172149010,
-     "bpa_alto": 1.303,
+     "bpa_alto": 1.33,
      "bpa_bajo": 1.14
     },
     {
@@ -874,6 +888,114 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/OHLA.MC/"
+   }
+  },
+  "US00217D1000": {
+   "nombre": "AST SpaceMobile, Inc.",
+   "yahoo": "ASTS",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-03-01T21:00+00:00",
+     "bpa_est": -0.45,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 71780250,
+     "bpa_alto": 0.014,
+     "bpa_bajo": -0.3
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-09T21:00+00:00",
+     "bpa_est": -0.45,
+     "bpa_real": -0.44,
+     "sorpresa": 1.77
+    },
+    {
+     "fecha": "2026-08-10T20:00+00:00",
+     "bpa_est": -0.33,
+     "bpa_real": -0.77,
+     "sorpresa": -131.96
+    },
+    {
+     "fecha": "2026-05-11T20:00+00:00",
+     "bpa_est": -0.2,
+     "bpa_real": -0.66,
+     "sorpresa": -233.7
+    },
+    {
+     "fecha": "2026-03-02T21:00+00:00",
+     "bpa_est": -0.2,
+     "bpa_real": -0.26,
+     "sorpresa": -30.0
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/ASTS/"
+   }
+  },
+  "BM78669Q1007": {
+   "nombre": "Sagicor Financial Company Ltd.",
+   "yahoo": "SFC.TO",
+   "moneda": "USD",
+   "proximos": [
+    {
+     "fecha": "2027-03-10T21:00+00:00",
+     "bpa_est": 0.36,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": null,
+     "bpa_alto": 0.385,
+     "bpa_bajo": 0.328
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-11-25",
+     "dividendo": 0.43
+    },
+    {
+     "tipo": "pago_dividendo",
+     "fecha": "2026-12-16",
+     "dividendo": 0.43
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-11T23:00+00:00",
+     "bpa_est": 0.34,
+     "bpa_real": 0.4,
+     "sorpresa": 17.49
+    },
+    {
+     "fecha": "2026-08-12T21:00+00:00",
+     "bpa_est": 0.36,
+     "bpa_real": 0.34,
+     "sorpresa": -5.96
+    },
+    {
+     "fecha": "2026-05-13T22:00+00:00",
+     "bpa_est": 0.33,
+     "bpa_real": -0.35,
+     "sorpresa": -205.67
+    },
+    {
+     "fecha": "2026-03-12T02:00+00:00",
+     "bpa_est": 0.26,
+     "bpa_real": -0.14,
+     "sorpresa": -154.5
+    }
+   ],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/SFC.TO/"
    }
   }
  }
