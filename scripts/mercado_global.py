@@ -163,22 +163,47 @@ def generales():
     return out
 
 
+def fechas_finnhub(hoy):
+    """Calendario de resultados de Finnhub (EE. UU. sobre todo), por semanas: {símbolo: [fecha, hora]}. Sirve para contrastar a Yahoo,
+    que a veces se salta un trimestre (p. ej. FedEx: Yahoo daba febrero y presentaba el 16 de diciembre)."""
+    res = {}
+    for k in range(0, 126, 7):
+        d1, d2 = hoy + timedelta(days=k), hoy + timedelta(days=k + 6)
+        try:
+            j = json.loads(urllib.request.urlopen("https://finnhub.io/api/v1/calendar/earnings?from=%s&to=%s&token=%s" % (d1, d2, FH_KEY), timeout=30).read().decode())
+        except Exception as ex:
+            print("finnhub calendario ERROR", d1, ex, file=sys.stderr)
+            continue
+        for x in j.get("earningsCalendar") or []:
+            sym, f = x.get("symbol"), x.get("date")
+            if sym and f and (sym not in res or f < res[sym][0]):
+                res[sym] = [f, x.get("hour") or ""]
+        time.sleep(1.1)   # límite gratuito: 60 consultas por minuto
+    return res
+
+
 def calendario(uni):
     hoy = datetime.now(timezone.utc).date()
     out = []
+    fh = fechas_finnhub(hoy)
+    print("finnhub calendario:", len(fh))
     for u in uni:
         try:
             cal = yf.Ticker(u["s"]).calendar or {}
         except Exception:
             continue
-        fechas = cal.get("Earnings Date") or []
-        if not fechas:
+        fechas = [f for f in (cal.get("Earnings Date") or []) if hasattr(f, "isoformat")]
+        fy = fechas[0] if fechas and hoy <= fechas[0] and (fechas[0] - hoy).days <= 120 else None
+        ff = fh.get(u["s"]) if "." not in u["s"] else None   # Finnhub solo para símbolos de EE. UU. (sin sufijo de bolsa)
+        ffd = datetime.strptime(ff[0], "%Y-%m-%d").date() if ff else None
+        if not fy and not ffd:
             continue
-        f = fechas[0]
-        if not hasattr(f, "isoformat") or f < hoy or (f - hoy).days > 120:
-            continue
+        # si discrepan, la más próxima: un calendario puede saltarse un trimestre, pero nadie anuncia resultados que no tocan
+        f = min(x for x in (fy, ffd) if x)
+        fuentes = [n for n, x in (("Yahoo", fy), ("Finnhub", ffd)) if x == f]
         out.append({"empresa": u["nombre"], "isin": u["isin"], "simbolo": u["s"], "base": u["base"], "tam": u["tam"], "fecha": f.isoformat(),
-                    "rango": len(fechas) > 1, "bpa_est": cal.get("Earnings Average"), "ingresos_est": cal.get("Revenue Average")})
+                    "rango": len(fechas) > 1 and fy == f, "fuentes": fuentes, "discrepa": bool(fy and ffd and fy != ffd),
+                    "hora": (ff[1] if ff and ffd == f else ""), "bpa_est": cal.get("Earnings Average"), "ingresos_est": cal.get("Revenue Average")})
         time.sleep(0.05)
     out.sort(key=lambda x: (x["fecha"], -x["tam"]))
     return out
@@ -203,7 +228,7 @@ def main():
         cal = calendario(uni)
         with open(os.path.join(DATOS, "calendario_global.json"), "w", encoding="utf-8") as f:
             json.dump({"actualizado": ahora.isoformat(timespec="minutes"), "eventos": cal,
-                       "fuente": "Yahoo Finance · próxima fecha de resultados de cada empresa (fuera de EE. UU. suele ser estimada)"}, f, ensure_ascii=False, separators=(",", ":"))
+                       "fuente": "Yahoo Finance y, en EE. UU., contrastado con Finnhub (si discrepan, la fecha más próxima) · fuera de EE. UU. la fecha suele ser estimada"}, f, ensure_ascii=False, separators=(",", ":"))
         print("calendario:", len(cal))
     for x in dest[:12]:
         print(" ", x["puntos"], x["tipo"], x["empresa"], "|", x["titulo"][:90], "|", x["medio"], x["cambio"])

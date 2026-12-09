@@ -1072,18 +1072,24 @@
     if (!c || !c.eventos) return "";
     return '<section class="grupo" id="cal-global"><h2>Próximos resultados de grandes empresas</h2>' +
       '<div class="cal-filtros"><div class="g-rangos" id="cal-reg"><button data-r="todas" class="on">Todas</button><button data-r="base">Tu base</button><button data-r="eu">Europa</button><button data-r="us">EE. UU.</button><button data-r="asia">Asia y Pacífico</button><button data-r="otros">Otras</button></div>' +
-      '<div class="g-rangos" id="cal-tam"><button data-t="6" class="on">Gigantes</button><button data-t="5">+ Grandes</button></div>' +
+      '<div class="g-rangos" id="cal-tam"><button data-t="6" class="on">Destacadas</button><button data-t="5">Todas las grandes</button></div>' +
       '<input id="cal-q" type="search" placeholder="Filtrar por nombre…"></div><div id="cal-lista"></div>' +
-      '<p class="meta">Próximos 4 meses de las mayores empresas del mundo (unas 2.000) y las de tu base. «Gigantes»: las ~180 mayores; «+ Grandes»: todas. Fecha según Yahoo Finance: fuera de EE. UU. suele ser estimada hasta que la empresa la anuncia (en tus empresas la confirmo en la revisión semanal). Actualizado el ' +
+      '<p class="meta">Próximos 4 meses de las mayores empresas del mundo (unas 2.000) y las de tu base. «Destacadas»: las de tu base, las ~180 mayores del mundo y cualquiera de más de 50.000 M$ de capitalización que esté en el S&P 500, Nasdaq 100, Euro Stoxx 50, DAX, IBEX 35, Nikkei 225 o Hang Seng (p. ej. Adobe); «Todas las grandes»: las ~2.000. Fecha según Yahoo Finance: fuera de EE. UU. suele ser estimada hasta que la empresa la anuncia (en tus empresas la confirmo en la revisión semanal). Actualizado el ' +
       esc(new Date(c.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" })) + ".</p></section>";
   }
   function activarCalendario(c) {
     const cont = $("#cal-lista"); if (!cont || !c) return;
-    let reg = "todas", tam = 6, q = "";
+    let reg = "todas", tam = 6, q = "", CAP = {};
+    // capitalización (USD) de las empresas de los grandes índices, del mapa de calor: para no dejar fuera a empresas como Adobe
+    if (window.datosVivo) window.datosVivo("data/mapas.json").then((m) => {
+      Object.values((m && m.indices) || {}).forEach((ix) => (ix.empresas || []).forEach((e) => { if (e[5]) CAP[e[5]] = Math.max(CAP[e[5]] || 0, e[3]); }));
+      pinta();
+    }).catch(() => {});
+    const destacada = (x) => x.base || x.tam >= 6 || (CAP[x.isin] || 0) >= 5e10;
     const pinta = () => {
       const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
       const nq = norm(q);
-      const xs = c.eventos.filter((x) => (reg === "todas" || (reg === "base" ? x.base : REGION_ISIN(x.isin) === reg)) && (x.base || x.tam >= tam || reg === "base") && (!nq || norm(x.empresa).includes(nq)));
+      const xs = c.eventos.filter((x) => (reg === "todas" || (reg === "base" ? x.base : REGION_ISIN(x.isin) === reg)) && (reg === "base" || (tam >= 6 ? destacada(x) : x.base || x.tam >= tam)) && (!nq || norm(x.empresa).includes(nq)));
       if (!xs.length) { cont.innerHTML = '<p class="meta">Ninguna empresa con resultados en los próximos 4 meses con ese filtro.</p>'; return; }
       let mesAnt = "";
       cont.innerHTML = '<ol class="cal-lista">' + xs.slice(0, 250).map((x) => {
@@ -1091,7 +1097,7 @@
         const mes = f.toLocaleDateString("es-ES", { month: "long", year: "numeric" });
         const cab = mes !== mesAnt ? '<li class="cal-mes">' + esc(mes) + "</li>" : ""; mesAnt = mes;
         return cab + '<li class="cal-it' + (x.base ? " base" : "") + '"><span class="cal-f"><b>' + f.getDate() + "</b> " + esc(f.toLocaleDateString("es-ES", { weekday: "short" })) + '</span><a href="#/empresa/' + esc(x.isin) + '">' + esc(x.empresa) + "</a>" +
-          (x.base ? ' <span class="s-base">en tu base</span>' : "") + '<span class="cal-d">' + (dias === 0 ? "hoy" : dias === 1 ? "mañana" : "en " + dias + " días") + (x.confirmado ? " · confirmada" : x.rango ? " · fecha aproximada" : "") + "</span></li>";
+          (x.base ? ' <span class="s-base">en tu base</span>' : "") + '<span class="cal-d">' + (dias === 0 ? "hoy" : dias === 1 ? "mañana" : "en " + dias + " días") + (x.hora === "bmo" ? " · antes de la apertura" : x.hora === "amc" ? " · tras el cierre" : "") + (x.confirmado ? " · confirmada" : x.rango ? " · fecha aproximada" : x.discrepa ? " · Yahoo y Finnhub no coinciden: la más próxima" : "") + "</span></li>";
       }).join("") + "</ol>" + (xs.length > 250 ? '<p class="meta">Se muestran las 250 primeras; filtra por región o nombre para ver el resto.</p>' : "");
     };
     $("#cal-reg").onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; reg = b.dataset.r; marcar("#cal-reg", b); pinta(); };
