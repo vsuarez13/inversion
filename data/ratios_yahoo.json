@@ -23,7 +23,7 @@
    "rent_dividendo": 0.0,
    "payout": 10.56,
    "beta": 1.01,
-   "var_52s": 34.76
+   "var_52s": 38.4
   },
   "calculados": [
    "margen_bruto",
@@ -35,7 +35,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": {
@@ -70,7 +70,7 @@
    "rent_dividendo": 1.01,
    "payout": 17.1,
    "beta": 0.74,
-   "var_52s": 20.26
+   "var_52s": 18.91
   },
   "calculados": [
    "margen_bruto",
@@ -82,14 +82,14 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": {
    "per": 17.19,
    "cap": 1080000000.0,
    "beneficio": 62830000.0,
-   "bpa": 5.39,
+   "bpa": 5.43,
    "moneda": "EUR"
   }
  },
@@ -117,7 +117,7 @@
    "rent_dividendo": 0.02,
    "payout": 7.74,
    "beta": 0.88,
-   "var_52s": -17.83
+   "var_52s": -16.87
   },
   "calculados": [
    "margen_bruto",
@@ -129,14 +129,14 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": {
    "per": 4.73,
    "cap": 1350000000.0,
    "beneficio": 285300000.0,
-   "bpa": 4.31,
+   "bpa": 4.28,
    "moneda": "GBP"
   }
  },
@@ -164,7 +164,7 @@
    "rent_dividendo": 4.12,
    "payout": 87.21,
    "beta": 0.95,
-   "var_52s": 25.61
+   "var_52s": 23.89
   },
   "calculados": [
    "margen_bruto",
@@ -176,14 +176,14 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": {
    "per": 21.22,
    "cap": 26530000000.0,
    "beneficio": 1250000000.0,
-   "bpa": 1.72,
+   "bpa": 1.73,
    "moneda": "EUR"
   }
  },
@@ -211,7 +211,7 @@
    "rent_dividendo": 4.74,
    "payout": 85.3,
    "beta": 0.45,
-   "var_52s": 13.88
+   "var_52s": 15.23
   },
   "calculados": [
    "margen_bruto",
@@ -223,7 +223,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": {
@@ -258,7 +258,7 @@
    "rent_dividendo": 5.03,
    "payout": 40.0,
    "beta": 0.07,
-   "var_52s": 44.14
+   "var_52s": 44.86
   },
   "calculados": [
    "margen_bruto",
@@ -270,7 +270,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
    "fecha": "2026-12-10",
-   "hora": "2026-12-10T09:45+00:00"
+   "hora": "2026-12-10T20:33+00:00"
   },
   "fecha": "2026-12-10",
   "control_per": null
