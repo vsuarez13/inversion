@@ -46,6 +46,8 @@ jobs:
           fin=$((SECONDS + 340*60))
           while [ $SECONDS -lt $fin ]; do
             t0=$SECONDS
+            # cada ~15 min (también de noche y en fin de semana): relanza los workflows que el cron de GitHub se haya saltado
+            if [ $(( (t0 / 60) % 15 )) -lt 5 ]; then GH_TOKEN=$GH_TOKEN bash scripts/relevos.sh || true; fi
             if abierto; then
               # siempre desde la última versión de main (lista de activos, scripts…); los precios van a «vivo», nunca a main
               git fetch -q origin main && git reset -q --hard FETCH_HEAD || echo "no se pudo actualizar el repositorio"   # FETCH_HEAD: con el checkout de Actions, origin/main no se mueve
