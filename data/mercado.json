@@ -1,41 +1,26 @@
 {
- "actualizado": "2026-12-09T22:11+00:00",
+ "actualizado": "2026-12-10T06:48+00:00",
  "universo": 2258,
  "destacadas": [
   {
-   "empresa": "Microsoft Corporation",
-   "isin": "US5949181045",
-   "simbolo": "MSFT",
-   "base": true,
-   "tam": 6,
-   "titulo": "Microsoft's new workplace reality: Give 1,000% or take a buyout",
-   "resumen": "MSFT is requiring a new level of employee commitment.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/microsofts-new-workplace-reality-give-1000-or-take-a-buyout-124944770.html",
-   "fecha": "2026-12-09T12:49+00:00",
-   "tipo": "operacion",
-   "cambio": -3.98,
-   "puntos": 13.61
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
    "base": false,
    "tam": 6,
-   "titulo": "Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
-   "resumen": "Bloomberg's Ryan Gould joins Guy Johnson on \"Bloomberg Deals.\" Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of the Tesla and SpaceX merger.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/samsung-buy-modexus-spacex-tesla-192633631.html",
-   "fecha": "2026-12-09T19:26+00:00",
-   "tipo": "operacion",
-   "cambio": -2.46,
-   "puntos": 11.88
+   "titulo": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+   "resumen": "Investing.com-- Samsung Electronics (KS:005930) and SK Hynix (KS:000660) shares surged on Thursday, tracking a rally in U.S. semiconductor stocks as strong results from Broadcom (NASDAQ:AVGO) and an 11% jump in Micron Technology (NASDAQ:MU) boosted sentiment towards AI-related demand.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
+   "fecha": "2026-12-10T05:05+00:00",
+   "tipo": "resultados",
+   "cambio": 11.11,
+   "puntos": 11.93
   },
   {
-   "empresa": "Northern Star Resources Limited",
-   "isin": "AU000000NST8",
-   "simbolo": "NST.AX",
+   "empresa": "Gold Fields Limited",
+   "isin": "US38059T1060",
+   "simbolo": "GFI",
    "base": false,
    "tam": 5,
    "titulo": "Northern Star shares slide after Gold Fields withdraws $25.9 bln takeover bid",
@@ -44,38 +29,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html",
    "fecha": "2026-12-09T00:53+00:00",
    "tipo": "operacion",
-   "cambio": -9.16,
-   "puntos": 10.61
-  },
-  {
-   "empresa": "Meta Platforms, Inc.",
-   "isin": "US30303M1027",
-   "simbolo": "META",
-   "base": false,
-   "tam": 6,
-   "titulo": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
-   "resumen": "U.K. antitrust officials launched an investigation into Meta Platforms, saying the company behind the Muse artificial-intelligence agent might be stifling competition.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-09T17:39+00:00",
-   "tipo": "legal",
-   "cambio": -1.43,
-   "puntos": 9.81
-  },
-  {
-   "empresa": "Adobe Inc.",
-   "isin": "US00724F1012",
-   "simbolo": "ADBE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Adobe: Fiscal Q4 Earnings Snapshot",
-   "resumen": "(ADBE) on Wednesday reported fiscal fourth-quarter earnings of $1.The San Jose, California-based company said it had profit of $4.",
-   "medio": "Associated Press",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-fiscal-q4-earnings-snapshot-211318411.html",
-   "fecha": "2026-12-09T21:13+00:00",
-   "tipo": "resultados",
-   "cambio": -5.66,
-   "puntos": 8.46
+   "cambio": 4.48,
+   "puntos": 8.25
   },
   {
    "empresa": "New York Times Company Class A",
@@ -90,7 +45,7 @@
    "fecha": "2026-12-07T14:42+00:00",
    "tipo": "operacion",
    "cambio": 1.89,
-   "puntos": 8.19
+   "puntos": 7.83
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -105,57 +60,12 @@
    "fecha": "2026-12-09T14:17+00:00",
    "tipo": "directivo",
    "cambio": 0.69,
-   "puntos": 8.17
+   "puntos": 7.81
   },
   {
-   "empresa": "Broadcom Inc.",
-   "isin": "US11135F1012",
-   "simbolo": "AVGO",
-   "base": false,
-   "tam": 6,
-   "titulo": "Broadcom Fourth-Quarter Results Beat Estimates on Surging AI Chip Sales",
-   "resumen": "Broadcom's (AVGO) fiscal fourth-quarter results beat Wall Street's estimates, driven by a sharp gain",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-fourth-quarter-results-beat-214737454.html",
-   "fecha": "2026-12-09T21:47+00:00",
-   "tipo": "previsiones",
-   "cambio": 1.39,
-   "puntos": 7.98
-  },
-  {
-   "empresa": "Deutsche Bank Aktiengesellschaft",
-   "isin": "DE0005140008",
-   "simbolo": "DBK.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
-   "resumen": "Investing.com -- Deutsche Bank named Airbus, Rolls-Royce, Leonardo, OHB and TKMS as its preferred European aerospace and defence stocks for 2027, arguing that the sector offers selective re-rating opportunities as aircraft production improves and defence companies convert higher spending commitments into orders.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-names-five-european-074220984.html",
-   "fecha": "2026-12-08T07:42+00:00",
-   "tipo": "operacion",
-   "cambio": 1.55,
-   "puntos": 7.9
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Micron stock surges as lockup for stock repurchases expires",
-   "resumen": "Micron stock jumped Wednesday on the expiration of a lockup period for company stock repurchases.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html",
-   "fecha": "2026-12-09T16:06+00:00",
-   "tipo": "movimiento",
-   "cambio": 11.11,
-   "puntos": 7.75
-  },
-  {
-   "empresa": "Gold Fields Limited",
-   "isin": "US38059T1060",
-   "simbolo": "GFI",
+   "empresa": "Northern Star Resources Limited",
+   "isin": "AU000000NST8",
+   "simbolo": "NST.AX",
    "base": false,
    "tam": 5,
    "titulo": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
@@ -164,23 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html",
    "fecha": "2026-12-08T02:05+00:00",
    "tipo": "operacion",
-   "cambio": 4.48,
-   "puntos": 7.66
-  },
-  {
-   "empresa": "Lululemon Athletica Inc.",
-   "isin": "US5500211090",
-   "simbolo": "LULU",
-   "base": false,
-   "tam": 5,
-   "titulo": "Lululemon stock falls as sales continue to decline, company cuts guidance",
-   "resumen": "Lululemon is in the midst of a turnaround strategy under new CEO Heidi O'Neill.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/lululemon-stock-falls-as-sales-continue-to-decline-company-cuts-guidance-143005826.html",
-   "fecha": "2026-12-08T21:24+00:00",
-   "tipo": "aviso",
-   "cambio": 3.66,
-   "puntos": 7.47
+   "cambio": 2.94,
+   "puntos": 7.3
   },
   {
    "empresa": "JBS N.V.",
@@ -194,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/jbs-stock-falls-3-7-205744447.html",
    "fecha": "2026-12-09T20:57+00:00",
    "tipo": "legal",
-   "cambio": 1.78,
-   "puntos": 7.45
+   "cambio": 0.47,
+   "puntos": 7.09
   },
   {
    "empresa": "Costco Wholesale Corporation",
@@ -210,7 +105,7 @@
    "fecha": "2026-12-09T08:05+00:00",
    "tipo": "previsiones",
    "cambio": -0.42,
-   "puntos": 7.41
+   "puntos": 7.05
   },
   {
    "empresa": "GFL Environmental Inc.",
@@ -225,7 +120,22 @@
    "fecha": "2026-12-08T16:29+00:00",
    "tipo": "legal",
    "cambio": 2.01,
-   "puntos": 7.26
+   "puntos": 6.9
+  },
+  {
+   "empresa": "Broadcom Inc.",
+   "isin": "US11135F1012",
+   "simbolo": "AVGO",
+   "base": false,
+   "tam": 6,
+   "titulo": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+   "resumen": "The Fed signaled more rate hikes but stocks erased losses. Nvidia filed its 10-Q late and Broadcom reported earnings.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-10T04:08+00:00",
+   "tipo": "resultados",
+   "cambio": 1.39,
+   "puntos": 6.89
   },
   {
    "empresa": "Dominion Energy, Inc.",
@@ -240,7 +150,7 @@
    "fecha": "2026-12-08T15:29+00:00",
    "tipo": "operacion",
    "cambio": -0.8,
-   "puntos": 7.22
+   "puntos": 6.86
   },
   {
    "empresa": "GameStop Corp.",
@@ -255,7 +165,22 @@
    "fecha": "2026-12-09T20:22+00:00",
    "tipo": "resultados",
    "cambio": -0.31,
-   "puntos": 6.42
+   "puntos": 6.06
+  },
+  {
+   "empresa": "Amazon.com, Inc.",
+   "isin": "US0231351067",
+   "simbolo": "AMZN",
+   "base": false,
+   "tam": 6,
+   "titulo": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "resumen": "The mayor said the legislation, which is headed for a final vote next week, “will send a message to the entire country.”",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T05:40+00:00",
+   "tipo": "noticia",
+   "cambio": -0.72,
+   "puntos": 5.95
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -263,14 +188,44 @@
    "simbolo": "JPM",
    "base": false,
    "tam": 6,
-   "titulo": "Fed's Inflation Expectation 'Pretty Nasty,' JPMorgan's Michele Says",
-   "resumen": "Bob Michele, JPMorgan Asset Management's global head of fixed income, discusses his takeaways from the Federal Reserve's decision to raise interest rates by a quarter percentage point and pencil in an additional 50 basis points of increases in 2027.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/feds-inflation-expectation-pretty-nasty-192237687.html",
-   "fecha": "2026-12-09T19:22+00:00",
+   "titulo": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+   "resumen": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T02:00+00:00",
    "tipo": "noticia",
    "cambio": 0.37,
-   "puntos": 5.88
+   "puntos": 5.8
+  },
+  {
+   "empresa": "ASML Holding N.V.",
+   "isin": "NL0010273215",
+   "simbolo": "ASML.AS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Stocks to Watch Recap: Nvidia, ASML, Broadcom",
+   "resumen": "↗️ Nvidia (NVDA): Answering the accounting world's most highly anticipated will-they, won't-they, the chip company filed its already-delayed 10-Q today.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026/card/stocks-to-watch-nvidia-asml-lululemon-B0cdNlOYbz9CYTBtm6h1?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T00:51+00:00",
+   "tipo": "noticia",
+   "cambio": 0.03,
+   "puntos": 5.75
+  },
+  {
+   "empresa": "Deutsche Bank Aktiengesellschaft",
+   "isin": "DE0005140008",
+   "simbolo": "DBK.DE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Deutsche Bank sees inflation, not volumes, driving auto earnings in 2027",
+   "resumen": "Investing.com -- European automakers face another challenging year in 2027 as inflation, pricing pressures and competition from Chinese manufacturers weigh on earnings, with limited volume growth leaving companies increasingly reliant on pricing and product mix to protect profitability, Deutsche Bank said.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-sees-inflation-not-091321991.html",
+   "fecha": "2026-12-09T09:13+00:00",
+   "tipo": "resultados",
+   "cambio": 0.13,
+   "puntos": 5.6
   },
   {
    "empresa": "Mastercard Incorporated",
@@ -285,7 +240,7 @@
    "fecha": "2026-12-08T20:10+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 5.72
+   "puntos": 5.36
   },
   {
    "empresa": "Morgan Stanley",
@@ -300,7 +255,7 @@
    "fecha": "2026-12-09T15:27+00:00",
    "tipo": "noticia",
    "cambio": -0.04,
-   "puntos": 5.72
+   "puntos": 5.36
   },
   {
    "empresa": "Blackstone Inc.",
@@ -315,7 +270,52 @@
    "fecha": "2026-12-09T09:08+00:00",
    "tipo": "operacion",
    "cambio": -1.08,
-   "puntos": 5.56
+   "puntos": 5.2
+  },
+  {
+   "empresa": "Cloudflare, Inc.",
+   "isin": "US18915M1071",
+   "simbolo": "NET",
+   "base": false,
+   "tam": 5,
+   "titulo": "Cloudflare Stock Falls After Claims of Service Failures. CFO Says They Have ‘No Merit.’",
+   "resumen": "Problems with Cloudflare services were reported on Tuesday, sending the stock down Wednesday.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/cloudflare-stock-outage-breach-d80cea8d?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-09T23:43+00:00",
+   "tipo": "movimiento",
+   "cambio": -7.02,
+   "puntos": 5.2
+  },
+  {
+   "empresa": "Chipotle Mexican Grill, Inc.",
+   "isin": "US1696561059",
+   "simbolo": "CMG",
+   "base": false,
+   "tam": 5,
+   "titulo": "Chipotle Stock Is Making a Comeback. Its Next Challenge Is Turning Traffic Into Profit.",
+   "resumen": "Shares of the burrito chain climbed nearly 7% Wednesday, extending their rally to more than 48% from their October lows.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/chipotle-stock-earnings-brisket-traffic-ed3a7127?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-09T22:10+00:00",
+   "tipo": "movimiento",
+   "cambio": 6.95,
+   "puntos": 5.14
+  },
+  {
+   "empresa": "Coinbase Global, Inc. Class A",
+   "isin": "US19260Q1076",
+   "simbolo": "COIN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
+   "resumen": "Nvidia rises ahead of the company’s deadline to file its 10-Q.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-2ef8674b?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-09T21:39+00:00",
+   "tipo": "movimiento",
+   "cambio": 8.84,
+   "puntos": 5.12
   },
   {
    "empresa": "Glencore plc",
@@ -329,8 +329,8 @@
    "url": "https://www.wsj.com/business/energy-oil/glencore-lifts-earnings-view-for-trading-unit-on-boost-from-volatile-energy-market-2cfbb5d3?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-07T12:32+00:00",
    "tipo": "resultados",
-   "cambio": 0.87,
-   "puntos": 5.1
+   "cambio": 0.79,
+   "puntos": 4.74
   },
   {
    "empresa": "Sunbelt Rentals Holdings Inc.",
@@ -345,22 +345,7 @@
    "fecha": "2026-12-08T12:19+00:00",
    "tipo": "resultados",
    "cambio": 1.65,
-   "puntos": 5.09
-  },
-  {
-   "empresa": "BNP Paribas",
-   "isin": "FR0000131104",
-   "simbolo": "BNP.PA",
-   "base": false,
-   "tam": 5,
-   "titulo": "Deutsche Bank upgrades BNP Paribas as earnings strength offsets risks",
-   "resumen": "Investing.com -- Deutsche Bank upgraded BNP Paribas to \"buy\" from \"hold\", arguing that stronger earnings and capital generation are increasingly outweighing litigation exposure in Sudan and macroeconomic risks in France, as the French lender’s improving financial position provides greater resilience against potential headwinds.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-bnp-paribas-092028639.html",
-   "fecha": "2026-12-09T09:20+00:00",
-   "tipo": "rating",
-   "cambio": 0.97,
-   "puntos": 4.96
+   "puntos": 4.73
   },
   {
    "empresa": "Tyler Technologies, Inc.",
@@ -374,8 +359,8 @@
    "url": "https://finance.yahoo.com/real-estate/articles/local-property-taxes-run-tyler-085538193.html",
    "fecha": "2026-12-08T08:55+00:00",
    "tipo": "resultados",
-   "cambio": null,
-   "puntos": 4.95
+   "cambio": -0.21,
+   "puntos": 4.59
   },
   {
    "empresa": "Barclays PLC",
@@ -389,23 +374,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-backs-3-european-construction-131522945.html",
    "fecha": "2026-12-09T13:15+00:00",
    "tipo": "resultados",
-   "cambio": 1.57,
-   "puntos": 4.93
+   "cambio": -0.22,
+   "puntos": 4.57
   },
   {
-   "empresa": "Chipotle Mexican Grill, Inc.",
-   "isin": "US1696561059",
-   "simbolo": "CMG",
+   "empresa": "Stellantis N.V.",
+   "isin": "NL00150001Q9",
+   "simbolo": "8TI.DE",
    "base": false,
    "tam": 5,
-   "titulo": "Chipotle Is Breaking Out As Analysts Hike Price Targets",
-   "resumen": "Chipotle stock rose more than 5% to 40.28 Wednesday, as analysts at JPMorgan hiked their price target for the fast-food stock to $42 from $36.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/chipotle-stock-cmg/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-09T19:28+00:00",
+   "titulo": "Can Stellantis revive its fallen 'crown jewel' Maserati?",
+   "resumen": "By Giulio Piovaccari MILAN, Dec 8 (Reuters) - Italy's Maserati was once hailed as Stellantis' crown jewel, but with sales tumbling, the carmaker will announce on Thursday a major overhaul for its 112-",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-revive-fallen-crown-jewel-070218397.html",
+   "fecha": "2026-12-08T07:09+00:00",
    "tipo": "movimiento",
-   "cambio": 6.95,
-   "puntos": 4.39
+   "cambio": -5.58,
+   "puntos": 4.51
+  },
+  {
+   "empresa": "Adobe Inc.",
+   "isin": "US00724F1012",
+   "simbolo": "ADBE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Adobe stock sinks as 2027 revenue forecast disappoints",
+   "resumen": "Adobe stock sank on Wednesday in after-hours trading as the software maker's 2027 revenue forecast came in below Wall Street estimates.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+   "fecha": "2026-12-09T21:12+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.66,
+   "puntos": 4.1
   },
   {
    "empresa": "AltaGas Ltd.",
@@ -420,22 +420,7 @@
    "fecha": "2026-12-08T19:11+00:00",
    "tipo": "dividendo",
    "cambio": 3.63,
-   "puntos": 4.37
-  },
-  {
-   "empresa": "OmniVision Integrated Circuits Group, Inc.",
-   "isin": "CNE100007DG1",
-   "simbolo": "0501.HK",
-   "base": false,
-   "tam": 5,
-   "titulo": "OmniVision shares slide on regulatory enquiry into $1.3 bln deal",
-   "resumen": "Investing.com-- Shares of Chinese semiconductor maker OmniVision (SS:603501) fell on Monday after the Shanghai Stock Exchange sought further information about its proposed acquisition of a photonics business.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/omnivision-shares-slide-regulatory-enquiry-043829356.html",
-   "fecha": "2026-12-07T04:38+00:00",
-   "tipo": "operacion",
-   "cambio": null,
-   "puntos": 4.37
+   "puntos": 4.02
   },
   {
    "empresa": "Canadian Pacific Railway Limited",
@@ -450,7 +435,22 @@
    "fecha": "2026-12-08T16:32+00:00",
    "tipo": "rating",
    "cambio": 0.75,
-   "puntos": 4.26
+   "puntos": 3.9
+  },
+  {
+   "empresa": "Darden Restaurants, Inc.",
+   "isin": "US2371941053",
+   "simbolo": "DRI",
+   "base": false,
+   "tam": 5,
+   "titulo": "Darden Restaurants Seen With Earnings Upside as Olive Garden Sales, Margins Improve, Oppenheimer Says",
+   "resumen": "Darden Restaurants (DRI) could see stronger same store sales at Olive Garden and improving margins o",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-seen-earnings-upside-163259673.html",
+   "fecha": "2026-12-08T16:32+00:00",
+   "tipo": "resultados",
+   "cambio": -2.38,
+   "puntos": 3.9
   }
  ],
  "movimientos": [
@@ -463,19 +463,27 @@
    "dia": "2026-12-09"
   },
   {
+   "empresa": "MediaTek Inc.",
+   "isin": "TW0002454006",
+   "simbolo": "2454.TW",
+   "base": false,
+   "cambio": 5.27,
+   "dia": "2026-12-10"
+  },
+  {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "cambio": 4.79,
+   "dia": "2026-12-10"
+  },
+  {
    "empresa": "Advanced Micro Devices, Inc.",
    "isin": "US0079031078",
    "simbolo": "AMD",
    "base": true,
    "cambio": 4.51,
-   "dia": "2026-12-09"
-  },
-  {
-   "empresa": "MediaTek Inc.",
-   "isin": "TW0002454006",
-   "simbolo": "2454.TW",
-   "base": false,
-   "cambio": -4.5,
    "dia": "2026-12-09"
   },
   {
@@ -527,31 +535,44 @@
    "dia": "2026-12-09"
   },
   {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": 3.5,
+   "dia": "2026-12-10"
+  },
+  {
    "empresa": "GE Aerospace",
    "isin": "US3696043013",
    "simbolo": "GE",
    "base": false,
    "cambio": 3.41,
    "dia": "2026-12-09"
-  },
-  {
-   "empresa": "Palo Alto Networks, Inc.",
-   "isin": "US6974351057",
-   "simbolo": "PANW",
-   "base": false,
-   "cambio": -3.23,
-   "dia": "2026-12-09"
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "cambio": -3.23,
-   "dia": "2026-12-09"
   }
  ],
  "generales": [
+  {
+   "titulo": "US House votes to avert shutdown as Senate fails to advance its own package",
+   "resumen": "US House votes to avert shutdown as Senate fails to advance its own package  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+   "fecha": "2026-12-10T00:11+00:00"
+  },
+  {
+   "titulo": "Japan firms see Middle East conflict, oil prices as top risk for 2027",
+   "resumen": "Japan firms see Middle East conflict, oil prices as top risk for 2027  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXBmZnFXQVBtN3hKNHZCbzJIbm45cWVYelQ5UUd5RnNHeklkOUFsRXRGQm5XSW02LWxYME9kdndURWJ1U0JjdTRVQUNUaWlnUnh4OU11MkFIb3ZqRGVPUWdmWGtITm5uUFdtMXNOM092OTZaUVlxSGVLM3JOOVQtMGUzMDJ0TTVRT2s3eWZHcE9nR3FBWmNKcUllZzduRFRfTk5KUC0zRGhlNEVQeWhlOVVmLThkb2dm?oc=5",
+   "fecha": "2026-12-09T23:05+00:00"
+  },
+  {
+   "titulo": "Egypt raises fuel prices by around 10% amid global energy market pressures",
+   "resumen": "Egypt raises fuel prices by around 10% amid global energy market pressures  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVC1XbUVaczQ4M2FGVGtPMFZiNUE1dDBMNTRqWHRHamFIdEZhYzRTdlZlcnNuNF93OTZrYVR3VDhZMmg4MVFLT1V1engwSEczVGtYZFV5dTMyNFEtYmQyVzBxTktnem9yN3J1Y3J5QmdidTlzejNycFhSR05FcXVHck9EcThKNXVVeGg0TVJjUHdIWVkzWEJBeEFTZDFfcTBMTEYxR0czUmNtaEpORkZud1NwdWtnQW45b2JtTHIxeTFpSVU?oc=5",
+   "fecha": "2026-12-09T23:05+00:00"
+  },
   {
    "titulo": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "resumen": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
@@ -574,11 +595,11 @@
    "fecha": "2026-12-09T20:48+00:00"
   },
   {
-   "titulo": "US House votes to avert shutdown as Senate struggles to align on strategy",
-   "resumen": "US House votes to avert shutdown as Senate struggles to align on strategy  Reuters",
+   "titulo": "Oil settles $1 lower on hefty US crude stock build",
+   "resumen": "Oil settles $1 lower on hefty US crude stock build  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
-   "fecha": "2026-12-09T20:24+00:00"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+   "fecha": "2026-12-09T20:29+00:00"
   },
   {
    "titulo": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
@@ -595,32 +616,11 @@
    "fecha": "2026-12-09T19:04+00:00"
   },
   {
-   "titulo": "Oil falls on larger-than-expected build in US crude stockpiles",
-   "resumen": "Oil falls on larger-than-expected build in US crude stockpiles  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
-   "fecha": "2026-12-09T18:46+00:00"
-  },
-  {
    "titulo": "'Loss of innocence': Saudis adjust to life in the shadow of war",
    "resumen": "'Loss of innocence': Saudis adjust to life in the shadow of war  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTdVVzdSWHFjLTJBc1F1SXN3bUJtWG1RM0s3RUtWUDl1WHRMUXRtcTdadWprVFR4eW1PTVg3dGlObV82dzBvSkZoVmUzR3hmNlFtdUlGamE1Y1lDa2QxSDJHOExBTkQ0bnJVS3BZTS1nQkJCTngxRkV3eGg5VjZXclBLbkJGUzhJUFMtakVITjhQbXlHejBZaVJ5MFV3Tmc?oc=5",
    "fecha": "2026-12-09T18:09+00:00"
-  },
-  {
-   "titulo": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-   "resumen": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-   "fecha": "2026-12-09T17:39+00:00"
-  },
-  {
-   "titulo": "Fed poised to unveil rate hike, updated policymakers' projections",
-   "resumen": "Fed poised to unveil rate hike, updated policymakers' projections  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-   "fecha": "2026-12-09T16:59+00:00"
   }
  ],
  "fuentes": {
