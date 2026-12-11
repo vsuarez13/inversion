@@ -1,36 +1,21 @@
 {
- "actualizado": "2026-12-10T21:04+00:00",
+ "actualizado": "2026-12-11T06:49+00:00",
  "universo": 2258,
  "destacadas": [
-  {
-   "empresa": "Ciena Corporation",
-   "isin": "US1717793095",
-   "simbolo": "CIEN",
-   "base": false,
-   "tam": 5,
-   "titulo": "Ciena Raises Outlook as AI-Networking Demand Outpaces Supply",
-   "resumen": "The company now expects revenue of $8.4 billion to $8.8 billion in fiscal 2027 as it continues to benefit from accelerating demand for network infrastructure.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/ciena-raises-outlook-as-ai-networking-demand-outpaces-supply-d82a8105?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-10T17:44+00:00",
-   "tipo": "previsiones",
-   "cambio": -11.63,
-   "puntos": 12.36
-  },
   {
    "empresa": "NVIDIA Corporation",
    "isin": "US67066G1040",
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
-   "resumen": "Broadcom's (AVGO) earnings report is the latest from a chipmaker to show why a slowdown at the frontier may matter less than investors feared. There's already plenty of demand for inference, the computing that happens when an already-trained model runs to answer a chatbot question or help fix someone's code.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html",
-   "fecha": "2026-12-10T14:45+00:00",
-   "tipo": "resultados",
+   "titulo": "Nvidia shares test post-Huang departure lows as AI fears mount",
+   "resumen": "Investing.com-- Nvidia (NASDAQ:NVDA) shares fell in extended trading on early Friday, hovering near levels last seen in May 2025, as mounting concerns over artificial intelligence investment, financing risks and regulatory scrutiny weighed on investor sentiment.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-test-post-huang-062136066.html",
+   "fecha": "2026-12-11T06:21+00:00",
+   "tipo": "movimiento",
    "cambio": -5.46,
-   "puntos": 11.53
+   "puntos": 10.98
   },
   {
    "empresa": "Siemens Aktiengesellschaft",
@@ -44,23 +29,23 @@
    "url": "https://finance.yahoo.com/healthcare/articles/siemens-healthineers-sign-separation-pact-181127458.html",
    "fecha": "2026-12-10T18:11+00:00",
    "tipo": "operacion",
-   "cambio": -0.47,
-   "puntos": 10.88
+   "cambio": 0.79,
+   "puntos": 10.47
   },
   {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
-   "tam": 6,
-   "titulo": "Rivian Takes Aim at Tesla With Self-Driving Push",
-   "resumen": "Rivian is making a big bet on autonomy, unveiling new self-driving technology and plans for an Uber robotaxi. But with shares under pressure, questions remain about the EV maker's path to profitability and its ability to compete with Tesla. Rivian founder and CEO RJ Scaringe joins Ed Ludlow on \"Bloomberg Tech.\"",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html",
-   "fecha": "2026-12-10T19:21+00:00",
-   "tipo": "noticia",
-   "cambio": -0.33,
-   "puntos": 9.93
+   "empresa": "Ciena Corporation",
+   "isin": "US1717793095",
+   "simbolo": "CIEN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Ciena earnings analysis: questions answered and next catalysts",
+   "resumen": "Investing.com -- Ciena Corp (CIEN) fell 13.14% to $229.54 as of Dec 10, 2026, 3:06 PM EST. That is a much steeper drop than the 5.5% premarket dip. The stock is down 21.78% over the past week and 47.20% over six months. The 52-week range is $201.70–$637.51.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ciena-earnings-analysis-questions-answered-204621885.html",
+   "fecha": "2026-12-10T20:46+00:00",
+   "tipo": "resultados",
+   "cambio": -11.61,
+   "puntos": 10.08
   },
   {
    "empresa": "Gold Fields Limited",
@@ -75,7 +60,7 @@
    "fecha": "2026-12-09T00:53+00:00",
    "tipo": "operacion",
    "cambio": -7.05,
-   "puntos": 9.66
+   "puntos": 9.25
   },
   {
    "empresa": "Formula One Group",
@@ -90,7 +75,22 @@
    "fecha": "2026-12-10T18:30+00:00",
    "tipo": "operacion",
    "cambio": -0.98,
-   "puntos": 9.39
+   "puntos": 8.99
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "tam": 6,
+   "titulo": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+   "resumen": "Investing.com-- Samsung Electronics (KS:005930) and SK Hynix (KS:000660) shares surged on Thursday, tracking a rally in U.S. semiconductor stocks as strong results from Broadcom (NASDAQ:AVGO) and an 11% jump in Micron Technology (NASDAQ:MU) boosted sentiment towards AI-related demand.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
+   "fecha": "2026-12-10T05:05+00:00",
+   "tipo": "resultados",
+   "cambio": -5.62,
+   "puntos": 8.93
   },
   {
    "empresa": "Principal Financial Group, Inc.",
@@ -105,22 +105,7 @@
    "fecha": "2026-12-10T16:33+00:00",
    "tipo": "legal",
    "cambio": -8.71,
-   "puntos": 9.31
-  },
-  {
-   "empresa": "Apollo Global Management, Inc.",
-   "isin": "US03769M1062",
-   "simbolo": "APO",
-   "base": false,
-   "tam": 5,
-   "titulo": "Apollo Global Names John Zito Asset Management CEO, Overhauls Executive Pay",
-   "resumen": "Apollo Global Management announced leadership appointments, five-year executive contract extensions and a compensation overhaul as the alternative asset manager prepares for its next phase of growth under Chief Executive Marc Rowan.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-09T14:17+00:00",
-   "tipo": "directivo",
-   "cambio": -5.77,
-   "puntos": 9.22
+   "puntos": 8.9
   },
   {
    "empresa": "Bouygues SA",
@@ -134,8 +119,8 @@
    "url": "https://finance.yahoo.com/media-advertising/articles/m6-jump-tf1-bouygues-agree-085939384.html",
    "fecha": "2026-12-10T08:59+00:00",
    "tipo": "operacion",
-   "cambio": -0.74,
-   "puntos": 8.99
+   "cambio": 0.64,
+   "puntos": 8.59
   },
   {
    "empresa": "Bristol-Myers Squibb Company",
@@ -149,23 +134,53 @@
    "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-acquire-halia-154954243.html",
    "fecha": "2026-12-10T15:49+00:00",
    "tipo": "operacion",
-   "cambio": -2.16,
-   "puntos": 8.28
+   "cambio": -2.17,
+   "puntos": 7.87
   },
   {
-   "empresa": "Broadcom Inc.",
-   "isin": "US11135F1012",
-   "simbolo": "AVGO",
+   "empresa": "Intel Corporation",
+   "isin": "US4581401001",
+   "simbolo": "INTC",
    "base": false,
    "tam": 6,
-   "titulo": "Broadcom earnings analysis: questions answered and next catalysts",
-   "resumen": "Investing.com -- Broadcom Inc (AVGO) is at $324.55 (+2.58%) as of Dec 10, 3:06 PM EST. That’s after a session high of $345.7. It is still -21.46% over 1Y and well below its $495 52-week high. The stock has sold off for months even as results kept beating. So the key question was whether the AI story could outrun multiple compression.",
+   "titulo": "Fmr. Intel CLO on What Boards Can Learn From Nvidia",
+   "resumen": "Jensen Huang is meeting behind closed doors with the House Intelligence Committee as NVIDIA faces questions following a delayed 10-Q filing. April Miller Boyce, Former Chief Legal Officer at Intel, says compliance risks of this kind should reach the audit committee and full board if material. She speaks with Romaine Bostick on \"The Close.\"",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/video/fmr-intel-clo-boards-learn-222431164.html",
+   "fecha": "2026-12-10T22:24+00:00",
+   "tipo": "movimiento",
+   "cambio": -7.42,
+   "puntos": 7.65
+  },
+  {
+   "empresa": "Costco Wholesale Corporation",
+   "isin": "US22160K1051",
+   "simbolo": "COST",
+   "base": false,
+   "tam": 6,
+   "titulo": "Costco earnings beat expectations, boosted by gas sales and customers stocking up on emergency provisions",
+   "resumen": "Costco's (COST) fiscal first quarter earnings beat Wall Street analysts' estimates as consumers turned to the wholesale giant to fuel up on gas.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions-234109918.html",
+   "fecha": "2026-12-10T22:10+00:00",
+   "tipo": "previsiones",
+   "cambio": -1.38,
+   "puntos": 7.64
+  },
+  {
+   "empresa": "The Kroger Co.",
+   "isin": "US5010441013",
+   "simbolo": "KR",
+   "base": false,
+   "tam": 5,
+   "titulo": "Kroger hit with U.S. permanent labor certification freeze amid fraud probe",
+   "resumen": "Investing.com -- The U.S. Department of Labor suspended processing of Permanent Labor Certification applications for Kroger Company (NYSE:KR), launching an investigation into the grocer’s use of foreign labor programs and wage practices. The enforcement action targets potential misrepresentations, fraud, and regulatory noncompliance, creating immed",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-earnings-analysis-questions-answered-204654291.html",
-   "fecha": "2026-12-10T20:46+00:00",
-   "tipo": "resultados",
-   "cambio": 1.99,
-   "puntos": 7.99
+   "url": "https://finance.yahoo.com/economy/policy/articles/kroger-hit-u-permanent-labor-231219522.html",
+   "fecha": "2026-12-10T23:12+00:00",
+   "tipo": "legal",
+   "cambio": null,
+   "puntos": 7.18
   },
   {
    "empresa": "Symbotic Inc.",
@@ -180,22 +195,22 @@
    "fecha": "2026-12-10T17:56+00:00",
    "tipo": "movimiento",
    "cambio": -10.17,
-   "puntos": 7.37
+   "puntos": 6.96
   },
   {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
+   "empresa": "Apollo Global Management, Inc.",
+   "isin": "US03769M1062",
+   "simbolo": "APO",
    "base": false,
-   "tam": 6,
-   "titulo": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-   "resumen": "Investing.com-- Samsung Electronics (KS:005930) and SK Hynix (KS:000660) shares surged on Thursday, tracking a rally in U.S. semiconductor stocks as strong results from Broadcom (NASDAQ:AVGO) and an 11% jump in Micron Technology (NASDAQ:MU) boosted sentiment towards AI-related demand.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html",
-   "fecha": "2026-12-10T05:05+00:00",
-   "tipo": "resultados",
-   "cambio": -2.46,
-   "puntos": 7.33
+   "tam": 5,
+   "titulo": "Apollo Names John Zito CEO of Asset Management Unit, Discloses $1.38 Billion Compensation Charge",
+   "resumen": "Apollo Global Management (APO) promoted John Zito to chief executive of its asset management unit an",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apollo-names-john-zito-ceo-161112536.html",
+   "fecha": "2026-12-09T16:11+00:00",
+   "tipo": "directivo",
+   "cambio": -5.77,
+   "puntos": 6.89
   },
   {
    "empresa": "Humana Inc.",
@@ -209,23 +224,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/humana-rises-earnings-outlook-beats-144635462.html",
    "fecha": "2026-12-10T14:46+00:00",
    "tipo": "previsiones",
-   "cambio": 0.22,
-   "puntos": 7.24
-  },
-  {
-   "empresa": "Costco Wholesale Corporation",
-   "isin": "US22160K1051",
-   "simbolo": "COST",
-   "base": false,
-   "tam": 6,
-   "titulo": "Costco Earnings Due; Its Surging Sales Face A Rising-Rates Test",
-   "resumen": "Rising rates create a mixed picture for Costco's profitable growth.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/costco-earnings-q1-costco-stock-surging-sales-rising-rates/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-10T19:25+00:00",
-   "tipo": "resultados",
-   "cambio": -1.38,
-   "puntos": 6.93
+   "cambio": 0.29,
+   "puntos": 6.83
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -239,8 +239,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/hsbc-upgrades-astrazeneca-pfizer-gsk-163448539.html",
    "fecha": "2026-12-10T16:34+00:00",
    "tipo": "rating",
-   "cambio": -1.13,
-   "puntos": 6.81
+   "cambio": -0.55,
+   "puntos": 6.41
   },
   {
    "empresa": "Texas Instruments Incorporated",
@@ -255,22 +255,7 @@
    "fecha": "2026-12-10T14:46+00:00",
    "tipo": "movimiento",
    "cambio": -5.18,
-   "puntos": 6.74
-  },
-  {
-   "empresa": "Northern Star Resources Limited",
-   "isin": "AU000000NST8",
-   "simbolo": "NST.AX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Northern Star rejects Gold Fields’ sweetened $25.9 bln takeover bid",
-   "resumen": "Investing.com-- Australian gold miner Northern Star Resources Ltd (ASX:NST) on Tuesday rejected a sweetened A$39.5 billion ($25.9 billion) takeover proposal from South Africa's Gold Fields Ltd (JO:GFIJ), saying the revised offer continued to undervalue its assets and growth potential.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html",
-   "fecha": "2026-12-08T02:05+00:00",
-   "tipo": "operacion",
-   "cambio": 2.94,
-   "puntos": 6.71
+   "puntos": 6.33
   },
   {
    "empresa": "Morgan Stanley",
@@ -284,8 +269,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-michelin-fy27-123308836.html",
    "fecha": "2026-12-10T12:33+00:00",
    "tipo": "rating",
-   "cambio": -3.62,
-   "puntos": 6.64
+   "cambio": -3.6,
+   "puntos": 6.24
   },
   {
    "empresa": "Blackstone Inc.",
@@ -299,8 +284,8 @@
    "url": "https://finance.yahoo.com/energy/articles/market-chatter-kkr-blackstone-lead-090858210.html",
    "fecha": "2026-12-09T09:08+00:00",
    "tipo": "operacion",
-   "cambio": -5.45,
-   "puntos": 6.6
+   "cambio": -5.46,
+   "puntos": 6.2
   },
   {
    "empresa": "JBS N.V.",
@@ -314,23 +299,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/jbs-stock-falls-3-7-205744447.html",
    "fecha": "2026-12-09T20:57+00:00",
    "tipo": "legal",
-   "cambio": -2.03,
-   "puntos": 6.49
-  },
-  {
-   "empresa": "NEC Corporation",
-   "isin": "JP3733000008",
-   "simbolo": "6701.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "It's a 'Bad Time to Be Lifting Rates,' Says NEC Director Hassett",
-   "resumen": "White House National Economic Council Director Kevin Hasset says that supply shock is nearing an end and it's a bad time to be lifting rates. \nHe adds that if his analysis is right the odds of the Fed doing both rate hikes would be reduced significantly. \nHe spoke with Bloomberg's Michael McKee and Vonnie Quinn from the White House lawn.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/bad-time-lifting-rates-says-172105197.html",
-   "fecha": "2026-12-10T17:21+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.15,
-   "puntos": 6.34
+   "cambio": 1.78,
+   "puntos": 6.09
   },
   {
    "empresa": "GFL Environmental Inc.",
@@ -345,7 +315,7 @@
    "fecha": "2026-12-08T16:29+00:00",
    "tipo": "legal",
    "cambio": -0.33,
-   "puntos": 6.31
+   "puntos": 5.9
   },
   {
    "empresa": "Dominion Energy, Inc.",
@@ -359,8 +329,38 @@
    "url": "https://finance.yahoo.com/energy/articles/nextera-energy-dominion-sign-deal-152909588.html",
    "fecha": "2026-12-08T15:29+00:00",
    "tipo": "operacion",
-   "cambio": -2.34,
-   "puntos": 6.27
+   "cambio": -2.35,
+   "puntos": 5.86
+  },
+  {
+   "empresa": "Amazon.com, Inc.",
+   "isin": "US0231351067",
+   "simbolo": "AMZN",
+   "base": false,
+   "tam": 6,
+   "titulo": "Mamdani Fired the Opening Salvo in Confronting Amazon. Others Are Set to Follow.",
+   "resumen": "New York City’s mayor provides a playbook for progressive leaders who seek to regulate large tech firms.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/politics/policy/mamdani-fired-the-opening-salvo-in-confronting-amazon-others-are-set-to-follow-a707fb52?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-11T02:00+00:00",
+   "tipo": "noticia",
+   "cambio": -2.97,
+   "puntos": 5.8
+  },
+  {
+   "empresa": "Huntington Bancshares Incorporated",
+   "isin": "US4461501045",
+   "simbolo": "HBAN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Huntington shares fall overnight after report of alleged ’Tier-1’ cyber breach",
+   "resumen": "Investing.com -- Huntington Bancshares shares fell overnight after a local U.S. news outlet reported that a hacking group had claimed access to the bank’s internal systems and sensitive corporate and customer information, prompting the lender to launch an investigation with outside cybersecurity experts.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html",
+   "fecha": "2026-12-11T04:02+00:00",
+   "tipo": "legal",
+   "cambio": -3.42,
+   "puntos": 5.78
   },
   {
    "empresa": "Sunbelt Rentals Holdings Inc.",
@@ -374,8 +374,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/sunbelt-rentals-fiscal-q2-earnings-121916623.html",
    "fecha": "2026-12-08T12:19+00:00",
    "tipo": "resultados",
-   "cambio": -8.05,
-   "puntos": 6.13
+   "cambio": -8.08,
+   "puntos": 5.73
+  },
+  {
+   "empresa": "Unity Software Inc.",
+   "isin": "US91332U1016",
+   "simbolo": "U",
+   "base": false,
+   "tam": 5,
+   "titulo": "Unity Software, IBD Stock Of The Day, Gets Lift From Improved Profitability",
+   "resumen": "Unity Software is the IBD Stock Of The Day as shares of the video game toolmaker advance on strong earnings and takeover speculation.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/ibd-stock-of-the-day/unity-software-improved-profitability-takeover-talk/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-10T21:49+00:00",
+   "tipo": "operacion",
+   "cambio": -3.07,
+   "puntos": 5.72
   },
   {
    "empresa": "Dollarama Inc.",
@@ -390,7 +405,7 @@
    "fecha": "2026-12-10T16:34+00:00",
    "tipo": "resultados",
    "cambio": 1.43,
-   "puntos": 6.11
+   "puntos": 5.7
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -398,29 +413,29 @@
    "simbolo": "CAT",
    "base": false,
    "tam": 6,
-   "titulo": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
+   "titulo": "Stock Market Today: Dow Tanks 1,500 Points On Inflation, AI Woes; Nvidia, Caterpillar Drop",
    "resumen": "The Dow Jones index sells off Thursday on the CPI inflation report. Broadcom and Nvidia are key movers.",
    "medio": "Investor's Business Daily",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-10T20:49+00:00",
+   "fecha": "2026-12-10T21:45+00:00",
    "tipo": "movimiento",
-   "cambio": -7.82,
-   "puntos": 5.99
+   "cambio": -7.77,
+   "puntos": 5.62
   },
   {
-   "empresa": "Unity Software Inc.",
-   "isin": "US91332U1016",
-   "simbolo": "U",
+   "empresa": "Meta Platforms, Inc.",
+   "isin": "US30303M1027",
+   "simbolo": "META",
    "base": false,
-   "tam": 5,
-   "titulo": "Unity Software, IBD Stock Of The Day, Gets Lift From Improved Profitability",
-   "resumen": "Unity Software is the IBD Stock Of The Day as shares of the video game toolmaker advance on strong earnings and takeover speculation.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/research/ibd-stock-of-the-day/unity-software-improved-profitability-takeover-talk/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-10T17:47+00:00",
-   "tipo": "operacion",
-   "cambio": -3.08,
-   "puntos": 5.96
+   "tam": 6,
+   "titulo": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
+   "resumen": "Alphabet Inc.'s Google and Samsung Electronics Co. are releasing their long-in-the-works smart glasses today, finally giving Meta Platforms Inc. credible competition in a category that the Facebook parent has so far dominated. The new eyewear, developed in partnership with Warby Parker and Gentle Monster, comes in a wide range of styles   all of wh",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/video/googles-smart-glasses-worthy-rival-214053598.html",
+   "fecha": "2026-12-10T21:40+00:00",
+   "tipo": "noticia",
+   "cambio": -0.28,
+   "puntos": 5.62
   },
   {
    "empresa": "Tencent Holdings Limited",
@@ -435,33 +450,10 @@
    "fecha": "2026-12-10T16:13+00:00",
    "tipo": "noticia",
    "cambio": -0.25,
-   "puntos": 5.8
-  },
-  {
-   "empresa": "Commerzbank AG",
-   "isin": "DE000CBK1001",
-   "simbolo": "CBK.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
-   "resumen": "UniCredit’s takeover of Commerzbank breaks new ground and could open the door to more cross-border deals. But unfinished reforms and Wall Street’s head start mean Europe still has work to do.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/economy/policy/articles/unicredit-commerzbank-deal-create-first-124557126.html",
-   "fecha": "2026-12-10T12:45+00:00",
-   "tipo": "operacion",
-   "cambio": 0.89,
-   "puntos": 5.75
+   "puntos": 5.39
   }
  ],
  "movimientos": [
-  {
-   "empresa": "Obrascón Huarte Lain, S.A.",
-   "isin": "ES0142090317",
-   "simbolo": "OHLA.MC",
-   "base": true,
-   "cambio": 17.62,
-   "dia": "2026-12-10"
-  },
   {
    "empresa": "Applied Materials, Inc.",
    "isin": "US0382221051",
@@ -475,15 +467,31 @@
    "isin": "US80004C2008",
    "simbolo": "SNDK",
    "base": true,
-   "cambio": -8.54,
+   "cambio": -8.55,
    "dia": "2026-12-10"
+  },
+  {
+   "empresa": "MediaTek Inc.",
+   "isin": "TW0002454006",
+   "simbolo": "2454.TW",
+   "base": false,
+   "cambio": -8.17,
+   "dia": "2026-12-11"
+  },
+  {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": -8.12,
+   "dia": "2026-12-11"
   },
   {
    "empresa": "Caterpillar Inc.",
    "isin": "US1491231015",
    "simbolo": "CAT",
    "base": false,
-   "cambio": -7.82,
+   "cambio": -7.77,
    "dia": "2026-12-10"
   },
   {
@@ -515,7 +523,7 @@
    "isin": "US24703L2025",
    "simbolo": "DELL",
    "base": false,
-   "cambio": -6.86,
+   "cambio": -6.79,
    "dia": "2026-12-10"
   },
   {
@@ -523,8 +531,16 @@
    "isin": "US36828A1016",
    "simbolo": "GEV",
    "base": false,
-   "cambio": -6.68,
+   "cambio": -6.71,
    "dia": "2026-12-10"
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "cambio": -5.62,
+   "dia": "2026-12-11"
   },
   {
    "empresa": "NVIDIA Corporation",
@@ -533,25 +549,65 @@
    "base": true,
    "cambio": -5.46,
    "dia": "2026-12-10"
-  },
-  {
-   "empresa": "Amphenol Corporation Class A",
-   "isin": "US0320951017",
-   "simbolo": "APH",
-   "base": false,
-   "cambio": -5.32,
-   "dia": "2026-12-10"
-  },
-  {
-   "empresa": "Texas Instruments Incorporated",
-   "isin": "US8825081040",
-   "simbolo": "TXN",
-   "base": false,
-   "cambio": -5.18,
-   "dia": "2026-12-10"
   }
  ],
  "generales": [
+  {
+   "titulo": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+   "resumen": "Oil falls after US House vote to curb Iran war, Netanyahu ouster  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "fecha": "2026-12-11T04:07+00:00"
+  },
+  {
+   "titulo": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+   "resumen": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+   "fecha": "2026-12-11T02:13+00:00"
+  },
+  {
+   "titulo": "Stocks sell off with AI shares, bonds get safe-haven bid",
+   "resumen": "Stocks sell off with AI shares, bonds get safe-haven bid  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
+   "fecha": "2026-12-10T23:00+00:00"
+  },
+  {
+   "titulo": "FTSE 100 ends lower as financial, commodity-linked stocks drag",
+   "resumen": "FTSE 100 ends lower as financial, commodity-linked stocks drag  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXJtd2VNSE82Qnd1WUpaX2wxdTR6ZG9nNlBkVmU0azNJWHdqalQ4LW9kbVJSamtjazltRUtWd3Q5Q3F6eDBfZDFBYTVCakI1OXZ0TFVjbkhwTDdzUVlVajE1eE9WekVBYU02b1hOVG9uanRINGlfLUpBSWlqUkVTRGFMaHZuQWpqVy1PVUc4Q0l1LVk?oc=5",
+   "fecha": "2026-12-10T22:32+00:00"
+  },
+  {
+   "titulo": "Ukraine's central bank governor tenders resignation",
+   "resumen": "Ukraine's central bank governor tenders resignation  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGtLQzZPLU9hZHI5NlhGTFF2QW9CS2pNYjM5d25MVzFrdlFhSURfMUNTUFdfQ3pSYzFJVElyTWRTU2UwQlBCb3RmU2E5WDAzdnVFSndHMWxaUml0cTg2UnAtOVVQaExDbVBKNEp2NU44MURYUTVwaXd6aUh6eG9qSlJNNHBSNm5VUERLbzlHYmtiS3k0TVJF?oc=5",
+   "fecha": "2026-12-10T22:19+00:00"
+  },
+  {
+   "titulo": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
+   "resumen": "We're reshaping our AI exposure as parts of the data center buildout that we once viewed as secular growth stories start to look more cyclical.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html",
+   "fecha": "2026-12-10T20:58+00:00"
+  },
+  {
+   "titulo": "US inflation remains high, but lower gasoline prices offer some relief",
+   "resumen": "US inflation remains high, but lower gasoline prices offer some relief  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
+   "fecha": "2026-12-10T20:30+00:00"
+  },
+  {
+   "titulo": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say",
+   "resumen": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE?oc=5",
+   "fecha": "2026-12-10T19:54+00:00"
+  },
   {
    "titulo": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
    "resumen": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
@@ -560,67 +616,11 @@
    "fecha": "2026-12-10T19:47+00:00"
   },
   {
-   "titulo": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill",
-   "resumen": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-   "fecha": "2026-12-10T19:02+00:00"
-  },
-  {
    "titulo": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
    "resumen": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
    "fecha": "2026-12-10T18:56+00:00"
-  },
-  {
-   "titulo": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-   "resumen": "Emboldened by the midterm elections, New York Governor Kathy Hochul and New York City Mayor Zohran Mamdani are proposing new tax hikes on the wealthy.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
-   "fecha": "2026-12-10T16:11+00:00"
-  },
-  {
-   "titulo": "Our top and bottom stocks over what has been a stunningly wild month in the market",
-   "resumen": "We're looking back at the past four weeks ahead of Thursday's December Monthly Meeting livestream, which begins at noon ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
-   "fecha": "2026-12-10T15:41+00:00"
-  },
-  {
-   "titulo": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-   "resumen": "Stock futures are lower across the board this morning. Broadcom posts an amazing quarter.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "fecha": "2026-12-10T14:16+00:00"
-  },
-  {
-   "titulo": "Oil rises as tanker attack worries offset supply pressure",
-   "resumen": "Oil rises as tanker attack worries offset supply pressure  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
-   "fecha": "2026-12-10T14:10+00:00"
-  },
-  {
-   "titulo": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-   "resumen": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-   "fecha": "2026-12-10T12:02+00:00"
-  },
-  {
-   "titulo": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact",
-   "resumen": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObm9OU3Y5aGctSGEwdVJibjNkZGZndGtFbFhOR0NLR0dkUmY0YldGWVFFNXZFSnctRW53Y2ZsNklEM1JpM0pJM2gzaFRzblpKTVl1ZlAwV0Nxa3JhVWhmZHUtM0k4cGxHZG9udl9KWGFnSWR5MTN1YkVXaWVOeXdJd0ptbUJiWlFkVEd4QVhJWDRKYnYxQVgyakZ4bUhJbEQ5V1M2M2UzUVJaQ3Q5amVDZXl6ZDdCeVE?oc=5",
-   "fecha": "2026-12-10T11:02+00:00"
-  },
-  {
-   "titulo": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal",
-   "resumen": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-   "fecha": "2026-12-10T10:39+00:00"
   }
  ],
  "fuentes": {
