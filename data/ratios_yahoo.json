@@ -34,10 +34,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": {
    "per": 23.28,
    "cap": 11640000000.0,
@@ -81,10 +81,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": {
    "per": 17.19,
    "cap": 1080000000.0,
@@ -128,10 +128,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": {
    "per": 4.73,
    "cap": 1350000000.0,
@@ -175,10 +175,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": {
    "per": 21.22,
    "cap": 26530000000.0,
@@ -222,10 +222,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": {
    "per": 17.98,
    "cap": 9150000000.0,
@@ -269,10 +269,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
-   "fecha": "2026-12-10",
-   "hora": "2026-12-10T20:46+00:00"
+   "fecha": "2026-12-11",
+   "hora": "2026-12-11T00:00+00:00"
   },
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "control_per": null
  }
 }
