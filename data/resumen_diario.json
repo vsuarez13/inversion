@@ -1,72 +1,63 @@
 {
- "fecha": "2026-12-10T08:07+01:00",
- "titular": "La Fed sube los tipos y anticipa más subidas en 2027, pero Wall Street lo encaja gracias a los chips: Broadcom brilla y Micron se dispara, mientras Microsoft y Tesla caen",
+ "fecha": "2026-12-11T08:01+01:00",
+ "titular": "Inflación alta en EE. UU. y miedo a la IA hunden las bolsas: Wall Street cae casi un 3 % con los chips a la cabeza, y Nvidia, AMD y Sandisk entre los más castigados",
  "claves": [
   {
-   "titulo": "La Fed sube los tipos al 4,00 %–4,25 % y prevé más subidas en 2027",
-   "texto": "La Reserva Federal subió el miércoles sus tipos de interés 0,25 puntos, hasta el 4,00 %–4,25 %, por unanimidad (12–0); es la segunda subida del año con Kevin Warsh al frente. Su «dot plot» (las previsiones de tipos de cada miembro) sitúa la mediana de finales de 2027 en el 4,6 %, lo que equivale a unas dos subidas más, y eleva su previsión de inflación subyacente para 2027 al 2,7 %. Tipos más altos encarecen el crédito y suelen pesar en bolsa y bonos; aun así, según los datos de la web el S&P 500 cerró plano (+0,01 %) y el Nasdaq 100 subió un 0,6 %, y en Europa el Euro Stoxx 50 ganó un 0,6 % y el Ibex 35 un 0,35 %.",
+   "titulo": "La inflación de EE. UU. sigue alta y crece el miedo a más subidas de tipos",
+   "texto": "El dato de inflación de EE. UU. (el IPC, que mide cuánto suben los precios de la cesta de la compra) publicado el jueves salió alto, aunque la bajada de la gasolina dio algo de alivio, según el titular de Reuters (no pudimos abrir la noticia, así que no damos la cifra). Llega un día después de que la Reserva Federal subiera los tipos al 4,00 %–4,25 %, y hace temer que siga subiéndolos: tipos más altos encarecen los préstamos y suelen pesar sobre la bolsa. Kevin Hassett, asesor económico de la Casa Blanca, dijo en Bloomberg que es «mal momento» para subir tipos.",
    "empresas": [],
    "fuentes": [
     {
-     "nombre": "investingLive",
-     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5"
     },
     {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/economy/policy/articles/fed-raises-rates-4-4-200337660.html"
+     "nombre": "Bloomberg (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/video/bad-time-lifting-rates-says-172105197.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Broadcom bate previsiones gracias a la IA",
-   "texto": "Broadcom, que diseña chips a medida para centros de datos, facturó 35.440 millones de dólares en su cuarto trimestre fiscal (+97 %), por encima de lo esperado; sus ventas de chips para inteligencia artificial crecieron un 245 %, hasta 22.300 millones. Para el próximo trimestre prevé unos 38.700 millones (unos 26.000 millones de IA), más de lo que esperaban los analistas, y sus acciones subían entre un 2 % y un 4 % fuera de hora (las fuentes difieren). Es una señal de que el gasto en IA sigue fuerte, algo que pesa mucho en los índices de EE. UU. y, por tanto, en tu cartera indexada.",
+   "titulo": "Fuerte caída en Wall Street: S&P 500 −2,9 % y Nasdaq 100 −3,2 %",
+   "texto": "El Dow Jones se hundió unos 1.500 puntos el jueves por la inflación y las dudas sobre la inteligencia artificial, según Investor's Business Daily; el S&P 500 cayó un 2,9 % y el Nasdaq 100 un 3,2 % según los datos de la web. Los inversores buscaron refugio en los bonos (Reuters). En Europa el Euro Stoxx 50 bajó un 1,4 %, el DAX un 1,4 % y el IBEX 35 un 1,2 %, y esta madrugada el Nikkei japonés cae un 3,2 % (último dato disponible). Afecta directamente a tus fondos indexados de EE. UU., mundo, Europa, Japón y al ETF del IBEX: es una caída amplia del mercado, no de una empresa concreta.",
    "empresas": [
     {
-     "nombre": "Broadcom Inc.",
-     "isin": "US11135F1012"
+     "nombre": "Vanguard U.S. 500 Stk Idx € H Acc",
+     "isin": "IE00B1G3DH73"
+    },
+    {
+     "nombre": "iShares US Index (IE) S Acc EUR",
+     "isin": "IE000N4ZYX28"
+    },
+    {
+     "nombre": "iShares Dev Wld Scrn Idx (IE) D Acc €",
+     "isin": "IE000N51F726"
+    },
+    {
+     "nombre": "Fidelity MSCI Japan Index EUR P Acc",
+     "isin": "IE00BYX5N771"
+    },
+    {
+     "nombre": "Amundi IBEX 35 UCITS ETF Acc",
+     "isin": "FR0010655746"
     }
    ],
    "fuentes": [
     {
-     "nombre": "Yahoo Finance (Stocktwits)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/avgo-stock-gains-hours-broadcom-000552205.html"
+     "nombre": "Investor's Business Daily",
+     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-cpi-inflation-report-nvidia-broadcom/?src=A00220&yptr=yahoo"
     },
     {
-     "nombre": "The Inference",
-     "url": "https://theinference.org/article/broadcom-guides-26-billion-of-ai-chip-revenue-for-next-quarter"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Día fuerte para los chips: Micron +11 %, AMD y Sandisk +4 %",
-   "texto": "Los fabricantes de chips subieron con fuerza el miércoles: Micron ganó un 11,1 %, AMD un 4,5 % y Sandisk un 4,3 %, según los datos de la web; el jueves el impulso siguió en Asia, con subidas de SK Hynix y Samsung según el titular de Investing.com (no pudimos abrir la noticia completa). AMD y Sandisk están en tu base: el movimiento responde al optimismo sobre la demanda de IA y de memoria, no a una noticia propia de cada empresa que hayamos podido verificar.",
-   "empresas": [
-    {
-     "nombre": "Micron Technology, Inc.",
-     "isin": "US5951121038"
-    },
-    {
-     "nombre": "Advanced Micro Devices, Inc.",
-     "isin": "US0079031078"
-    },
-    {
-     "nombre": "Sandisk Corporation",
-     "isin": "US80004C2008"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com (vía Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-samsung-shares-jump-050554902.html"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Nvidia presenta por fin su informe trimestral atrasado",
-   "texto": "Nvidia había avisado el 4 de diciembre de que retrasaba su informe trimestral obligatorio (el «10-Q», que se presenta ante el regulador SEC) tras detectar «debilidades materiales» en sus controles internos, es decir, fallos en los procesos que garantizan que las cuentas son fiables, ligados a la investigación sobre su consejero delegado Jensen Huang; la empresa dijo que no habían provocado errores en sus cuentas publicadas. Según los titulares de WSJ e Investor's Business Daily, lo presentó el miércoles, dentro del plazo de prórroga. La acción, que está en tu base, subió un 2,3 % ese día; queda por ver qué detalles nuevos incluye el informe.",
+   "titulo": "Nvidia cae un 5,5 % y borra el rebote por la vuelta de Huang",
+   "texto": "Nvidia bajó un 5,5 % el jueves y seguía cayendo fuera de hora, cerca de niveles de mayo de 2025, por las dudas sobre la inversión en IA, su financiación y el escrutinio de los reguladores, según Investing.com. CNBC señala que ya ha perdido toda la subida que provocó la vuelta de Jensen Huang como consejero delegado hace menos de tres semanas, y Huang compareció a puerta cerrada ante el Comité de Inteligencia de la Cámara de Representantes tras el retraso de su informe trimestral (10-Q). Para ti, que tienes Nvidia en tu base, el riesgo ahora es tanto de mercado como de gobierno corporativo; no hemos podido abrir las noticias completas.",
    "empresas": [
     {
      "nombre": "NVIDIA Corporation",
@@ -75,24 +66,103 @@
    ],
    "fuentes": [
     {
-     "nombre": "StockAnalysis",
-     "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
+     "nombre": "Investing.com (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-test-post-huang-062136066.html"
     },
     {
-     "nombre": "Investor's Business Daily",
-     "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nvidia-10-q-filing-broadcom-earnings-fed-rate-hikes/?src=A00220&yptr=yahoo"
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+    },
+    {
+     "nombre": "Bloomberg (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/video/fmr-intel-clo-boards-learn-222431164.html"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Microsoft cae casi un 4 % y Tesla un 4,3 %",
-   "texto": "Microsoft bajó un 4 % el miércoles, su peor día en unos diez meses, en una jornada mala para las empresas de software. Forbes lo relaciona con el aviso de su presidente, Brad Smith, de que la IA se está «escapando de control» y de un fuerte aumento de los ciberataques; GuruFocus añade que la Comisión Europea ha designado a Azure (su nube) «guardián de acceso» bajo la Ley de Mercados Digitales, lo que le obliga a facilitar que los clientes cambien de proveedor. En tu base también cayó Tesla (−4,3 %), sin una causa que hayamos podido verificar. Hoy Microsoft paga su dividendo trimestral de 0,98 $ por acción.",
+   "titulo": "Desplome de los chips: AMD −6,9 % y Sandisk −8,5 %",
+   "texto": "Tras dos días de euforia por Broadcom y Micron, los fabricantes de chips cayeron con fuerza el jueves: Applied Materials −8,9 %, Sandisk −8,5 %, Intel −7,4 % y AMD −6,9 %, y este viernes en Asia SK Hynix (−8,1 %), MediaTek (−8,2 %) y Samsung (−5,6 %), según los datos de la web. CNBC habla de que parte de la construcción de centros de datos empieza a parecer más «cíclica» (dependiente de rachas buenas y malas) que un crecimiento seguro, y de caídas en las «neoclouds» como CoreWeave. AMD y Sandisk están en tu base: la caída responde al sentimiento sobre la IA, no a una noticia propia de esas empresas.",
    "empresas": [
     {
-     "nombre": "Microsoft Corporation",
-     "isin": "US5949181045"
+     "nombre": "Advanced Micro Devices, Inc.",
+     "isin": "US0079031078"
     },
+    {
+     "nombre": "Sandisk Corporation",
+     "isin": "US80004C2008"
+    },
+    {
+     "nombre": "SK hynix Inc.",
+     "isin": "KR7000660001"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/investingclub/2026/12/10/an-update-on-all-32-stocks-in-our-portfolio-including-8-to-buy-now.html"
+    },
+    {
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "OHLA se dispara un 17,6 %; AST SpaceMobile cae un 7,4 %",
+   "texto": "Dos valores de tu base tuvieron movimientos grandes el jueves según los datos de cotización de la web: la constructora española OHLA subió un 17,6 % y AST SpaceMobile (satélites para conectar móviles directamente) bajó un 7,4 %. No hemos encontrado una noticia verificada que explique ninguno de los dos movimientos, así que no damos una causa; en el caso de AST SpaceMobile coincide con la caída general de la tecnología.",
+   "empresas": [
+    {
+     "nombre": "Obrascón Huarte Lain, S.A.",
+     "isin": "ES0142090317"
+    },
+    {
+     "nombre": "AST SpaceMobile, Inc.",
+     "isin": "US00217D1000"
+    }
+   ],
+   "fuentes": [],
+   "tuyo": true
+  },
+  {
+   "titulo": "El petróleo baja tras un voto en EE. UU. para frenar la guerra con Irán",
+   "texto": "El crudo bajaba esta madrugada después de que la Cámara de Representantes de EE. UU. votara para limitar la guerra con Irán y por la salida de Netanyahu, según el titular de Reuters (no pudimos abrir la noticia, así que no damos cifras). Un petróleo más barato ayuda a contener la inflación, pero resta ingresos a petroleras como TotalEnergies, de tu base.",
+   "empresas": [
+    {
+     "nombre": "TotalEnergies",
+     "isin": "FR0000120271"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Siemens firma la separación de Siemens Healthineers para abril de 2027",
+   "texto": "Siemens y su filial de tecnología médica Siemens Healthineers han firmado el acuerdo de escisión («spin-off»: separar una parte del grupo para que cotice como empresa independiente), que se espera completar en abril de 2027, según Investing.com. Siemens es una de las mayores empresas europeas y pesa en los índices que replican tus fondos de Europa y de mundo.",
+   "empresas": [
+    {
+     "nombre": "Siemens Aktiengesellschaft",
+     "isin": "DE0007236101"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investing.com (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/siemens-healthineers-sign-separation-pact-181127458.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Rivian reta a Tesla en conducción autónoma",
+   "texto": "Rivian ha presentado nueva tecnología de conducción autónoma y planes para un robotaxi con Uber, en un intento de competir con Tesla, según Bloomberg; aun así, sus acciones están bajo presión y hay dudas sobre cuándo será rentable. Para Tesla, de tu base, supone más competencia en el negocio de la conducción autónoma, que es una parte importante de lo que el mercado espera de ella.",
+   "empresas": [
     {
      "nombre": "Tesla, Inc.",
      "isin": "US88160R1014"
@@ -100,90 +170,41 @@
    ],
    "fuentes": [
     {
-     "nombre": "Forbes",
-     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
-    },
-    {
-     "nombre": "GuruFocus",
-     "url": "https://www.gurufocus.com/news/9248974/microsoft-msft-stock-falls-nearly-4-on-cybersecurity-fears-and-eu-cloud-rules"
+     "nombre": "Bloomberg (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Adobe se hunde fuera de hora por su previsión para 2027",
-   "texto": "Adobe, que ya cayó un 4,8 % durante la sesión según Forbes, bajó tras el cierre porque su previsión de ingresos para 2027 quedó por debajo de lo que esperaba Wall Street, según el titular de Yahoo Finance (no pudimos abrir la noticia, así que no damos cifras). Refuerza el temor de que la IA amenace el negocio de las empresas de software tradicional.",
+   "titulo": "Costco bate previsiones con ventas de gasolina y compras de emergencia",
+   "texto": "Costco, uno de los mayores minoristas de EE. UU., superó lo que esperaban los analistas en su primer trimestre fiscal, impulsado por la venta de gasolina y por clientes que se abastecen de productos de emergencia, según Yahoo Finance (no pudimos abrir la noticia, así que no damos cifras). Es una pista de cómo está gastando el consumidor estadounidense.",
    "empresas": [
     {
-     "nombre": "Adobe Inc.",
-     "isin": "US00724F1012"
+     "nombre": "Costco Wholesale Corporation",
+     "isin": "US22160K1051"
     }
    ],
    "fuentes": [
     {
      "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html"
-    },
-    {
-     "nombre": "Forbes",
-     "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/microsoft-falls-4-as-software-stocks-sink/"
+     "url": "https://finance.yahoo.com/markets/article/costco-earnings-beat-expectations-boosted-by-gas-sales-and-customers-stocking-up-on-emergency-provisions-234109918.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Gold Fields retira su oferta por Northern Star",
-   "texto": "La minera sudafricana Gold Fields ha retirado su oferta de compra de 25.900 millones de dólares por Northern Star, la mayor productora de oro de Australia, que la había rechazado por considerarla insuficiente; las acciones de Northern Star cayeron tras el anuncio, según Investing.com. Una «oferta de compra» (OPA) es una propuesta para adquirir otra empresa, normalmente pagando más que su precio en bolsa, por eso su retirada hace caer a la que iba a ser comprada.",
-   "empresas": [
-    {
-     "nombre": "Gold Fields Limited",
-     "isin": "US38059T1060"
-    },
-    {
-     "nombre": "Northern Star Resources Limited",
-     "isin": "AU000000NST8"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com (vía Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "El petróleo baja un dólar por el aumento de reservas en EE. UU.",
-   "texto": "El crudo cerró el miércoles un dólar más barato después de que las reservas de petróleo de EE. UU. subieran con fuerza, según el titular de Reuters (no pudimos abrir la noticia). Al mismo tiempo, las empresas japonesas señalan el conflicto en Oriente Próximo y el precio del petróleo como su principal riesgo para 2027. Afecta a petroleras como TotalEnergies, de tu base, y a la inflación, que es justo lo que vigila la Fed.",
+   "titulo": "EE. UU. sigue sin presupuesto: el Senado busca una ley más limitada",
+   "texto": "Con el reloj corriendo hacia un posible cierre del Gobierno federal (cuando no hay presupuesto aprobado se paralizan servicios públicos), los senadores se centran ahora en una ley de gasto más reducida, según el titular de Reuters (no pudimos abrir la noticia). Un cierre prolongado podría retrasar datos económicos y añadir incertidumbre a un mercado ya nervioso.",
    "empresas": [],
    "fuentes": [
     {
      "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5"
-    },
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYXBmZnFXQVBtN3hKNHZCbzJIbm45cWVYelQ5UUd5RnNHeklkOUFsRXRGQm5XSW02LWxYME9kdndURWJ1U0JjdTRVQUNUaWlnUnh4OU11MkFIb3ZqRGVPUWdmWGtITm5uUFdtMXNOM092OTZaUVlxSGVLM3JOOVQtMGUzMDJ0TTVRT2s3eWZHcE9nR3FBWmNKcUllZzduRFRfTk5KUC0zRGhlNEVQeWhlOVVmLThkb2dm?oc=5"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Washington: votación para evitar el cierre del Gobierno y veto a coches chinos",
-   "texto": "La Cámara de Representantes de EE. UU. aprobó una ley para evitar el cierre del Gobierno federal (cuando no hay presupuesto, se paralizan servicios públicos), pero el Senado no logró sacar adelante su propia versión, según Reuters. La Cámara también aprobó prohibir los vehículos conectados chinos en EE. UU. al menos hasta 2042, según CNBC. Son titulares que no hemos podido abrir; un cierre prolongado podría retrasar datos económicos oficiales.",
-   "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5"
-    },
-    {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html"
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5"
     }
    ],
    "tuyo": false
   }
  ],
- "proximos": "Hoy publica Costco (tras el cierre de EE. UU.) y Ciena (antes de la apertura); después llegan Oracle (14 dic), Lennar (16 dic), Nike (16 dic, fecha aproximada: solo la da una fuente) y Micron, Accenture y FactSet (17 dic). Ninguna empresa de tu base presenta resultados estos días; Sagicor paga dividendo el 16 de diciembre."
+ "proximos": "Los próximos días publican Oracle (14 dic, tras el cierre), Lennar y Nike (16 dic; la fecha de Nike es aproximada porque las fuentes no coinciden) y Micron —clave para el sector de memoria, donde está Sandisk— y Accenture (17 dic). Son fechas del calendario de Yahoo y Finnhub, no todas confirmadas por las empresas. Ninguna empresa de tu base presenta resultados; Sagicor paga dividendo el 16 de diciembre."
 }
