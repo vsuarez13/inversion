@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T20:46+00:00",
+ "actualizado": "2026-12-11T18:46+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -302,7 +302,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 130266440960,
+     "ingresos_est": 130265250480,
      "bpa_alto": 3.11,
      "bpa_bajo": 2.54
     },
@@ -345,25 +345,11 @@
    ],
    "noticias": [
     {
-     "titulo": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
-     "resumen": "Broadcom's (AVGO) earnings report is the latest from a chipmaker to show why a slowdown at the frontier may matter less than investors feared. There's already plenty of demand for inference, the computing that happens when an already-trained model runs to answer a chatbot question or help fix someone's code.",
-     "fecha": "2026-12-10T14:45:21Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html"
-    },
-    {
-     "titulo": "Core CPI rises, Federal Reserve hikes rates, Nvidia cuts Huang pay to just $1",
-     "resumen": "The 8:30 hosts, Julie Hyman, Pras Submaranian, and Jake Conley, discuss the biggest headlines of the trading day, including consumer prices falling 0.1% month-over-month and rising 3.7% year-over-year in November, according to the latest Consumer Price Index report. Plus, the Federal Reserve has raised interest rates and signals more are coming in 2027. RBC Capital Markets head of US economics, Mi",
-     "fecha": "2026-12-10T14:41:04Z",
+     "titulo": "One Nvidia chart that should terrify investors",
+     "resumen": "Yahoo Finance Executive Editor Brian Sozzi breaks down a chart detailing Nvidia's (NVDA) revenue exposure to neocloud providers.",
+     "fecha": "2026-12-11T15:24:12Z",
      "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/core-cpi-rises-federal-reserve-hikes-rates-nvidia-cuts-huang-pay-to-just-1-144104538.html"
-    },
-    {
-     "titulo": "Jensen Huang's $1 salary & other details from Nvidia's delayed 10-Q filing",
-     "resumen": "Nvidia (NVDA) filed its long-delayed 10-Q report for the third quarter, including details such as the board cutting CEO Jensen Huang's salary to $1 amid ongoing investigations.\n\nThe 8:30 Hosts Jake Conley, Julie Hyman, and Pras Subramanian react to the other details of the 10-Q filing as Huang enters a closed-door hearing in Washington on Thursday.",
-     "fecha": "2026-12-10T14:09:24Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/jensen-huangs-1-salary--other-details-from-nvidias-delayed-10-q-filing-140924291.html"
+     "url": "https://finance.yahoo.com/video/one-nvidia-chart-that-should-terrify-investors-152412312.html"
     }
    ],
    "fuente": {
@@ -679,15 +665,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Rivian Takes Aim at Tesla With Self-Driving Push",
-     "resumen": "Rivian is making a big bet on autonomy, unveiling new self-driving technology and plans for an Uber robotaxi. But with shares under pressure, questions remain about the EV maker's path to profitability and its ability to compete with Tesla. Rivian founder and CEO RJ Scaringe joins Ed Ludlow on \"Bloomberg Tech.\"",
-     "fecha": "2026-12-10T19:21:41Z",
-     "medio": "Bloomberg",
-     "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
