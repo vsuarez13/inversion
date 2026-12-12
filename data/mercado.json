@@ -1,22 +1,7 @@
 {
- "actualizado": "2026-12-12T10:15+00:00",
+ "actualizado": "2026-12-12T20:54+00:00",
  "universo": 2260,
  "destacadas": [
-  {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
-   "tam": 6,
-   "titulo": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-   "resumen": "Jim Chanos, president and founder of Chanos &amp; Company, joins Scarlet Fu and Tom Keene on \"Bloomberg Money.\" They discuss the failed merger talks between Tesla and SpaceX.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/tesla-merger-deal-made-no-211038342.html",
-   "fecha": "2026-12-11T21:10+00:00",
-   "tipo": "operacion",
-   "cambio": 0.37,
-   "puntos": 15.45
-  },
   {
    "empresa": "Flex Ltd.",
    "isin": "SG9999000020",
@@ -30,7 +15,7 @@
    "fecha": "2026-12-11T15:14+00:00",
    "tipo": "operacion",
    "cambio": 6.42,
-   "puntos": 10.71
+   "puntos": 10.26
   },
   {
    "empresa": "The Magnum Ice Cream Company N.V.",
@@ -44,8 +29,8 @@
    "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html",
    "fecha": "2026-12-11T16:03+00:00",
    "tipo": "operacion",
-   "cambio": 4.29,
-   "puntos": 9.74
+   "cambio": null,
+   "puntos": 9.3
   },
   {
    "empresa": "Leonardo S.p.a.",
@@ -60,7 +45,7 @@
    "fecha": "2026-12-11T07:01+00:00",
    "tipo": "operacion",
    "cambio": -0.8,
-   "puntos": 9.36
+   "puntos": 8.92
   },
   {
    "empresa": "Siemens Aktiengesellschaft",
@@ -75,7 +60,7 @@
    "fecha": "2026-12-10T18:11+00:00",
    "tipo": "operacion",
    "cambio": -2.14,
-   "puntos": 9.33
+   "puntos": 8.89
   },
   {
    "empresa": "Meta Platforms, Inc.",
@@ -83,14 +68,14 @@
    "simbolo": "META",
    "base": false,
    "tam": 6,
-   "titulo": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-   "resumen": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
+   "titulo": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
+   "resumen": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
    "medio": "Investor's Business Daily",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-11T23:52+00:00",
+   "fecha": "2026-12-12T18:34+00:00",
    "tipo": "resultados",
    "cambio": 5.85,
-   "puntos": 8.57
+   "puntos": 7.7
   },
   {
    "empresa": "GameStop Corp.",
@@ -105,7 +90,7 @@
    "fecha": "2026-12-11T21:35+00:00",
    "tipo": "movimiento",
    "cambio": -17.56,
-   "puntos": 7.97
+   "puntos": 7.53
   },
   {
    "empresa": "Formula One Group",
@@ -120,7 +105,7 @@
    "fecha": "2026-12-10T18:30+00:00",
    "tipo": "operacion",
    "cambio": 1.13,
-   "puntos": 7.84
+   "puntos": 7.4
   },
   {
    "empresa": "TKO Group Holdings Inc.",
@@ -135,7 +120,7 @@
    "fecha": "2026-12-11T12:35+00:00",
    "tipo": "operacion",
    "cambio": 2.97,
-   "puntos": 7.6
+   "puntos": 7.15
   },
   {
    "empresa": "Bouygues SA",
@@ -150,37 +135,7 @@
    "fecha": "2026-12-10T08:59+00:00",
    "tipo": "operacion",
    "cambio": 0.42,
-   "puntos": 7.45
-  },
-  {
-   "empresa": "Costco Wholesale Corporation",
-   "isin": "US22160K1051",
-   "simbolo": "COST",
-   "base": false,
-   "tam": 6,
-   "titulo": "Costco earnings analysis: questions answered and next catalysts",
-   "resumen": "Investing.com -- Costco Wholesale (COST) reported fiscal Q1 2027 on Dec 10, 2026. EPS was $5.66 against a $4.92 estimate, a 15.0% beat. Revenue was $75.77B against $74.54B expected. The stock traded at $1,061.66 (-0.44%) as of Dec 11, 2:56 PM EST, with a market cap of about $473.25B (as of Dec 11, 2026).",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-earnings-analysis-questions-answered-202939676.html",
-   "fecha": "2026-12-11T20:29+00:00",
-   "tipo": "resultados",
-   "cambio": -1.64,
-   "puntos": 7.43
-  },
-  {
-   "empresa": "Morgan Stanley",
-   "isin": "US6174464486",
-   "simbolo": "MS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Goldman Sachs vs Morgan Stanley dividend safety and valuation compared",
-   "resumen": "Investing.com -- For a long-term banking giant, Morgan Stanley (MS) has the stronger risk-adjusted profile. Goldman Sachs (GS) offers more operating leverage to capital markets, but MS has steadier earnings quality and better capital efficiency.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-vs-morgan-stanley-132617288.html",
-   "fecha": "2026-12-11T13:26+00:00",
-   "tipo": "dividendo",
-   "cambio": -0.13,
-   "puntos": 7.13
+   "puntos": 7.0
   },
   {
    "empresa": "Cloudflare, Inc.",
@@ -195,22 +150,7 @@
    "fecha": "2026-12-11T15:14+00:00",
    "tipo": "rating",
    "cambio": -6.48,
-   "puntos": 6.71
-  },
-  {
-   "empresa": "Huntington Bancshares Incorporated",
-   "isin": "US4461501045",
-   "simbolo": "HBAN",
-   "base": false,
-   "tam": 5,
-   "titulo": "Huntington shares fall overnight after report of alleged ’Tier-1’ cyber breach",
-   "resumen": "Investing.com -- Huntington Bancshares shares fell overnight after a local U.S. news outlet reported that a hacking group had claimed access to the bank’s internal systems and sensitive corporate and customer information, prompting the lender to launch an investigation with outside cybersecurity experts.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/huntington-shares-fall-overnight-report-040254721.html",
-   "fecha": "2026-12-11T04:02+00:00",
-   "tipo": "legal",
-   "cambio": -6.65,
-   "puntos": 6.64
+   "puntos": 6.26
   },
   {
    "empresa": "Chevron Corporation",
@@ -225,7 +165,7 @@
    "fecha": "2026-12-11T22:26+00:00",
    "tipo": "movimiento",
    "cambio": -5.53,
-   "puntos": 6.51
+   "puntos": 6.06
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -240,37 +180,7 @@
    "fecha": "2026-12-11T19:20+00:00",
    "tipo": "operacion",
    "cambio": -1.24,
-   "puntos": 6.48
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-   "resumen": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-11T19:18+00:00",
-   "tipo": "resultados",
-   "cambio": 0.43,
-   "puntos": 6.38
-  },
-  {
-   "empresa": "Dell Technologies Inc.",
-   "isin": "US24703L2025",
-   "simbolo": "DELL",
-   "base": false,
-   "tam": 6,
-   "titulo": "2 Threats That Are Dragging Dell Stock Down",
-   "resumen": "The stock is sliding to end the week. Here's what's worrying investors.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/dell-stock-price-threats-34f7f3e8?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-11T18:18+00:00",
-   "tipo": "movimiento",
-   "cambio": -8.85,
-   "puntos": 6.33
+   "puntos": 6.03
   },
   {
    "empresa": "Arista Networks, Inc.",
@@ -285,7 +195,22 @@
    "fecha": "2026-12-11T17:46+00:00",
    "tipo": "resultados",
    "cambio": 0.79,
-   "puntos": 6.31
+   "puntos": 5.87
+  },
+  {
+   "empresa": "CoreWeave Inc.",
+   "isin": "US21873S1087",
+   "simbolo": "CRWV",
+   "base": false,
+   "tam": 5,
+   "titulo": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+   "resumen": "Anthropic PBC and four other companies are set to join the Nasdaq 100 during the index’s annual reconstitution, the benchmark’s overseer said Friday.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-enter-nasdaq-100-coreweave-014333648.html",
+   "fecha": "2026-12-12T01:43+00:00",
+   "tipo": "movimiento",
+   "cambio": -7.24,
+   "puntos": 5.7
   },
   {
    "empresa": "The Kroger Co.",
@@ -299,38 +224,8 @@
    "url": "https://finance.yahoo.com/economy/policy/articles/kroger-hit-u-permanent-labor-231219522.html",
    "fecha": "2026-12-10T23:12+00:00",
    "tipo": "legal",
-   "cambio": -1.05,
-   "puntos": 6.04
-  },
-  {
-   "empresa": "United Airlines Holdings, Inc.",
-   "isin": "US9100471096",
-   "simbolo": "UAL",
-   "base": false,
-   "tam": 5,
-   "titulo": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
-   "resumen": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-11T21:32+00:00",
-   "tipo": "movimiento",
-   "cambio": 10.81,
-   "puntos": 5.97
-  },
-  {
-   "empresa": "Principal Financial Group, Inc.",
-   "isin": "US74251V1026",
-   "simbolo": "PFG",
-   "base": false,
-   "tam": 5,
-   "titulo": "Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies",
-   "resumen": "By Manya Saini and Arasu Kannagi Basil Dec 11 (Reuters) - A multi-day outage at Principal Financial Group has prompted several companies to temporarily declare \"blackouts\" restricting employees'",
-   "medio": "Reuters",
-   "url": "https://ca.finance.yahoo.com/news/principal-financials-shares-fall-8-204408136.html",
-   "fecha": "2026-12-11T20:44+00:00",
-   "tipo": "movimiento",
-   "cambio": -8.63,
-   "puntos": 5.94
+   "cambio": null,
+   "puntos": 5.59
   },
   {
    "empresa": "SoftBank Group Corp.",
@@ -345,22 +240,7 @@
    "fecha": "2026-12-12T04:39+00:00",
    "tipo": "noticia",
    "cambio": -4.05,
-   "puntos": 5.77
-  },
-  {
-   "empresa": "Humana Inc.",
-   "isin": "US4448591028",
-   "simbolo": "HUM",
-   "base": false,
-   "tam": 5,
-   "titulo": "Humana rises as earnings outlook beats expectations, targets $42 in 2028",
-   "resumen": "Investing.com -- Humana (NYSE: HUM) shares rose 2% in premarket trading Thursday after the health insurer issued earnings targets for the next two years that exceeded Wall Street expectations.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/healthcare/articles/humana-rises-earnings-outlook-beats-144635462.html",
-   "fecha": "2026-12-10T14:46+00:00",
-   "tipo": "previsiones",
-   "cambio": -2.46,
-   "puntos": 5.69
+   "puntos": 5.32
   },
   {
    "empresa": "Netflix, Inc.",
@@ -375,7 +255,7 @@
    "fecha": "2026-12-11T21:21+00:00",
    "tipo": "rating",
    "cambio": 3.17,
-   "puntos": 5.46
+   "puntos": 5.02
   },
   {
    "empresa": "Eli Lilly and Company",
@@ -390,22 +270,7 @@
    "fecha": "2026-12-11T21:08+00:00",
    "tipo": "noticia",
    "cambio": 0.36,
-   "puntos": 5.45
-  },
-  {
-   "empresa": "CoreWeave Inc.",
-   "isin": "US21873S1087",
-   "simbolo": "CRWV",
-   "base": false,
-   "tam": 5,
-   "titulo": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
-   "resumen": "Investing.com -- Anthropic and four other companies are set to join the Nasdaq 100 index as part of its annual reconstitution, Nasdaq announced Friday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html",
-   "fecha": "2026-12-12T07:36+00:00",
-   "tipo": "movimiento",
-   "cambio": -7.24,
-   "puntos": 5.39
+   "puntos": 5.01
   },
   {
    "empresa": "Barclays PLC",
@@ -420,7 +285,7 @@
    "fecha": "2026-12-11T07:20+00:00",
    "tipo": "resultados",
    "cambio": -1.79,
-   "puntos": 5.38
+   "puntos": 4.93
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -435,22 +300,157 @@
    "fecha": "2026-12-10T16:34+00:00",
    "tipo": "rating",
    "cambio": 0.66,
-   "puntos": 5.26
+   "puntos": 4.82
   },
   {
-   "empresa": "Wells Fargo & Company",
-   "isin": "US9497461015",
-   "simbolo": "WFC",
+   "empresa": "JBS N.V.",
+   "isin": "NL0015002J37",
+   "simbolo": "Z98.DE",
+   "base": false,
+   "tam": 5,
+   "titulo": "JBS stock falls 3.7% as USDA launches antitrust probe",
+   "resumen": "Investing.com -- JBS (NYSE: JBS) shares fell 3.7% Wednesday after the U.S. Department of Agriculture launched a broad investigation into the meatpacker and National Beef over potential violations of federal antitrust protections for livestock producers, The Wall Street Journal reported.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jbs-stock-falls-3-7-205744447.html",
+   "fecha": "2026-12-09T20:57+00:00",
+   "tipo": "legal",
+   "cambio": 2.67,
+   "puntos": 4.5
+  },
+  {
+   "empresa": "General Mills, Inc.",
+   "isin": "US3703341046",
+   "simbolo": "GIS",
+   "base": false,
+   "tam": 5,
+   "titulo": "General Mills' Quarterly Earnings Could Top Street Views Despite Retail Volume Weakness, BofA Says",
+   "resumen": "General Mills' (GIS) fiscal second-quarter earnings could beat Wall Street's expectations despite so",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-mills-apos-quarterly-earnings-200717388.html",
+   "fecha": "2026-12-11T20:07+00:00",
+   "tipo": "resultados",
+   "cambio": -1.16,
+   "puntos": 4.47
+  },
+  {
+   "empresa": "Nike, Inc.",
+   "isin": "US6541061031",
+   "simbolo": "NKE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
+   "resumen": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-11T19:18+00:00",
+   "tipo": "resultados",
+   "cambio": 0.21,
+   "puntos": 4.43
+  },
+  {
+   "empresa": "Humana Inc.",
+   "isin": "US4448591028",
+   "simbolo": "HUM",
+   "base": false,
+   "tam": 5,
+   "titulo": "Humana 'Clearly Righted the Ship,' Set to Exceed Earnings Goals, Oppenheimer Says",
+   "resumen": "Humana (HUM) has \"clearly righted the ship\" and is on track to exceed its prior long-term earnings t",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/healthcare/articles/humana-apos-clearly-righted-ship-164021855.html",
+   "fecha": "2026-12-11T16:40+00:00",
+   "tipo": "resultados",
+   "cambio": -2.46,
+   "puntos": 4.32
+  },
+  {
+   "empresa": "Unity Software Inc.",
+   "isin": "US91332U1016",
+   "simbolo": "U",
+   "base": false,
+   "tam": 5,
+   "titulo": "Unity Software, IBD Stock Of The Day, Gets Lift From Improved Profitability",
+   "resumen": "Unity Software is the IBD Stock Of The Day as shares of the video game toolmaker advance on strong earnings and takeover speculation.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/ibd-stock-of-the-day/unity-software-improved-profitability-takeover-talk/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-10T21:49+00:00",
+   "tipo": "operacion",
+   "cambio": null,
+   "puntos": 4.14
+  },
+  {
+   "empresa": "Truist Financial Corporation",
+   "isin": "US89832Q1094",
+   "simbolo": "TFC",
+   "base": false,
+   "tam": 5,
+   "titulo": "Costco's Membership Trends Ease Growth Concerns; Earnings Headwinds Loom, Truist Says",
+   "resumen": "Costco Wholesale's (COST) fiscal first-quarter results eased some concerns about slowing membership",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-apos-membership-trends-ease-115651553.html",
+   "fecha": "2026-12-11T11:56+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 4.13
+  },
+  {
+   "empresa": "Dollarama Inc.",
+   "isin": "CA25675T1075",
+   "simbolo": "DOL.TO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Dollarama Lifts Same-Store-Sales View as Budget-Tight Shoppers Seek Value",
+   "resumen": "The Canadian discount retailer saw a third-quarter rise in net income to 346.3 million Canadian dollars, or C$1.29 a share, up from C$321.7 million, or C$1.17 a share, in the comparable quarter a year ago.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/retail/dollarama-lifts-full-year-canadian-outlook-as-profit-sales-rise-e3a5b64e?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T16:34+00:00",
+   "tipo": "resultados",
+   "cambio": -1.59,
+   "puntos": 4.12
+  },
+  {
+   "empresa": "Tencent Holdings Limited",
+   "isin": "KYG875721634",
+   "simbolo": "0LEA.L",
    "base": false,
    "tam": 6,
-   "titulo": "Wells Fargo Sees More Stock Selling Until S&P 500 Crosses 7,400",
-   "resumen": "Wells Fargo’s Ohsung Kwon sees more selling ahead for US stocks until the market turns bullish.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-sees-more-stock-135821645.html",
-   "fecha": "2026-12-11T13:58+00:00",
+   "titulo": "Ubisoft Shares Jump After Tencent Pledges Over $450 Million for Assassin’s Creed Maker",
+   "resumen": "The investment from Tencent Holdings is a boost for Ubisoft as it seeks to strengthen its liquidity to service upcoming debt maturities and work on a new lineup of games.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/ubisoft-shares-jump-after-tencent-pledges-over-450-million-for-assassins-creed-maker-96eb2163?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T16:13+00:00",
    "tipo": "noticia",
-   "cambio": -1.56,
-   "puntos": 5.15
+   "cambio": 2.18,
+   "puntos": 3.8
+  },
+  {
+   "empresa": "Commerzbank AG",
+   "isin": "DE000CBK1001",
+   "simbolo": "CBK.DE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Can the UniCredit-Commerzbank deal create the first successful pan-European bank?",
+   "resumen": "UniCredit’s takeover of Commerzbank breaks new ground and could open the door to more cross-border deals. But unfinished reforms and Wall Street’s head start mean Europe still has work to do.",
+   "medio": "Fortune",
+   "url": "https://finance.yahoo.com/economy/policy/articles/unicredit-commerzbank-deal-create-first-124557126.html",
+   "fecha": "2026-12-10T12:45+00:00",
+   "tipo": "operacion",
+   "cambio": -1.17,
+   "puntos": 3.76
+  },
+  {
+   "empresa": "Nestle S.A.",
+   "isin": "CH0038863350",
+   "simbolo": "NESN.SW",
+   "base": false,
+   "tam": 6,
+   "titulo": "Nestlé Data Breached in Latest Cyberattack to Hit Corporate Giants",
+   "resumen": "The food giant said it had identified unauthorized third-party access to data including information on employees, consumers and partners.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/cybersecurity/nestle-data-breached-in-cyberattack-1734324d?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-10T14:28+00:00",
+   "tipo": "noticia",
+   "cambio": 1.09,
+   "puntos": 3.73
   }
  ],
  "movimientos": [
@@ -553,11 +553,25 @@
  ],
  "generales": [
   {
-   "titulo": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "resumen": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil  Reuters",
+   "titulo": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+   "resumen": "We trimmed a number of trim positions and selectively bought the dip in other names.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+   "fecha": "2026-12-12T15:33+00:00"
+  },
+  {
+   "titulo": "US stocks end mostly higher and bonds gain as oil drops",
+   "resumen": "US stocks end mostly higher and bonds gain as oil drops  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "fecha": "2026-12-12T01:16+00:00"
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+   "fecha": "2026-12-11T23:32+00:00"
+  },
+  {
+   "titulo": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+   "resumen": "Oil falls on US House vote to curb Iran war, Netanyahu departure  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "fecha": "2026-12-11T22:01+00:00"
   },
   {
    "titulo": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
@@ -588,39 +602,25 @@
    "fecha": "2026-12-11T17:41+00:00"
   },
   {
+   "titulo": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+   "resumen": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdl9MNEk4YTREZ3lyQUlWZnlrYTAzLVg1M1JXU0VXNk1yN1FUcE0tT1pLLUFCUGhnQmVucVhDNlJqWDBXbTVPQk9HRlRkajMtQzRkeVhDSWg2cWJFTUFlSjRpYmlvdThOcW9TTjJkUmJ0RE5famxOYTFQWGZMdHZ4eGJXcUpJS1VkTlV0S0tvZV9PaThBUG9ZOE9aMi1TTUlDQWxEaWJmNlNtdDRVTEQ5eFJtYmlVcUNXYzVTaGxR?oc=5",
+   "fecha": "2026-12-11T17:22+00:00"
+  },
+  {
+   "titulo": "BoE to hike rates to 4.25% on December 17, majority view flips from hold",
+   "resumen": "BoE to hike rates to 4.25% on December 17, majority view flips from hold  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5",
+   "fecha": "2026-12-11T17:06+00:00"
+  },
+  {
    "titulo": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
    "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
    "fecha": "2026-12-11T16:39+00:00"
-  },
-  {
-   "titulo": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-   "resumen": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-   "fecha": "2026-12-11T16:23+00:00"
-  },
-  {
-   "titulo": "US stocks bounce back as oil prices tumble",
-   "resumen": "US stocks bounce back as oil prices tumble  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
-   "fecha": "2026-12-11T16:23+00:00"
-  },
-  {
-   "titulo": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-   "resumen": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-   "fecha": "2026-12-11T16:07+00:00"
-  },
-  {
-   "titulo": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
-   "resumen": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
-   "fecha": "2026-12-11T14:36+00:00"
   }
  ],
  "fuentes": {
