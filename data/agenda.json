@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T01:02+00:00",
+ "actualizado": "2026-12-12T21:23+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,15 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "One Nvidia chart that should terrify investors",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi breaks down a chart detailing Nvidia's (NVDA) revenue exposure to neocloud providers.",
-     "fecha": "2026-12-11T15:24:12Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/one-nvidia-chart-that-should-terrify-investors-152412312.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -739,12 +731,12 @@
     {
      "tipo": "ex_dividendo",
      "fecha": "2026-10-30",
-     "dividendo": 2.12
+     "dividendo": 2.2
     },
     {
      "tipo": "pago_dividendo",
      "fecha": "2026-12-01",
-     "dividendo": 2.12
+     "dividendo": 2.2
     }
    ],
    "historico": [
