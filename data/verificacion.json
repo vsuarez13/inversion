@@ -1,8 +1,8 @@
 {
- "fecha": "2026-12-11T23:38+00:00",
+ "fecha": "2026-12-12T00:25+00:00",
  "comprobados": {
-  "series": 39,
-  "fichas": 20
+  "series": 40,
+  "fichas": 21
  },
  "errores": [],
  "avisos": {
@@ -10,19 +10,19 @@
    "El precio en LS Exchange se aleja un -16,7 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
   ],
   "ES0118594417": [
-   "Yahoo publica un PER de 20,1x, pero con su propia capitalización y su beneficio neto de 12 meses sale 23,3x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 20,8x, pero con su propia capitalización y su beneficio neto de 12 meses sale 23,7x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "US80004C2008": [
-   "Yahoo publica un PER de 6,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 5,2x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 5,8x, pero con su propia capitalización y su beneficio neto de 12 meses sale 5,0x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "ES0171996087": [
-   "Yahoo publica un PER de 13,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 11,7x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 13,4x, pero con su propia capitalización y su beneficio neto de 12 meses sale 11,4x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "ES0109260531": [
-   "Yahoo publica un PER de 187,3x, pero con su propia capitalización y su beneficio neto de 12 meses sale 220,6x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 190,6x, pero con su propia capitalización y su beneficio neto de 12 meses sale 227,3x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "ES0142090317": [
-   "Yahoo publica un PER de 9,8x, pero con su propia capitalización y su beneficio neto de 12 meses sale 11,7x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 10,1x, pero con su propia capitalización y su beneficio neto de 12 meses sale 13,8x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ]
  }
 }
