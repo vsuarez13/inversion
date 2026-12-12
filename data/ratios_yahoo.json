@@ -35,7 +35,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
   "control_per": {
@@ -44,6 +44,16 @@
    "beneficio": 500030000.0,
    "bpa": 3.28,
    "moneda": "EUR"
+  },
+  "negociacion": {
+   "vol_3m": 853032.0,
+   "vol_10d": 1023953.0,
+   "acciones": 174730024.0,
+   "flotante": 86586352.0,
+   "pct_directivos": 35.97,
+   "pct_instituciones": 46.019,
+   "moneda": "EUR",
+   "fecha": "2026-12-12"
   }
  },
  "FR0004186856": {
@@ -82,7 +92,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
   "control_per": {
@@ -91,19 +101,29 @@
    "beneficio": 62830000.0,
    "bpa": 5.43,
    "moneda": "EUR"
+  },
+  "negociacion": {
+   "vol_3m": 6624.0,
+   "vol_10d": 5175.0,
+   "acciones": 11624619.0,
+   "flotante": 3652676.0,
+   "pct_directivos": 67.01,
+   "pct_instituciones": 9.794,
+   "moneda": "EUR",
+   "fecha": "2026-12-12"
   }
  },
  "GB0002074580": {
   "ratios": {
    "cap_bursatil": 1340.0,
    "ev": 1410.0,
-   "per_ttm": 4.91,
+   "per_ttm": 4.98,
    "per_fwd": 20.8,
    "peg": 0.12,
    "ev_ebitda": 3.84,
    "ev_ventas": 2.14,
-   "p_ventas": 2.13,
-   "p_vc": 1.81,
+   "p_ventas": 2.16,
+   "p_vc": 1.83,
    "deuda_ebitda": 1.05,
    "deuda_patrimonio": 0.1402,
    "liquidez": 2.21,
@@ -129,7 +149,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
   "control_per": {
@@ -138,6 +158,16 @@
    "beneficio": 285300000.0,
    "bpa": 4.28,
    "moneda": "GBP"
+  },
+  "negociacion": {
+   "vol_3m": 220290.0,
+   "vol_10d": 189966.0,
+   "acciones": 63690173.0,
+   "flotante": 61635538.0,
+   "pct_directivos": 0.775,
+   "pct_instituciones": 65.776,
+   "moneda": "GBp",
+   "fecha": "2026-12-12"
   }
  },
  "FR0000124141": {
@@ -176,7 +206,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
   "control_per": {
@@ -185,6 +215,16 @@
    "beneficio": 1250000000.0,
    "bpa": 1.73,
    "moneda": "EUR"
+  },
+  "negociacion": {
+   "vol_3m": 1642886.0,
+   "vol_10d": 1777118.0,
+   "acciones": 731998150.0,
+   "flotante": 565492288.0,
+   "pct_directivos": 8.362,
+   "pct_instituciones": 63.661,
+   "moneda": "EUR",
+   "fecha": "2026-12-12"
   }
  },
  "ES0173093024": {
@@ -223,7 +263,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
   "control_per": {
@@ -232,6 +272,16 @@
    "beneficio": 508800000.0,
    "bpa": 0.94,
    "moneda": "EUR"
+  },
+  "negociacion": {
+   "vol_3m": 1312292.0,
+   "vol_10d": 1518136.0,
+   "acciones": 539595901.0,
+   "flotante": 405624024.0,
+   "pct_directivos": 25.0,
+   "pct_instituciones": 34.62,
+   "moneda": "EUR",
+   "fecha": "2026-12-12"
   }
  },
  "FR0000120271": {
@@ -270,9 +320,19 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
    "fecha": "2026-12-12",
-   "hora": "2026-12-12T00:25+00:00"
+   "hora": "2026-12-12T01:02+00:00"
   },
   "fecha": "2026-12-12",
-  "control_per": null
+  "control_per": null,
+  "negociacion": {
+   "vol_3m": 3692831.0,
+   "vol_10d": 3064596.0,
+   "acciones": 2185705303.0,
+   "flotante": 2029749947.0,
+   "pct_directivos": 8.854,
+   "pct_instituciones": 57.692,
+   "moneda": "EUR",
+   "fecha": "2026-12-12"
+  }
  }
 }
