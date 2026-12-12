@@ -376,7 +376,8 @@ def refrescar_fichas():
         try:
             n = ficha(isin, e["yahoo"])
             if n.get("calculados"):   # solo si se pudo leer la tabla de la página
-                ry[isin] = {"ratios": n["ratios"], "calculados": n["calculados"], "fuente": n["fuentes"]["yf"], "fecha": hoy.isoformat(), "control_per": n.get("control_per")}
+                ry[isin] = {"ratios": n["ratios"], "calculados": n["calculados"], "fuente": n["fuentes"]["yf"], "fecha": hoy.isoformat(), "control_per": n.get("control_per"),
+                            "negociacion": n.get("negociacion")}
                 hechas.append(isin)
                 print("ratios Yahoo", isin)
         except Exception as ex:

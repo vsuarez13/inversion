@@ -460,6 +460,7 @@
         Object.keys(ry.ratios).forEach((k) => { if (ry.ratios[k] != null) e.ratios[k] = ry.ratios[k]; else if (e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
         Object.keys(e.ratios).forEach((k) => { if (!(k in ry.ratios) && e.ratios[k] != null) e.fuenteDe[k] = viejaFuente; });
         e.fuentes.yf = ry.fuente; e.fuenteRatios = "yf"; e.calculados = ry.calculados; e.control_per = ry.control_per;
+        if (ry.negociacion) e.negociacion = ry.negociacion;
       } else if (base.automatica) e.fuenteRatios = "yf";
       try {
         const d = await Grafico.cargar(isin);
@@ -707,6 +708,7 @@
       return trasPintar(e);
     }
     h += analistasHTML(e);
+    h += liquidezHTML(e);
     h += tesisHTML(e);
     const S = sectorDam(e);
     if (S) h += cajaSector(e, S, sec);
@@ -777,6 +779,37 @@
   const RECS = [["strongBuy", "Compra fuerte", "#1f9d55"], ["buy", "Comprar", "#8fd4a8"], ["hold", "Mantener", "#b5b3ab"], ["sell", "Vender", "#f08a7a"], ["strongSell", "Venta fuerte", "#d93a3a"]];
   const CLAVE_ES = { strong_buy: "strongBuy", buy: "buy", hold: "hold", sell: "sell", strong_sell: "strongSell", underperform: "sell", outperform: "buy" };
   function consensoDeMedia(m) { return m == null ? null : m <= 1.5 ? "strongBuy" : m <= 2.5 ? "buy" : m <= 3.5 ? "hold" : m <= 4.5 ? "sell" : "strongSell"; }
+  /* ---------- Liquidez: cuánto se negocia y cuántas acciones se pueden comprar de verdad (Yahoo, «Share Statistics») ---------- */
+  function liquidezHTML(e) {
+    const n = e.negociacion; if (!n || (!n.vol_3m && !n.acciones)) return "";
+    const pEur = e.precio && e.precio.v_eur, f = e.fuentes && e.fuentes.yf;
+    const mill = (x) => x == null ? null : x >= 1e9 ? nf(x / 1e9, 2) + " mil millones" : x >= 1e6 ? nf(x / 1e6, x >= 1e8 ? 0 : 1) + " millones" : nf(x, 0);
+    const eurM = (x) => x == null ? null : x >= 1e6 ? nf(x / 1e6, x >= 1e8 ? 0 : 1) + " M€" : nf(x / 1e3, 0) + " mil €";
+    const e3 = n.vol_3m && pEur ? n.vol_3m * pEur : null, e10 = n.vol_10d && pEur ? n.vol_10d * pEur : null;
+    const pctFlot = n.flotante && n.acciones ? Math.min(100, (n.flotante / n.acciones) * 100) : null;
+    const rot = n.vol_3m && n.flotante ? (n.vol_3m / n.flotante) * 100 : null;
+    // nivel según los euros que se negocian al día (aprox.): referencia práctica para un particular
+    const nivel = e3 == null ? null : e3 >= 50e6 ? ["Muy alta", "bien", "Se negocia muchísimo: la horquilla suele ser mínima y puedes entrar o salir al instante sin mover el precio."]
+      : e3 >= 5e6 ? ["Alta", "bien", "Se negocia lo suficiente para que la horquilla sea pequeña en horario de su bolsa."]
+      : e3 >= 0.5e6 ? ["Media-baja", "", "Liquidez justa: en horario de su bolsa va bien, pero fuera de él (p. ej. en LS por la noche) la horquilla puede abrirse bastante."]
+      : ["Baja", "mal", "Se negocia poco: la horquilla puede ser ancha y comerse parte de la rentabilidad. Mejor operar con órdenes limitadas y en horario de su bolsa."];
+    const tarjeta = (nom, val, exp, extra) => '<article class="ratio"><div class="ratio-cab"><span class="ratio-nom">' + esc(nom) + '</span><span class="ratio-val' + (val ? "" : " na") + '">' + (val || "Sin dato") + "</span></div>" +
+      '<p class="ratio-exp">' + esc(exp) + "</p>" + (extra ? '<p class="ratio-exp peq">' + extra + "</p>" : "") + "</article>";
+    let h = '<section class="grupo liquidez"><h2>Liquidez y negociación</h2>';
+    if (nivel) h += '<p class="liq-nivel liq-' + (nivel[1] || "media") + '"><b>Liquidez ' + esc(nivel[0].toLowerCase()) + "</b> · se negocian unos " + esc(eurM(e3)) + " al día. " + esc(nivel[2]) + "</p>";
+    h += '<div class="ratios">' +
+      tarjeta("Avg Vol (3 month)", n.vol_3m ? mill(n.vol_3m) + " acc./día" : null, "Volumen medio: cuántas acciones cambian de manos cada día, de media en los últimos 3 meses. Es el mejor indicador de liquidez: cuanto más se negocia, más fácil es comprar o vender sin mover el precio.", e3 ? "≈ " + esc(eurM(e3)) + " al día al precio actual" : "") +
+      tarjeta("Avg Vol (10 day)", n.vol_10d ? mill(n.vol_10d) + " acc./día" : null, "Lo mismo, pero de los últimos 10 días. Si es mucho mayor que el de 3 meses, hay un interés reciente (noticias, resultados); si es mucho menor, la acción está más parada de lo habitual.", e10 ? "≈ " + esc(eurM(e10)) + " al día" + (n.vol_3m ? " · " + (n.vol_10d >= n.vol_3m ? "+" : "") + nf((n.vol_10d / n.vol_3m - 1) * 100, 0) + " % frente a 3 meses" : "") : "") +
+      tarjeta("Shares Outstanding", n.acciones ? mill(n.acciones) : null, "Acciones en circulación: todas las que existen. Precio × acciones = capitalización. Por sí solo no dice si es líquida: una empresa con miles de millones de acciones a céntimos puede negociarse mucho o casi nada.", "") +
+      tarjeta("Float", n.flotante ? mill(n.flotante) : null, "Capital flotante: las acciones que se pueden comprar y vender de verdad en bolsa (no cuenta las de accionistas de control, el Estado o la propia empresa). Un flotante pequeño suele ir con menos liquidez y movimientos más bruscos.", pctFlot != null ? esc(nf(pctFlot, 1)) + " % de todas las acciones" : "") +
+      tarjeta("Rotación diaria", rot != null ? nf(rot, 2) + " %" : null, "Parte del flotante que se negocia cada día (volumen medio de 3 meses ÷ flotante). Por encima del 0,5 % es una acción muy activa; por debajo del 0,1 %, poco negociada.", "") +
+      tarjeta("% Held by Insiders", n.pct_directivos != null ? nf(n.pct_directivos, 1) + " %" : null, "Porcentaje en manos de directivos, consejeros y accionistas de control. Alto alinea sus intereses con los tuyos, pero deja menos acciones para negociar.", "") +
+      tarjeta("% Held by Institutions", n.pct_instituciones != null ? nf(n.pct_instituciones, 1) + " %" : null, "Porcentaje en manos de fondos, bancos y aseguradoras. Mucha presencia institucional suele dar más liquidez y más seguimiento de analistas.", "") +
+      "</div>";
+    h += '<p class="meta">La horquilla (diferencia entre precio de compra y de venta) no la publica ninguna fuente gratuita en directo: mírala en tu bróker antes de operar. En acciones de céntimos, un solo céntimo de horquilla puede ser varios puntos porcentuales. Datos de ' +
+      (f && f.url ? '<a href="' + esc(f.url) + '" target="_blank" rel="noopener">Yahoo Finance · estadísticas</a>' : "Yahoo Finance") + (n.fecha ? " (" + esc(fechaES(n.fecha)) + ")" : "") + "; los euros, al precio actual.</p></section>";
+    return h;
+  }
   function analistasHTML(e) {
     let A = null;
     const y = ANA[e.isin];

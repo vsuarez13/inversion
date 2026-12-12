@@ -233,6 +233,13 @@ def ficha(isin, sym):
         },
         "analistas": {"consenso": rec or "Sin dato", "n": info.get("numberOfAnalystOpinions") or 0, "objetivo": objetivo,
                       "potencial": round((objetivo / precio - 1) * 100, 2) if objetivo and precio else None, "fuente": "yf"},
+        # Negociación y liquidez (mismos datos que la tabla «Share Statistics» de la página de estadísticas de Yahoo)
+        "negociacion": {
+            "vol_3m": num(info.get("averageVolume")), "vol_10d": num(info.get("averageVolume10days")),
+            "acciones": num(info.get("sharesOutstanding")) or num(info.get("impliedSharesOutstanding")), "flotante": num(info.get("floatShares")),
+            "pct_directivos": num(info.get("heldPercentInsiders"), 100), "pct_instituciones": num(info.get("heldPercentInstitutions"), 100),
+            "moneda": info.get("currency") or "", "fecha": hoy,
+        },
         "notas": ["Ficha automática con datos de Yahoo Finance, sin revisar todavía. En la próxima revisión la contrasto con otras fuentes y añado comentarios."],
         "fuentes": {"yf": {"nombre": "Yahoo Finance · estadísticas (ficha automática)", "url": url, "fecha": hoy}},
         "automatica": True,
