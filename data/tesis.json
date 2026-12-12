@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:20:37+01:00",
+ "actualizado": "2026-12-12T02:07:59+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -5076,6 +5076,338 @@
     "Ratio LICAT del grupo (133 % en el 3T 2026) y amortización de los bonos de 550 M US$ prevista hacia el 18/12/2026.",
     "Evolución de los tipos de interés en Canadá y EE. UU.: subidas generan pérdidas contables en bonos; bajadas, lo contrario.",
     "Si el descuento sobre valor contable (P/VC 0,86) se reduce con el ROE core cerca del objetivo del 14 % para 2027."
+   ]
+  },
+  "ES0119037010": {
+   "nombre": "Clínica Baviera",
+   "fecha": "2026-12-12",
+   "resumen": "Clínica Baviera es la mayor red de clínicas oftalmológicas privadas de España (cirugía refractiva, cataratas, presbicia) y crece abriendo clínicas en España, Alemania, Italia y Reino Unido, con márgenes muy altos para el sector y sin deuda neta. El debate es si ese crecimiento justifica pagar unas 19 veces beneficios después de triplicarse en bolsa desde 2023, con Alemania frenando, Reino Unido aún en pérdidas y muy poca acción en circulación.",
+   "alcista": [
+    {
+     "titulo": "Crecimiento de doble dígito, año tras año",
+     "texto": "En los nueve primeros meses de 2026 ingresó 243,1 M€ (+10 %) y ganó 32,9 M€ (+18 %), con el EBITDA (beneficio operativo antes de amortizaciones) en 66,7 M€ (+13 %). La empresa espera cerrar 2026 con unos 334 M€ de ingresos, un 11 % más que los 301,8 M€ de 2025. Es crecimiento orgánico: abre clínicas nuevas (7 en España, 3 en Alemania y 2 en Italia en 2026) y las aperturas de 2025-2026 explican un 31 % del aumento de ventas.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza / Europa Press (resultados 9M 2026, 24/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-eleva-su-beneficio-un-18-hasta-septiembre-tras-ganar-329-millones"
+      },
+      {
+       "nombre": "Demócrata (24/11/2026)",
+       "url": "https://www.democrata.es/en/economy/bavaria-increases-its-profit-to-32-9-million-in-nine-months-18-more/"
+      }
+     ]
+    },
+    {
+     "titulo": "Márgenes y rentabilidad muy por encima de su sector",
+     "texto": "Según Yahoo (12/12/2026) su margen operativo (lo que queda de cada euro vendido tras pagar costes de explotación) es del 20,1 % y su ROE (beneficio sobre fondos propios) del 44 %. La media europea de hospitales y centros sanitarios que recopila Damodaran (enero 2026) tiene un margen operativo del 6,6 % y un ROE del 1,3 %. Es un negocio de pago privado (el paciente o su seguro), sin depender de conciertos públicos, y con una marca muy reconocida en España.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas CBAV.MC (12/12/2026)",
+       "url": "https://finance.yahoo.com/quote/CBAV.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria – Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Caja abundante, sin deuda neta y dividendo creciente",
+     "texto": "Cerró 2025 con una facturación récord de 302 M€, flujo de caja libre (el dinero que queda tras inversiones) un 28 % mayor y sin deuda neta. Esa caja financia las aperturas (20,1 M€ invertidos hasta septiembre de 2026) y a la vez un dividendo de 1,57 € por acción pagado el 12 de junio de 2026, cerca de un 2,9 % al precio actual de 55 €. Renta 4 destacaba en marzo de 2026 que el flujo de caja crecía al 21 %, por encima de su previsión.",
+     "fuentes": [
+      {
+       "nombre": "MarketScreener (08/06/2026)",
+       "url": "https://es.marketscreener.com/noticias/cl-nica-baviera-la-fotocopiadora-ce7f5dd3d98bf623"
+      },
+      {
+       "nombre": "Alicante Plaza (02/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-en-proceso-de-consolidacion-de-niveles-tras-marcar-maximos-historicos-en-bolsa"
+      },
+      {
+       "nombre": "Renta 4 (03/03/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/baviera-2025-margenes-estables-pero-el-flujo-de-caja-operativo-sigue-acelerando"
+      }
+     ]
+    },
+    {
+     "titulo": "Demografía a favor: presbicia y miopía",
+     "texto": "La empresa apunta a dos tendencias de largo plazo: el envejecimiento (la presbicia, o vista cansada, afecta a la mayoría de personas de 45 a 65 años, y las cataratas aumentan con la edad) y el aumento de la miopía entre los jóvenes. Su vicepresidente y fundador, Eduardo Baviera, plantea seguir creciendo hasta 2030 sobre todo con aperturas propias y pequeñas integraciones, una red que ya supera las 160 clínicas en cuatro países.",
+     "fuentes": [
+      {
+       "nombre": "Estrategias de Inversión (entrevista a Eduardo Baviera, 29/05/2026)",
+       "url": "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/el-experto-opina/eduardo-baviera-la-figura-del-medico-es-insustituible-n-921259"
+      },
+      {
+       "nombre": "Alicante Plaza (24/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-eleva-su-beneficio-un-18-hasta-septiembre-tras-ganar-329-millones"
+      }
+     ]
+    },
+    {
+     "titulo": "Reino Unido e Italia, palancas aún por madurar",
+     "texto": "Reino Unido (clínicas Optimax, compradas en 2024) sigue en pérdidas pero las redujo en los nueve primeros meses de 2026, e Italia elevó su EBITDA un 28 %. Si Reino Unido alcanza el punto de equilibrio (sin pérdidas), objetivo que MarketScreener sitúa a principios de 2027, dejaría de restar beneficio al grupo y ese margen se sumaría al de España.",
+     "fuentes": [
+      {
+       "nombre": "Demócrata (24/11/2026)",
+       "url": "https://www.democrata.es/en/economy/bavaria-increases-its-profit-to-32-9-million-in-nine-months-18-more/"
+      },
+      {
+       "nombre": "MarketScreener (08/06/2026)",
+       "url": "https://es.marketscreener.com/noticias/cl-nica-baviera-la-fotocopiadora-ce7f5dd3d98bf623"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Ya no es barata tras tres años de fuertes subidas",
+     "texto": "La acción subió un 37 % en 2023, un 43 % en 2024 y un 65 % en 2025, y marcó máximos de 61,4 € en agosto de 2026. Hoy cotiza a un PER (precio entre beneficio anual) de 19,2 y a 7,9 veces su valor en libros, frente a un PER de unas 13 veces hace tres años según MarketScreener. Renta 4 hablaba ya en marzo de «niveles exigentes». Si el crecimiento se frena, el múltiplo podría bajar, aunque el beneficio siga subiendo.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza (02/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-en-proceso-de-consolidacion-de-niveles-tras-marcar-maximos-historicos-en-bolsa"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas CBAV.MC (12/12/2026)",
+       "url": "https://finance.yahoo.com/quote/CBAV.MC/key-statistics/"
+      },
+      {
+       "nombre": "Renta 4 (03/03/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/baviera-2025-margenes-estables-pero-el-flujo-de-caja-operativo-sigue-acelerando"
+      }
+     ]
+    },
+    {
+     "titulo": "Alemania se frena",
+     "texto": "Alemania (con Viena) es el segundo mercado y su EBITDA cayó un 17 % en los nueve primeros meses de 2026, hasta 11,1 M€, pese a abrir tres clínicas. Renta 4 ya vio «una importante ralentización» a finales de 2025, con subidas salariales para retener personal; MarketScreener cita escasez de médicos cualificados y la debilidad de la economía industrial alemana.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza (24/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-eleva-su-beneficio-un-18-hasta-septiembre-tras-ganar-329-millones"
+      },
+      {
+       "nombre": "Renta 4 (03/03/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/baviera-2025-margenes-estables-pero-el-flujo-de-caja-operativo-sigue-acelerando"
+      },
+      {
+       "nombre": "MarketScreener (08/06/2026)",
+       "url": "https://es.marketscreener.com/noticias/cl-nica-baviera-la-fotocopiadora-ce7f5dd3d98bf623"
+      }
+     ]
+    },
+    {
+     "titulo": "Un accionista controla casi todo y hay poca liquidez",
+     "texto": "El grupo chino Aier Eye controla alrededor del 73 % del capital desde su OPA de 2017 (a 10,35 € por acción) y la familia fundadora es el segundo accionista. Queda muy poco capital en bolsa: se negocian pocas acciones, lo que puede provocar movimientos bruscos de precio y dificulta comprar o vender cantidades grandes. Las decisiones estratégicas (dividendo, expansión, una posible exclusión de bolsa) dependen en la práctica del accionista de control.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza (02/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-en-proceso-de-consolidacion-de-niveles-tras-marcar-maximos-historicos-en-bolsa"
+      },
+      {
+       "nombre": "MarketScreener (08/06/2026)",
+       "url": "https://es.marketscreener.com/noticias/cl-nica-baviera-la-fotocopiadora-ce7f5dd3d98bf623"
+      }
+     ]
+    },
+    {
+     "titulo": "Margen bajo presión por costes y nuevas clínicas",
+     "texto": "Según MarketScreener, el margen EBITDA del grupo ha bajado del 31 % en 2021 al 28 % en 2025, por las pérdidas de Reino Unido (unos 5,5 M€ de EBITDA negativo en 2025) y por salarios más altos. Cada clínica nueva tarda en ser rentable y Renta 4 señaló márgenes en Italia por debajo de lo esperado por las contrataciones. Además, son operaciones electivas (de 2.000 a 5.000 € que paga el paciente), que pueden posponerse si empeora la economía.",
+     "fuentes": [
+      {
+       "nombre": "MarketScreener (08/06/2026)",
+       "url": "https://es.marketscreener.com/noticias/cl-nica-baviera-la-fotocopiadora-ce7f5dd3d98bf623"
+      },
+      {
+       "nombre": "Renta 4 (03/03/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/baviera-2025-margenes-estables-pero-el-flujo-de-caja-operativo-sigue-acelerando"
+      }
+     ]
+    },
+    {
+     "titulo": "Cambio en la dirección y poca cobertura de analistas",
+     "texto": "El 25 de marzo de 2026 Luis Grávalos sustituyó a Eduardo Baviera como consejero delegado (Baviera sigue como vicepresidente a cargo de estrategia y dirección médica). Es un relevo tras décadas de gestión de los fundadores. Además, Yahoo no recoge ningún analista con precio objetivo y Renta 4, que sí la sigue, tenía su objetivo «en revisión» (antes 39 €) y tiene un contrato de liquidez con la empresa, lo que reduce la información independiente disponible.",
+     "fuentes": [
+      {
+       "nombre": "Alicante Plaza (02/11/2026)",
+       "url": "https://alicanteplaza.es/alicanteplaza/mercados/clinica-baviera-en-proceso-de-consolidacion-de-niveles-tras-marcar-maximos-historicos-en-bolsa"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis CBAV.MC",
+       "url": "https://finance.yahoo.com/quote/CBAV.MC/analysis"
+      },
+      {
+       "nombre": "Renta 4 (03/03/2026)",
+       "url": "https://www.r4.com/articulos-y-analisis/valores/baviera-2025-margenes-estables-pero-el-flujo-de-caja-operativo-sigue-acelerando"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de 2026 (previsiblemente a finales de febrero de 2027): si se cumplen los 334 M€ de ingresos previstos (+11 %).",
+    "Evolución del EBITDA en Alemania: si deja de caer tras el −17 % de los nueve primeros meses de 2026.",
+    "Reino Unido: si llega al punto de equilibrio hacia principios de 2027.",
+    "Dividendo con cargo a 2026 (el último fue de 1,57 € por acción) y ritmo de aperturas de clínicas.",
+    "Movimientos de Aier Eye en el capital (compras, ventas o una posible exclusión de bolsa)."
+   ]
+  },
+  "ES0170884417": {
+   "nombre": "Prim",
+   "fecha": "2026-12-12",
+   "resumen": "Prim es una empresa española centenaria que distribuye y fabrica productos sanitarios: tecnología médica para hospitales (columna, traumatología, neurocirugía) y ortopedia, rehabilitación y cuidados. Tiene un plan para casi duplicar ventas hasta 2031 y cotiza barata frente al sector, pero en 2026 su beneficio ha caído casi un 40 % por la huelga de médicos y el aumento de costes. El debate es si el bache es pasajero o si el plan es demasiado ambicioso.",
+   "alcista": [
+    {
+     "titulo": "Barata frente al sector",
+     "texto": "Según Yahoo (12/12/2026) cotiza a un PER (precio entre beneficio anual) de 15,5 y a un EV/EBITDA (valor de la empresa, incluida deuda, entre beneficio operativo antes de amortizaciones) de 6,5 veces. La media europea de productos sanitarios según Damodaran (enero 2026) es de 33 y 17 veces respectivamente. El único analista que recoge Yahoo le da un precio objetivo de 16,75 €, un 41 % por encima de los 11,9 € actuales.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas PRM.MC (12/12/2026)",
+       "url": "https://finance.yahoo.com/quote/PRM.MC/key-statistics/"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis PRM.MC",
+       "url": "https://finance.yahoo.com/quote/PRM.MC/analysis"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria – Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "2025 fue un año récord y la caída de 2026 sería coyuntural",
+     "texto": "En 2025 facturó 251,8 M€ (+8 %, todo orgánico), su EBITDA subió un 27 % hasta 33,9 M€ y el beneficio un 53 % hasta 16,7 M€. La empresa atribuye el frenazo de 2026 a factores que considera «coyunturales y no estructurales»: la huelga de médicos, que redujo la actividad de los hospitales públicos, y el mal tiempo del primer trimestre. Espera recuperar «una parte relevante» de la actividad aplazada cuando se normalice.",
+     "fuentes": [
+      {
+       "nombre": "Forbes (resultados 2025, 27/03/2026)",
+       "url": "https://forbes.es/economia/897835/prim-logra-un-beneficio-neto-de-167-millones-en-2025-un-53-mas-y-propone-un-dividendo-de-9-millones/"
+      },
+      {
+       "nombre": "Bolsamanía (1T 2026, 04/05/2026)",
+       "url": "https://www.bolsamania.com/noticias/resultados-anuncios/prim-recorta-326-beneficio-trimestre-32-millones-factores-coyunturales--22409490.html?noads=1"
+      },
+      {
+       "nombre": "Forbes (1S 2026, 31/07/2026)",
+       "url": "https://forbes.es/ultima-hora/992206/prim-reduce-beneficio-a-67-millones-pero-consigue-mantener-ventas-en-un-complejo-entorno-hospitalario/"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance sin deuda y dividendo atractivo",
+     "texto": "Cerró 2025 sin deuda financiera neta y a junio de 2026 tenía una caja neta de 6,2 M€ (incluso contando alquileres como deuda), con el flujo de caja de las operaciones un 75 % mayor en el semestre. Por 2025 propuso repartir 9 M€ (0,53 € brutos por acción, un 54 % del beneficio), lo que equivale a cerca de un 4,5 % al precio actual (Yahoo muestra un 3,3 %, según cómo contabiliza los pagos).",
+     "fuentes": [
+      {
+       "nombre": "Forbes (27/03/2026)",
+       "url": "https://forbes.es/economia/897835/prim-logra-un-beneficio-neto-de-167-millones-en-2025-un-53-mas-y-propone-un-dividendo-de-9-millones/"
+      },
+      {
+       "nombre": "Forbes (31/07/2026)",
+       "url": "https://forbes.es/ultima-hora/992206/prim-reduce-beneficio-a-67-millones-pero-consigue-mantener-ventas-en-un-complejo-entorno-hospitalario/"
+      }
+     ]
+    },
+    {
+     "titulo": "Plan 2026-2031: casi duplicar el tamaño",
+     "texto": "El plan estratégico apunta a unos 500 M€ de ventas en 2031 (frente a unos 252 M€ en 2025) y a subir el EBITDA de unos 34 M€ a unos 81 M€, con el margen EBITDA pasando del 13,5 % al 16,2 %. Se apoya en crecimiento orgánico, eficiencias y compras: en julio de 2026 compró el 100 % del grupo francés Impulseo (fisioterapia y podología, con acceso a más de 43.000 profesionales), su entrada en Francia.",
+     "fuentes": [
+      {
+       "nombre": "Corresponsables (29/09/2026)",
+       "url": "https://www.corresponsables.com/actualidad/prim-refuerza-su-hoja-de-ruta-de-crecimiento-tras-prolongar-hasta-2033-su-acuerdo-con-globus-medical/"
+      },
+      {
+       "nombre": "Forbes (31/07/2026)",
+       "url": "https://forbes.es/ultima-hora/992206/prim-reduce-beneficio-a-67-millones-pero-consigue-mantener-ventas-en-un-complejo-entorno-hospitalario/"
+      }
+     ]
+    },
+    {
+     "titulo": "Contrato con Globus Medical asegurado hasta 2033",
+     "texto": "Prim amplió siete años, hasta el 31/12/2033, el acuerdo para distribuir en España los productos de Globus Medical (implantes de columna y el robot quirúrgico ExcelsiusGPS). La división de tecnologías médicas, que es la mitad de las ventas, elevó su beneficio operativo de 12 a 16,4 M€ en 2025. Asegurar su principal proveedor de alto valor reduce la incertidumbre durante todo el plan.",
+     "fuentes": [
+      {
+       "nombre": "Corresponsables (29/09/2026)",
+       "url": "https://www.corresponsables.com/actualidad/prim-refuerza-su-hoja-de-ruta-de-crecimiento-tras-prolongar-hasta-2033-su-acuerdo-con-globus-medical/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El beneficio cae con fuerza en 2026",
+     "texto": "Hasta septiembre de 2026 las ventas apenas subieron un 0,9 % (183,7 M€), pero el EBITDA cayó un 18,5 % hasta 20 M€ y el beneficio neto un 38,8 % hasta 7,9 M€, por un menor resultado operativo y más impuestos. Los costes del plan de crecimiento ya están en la cuenta, pero las ventas no han acompañado; si 2027 no repunta, el PER actual de 15,5 sería menos barato de lo que parece.",
+     "fuentes": [
+      {
+       "nombre": "Demócrata / Agencias (9M 2026, 02/12/2026)",
+       "url": "https://www.democrata.es/en/economy/prime-reduces-its-profit-to-8-million-until-september-due-to-lower-exploitation-and-a-higher-tax-burden/"
+      },
+      {
+       "nombre": "Okdiario (1T 2026, 04/05/2026)",
+       "url": "https://okdiario.com/economia/prim-factura-618-millones-hasta-marzo-iguala-ingresos-2025-pese-huelga-medicos-16728310"
+      }
+     ]
+    },
+    {
+     "titulo": "Muy dependiente de la sanidad pública española",
+     "texto": "La huelga de médicos se repitió durante todo el primer semestre de 2026 y en julio el conflicto seguía sin resolverse; según encuestas del sector, más del 90 % de las empresas notaron impactos del 10 % al 24 %. Ese riesgo no lo controla Prim: depende de hospitales públicos, de concursos (en 2025 hubo ventas de fisioterapia por licitaciones que no se repitieron) y de los plazos de pago de las administraciones.",
+     "fuentes": [
+      {
+       "nombre": "Forbes (31/07/2026)",
+       "url": "https://forbes.es/ultima-hora/992206/prim-reduce-beneficio-a-67-millones-pero-consigue-mantener-ventas-en-un-complejo-entorno-hospitalario/"
+      }
+     ]
+    },
+    {
+     "titulo": "Márgenes y rentabilidad por debajo del sector",
+     "texto": "Su margen operativo es del 6,9 % y su ROE (beneficio sobre fondos propios) del 9,7 % según Yahoo, frente al 13,8 % y 7,7 % de la media europea de productos sanitarios (Damodaran). Es en buena parte un distribuidor de productos de terceros, un negocio con márgenes menores que el de los fabricantes, lo que en parte explica que cotice más barato que el sector.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas PRM.MC (12/12/2026)",
+       "url": "https://finance.yahoo.com/quote/PRM.MC/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria – Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Un plan muy exigente que pasa por comprar empresas",
+     "texto": "Duplicar ventas hasta 500 M€ en 2031 implica crecer en torno a un 12 % anual, cuando en 2026 las ventas están planas. Parte del objetivo depende de adquisiciones aún no anunciadas (además de Impulseo), con el riesgo de pagar de más o de integrarlas mal, y la propia empresa reconoce que la ampliación con Globus «no implica por sí misma nuevas previsiones de facturación».",
+     "fuentes": [
+      {
+       "nombre": "Corresponsables (29/09/2026)",
+       "url": "https://www.corresponsables.com/actualidad/prim-refuerza-su-hoja-de-ruta-de-crecimiento-tras-prolongar-hasta-2033-su-acuerdo-con-globus-medical/"
+      },
+      {
+       "nombre": "Demócrata (02/12/2026)",
+       "url": "https://www.democrata.es/en/economy/prime-reduces-its-profit-to-8-million-until-september-due-to-lower-exploitation-and-a-higher-tax-burden/"
+      }
+     ]
+    },
+    {
+     "titulo": "Pequeña, poco seguida y expuesta a divisa y proveedores",
+     "texto": "Con unos 204 M€ de capitalización, solo un analista la cubre según Yahoo, así que su precio objetivo es poco representativo. Además, parte de su mejora de márgenes de 2025 vino de un euro fuerte que abarató las compras en dólares; si se da la vuelta, encarecería los productos. En el primer trimestre la empresa ya avisó de vigilar riesgos en la cadena de suministro por el conflicto en Oriente Medio y la inflación.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · análisis PRM.MC",
+       "url": "https://finance.yahoo.com/quote/PRM.MC/analysis"
+      },
+      {
+       "nombre": "Forbes (27/03/2026)",
+       "url": "https://forbes.es/economia/897835/prim-logra-un-beneficio-neto-de-167-millones-en-2025-un-53-mas-y-propone-un-dividendo-de-9-millones/"
+      },
+      {
+       "nombre": "Bolsamanía (04/05/2026)",
+       "url": "https://www.bolsamania.com/noticias/resultados-anuncios/prim-recorta-326-beneficio-trimestre-32-millones-factores-coyunturales--22409490.html?noads=1"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados anuales de 2026 (hacia marzo de 2027): si el cuarto trimestre muestra recuperación de la actividad aplazada por la huelga.",
+    "Fin o continuación del conflicto de los médicos en la sanidad pública española.",
+    "Primeros trimestres de 2027: si el margen EBITDA vuelve a acercarse al 13,5 % de 2025 que sirve de punto de partida del plan.",
+    "Integración de Impulseo en Francia y posibles nuevas compras (precio pagado y deuda).",
+    "Dividendo con cargo a 2026, tras los 0,53 € por acción de 2025."
    ]
   }
  }
