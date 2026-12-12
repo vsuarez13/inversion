@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-11T22:10+00:00",
- "universo": 2258,
+ "actualizado": "2026-12-12T10:15+00:00",
+ "universo": 2260,
  "destacadas": [
   {
    "empresa": "Tesla, Inc.",
@@ -15,7 +15,7 @@
    "fecha": "2026-12-11T21:10+00:00",
    "tipo": "operacion",
    "cambio": 0.37,
-   "puntos": 15.96
+   "puntos": 15.45
   },
   {
    "empresa": "Flex Ltd.",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-11T15:14+00:00",
    "tipo": "operacion",
    "cambio": 6.42,
-   "puntos": 11.21
+   "puntos": 10.71
   },
   {
    "empresa": "The Magnum Ice Cream Company N.V.",
@@ -44,8 +44,8 @@
    "url": "https://finance.yahoo.com/video/magnum-ice-cream-rises-takeover-160344238.html",
    "fecha": "2026-12-11T16:03+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 10.24
+   "cambio": 4.29,
+   "puntos": 9.74
   },
   {
    "empresa": "Leonardo S.p.a.",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-11T07:01+00:00",
    "tipo": "operacion",
    "cambio": -0.8,
-   "puntos": 9.87
+   "puntos": 9.36
   },
   {
    "empresa": "Siemens Aktiengesellschaft",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-10T18:11+00:00",
    "tipo": "operacion",
    "cambio": -2.14,
-   "puntos": 9.83
+   "puntos": 9.33
   },
   {
    "empresa": "Meta Platforms, Inc.",
@@ -87,25 +87,10 @@
    "resumen": "The stock market bounced but remains damaged. Anthropic, Meta lead stocks in buy areas. Oracle, Micron earnings loom.",
    "medio": "Investor's Business Daily",
    "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-11T21:51+00:00",
+   "fecha": "2026-12-11T23:52+00:00",
    "tipo": "resultados",
    "cambio": 5.85,
-   "puntos": 8.99
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
-   "resumen": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-11T19:18+00:00",
-   "tipo": "resultados",
-   "cambio": 6.62,
-   "puntos": 8.88
+   "puntos": 8.57
   },
   {
    "empresa": "GameStop Corp.",
@@ -120,7 +105,7 @@
    "fecha": "2026-12-11T21:35+00:00",
    "tipo": "movimiento",
    "cambio": -17.56,
-   "puntos": 8.47
+   "puntos": 7.97
   },
   {
    "empresa": "Formula One Group",
@@ -135,7 +120,7 @@
    "fecha": "2026-12-10T18:30+00:00",
    "tipo": "operacion",
    "cambio": 1.13,
-   "puntos": 8.35
+   "puntos": 7.84
   },
   {
    "empresa": "TKO Group Holdings Inc.",
@@ -150,7 +135,7 @@
    "fecha": "2026-12-11T12:35+00:00",
    "tipo": "operacion",
    "cambio": 2.97,
-   "puntos": 8.1
+   "puntos": 7.6
   },
   {
    "empresa": "Bouygues SA",
@@ -165,7 +150,7 @@
    "fecha": "2026-12-10T08:59+00:00",
    "tipo": "operacion",
    "cambio": 0.42,
-   "puntos": 7.95
+   "puntos": 7.45
   },
   {
    "empresa": "Costco Wholesale Corporation",
@@ -180,7 +165,7 @@
    "fecha": "2026-12-11T20:29+00:00",
    "tipo": "resultados",
    "cambio": -1.64,
-   "puntos": 7.93
+   "puntos": 7.43
   },
   {
    "empresa": "Morgan Stanley",
@@ -195,7 +180,7 @@
    "fecha": "2026-12-11T13:26+00:00",
    "tipo": "dividendo",
    "cambio": -0.13,
-   "puntos": 7.63
+   "puntos": 7.13
   },
   {
    "empresa": "Cloudflare, Inc.",
@@ -210,7 +195,7 @@
    "fecha": "2026-12-11T15:14+00:00",
    "tipo": "rating",
    "cambio": -6.48,
-   "puntos": 7.21
+   "puntos": 6.71
   },
   {
    "empresa": "Huntington Bancshares Incorporated",
@@ -225,7 +210,22 @@
    "fecha": "2026-12-11T04:02+00:00",
    "tipo": "legal",
    "cambio": -6.65,
-   "puntos": 7.14
+   "puntos": 6.64
+  },
+  {
+   "empresa": "Chevron Corporation",
+   "isin": "US1667641005",
+   "simbolo": "CVX",
+   "base": false,
+   "tam": 6,
+   "titulo": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+   "resumen": "Dell drops after Nvidia plans a change to its chip supply model.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-11T22:26+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.53,
+   "puntos": 6.51
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -240,7 +240,22 @@
    "fecha": "2026-12-11T19:20+00:00",
    "tipo": "operacion",
    "cambio": -1.24,
-   "puntos": 6.98
+   "puntos": 6.48
+  },
+  {
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
+   "base": false,
+   "tam": 6,
+   "titulo": "Memory Giant Micron Stock Rallies With Earnings Due; Oracle, Nike Also On Deck",
+   "resumen": "Memory and storage leader Micron is still growing rapidly as earnings approach, but Micron stock is still on a downtrend.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/earnings-preview/micron-stock-earnings-oracle-earnings-nike-earnings/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-11T19:18+00:00",
+   "tipo": "resultados",
+   "cambio": 0.43,
+   "puntos": 6.38
   },
   {
    "empresa": "Dell Technologies Inc.",
@@ -255,7 +270,7 @@
    "fecha": "2026-12-11T18:18+00:00",
    "tipo": "movimiento",
    "cambio": -8.85,
-   "puntos": 6.84
+   "puntos": 6.33
   },
   {
    "empresa": "Arista Networks, Inc.",
@@ -270,37 +285,7 @@
    "fecha": "2026-12-11T17:46+00:00",
    "tipo": "resultados",
    "cambio": 0.79,
-   "puntos": 6.81
-  },
-  {
-   "empresa": "Chevron Corporation",
-   "isin": "US1667641005",
-   "simbolo": "CVX",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
-   "resumen": "Dell drops after Nvidia plans a change to its chip supply model.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-11T17:15+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.53,
-   "puntos": 6.79
-  },
-  {
-   "empresa": "Gold Fields Limited",
-   "isin": "US38059T1060",
-   "simbolo": "GFI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Northern Star shares slide after Gold Fields withdraws $25.9 bln takeover bid",
-   "resumen": "Investing.com-- Shares in Australia's Northern Star Resources (ASX:NST) fell on Wednesday after South African miner Gold Fields (JO:GFIJ) withdrew its A$39.3 billion ($25.9 billion) takeover proposal, ending its latest attempt to acquire the country's biggest gold producer.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html",
-   "fecha": "2026-12-09T00:53+00:00",
-   "tipo": "operacion",
-   "cambio": 2.33,
-   "puntos": 6.61
+   "puntos": 6.31
   },
   {
    "empresa": "The Kroger Co.",
@@ -314,23 +299,53 @@
    "url": "https://finance.yahoo.com/economy/policy/articles/kroger-hit-u-permanent-labor-231219522.html",
    "fecha": "2026-12-10T23:12+00:00",
    "tipo": "legal",
-   "cambio": null,
-   "puntos": 6.54
+   "cambio": -1.05,
+   "puntos": 6.04
   },
   {
-   "empresa": "Coinbase Global, Inc. Class A",
-   "isin": "US19260Q1076",
-   "simbolo": "COIN",
+   "empresa": "United Airlines Holdings, Inc.",
+   "isin": "US9100471096",
+   "simbolo": "UAL",
    "base": false,
    "tam": 5,
-   "titulo": "Washington court says Coinbase staking is not a security, tosses $4 million state fine",
-   "resumen": "What began as a 10-state push against Coinbase’s staking program has mostly unraveled, with three states left holding out.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/washington-court-says-coinbase-staking-164521880.html",
-   "fecha": "2026-12-11T16:45+00:00",
-   "tipo": "legal",
-   "cambio": -3.04,
-   "puntos": 6.27
+   "titulo": "Stock Market Today: Nasdaq Posts Weekly Loss; United Airlines Soars As Price Of Oil Plummets",
+   "resumen": "The tech-heavy Nasdaq composite turns higher Friday. Oil prices plunge. Anthropic stock rises.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-market-sell-off-oil-prices-anthropic-stock-ant/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-11T21:32+00:00",
+   "tipo": "movimiento",
+   "cambio": 10.81,
+   "puntos": 5.97
+  },
+  {
+   "empresa": "Principal Financial Group, Inc.",
+   "isin": "US74251V1026",
+   "simbolo": "PFG",
+   "base": false,
+   "tam": 5,
+   "titulo": "Principal Financial's shares fall 8% as outage disrupts 401(k) access at major companies",
+   "resumen": "By Manya Saini and Arasu Kannagi Basil Dec 11 (Reuters) - A multi-day outage at Principal Financial Group has prompted several companies to temporarily declare \"blackouts\" restricting employees'",
+   "medio": "Reuters",
+   "url": "https://ca.finance.yahoo.com/news/principal-financials-shares-fall-8-204408136.html",
+   "fecha": "2026-12-11T20:44+00:00",
+   "tipo": "movimiento",
+   "cambio": -8.63,
+   "puntos": 5.94
+  },
+  {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "tam": 6,
+   "titulo": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
+   "resumen": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-12T04:39+00:00",
+   "tipo": "noticia",
+   "cambio": -4.05,
+   "puntos": 5.77
   },
   {
    "empresa": "Humana Inc.",
@@ -345,22 +360,7 @@
    "fecha": "2026-12-10T14:46+00:00",
    "tipo": "previsiones",
    "cambio": -2.46,
-   "puntos": 6.19
-  },
-  {
-   "empresa": "Eli Lilly and Company",
-   "isin": "US5324571083",
-   "simbolo": "LLY",
-   "base": false,
-   "tam": 6,
-   "titulo": "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes",
-   "resumen": "Two of the three top U.S. pharmacy benefit managers will cover the drug following the FDA approval, the company said.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes-22c14117?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-11T21:08+00:00",
-   "tipo": "noticia",
-   "cambio": 0.36,
-   "puntos": 5.96
+   "puntos": 5.69
   },
   {
    "empresa": "Netflix, Inc.",
@@ -375,22 +375,37 @@
    "fecha": "2026-12-11T21:21+00:00",
    "tipo": "rating",
    "cambio": 3.17,
-   "puntos": 5.96
+   "puntos": 5.46
   },
   {
-   "empresa": "Amazon.com, Inc.",
-   "isin": "US0231351067",
-   "simbolo": "AMZN",
+   "empresa": "Eli Lilly and Company",
+   "isin": "US5324571083",
+   "simbolo": "LLY",
    "base": false,
    "tam": 6,
-   "titulo": "What Mamdani’s Amazon Bill Means for America’s Largest Company—and Its Customers",
-   "resumen": "The Delivery Protection Act aims to expand worker protections, but critics say shoppers will pay the price.",
+   "titulo": "Eli Lilly’s GLP-1 Pill Wins Approval for Type 2 Diabetes",
+   "resumen": "Two of the three top U.S. pharmacy benefit managers will cover the drug following the FDA approval, the company said.",
    "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-11T21:02+00:00",
+   "url": "https://www.wsj.com/health/pharma/eli-lillys-glp-1-pill-wins-approval-for-type-2-diabetes-22c14117?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-11T21:08+00:00",
    "tipo": "noticia",
-   "cambio": 1.0,
-   "puntos": 5.95
+   "cambio": 0.36,
+   "puntos": 5.45
+  },
+  {
+   "empresa": "CoreWeave Inc.",
+   "isin": "US21873S1087",
+   "simbolo": "CRWV",
+   "base": false,
+   "tam": 5,
+   "titulo": "Anthropic to join Nasdaq 100 as CoreWeave drops out in annual reshuffle",
+   "resumen": "Investing.com -- Anthropic and four other companies are set to join the Nasdaq 100 index as part of its annual reconstitution, Nasdaq announced Friday.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-join-nasdaq-100-coreweave-073607928.html",
+   "fecha": "2026-12-12T07:36+00:00",
+   "tipo": "movimiento",
+   "cambio": -7.24,
+   "puntos": 5.39
   },
   {
    "empresa": "Barclays PLC",
@@ -405,22 +420,7 @@
    "fecha": "2026-12-11T07:20+00:00",
    "tipo": "resultados",
    "cambio": -1.79,
-   "puntos": 5.88
-  },
-  {
-   "empresa": "The Goldman Sachs Group, Inc.",
-   "isin": "US38141G1040",
-   "simbolo": "GS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Goldman Eyes Junior Banker Hiring Cuts as AI Savings Take Hold",
-   "resumen": "Goldman Sachs Group Inc. is contemplating significant cuts to the number of young bankers it hires in what's set to be a bellwether for how firms on Wall Street and beyond respond to AI-driven productivity gains. Bloomberg's Todd Gillespie reports.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/goldman-eyes-junior-banker-hiring-172652465.html",
-   "fecha": "2026-12-11T17:26+00:00",
-   "tipo": "noticia",
-   "cambio": 0.24,
-   "puntos": 5.8
+   "puntos": 5.38
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -435,7 +435,7 @@
    "fecha": "2026-12-10T16:34+00:00",
    "tipo": "rating",
    "cambio": 0.66,
-   "puntos": 5.77
+   "puntos": 5.26
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -450,7 +450,7 @@
    "fecha": "2026-12-11T13:58+00:00",
    "tipo": "noticia",
    "cambio": -1.56,
-   "puntos": 5.66
+   "puntos": 5.15
   }
  ],
  "movimientos": [
@@ -553,6 +553,13 @@
  ],
  "generales": [
   {
+   "titulo": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+   "resumen": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+   "fecha": "2026-12-12T01:16+00:00"
+  },
+  {
    "titulo": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
    "resumen": "Iran announces second shutdown on Saturday to face gas shortages, flu spread  Reuters",
    "medio": "Reuters",
@@ -579,13 +586,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
    "fecha": "2026-12-11T17:41+00:00"
-  },
-  {
-   "titulo": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
-   "resumen": "Oil falls after US House vote to curb Iran war, Netanyahu ouster  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-   "fecha": "2026-12-11T17:28+00:00"
   },
   {
    "titulo": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
