@@ -2022,6 +2022,80 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "ES0170884417": {
+   "nombre": "Prim, S.A.",
+   "ticker": "PRM",
+   "yahoo": "PRM.MC",
+   "bolsa": "MCE",
+   "tv": "BME:PRM",
+   "pais": "Spain",
+   "divisa": "EUR",
+   "sector": "salud",
+   "industria": "Medical Instruments & Supplies",
+   "descripcion": "",
+   "precio": {
+    "v": 11.9,
+    "fecha": "2026-12-12",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 203.71,
+    "ev": 193.19,
+    "per_ttm": 15.45,
+    "per_fwd": null,
+    "peg": 0.79,
+    "ev_ebitda": 6.51,
+    "ev_ventas": 0.78,
+    "p_ventas": 0.82,
+    "p_vc": 1.47,
+    "deuda_ebitda": 0.78,
+    "deuda_patrimonio": 0.1411,
+    "liquidez": 2.57,
+    "margen_bruto": 49.671,
+    "margen_operativo": 6.88,
+    "margen_ebitda": 9.986,
+    "margen_neto": 5.2,
+    "margen_fcf": 6.2,
+    "roe": 9.65,
+    "roic": null,
+    "rent_dividendo": 3.33,
+    "payout": 63.51,
+    "beta": 0.5,
+    "var_52s": -12.73
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 1,
+    "objetivo": 16.75,
+    "potencial": 40.76,
+    "fuente": "yf"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/PRM.MC/key-statistics/",
+     "fecha": "2026-12-12",
+     "hora": "2026-12-12T00:28+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 15.63,
+    "cap": 203710000.0,
+    "beneficio": 13030000.0,
+    "bpa": 0.78,
+    "moneda": "EUR"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
