@@ -708,7 +708,6 @@
       return trasPintar(e);
     }
     h += analistasHTML(e);
-    h += liquidezHTML(e);
     h += tesisHTML(e);
     const S = sectorDam(e);
     if (S) h += cajaSector(e, S, sec);
@@ -747,6 +746,8 @@
       h = h0;
     });
     const comp = competidoresHTML(e, S);
+    const liq = liquidezHTML(e);
+    if (liq) paneles.push(["liquidez", "Liquidez", liquidezHTML.nivel || "", liq]);
     if (comp) paneles.push(["competidores", "Competidores", String((COMP[e.isin] || { lista: [] }).lista.length), comp]);
     if (paneles.length) {
       const guardada = (() => { try { return localStorage.getItem("pestRatios"); } catch (err) { return null; } })();
@@ -781,9 +782,10 @@
   function consensoDeMedia(m) { return m == null ? null : m <= 1.5 ? "strongBuy" : m <= 2.5 ? "buy" : m <= 3.5 ? "hold" : m <= 4.5 ? "sell" : "strongSell"; }
   /* ---------- Liquidez: cuánto se negocia y cuántas acciones se pueden comprar de verdad (Yahoo, «Share Statistics») ---------- */
   function liquidezHTML(e) {
+    liquidezHTML.nivel = "";
     const n = e.negociacion; if (!n || (!n.vol_3m && !n.acciones)) return "";
     const pEur = e.precio && e.precio.v_eur, f = e.fuentes && e.fuentes.yf;
-    const mill = (x) => x == null ? null : x >= 1e9 ? nf(x / 1e9, 2) + " mil millones" : x >= 1e6 ? nf(x / 1e6, x >= 1e8 ? 0 : 1) + " millones" : nf(x, 0);
+    const mill = (x) => x == null ? null : x >= 1e9 ? nf(x / 1e9, 2) + " mil M" : x >= 1e6 ? nf(x / 1e6, x >= 1e8 ? 0 : 1) + " M" : x >= 1e4 ? nf(x / 1e3, 0) + " mil" : nf(x, 0);
     const eurM = (x) => x == null ? null : x >= 1e6 ? nf(x / 1e6, x >= 1e8 ? 0 : 1) + " M€" : nf(x / 1e3, 0) + " mil €";
     const e3 = n.vol_3m && pEur ? n.vol_3m * pEur : null, e10 = n.vol_10d && pEur ? n.vol_10d * pEur : null;
     const pctFlot = n.flotante && n.acciones ? Math.min(100, (n.flotante / n.acciones) * 100) : null;
@@ -795,11 +797,12 @@
       : ["Baja", "mal", "Se negocia poco: la horquilla puede ser ancha y comerse parte de la rentabilidad. Mejor operar con órdenes limitadas y en horario de su bolsa."];
     const tarjeta = (nom, val, exp, extra) => '<article class="ratio"><div class="ratio-cab"><span class="ratio-nom">' + esc(nom) + '</span><span class="ratio-val' + (val ? "" : " na") + '">' + (val || "Sin dato") + "</span></div>" +
       '<p class="ratio-exp">' + esc(exp) + "</p>" + (extra ? '<p class="ratio-exp peq">' + extra + "</p>" : "") + "</article>";
+    liquidezHTML.nivel = nivel ? nivel[0] : "";
     let h = '<section class="grupo liquidez"><h2>Liquidez y negociación</h2>';
     if (nivel) h += '<p class="liq-nivel liq-' + (nivel[1] || "media") + '"><b>Liquidez ' + esc(nivel[0].toLowerCase()) + "</b> · se negocian unos " + esc(eurM(e3)) + " al día. " + esc(nivel[2]) + "</p>";
     h += '<div class="ratios">' +
-      tarjeta("Avg Vol (3 month)", n.vol_3m ? mill(n.vol_3m) + " acc./día" : null, "Volumen medio: cuántas acciones cambian de manos cada día, de media en los últimos 3 meses. Es el mejor indicador de liquidez: cuanto más se negocia, más fácil es comprar o vender sin mover el precio.", e3 ? "≈ " + esc(eurM(e3)) + " al día al precio actual" : "") +
-      tarjeta("Avg Vol (10 day)", n.vol_10d ? mill(n.vol_10d) + " acc./día" : null, "Lo mismo, pero de los últimos 10 días. Si es mucho mayor que el de 3 meses, hay un interés reciente (noticias, resultados); si es mucho menor, la acción está más parada de lo habitual.", e10 ? "≈ " + esc(eurM(e10)) + " al día" + (n.vol_3m ? " · " + (n.vol_10d >= n.vol_3m ? "+" : "") + nf((n.vol_10d / n.vol_3m - 1) * 100, 0) + " % frente a 3 meses" : "") : "") +
+      tarjeta("Avg Vol (3 month)", n.vol_3m ? mill(n.vol_3m) + " /día" : null, "Volumen medio (en acciones; M = millones): cuántas acciones cambian de manos cada día, de media en los últimos 3 meses. Es el mejor indicador de liquidez: cuanto más se negocia, más fácil es comprar o vender sin mover el precio.", e3 ? "≈ " + esc(eurM(e3)) + " al día al precio actual" : "") +
+      tarjeta("Avg Vol (10 day)", n.vol_10d ? mill(n.vol_10d) + " /día" : null, "Lo mismo, pero de los últimos 10 días. Si es mucho mayor que el de 3 meses, hay un interés reciente (noticias, resultados); si es mucho menor, la acción está más parada de lo habitual.", e10 ? "≈ " + esc(eurM(e10)) + " al día" + (n.vol_3m ? " · " + (n.vol_10d >= n.vol_3m ? "+" : "") + nf((n.vol_10d / n.vol_3m - 1) * 100, 0) + " % frente a 3 meses" : "") : "") +
       tarjeta("Shares Outstanding", n.acciones ? mill(n.acciones) : null, "Acciones en circulación: todas las que existen. Precio × acciones = capitalización. Por sí solo no dice si es líquida: una empresa con miles de millones de acciones a céntimos puede negociarse mucho o casi nada.", "") +
       tarjeta("Float", n.flotante ? mill(n.flotante) : null, "Capital flotante: las acciones que se pueden comprar y vender de verdad en bolsa (no cuenta las de accionistas de control, el Estado o la propia empresa). Un flotante pequeño suele ir con menos liquidez y movimientos más bruscos.", pctFlot != null ? esc(nf(pctFlot, 1)) + " % de todas las acciones" + (n.pct_directivos != null && pctFlot + n.pct_directivos > 110 ? ". Ojo: no cuadra con el % en manos de directivos (" + esc(nf(n.pct_directivos, 1)) + " %); Yahoo calcula el flotante con otra fuente y a veces no descuenta a los accionistas de control, así que el flotante real puede ser menor." : "") : "") +
       tarjeta("Rotación diaria", rot != null ? nf(rot, 2) + " %" : null, "Parte del flotante que se negocia cada día (volumen medio de 3 meses ÷ flotante). Por encima del 0,5 % es una acción muy activa; por debajo del 0,1 %, poco negociada.", "") +
