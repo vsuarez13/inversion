@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T21:23+00:00",
+ "actualizado": "2026-12-13T18:54+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -626,7 +626,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29096601230,
+     "ingresos_est": 29080147860,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -730,12 +730,12 @@
     },
     {
      "tipo": "ex_dividendo",
-     "fecha": "2026-10-30",
+     "fecha": "2027-01-20",
      "dividendo": 2.2
     },
     {
      "tipo": "pago_dividendo",
-     "fecha": "2026-12-01",
+     "fecha": "2027-03-02",
      "dividendo": 2.2
     }
    ],
