@@ -24,6 +24,28 @@
    }
   },
   {
+   "isin": "BM78669Q1007",
+   "nombre": "Sagicor Financial Company Ltd.",
+   "tipo": "pago_dividendo",
+   "fecha": "2026-12-16",
+   "titulo": "Pago del dividendo trimestral (7,5 centavos de dólar por acción)",
+   "fuente": {
+    "nombre": "Sagicor · corrección de la fecha de pago (13/11/2026)",
+    "url": "https://investors.sagicor.com/2026-11-13-Sagicor-Financial-Corrects-Dividend-Payment-Date-in-Third-Quarter-2026-Results-News-Release"
+   }
+  },
+  {
+   "isin": "ES0126962069",
+   "nombre": "Nueva Expresión Textil, S.A.",
+   "tipo": "evento",
+   "fecha": "2026-12-22",
+   "titulo": "Junta general extraordinaria (emisión de obligaciones convertibles)",
+   "fuente": {
+    "nombre": "Nextil · Juntas generales",
+    "url": "https://www.nextil.com/juntas-generales-de-accionistas/"
+   }
+  },
+  {
    "isin": "US67066G1040",
    "nombre": "NVIDIA Corporation",
    "tipo": "pago_dividendo",
@@ -43,6 +65,28 @@
    "fuente": {
     "nombre": "TotalEnergies · calendario financiero",
     "url": "https://totalenergies.com/media/info/calendar"
+   }
+  },
+  {
+   "isin": "ES0173093024",
+   "nombre": "Redeia Corporación",
+   "tipo": "ex_dividendo",
+   "fecha": "2027-01-05",
+   "titulo": "Fecha ex-dividendo del dividendo a cuenta de 2026 (0,2040 € brutos por acción)",
+   "fuente": {
+    "nombre": "Redeia · Dividendos",
+    "url": "https://www.redeia.com/en/shareholders-and-investors/share/dividends"
+   }
+  },
+  {
+   "isin": "ES0173093024",
+   "nombre": "Redeia Corporación",
+   "tipo": "pago_dividendo",
+   "fecha": "2027-01-07",
+   "titulo": "Pago del dividendo a cuenta de 2026 (0,2040 € brutos por acción)",
+   "fuente": {
+    "nombre": "Redeia · Dividendos",
+    "url": "https://www.redeia.com/en/shareholders-and-investors/share/dividends"
    }
   },
   {
@@ -98,6 +142,17 @@
    "fuente": {
     "nombre": "Genus · calendario financiero (web oficial)",
     "url": "https://www.genusplc.com/"
+   }
+  },
+  {
+   "isin": "US98978V1035",
+   "nombre": "Zoetis Inc.",
+   "tipo": "pago_dividendo",
+   "fecha": "2027-03-02",
+   "titulo": "Pago del dividendo del 1T 2027 (0,55 $ por acción; registro el 20/01/2027)",
+   "fuente": {
+    "nombre": "Zoetis · nota de prensa (10/12/2026)",
+    "url": "https://investor.zoetis.com/news/news-details/2026/Zoetis-Declares-First-Quarter-2027-Dividend/default.aspx"
    }
   },
   {

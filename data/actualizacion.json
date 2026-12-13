@@ -1,14 +1,15 @@
 {
- "fecha": "2026-12-06T10:10:00+01:00",
+ "fecha": "2026-12-13T10:14:00+01:00",
  "tipo": "Revisión semanal",
- "resumen": "Avisos de la comprobación automática: (1) el ETF WisdomTree Quantum Computing no tenía histórico en Yahoo con su ISIN (IE000W8WMSL2.SG): ahora usa su cotización de Xetra (WQTM.DE) y el bot busca solo la cotización alternativa cuando le pase con otro ETF. (2) Grifols ADR (GIKLY): la diferencia del −13,6 % con LS Exchange es real; el ADR casi no se negocia y su precio en Yahoo está anticuado (nota en la ficha). (3) PER incoherente de Yahoo en Indra (20,1x frente a 23,1x según las cuentas oficiales), Grifols (13,5x de la acción A frente a 11,6x de la empresa, por sus dos clases de acciones) y Amper (beneficio casi nulo): explicado con notas y fuentes; los datos de Yahoo no se cambian. Las fichas automáticas ya conservan estas notas al renovarse cada día. Muestreo frente a Yahoo (Indra, Veolia, Zoetis): ratios y % del día coinciden. Comparación sectorial: Grifols ADR y Victoria's Secret no tenían industria de Damodaran; el bot ahora las cruza por nombre. Notas nuevas sobre la clasificación de Indra y Genus. Agenda: fechas oficiales de Veolia, Microsoft y NVIDIA añadidas. Workflows sin fallos y precios en vivo funcionando toda la semana.",
+ "resumen": "Avisos de la comprobación automática: (1) Grifols ADR (GIKLY): la diferencia del −16,7 % con LS Exchange es real; el ADR no se ha negociado en diez días y Yahoo mantiene un precio anticuado (5,95 $). Nota actualizada. (2) PER incoherente de Yahoo en Indra (20,5x frente a 23,6x), Grifols (13,0x frente a 11,2x, por sus dos clases de acciones) y Amper (beneficio casi nulo): ya explicado con fuentes; cifras de las notas actualizadas. (3) Nuevos: Tesla (383,7x frente a 428,6x: la capitalización usa 3.953 millones de acciones, incluidas acciones restringidas que aún no cuentan en el BPA) y OHLA (11,7x frente a 13,6x: BPA redondeado en una acción de céntimos; con las cuentas oficiales el PER ronda 12x y casi todo el beneficio de 12 meses viene del 4T 2025). Notas nuevas con fuentes; también se avisa del contrasplit 1×10 de OHLA aprobado el 17/11/2026, aún sin fecha de ejecución. Los datos de Yahoo no se cambian. Precios: el % del día en su moneda coincide con el de Yahoo en todas las series. Comparación sectorial: Sagicor no tenía industria de Damodaran; al relanzar el workflow sectorial queda en «Insurance (Life)» (nota sobre la región). Agenda: dividendos de Redeia, Zoetis y Sagicor y junta extraordinaria de Nextil (22/12) añadidos con fuente oficial. Workflows sin fallos, precios en vivo funcionando toda la semana y tamaño del repositorio estable (≈10,7 MB). No se ha podido contrastar en vivo con la página de Yahoo (acceso bloqueado desde la revisión).",
  "actualizadas": [
-  "ES0118594417",
-  "GB0002074580",
-  "ES0171996087",
   "US3984382008",
+  "ES0171996087",
   "ES0109260531",
-  "IE000W8WMSL2"
+  "ES0118594417",
+  "US88160R1014",
+  "ES0142090317",
+  "BM78669Q1007"
  ],
  "nuevas": []
 }
