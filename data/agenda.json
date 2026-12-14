@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T18:54+00:00",
+ "actualizado": "2026-12-14T17:35+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -488,7 +488,15 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+     "resumen": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join ",
+     "fecha": "2026-12-14T15:14:21Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -626,7 +634,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29080147860,
+     "ingresos_est": 29074325370,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -657,7 +665,15 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Why Tesla Stock Is Still a Buy After Getting a Price Target Cut",
+     "resumen": "Robotaxis and Optimus robots are worth $120 a share and $138 a share respectively, Stifel analyst Stephen Gengaro says.",
+     "fecha": "2026-12-14T15:43:00Z",
+     "medio": "Barrons.com",
+     "url": "https://www.barrons.com/articles/tesla-stock-price-target-cut-5f1229a8?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
