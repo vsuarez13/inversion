@@ -34,10 +34,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": {
    "per": 23.58,
    "cap": 11790000000.0,
@@ -53,18 +53,18 @@
    "pct_directivos": 35.97,
    "pct_instituciones": 46.973,
    "moneda": "EUR",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  },
  "FR0004186856": {
   "ratios": {
    "cap_bursatil": 1050.0,
-   "ev": 831.57,
+   "ev": 826.92,
    "per_ttm": 16.6,
    "per_fwd": null,
    "peg": 1.69,
-   "ev_ebitda": 7.11,
-   "ev_ventas": 1.58,
+   "ev_ebitda": 7.07,
+   "ev_ventas": 1.57,
    "p_ventas": 1.98,
    "p_vc": 1.72,
    "deuda_ebitda": 0.12,
@@ -91,10 +91,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": {
    "per": 16.71,
    "cap": 1050000000.0,
@@ -110,18 +110,18 @@
    "pct_directivos": 67.01,
    "pct_instituciones": 9.794,
    "moneda": "EUR",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  },
  "GB0002074580": {
   "ratios": {
    "cap_bursatil": 1340.0,
-   "ev": 1410.0,
+   "ev": 1400.0,
    "per_ttm": 4.93,
    "per_fwd": 20.58,
    "peg": 0.12,
-   "ev_ebitda": 3.83,
-   "ev_ventas": 2.14,
+   "ev_ebitda": 3.81,
+   "ev_ventas": 2.12,
    "p_ventas": 2.14,
    "p_vc": 1.81,
    "deuda_ebitda": 1.05,
@@ -148,10 +148,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": {
    "per": 4.7,
    "cap": 1340000000.0,
@@ -167,17 +167,17 @@
    "pct_directivos": 0.775,
    "pct_instituciones": 65.776,
    "moneda": "GBp",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  },
  "FR0000124141": {
   "ratios": {
    "cap_bursatil": 26400.0,
-   "ev": 47610.0,
+   "ev": 47540.0,
    "per_ttm": 20.91,
-   "per_fwd": 13.46,
+   "per_fwd": 13.42,
    "peg": 1.58,
-   "ev_ebitda": 7.46,
+   "ev_ebitda": 7.45,
    "ev_ventas": 1.07,
    "p_ventas": 0.56,
    "p_vc": 3.69,
@@ -205,10 +205,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": {
    "per": 21.12,
    "cap": 26400000000.0,
@@ -224,7 +224,7 @@
    "pct_directivos": 8.362,
    "pct_instituciones": 63.664,
    "moneda": "EUR",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  },
  "ES0173093024": {
@@ -262,10 +262,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": {
    "per": 18.12,
    "cap": 9220000000.0,
@@ -281,18 +281,18 @@
    "pct_directivos": 25.0,
    "pct_instituciones": 34.625,
    "moneda": "EUR",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  },
  "FR0000120271": {
   "ratios": {
    "cap_bursatil": 174350.0,
-   "ev": 200330.0,
+   "ev": 192370.0,
    "per_ttm": 8.83,
-   "per_fwd": 7.49,
+   "per_fwd": 7.14,
    "peg": 0.44,
-   "ev_ebitda": 4.33,
-   "ev_ventas": 1.09,
+   "ev_ebitda": 4.15,
+   "ev_ventas": 1.04,
    "p_ventas": 0.91,
    "p_vc": 1.44,
    "deuda_ebitda": 1.3,
@@ -319,10 +319,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
-   "fecha": "2026-12-13",
-   "hora": "2026-12-13T00:38+00:00"
+   "fecha": "2026-12-14",
+   "hora": "2026-12-14T01:00+00:00"
   },
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-14",
   "control_per": null,
   "negociacion": {
    "vol_3m": 3709520.0,
@@ -332,7 +332,7 @@
    "pct_directivos": 8.854,
    "pct_instituciones": 57.691,
    "moneda": "EUR",
-   "fecha": "2026-12-13"
+   "fecha": "2026-12-14"
   }
  }
 }
