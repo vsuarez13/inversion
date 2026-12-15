@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T23:00+00:00",
+ "actualizado": "2026-12-15T06:49+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-14T14:54+00:00",
    "tipo": "operacion",
    "cambio": 3.84,
-   "puntos": 13.66
+   "puntos": 13.34
   },
   {
    "empresa": "NVIDIA Corporation",
@@ -23,29 +23,14 @@
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-   "resumen": "Dow Jones Futures: The S&P 500, Nasdaq and Nvidia stock sold off Monday, while Anthropic, SpaceX and Tesla rallied.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp500-nasdaq/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-14T22:06+00:00",
-   "tipo": "resultados",
-   "cambio": -3.07,
-   "puntos": 10.96
-  },
-  {
-   "empresa": "AstraZeneca PLC",
-   "isin": "GB0009895292",
-   "simbolo": "AZN.L",
-   "base": false,
-   "tam": 6,
-   "titulo": "Stocks to Watch: AstraZeneca, Anthropic, Trump Media",
-   "resumen": "🔎 AstraZeneca (UK:AZN): The drugmaker is nearing a deal to acquire Rhythm Pharmaceuticals for about $130 a share, The Wall Street Journal reported.",
+   "titulo": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips",
+   "resumen": "Chinese artificial-intelligence startup DeepSeek has upgraded its workhorse model using Nvidia and Huawei Technologies chips.",
    "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-14T15:10+00:00",
-   "tipo": "operacion",
-   "cambio": -1.49,
-   "puntos": 9.27
+   "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-15T05:49+00:00",
+   "tipo": "rating",
+   "cambio": -3.07,
+   "puntos": 11.96
   },
   {
    "empresa": "MTN Group Limited",
@@ -60,22 +45,7 @@
    "fecha": "2026-12-14T16:55+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 9.25
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Oracle stock climbs as Q2 earnings and revenue top estimates",
-   "resumen": "Investing.com -- Oracle Corporation (NYSE: ORCL) reported second-quarter fiscal 2027 financial results on Monday, beating Wall Street expectations on both adjusted earnings per share and revenue and sending shares up 3.75%.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-climbs-q2-earnings-215354095.html",
-   "fecha": "2026-12-14T21:53+00:00",
-   "tipo": "previsiones",
-   "cambio": 1.46,
-   "puntos": 8.95
+   "puntos": 8.92
   },
   {
    "empresa": "Merck & Co., Inc.",
@@ -90,7 +60,22 @@
    "fecha": "2026-12-14T19:48+00:00",
    "tipo": "operacion",
    "cambio": -0.13,
-   "puntos": 8.47
+   "puntos": 8.14
+  },
+  {
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
+   "base": false,
+   "tam": 6,
+   "titulo": "Asia stocks hit 3-week low, Oracle fails to soothe AI worries",
+   "resumen": "By Jiaxing Li HONG KONG, Dec 15 (Reuters) - Asian shares slipped on Tuesday as Oracle's earnings failed to ease concerns about the sustainability of the AI boom, which knocked Nvidia and Wall Street",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html",
+   "fecha": "2026-12-15T04:17+00:00",
+   "tipo": "resultados",
+   "cambio": 1.46,
+   "puntos": 7.69
   },
   {
    "empresa": "Meta Platforms, Inc.",
@@ -105,7 +90,7 @@
    "fecha": "2026-12-14T22:39+00:00",
    "tipo": "legal",
    "cambio": -4.1,
-   "puntos": 7.98
+   "puntos": 7.66
   },
   {
    "empresa": "Bristol-Myers Squibb Company",
@@ -120,7 +105,7 @@
    "fecha": "2026-12-14T21:36+00:00",
    "tipo": "resultados",
    "cambio": -8.4,
-   "puntos": 7.24
+   "puntos": 6.91
   },
   {
    "empresa": "Lockheed Martin Corporation",
@@ -135,7 +120,7 @@
    "fecha": "2026-12-14T17:25+00:00",
    "tipo": "operacion",
    "cambio": -0.0,
-   "puntos": 6.87
+   "puntos": 6.54
   },
   {
    "empresa": "Marvell Technology, Inc.",
@@ -150,7 +135,37 @@
    "fecha": "2026-12-14T16:56+00:00",
    "tipo": "operacion",
    "cambio": -0.91,
-   "puntos": 6.85
+   "puntos": 6.52
+  },
+  {
+   "empresa": "Principal Financial Group, Inc.",
+   "isin": "US74251V1026",
+   "simbolo": "PFG",
+   "base": false,
+   "tam": 5,
+   "titulo": "Stanley Black & Decker, Papa John's flag retirement plan blackout after Principal outage",
+   "resumen": "Dec 14 () - Toolmaker Stanley Black & Decker and pizza chain operator Papa John's International ‌said on Monday their employee retirement plans have ‌entered blackout periods after recordkeeper Principal Financial Group took its ​systems offline citing suspicious activity. Several companies disclosed temporary \"blackouts\" last week, restricting emp",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/options/articles/stanley-black-decker-papa-johns-225515608.html",
+   "fecha": "2026-12-14T22:55+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.0,
+   "puntos": 6.17
+  },
+  {
+   "empresa": "Chipotle Mexican Grill, Inc.",
+   "isin": "US1696561059",
+   "simbolo": "CMG",
+   "base": false,
+   "tam": 5,
+   "titulo": "Chipotle to Remove Nonstick Coating From Grills After Customer Backlash",
+   "resumen": "The burrito chain began installing new equipment in 2023 to help its restaurants operate more efficiently.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/hospitality/chipotle-to-remove-nonstick-coating-from-grills-after-customer-backlash-ff50ab58?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-14T22:47+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.8,
+   "puntos": 6.16
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -165,37 +180,7 @@
    "fecha": "2026-12-14T15:10+00:00",
    "tipo": "resultados",
    "cambio": -1.79,
-   "puntos": 6.47
-  },
-  {
-   "empresa": "Chipotle Mexican Grill, Inc.",
-   "isin": "US1696561059",
-   "simbolo": "CMG",
-   "base": false,
-   "tam": 5,
-   "titulo": "Chipotle to remove nonstick cooking surface after online backlash",
-   "resumen": "By Anuja Bharat Mistry, Waylon Cunningham and Shania S Thomas Dec 14 (Reuters) - Chipotle Mexican Grill is removing the nonstick cooking surface from the top plate of its dual-sided ‌grills, the burrito chain said in a statement on Monday, following social media backlash. The ‌company began introducing dual-sided plancha grills in select restaurant",
-   "medio": "Reuters",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-remove-nonstick-cooking-surface-211859501.html",
-   "fecha": "2026-12-14T21:18+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.8,
-   "puntos": 6.43
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-   "resumen": "Investors are looking to Oracle and Micron earnings this week for another litmus test of the AI trade.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html",
-   "fecha": "2026-12-14T02:57+00:00",
-   "tipo": "resultados",
-   "cambio": -2.26,
-   "puntos": 6.16
+   "puntos": 6.15
   },
   {
    "empresa": "Berkshire Hathaway Inc.",
@@ -210,7 +195,37 @@
    "fecha": "2026-12-14T22:35+00:00",
    "tipo": "noticia",
    "cambio": 0.12,
-   "puntos": 5.98
+   "puntos": 5.66
+  },
+  {
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
+   "base": false,
+   "tam": 6,
+   "titulo": "Zscaler CEO Chaudhry on Crowdstrike Deal",
+   "resumen": "Zscaler CEO Jay Chaudhry says the company has been helping customers find and fix vulnerabilities exposed by powerful AI tools, while using zero-trust security to protect them. He described the agreement to combine Zscaler with CrowdStrike as a way to bring together complementary cybersecurity platforms: attackers exploit gaps between products, he ",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html",
+   "fecha": "2026-12-14T22:43+00:00",
+   "tipo": "noticia",
+   "cambio": -1.75,
+   "puntos": 5.66
+  },
+  {
+   "empresa": "AstraZeneca PLC",
+   "isin": "GB0009895292",
+   "simbolo": "AZN.L",
+   "base": false,
+   "tam": 6,
+   "titulo": "Stocks to Watch Recap: AstraZeneca, Anthropic, Meta Platforms",
+   "resumen": "↘️Microsoft (MSFT), Meta Platforms (META): The tech heavyweights suffered outages overnight and closed down 2.7% and 4%, respectively.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-14T22:33+00:00",
+   "tipo": "noticia",
+   "cambio": 0.66,
+   "puntos": 5.65
   },
   {
    "empresa": "Apple Inc.",
@@ -225,7 +240,7 @@
    "fecha": "2026-12-14T18:56+00:00",
    "tipo": "noticia",
    "cambio": -1.77,
-   "puntos": 5.83
+   "puntos": 5.5
   },
   {
    "empresa": "Skydance Corporation",
@@ -240,7 +255,7 @@
    "fecha": "2026-12-14T21:17+00:00",
    "tipo": "movimiento",
    "cambio": 9.63,
-   "puntos": 5.43
+   "puntos": 5.1
   },
   {
    "empresa": "AbbVie Inc.",
@@ -255,22 +270,22 @@
    "fecha": "2026-12-14T08:37+00:00",
    "tipo": "noticia",
    "cambio": -1.44,
-   "puntos": 5.4
+   "puntos": 5.07
   },
   {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
+   "empresa": "Woolworths Group Ltd",
+   "isin": "AU000000WOW2",
+   "simbolo": "WOW.AX",
    "base": false,
-   "tam": 6,
-   "titulo": "SoftBank Sold Data-Center Startup Over Possible Alice Huang Link",
-   "resumen": "Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank’s Masayoshi Son.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-12T04:39+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.85,
-   "puntos": 5.23
+   "tam": 5,
+   "titulo": "Inghams withdraws FY27 guidance as Woolworths cyber incident disrupts supply",
+   "resumen": "Investing.com-- Australian poultry producer Inghams Group (ASX:ING) on Tuesday withdrew its fiscal 2027 earnings guidance, citing supply chain disruptions stemming from recent cyber incidents at major customer Woolworths (ASX:WOW).",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/inghams-withdraws-fy27-guidance-woolworths-235017263.html",
+   "fecha": "2026-12-14T23:50+00:00",
+   "tipo": "resultados",
+   "cambio": 0.7,
+   "puntos": 5.01
   },
   {
    "empresa": "Barclays PLC",
@@ -284,8 +299,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/hims-hers-stock-falls-6-160742742.html",
    "fecha": "2026-12-14T16:07+00:00",
    "tipo": "rating",
-   "cambio": -0.37,
-   "puntos": 5.21
+   "cambio": -1.79,
+   "puntos": 4.89
   },
   {
    "empresa": "Coherent, Inc.",
@@ -300,7 +315,7 @@
    "fecha": "2026-12-14T12:42+00:00",
    "tipo": "rating",
    "cambio": -1.45,
-   "puntos": 5.07
+   "puntos": 4.74
   },
   {
    "empresa": "Evercore Inc.",
@@ -315,7 +330,7 @@
    "fecha": "2026-12-14T06:06+00:00",
    "tipo": "rating",
    "cambio": -2.55,
-   "puntos": 4.8
+   "puntos": 4.47
   },
   {
    "empresa": "The Boeing Company",
@@ -330,7 +345,7 @@
    "fecha": "2026-12-14T21:38+00:00",
    "tipo": "movimiento",
    "cambio": -5.44,
-   "puntos": 4.44
+   "puntos": 4.12
   },
   {
    "empresa": "Incyte Corporation",
@@ -345,7 +360,7 @@
    "fecha": "2026-12-14T21:19+00:00",
    "tipo": "movimiento",
    "cambio": 5.9,
-   "puntos": 4.43
+   "puntos": 4.1
   },
   {
    "empresa": "Ryanair Holdings plc",
@@ -360,22 +375,7 @@
    "fecha": "2026-12-12T15:50+00:00",
    "tipo": "movimiento",
    "cambio": 7.32,
-   "puntos": 4.2
-  },
-  {
-   "empresa": "Nike, Inc.",
-   "isin": "US6541061031",
-   "simbolo": "NKE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Inflation, Home Sales, Oracle, Micron, Nike, and More to Watch This Week",
-   "resumen": "Lennar, CarMax, and General Mills will also report earnings. This week will bring the producer price index and retail sales data, as well as interest-rate decisions from three overseas central banks.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/inflation-home-sales-oracle-micron-stock-market-cea1cf92?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-13T19:00+00:00",
-   "tipo": "resultados",
-   "cambio": 1.05,
-   "puntos": 4.13
+   "puntos": 3.88
   },
   {
    "empresa": "Equinor ASA",
@@ -390,7 +390,7 @@
    "fecha": "2026-12-14T13:20+00:00",
    "tipo": "movimiento",
    "cambio": -5.81,
-   "puntos": 4.1
+   "puntos": 3.77
   },
   {
    "empresa": "General Mills, Inc.",
@@ -405,18 +405,10 @@
    "fecha": "2026-12-14T17:28+00:00",
    "tipo": "resultados",
    "cambio": -0.38,
-   "puntos": 4.07
+   "puntos": 3.74
   }
  ],
  "movimientos": [
-  {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": 5.85,
-   "dia": "2026-12-14"
-  },
   {
    "empresa": "Intel Corporation",
    "isin": "US4581401001",
@@ -490,6 +482,14 @@
    "dia": "2026-12-14"
   },
   {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": -3.44,
+   "dia": "2026-12-15"
+  },
+  {
    "empresa": "NVIDIA Corporation",
    "isin": "US67066G1040",
    "simbolo": "NVDA",
@@ -508,6 +508,20 @@
  ],
  "generales": [
   {
+   "titulo": "Oil steady, near 4-month lows on forecasts of oil surplus",
+   "resumen": "Oil steady, near 4-month lows on forecasts of oil surplus  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
+   "fecha": "2026-12-14T20:29+00:00"
+  },
+  {
+   "titulo": "Trump says US working on deal to send oil to China",
+   "resumen": "Trump says US working on deal to send oil to China  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
+   "fecha": "2026-12-14T19:33+00:00"
+  },
+  {
    "titulo": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
    "resumen": "Jim Cramer described the debate around multiples as an \"anomaly.\"",
    "medio": "CNBC",
@@ -522,13 +536,6 @@
    "fecha": "2026-12-14T19:19+00:00"
   },
   {
-   "titulo": "Oil edges higher from 4-month lows on worries about Middle East supply",
-   "resumen": "Oil edges higher from 4-month lows on worries about Middle East supply  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5",
-   "fecha": "2026-12-14T18:22+00:00"
-  },
-  {
    "titulo": "Jim Cramer says these are two stocks to buy for your kids",
    "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
    "medio": "CNBC",
@@ -541,6 +548,13 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5",
    "fecha": "2026-12-14T15:06+00:00"
+  },
+  {
+   "titulo": "Fed's Musalem tells CNBC that interest rates need to rise",
+   "resumen": "Fed's Musalem tells CNBC that interest rates need to rise  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdmxKZTlFX0w5cHpFejMtRnZjSGlDazF6X1E3Rkl2bF9WQ0hpYmk3Z0c3X1NYaUJMU0h4Z3F3U0lFQmthNm5rNXh3b0dTblU3S1FnekpsU0NSeUhPM1VwYUVMQzd0ZDQtSGNmWmhiTG9BdXNoUV9YenJZZ28zU3BzQ1ZSRHA3TzB5WndaV0lDdzZ4NUd3UUZXa1FmWVE0M1dHaXc?oc=5",
+   "fecha": "2026-12-14T14:41+00:00"
   },
   {
    "titulo": "Jim Cramer's top 10 things to watch in the stock market Monday",
@@ -562,20 +576,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
    "fecha": "2026-12-14T14:00+00:00"
-  },
-  {
-   "titulo": "We're selling more shares of a big 2026 winner to protect profits",
-   "resumen": "We don't want to let our big gains slip away.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
-   "fecha": "2026-12-14T13:41+00:00"
-  },
-  {
-   "titulo": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread",
-   "resumen": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2pyWG40WFlSODFkX01kM1J5VFFoUlA1SFozMjhoTXQxMVpuMGpaUUdFVjZ6WXVtOTYtYW1iZ09VZXNkeGhwejNHSUk4M2xFQzhfSTFhZEJqQ2x1aV9sRnVNczdCNlNkTUxpQU50V1M5aktXalc2dlpUY1dDYTl1ZUJoR3RrY2g0dEtFS0NrS2ZOZE5JeVNHZ1BOMWJCdzVjWFhZYlZSdDhYMEVtZmZmdHFLZ0YxZ05YVUZBSXF5aEhzcVRWWXpxU2FKdkI?oc=5",
-   "fecha": "2026-12-14T13:19+00:00"
   }
  ],
  "fuentes": {
