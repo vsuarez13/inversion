@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T17:35+00:00",
+ "actualizado": "2026-12-15T15:17+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -8,12 +8,12 @@
    "proximos": [
     {
      "fecha": "2027-02-24T10:00+00:00",
-     "bpa_est": 1.01,
+     "bpa_est": 1.03,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 2392783650,
+     "ingresos_est": 2391110120,
      "bpa_alto": 1.15,
      "bpa_bajo": 0.89391
     },
@@ -243,7 +243,7 @@
    "proximos": [
     {
      "fecha": "2027-02-10T10:00+00:00",
-     "bpa_est": 4.03,
+     "bpa_est": 3.88,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
@@ -429,7 +429,15 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today’s Market",
+     "resumen": "Oracle’s strong second-quarter results boost its shares, as well as other AI stocks including Broadcom, Coherent, Micron, and Sandisk.",
+     "fecha": "2026-12-15T11:54:00Z",
+     "medio": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -488,15 +496,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
-     "resumen": "The 8:30 hosts, Julie Hyman, Jake Conley, and Pras Subramanian, tackle the day's top stories, including a market breakdown as stock futures point higher, kicking off a busy week. Earnings from Oracle (ORCL) and Micron (MU) are on deck, as the G20 summit begins today in Miami. Plus, META (META) and Microsoft (MSFT) suffer new global outages.\n\nBraidwell Co-Founders Brian Kreiter and Alex Karna join ",
-     "fecha": "2026-12-14T15:14:21Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -537,7 +537,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 2080111000,
+     "ingresos_est": 2104312000,
      "bpa_alto": 0.2788,
      "bpa_bajo": 0.2788
     },
@@ -634,7 +634,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29074325370,
+     "ingresos_est": 29050181190,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -665,15 +665,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Why Tesla Stock Is Still a Buy After Getting a Price Target Cut",
-     "resumen": "Robotaxis and Optimus robots are worth $120 a share and $138 a share respectively, Stifel analyst Stephen Gengaro says.",
-     "fecha": "2026-12-14T15:43:00Z",
-     "medio": "Barrons.com",
-     "url": "https://www.barrons.com/articles/tesla-stock-price-target-cut-5f1229a8?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
