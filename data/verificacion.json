@@ -1,16 +1,19 @@
 {
- "fecha": "2026-12-15T06:21+00:00",
+ "fecha": "2026-12-15T09:36+00:00",
  "comprobados": {
   "series": 41,
   "fichas": 22
  },
  "errores": [],
  "avisos": {
+  "ES0170884417": [
+   "El % del día no coincide con Yahoo: aquí +0,00 %, en Yahoo -0,42 %."
+  ],
   "hangseng": [
-   "El % del día no coincide con Yahoo: aquí -0,42 %, en Yahoo -0,88 %."
+   "El % del día no coincide con Yahoo: aquí -0,45 %, en Yahoo -0,92 %."
   ],
   "US3984382008": [
-   "El precio en LS Exchange se aleja un -16,9 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
+   "El precio en LS Exchange se aleja un -15,5 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
   ],
   "ES0118594417": [
    "Yahoo publica un PER de 20,5x, pero con su propia capitalización y su beneficio neto de 12 meses sale 23,6x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
