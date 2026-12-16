@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T13:27+00:00",
+ "actualizado": "2026-12-16T16:09+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -14,8 +14,53 @@
    "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-zoetis-may-face-183759259.html",
    "fecha": "2026-12-15T18:37+00:00",
    "tipo": "legal",
-   "cambio": -3.41,
-   "puntos": 11.21
+   "cambio": -0.51,
+   "puntos": 11.1
+  },
+  {
+   "empresa": "Sandisk Corporation",
+   "isin": "US80004C2008",
+   "simbolo": "SNDK",
+   "base": true,
+   "tam": 6,
+   "titulo": "Sandisk, STMicro, Marvell, Worthington, and More Stocks That Explain Today’s Market",
+   "resumen": "Stock futures are rising after yesterday’s selloff Sandisk leads rebound in AI stocks.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-399fd6c0?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T12:19+00:00",
+   "tipo": "movimiento",
+   "cambio": 6.19,
+   "puntos": 10.84
+  },
+  {
+   "empresa": "Akzo Nobel N.V.",
+   "isin": "NL0013267909",
+   "simbolo": "AKZA.AS",
+   "base": false,
+   "tam": 5,
+   "titulo": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
+   "resumen": "EXCLUSIVE: The new company—expected to form early next year with the name Axanzo—would have Akzo’s development head Wiebe Wiechers as its chief operating officer.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T14:51+00:00",
+   "tipo": "operacion",
+   "cambio": -1.62,
+   "puntos": 10.44
+  },
+  {
+   "empresa": "AstraZeneca PLC",
+   "isin": "GB0009895292",
+   "simbolo": "AZN.L",
+   "base": false,
+   "tam": 6,
+   "titulo": "Astrazeneca's Acquisition of Rhythm Pharmaceuticals 'Strong Strategic Fit,' RBC Says",
+   "resumen": "Rhythm Pharmaceuticals (RYTM) is a \"strong strategic fit\" for AstraZeneca (AZN), adding an obesity f",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-apos-acquisition-rhythm-pharmaceuticals-154011118.html",
+   "fecha": "2026-12-16T15:40+00:00",
+   "tipo": "operacion",
+   "cambio": -1.62,
+   "puntos": 9.98
   },
   {
    "empresa": "DoorDash, Inc.",
@@ -29,8 +74,38 @@
    "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-15T17:08+00:00",
    "tipo": "operacion",
-   "cambio": -2.62,
-   "puntos": 9.65
+   "cambio": -1.12,
+   "puntos": 9.54
+  },
+  {
+   "empresa": "General Motors Company",
+   "isin": "US37045V1008",
+   "simbolo": "GM",
+   "base": false,
+   "tam": 5,
+   "titulo": "HSBC lifts General Motors to Buy as sector braces for another tough year",
+   "resumen": "Investing.com -- HSBC upgraded General Motors (NYSE: GM) to Buy on Wednesday, telling investors that its limited exposure to difficult markets makes it the safest pick in a sector facing another challenging year.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hsbc-lifts-general-motors-buy-135849030.html",
+   "fecha": "2026-12-16T13:58+00:00",
+   "tipo": "operacion",
+   "cambio": 0.48,
+   "puntos": 9.41
+  },
+  {
+   "empresa": "AppLovin Corp. Class A",
+   "isin": "US03831W1080",
+   "simbolo": "APP",
+   "base": false,
+   "tam": 5,
+   "titulo": "AppLovin to acquire Criteo for $1.5 billion, shares rally",
+   "resumen": "Investing.com -- Criteo (NASDAQ: CRTO) shares rose 5.4% in premarket trading Wednesday after AppLovin (NASDAQ: APP) announced a proposed $1.5 billion all-cash acquisition of the advertising technology company.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/media-advertising/articles/applovin-acquire-criteo-1-5-134705292.html",
+   "fecha": "2026-12-16T13:47+00:00",
+   "tipo": "operacion",
+   "cambio": -0.18,
+   "puntos": 9.4
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -44,23 +119,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-fall-report-052410769.html",
    "fecha": "2026-12-16T05:24+00:00",
    "tipo": "operacion",
-   "cambio": 1.62,
-   "puntos": 9.16
+   "cambio": 1.89,
+   "puntos": 9.05
   },
   {
-   "empresa": "Cloudflare, Inc.",
-   "isin": "US18915M1071",
-   "simbolo": "NET",
+   "empresa": "GE Vernova Inc.",
+   "isin": "US36828A1016",
+   "simbolo": "GEV",
    "base": false,
    "tam": 5,
-   "titulo": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-   "resumen": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks.",
+   "titulo": "No AI Slowdown Here: GE Vernova Just Doubled Its Dividend",
+   "resumen": "With the stock down, GE Vernova management is leaning into capital return to shareholders.",
    "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-15T21:27+00:00",
-   "tipo": "resultados",
-   "cambio": 10.27,
-   "puntos": 8.63
+   "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-buyback-ai-9a71275f?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T14:45+00:00",
+   "tipo": "dividendo",
+   "cambio": 5.56,
+   "puntos": 8.44
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -71,11 +146,11 @@
    "titulo": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
    "resumen": "The broadband provider’s senior lenders providing $2.5 billion to fund operations and its fiber build-out are positioned to take control if a sale fails.",
    "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/pro/bankruptcy/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71?siteid=yhoof2&yptr=yahoo",
+   "url": "https://www.wsj.com/finance/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71",
    "fecha": "2026-12-16T01:10+00:00",
    "tipo": "legal",
-   "cambio": -0.53,
-   "puntos": 7.99
+   "cambio": -0.91,
+   "puntos": 7.87
   },
   {
    "empresa": "Altria Group, Inc.",
@@ -89,8 +164,23 @@
    "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T09:55+00:00",
    "tipo": "operacion",
-   "cambio": -2.99,
-   "puntos": 7.95
+   "cambio": 1.97,
+   "puntos": 7.84
+  },
+  {
+   "empresa": "HEICO Corporation",
+   "isin": "US4228061093",
+   "simbolo": "HEI",
+   "base": false,
+   "tam": 5,
+   "titulo": "HEICO stock drops despite fourth-quarter earnings beat",
+   "resumen": "Investing.com -- Heico Corporation (NYSE:HEI) reported fourth-quarter fiscal 2026 earnings per share of $1.77, beating the analyst consensus estimate of $1.65 by $0.12, as revenue rose 21% YoY to a record $1.46 billion, above the consensus estimate of $1.43 billion. Net income for the quarter climbed 33% to $250.4 million compared to the same perio",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html",
+   "fecha": "2026-12-15T22:36+00:00",
+   "tipo": "resultados",
+   "cambio": -7.94,
+   "puntos": 7.77
   },
   {
    "empresa": "Japan Tobacco Inc.",
@@ -104,8 +194,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-altria-japan-tobacco-183419308.html",
    "fecha": "2026-12-15T18:34+00:00",
    "tipo": "operacion",
-   "cambio": -3.42,
-   "puntos": 7.71
+   "cambio": -1.05,
+   "puntos": 7.6
   },
   {
    "empresa": "Merck & Co., Inc.",
@@ -119,8 +209,8 @@
    "url": "https://www.barrons.com/articles/merck-blood-cancer-drug-embibatinib-trial-deaths-3870bdde?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-15T15:56+00:00",
    "tipo": "operacion",
-   "cambio": -2.19,
-   "puntos": 7.7
+   "cambio": -0.62,
+   "puntos": 7.59
   },
   {
    "empresa": "MTN Group Limited",
@@ -135,7 +225,22 @@
    "fecha": "2026-12-14T16:55+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 7.64
+   "puntos": 7.53
+  },
+  {
+   "empresa": "Ciena Corporation",
+   "isin": "US1717793095",
+   "simbolo": "CIEN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars",
+   "resumen": "Investing.com - U.S. stock index futures pared earlier gains on Wednesday, as investors assessed a tentative recovery in technology shares following a recent selloff driven by concerns over artificial intelligence spending and the prospect of higher interest rates.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html",
+   "fecha": "2026-12-16T12:58+00:00",
+   "tipo": "rating",
+   "cambio": 5.13,
+   "puntos": 7.37
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -149,8 +254,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html",
    "fecha": "2026-12-15T23:26+00:00",
    "tipo": "resultados",
-   "cambio": -0.61,
-   "puntos": 7.41
+   "cambio": -0.35,
+   "puntos": 7.3
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -158,14 +263,14 @@
    "simbolo": "CAT",
    "base": false,
    "tam": 6,
-   "titulo": "Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars",
-   "resumen": "Investing.com - U.S. stock index futures pared earlier gains on Wednesday, as investors assessed a tentative recovery in technology shares following a recent selloff driven by concerns over artificial intelligence spending and the prospect of higher interest rates.",
+   "titulo": "Barclays upgrades Caterpillar as machinery cycle broadens into 2027",
+   "resumen": "Investing.com -- Barclays upgraded Caterpillar, Legence and AECOM to Overweight on Wednesday, cutting Cummins and MasTec to Equal Weight, in a 2027 outlook arguing the machinery cycle is only just getting going.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html",
-   "fecha": "2026-12-16T12:58+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-upgrades-caterpillar-machinery-cycle-150914732.html",
+   "fecha": "2026-12-16T15:09+00:00",
    "tipo": "rating",
-   "cambio": -0.7,
-   "puntos": 6.98
+   "cambio": 1.69,
+   "puntos": 6.96
   },
   {
    "empresa": "American Express Company",
@@ -179,23 +284,68 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-falls-2-8-200931804.html",
    "fecha": "2026-12-15T20:09+00:00",
    "tipo": "resultados",
-   "cambio": -3.51,
-   "puntos": 6.08
+   "cambio": -0.17,
+   "puntos": 5.97
   },
   {
-   "empresa": "HEICO Corporation",
-   "isin": "US4228061093",
-   "simbolo": "HEI",
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "tam": 6,
+   "titulo": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
+   "resumen": "The Dow Jones index drops Wednesday after November retail sales. AI giants Anthropic and Nvidia rally.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-retail-sales-anthropic-nvidia/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-16T15:34+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.21,
+   "puntos": 5.97
+  },
+  {
+   "empresa": "Apple Inc.",
+   "isin": "US0378331005",
+   "simbolo": "AAPL",
+   "base": false,
+   "tam": 6,
+   "titulo": "Micon, Apple, Enter $8.5B Memory Product Partnership",
+   "resumen": "Bloomberg Intelligence senior technology analyst Anurag Rana said that a new $8.5 billion partnership is part of a commitment to investing in technological advancement in the United States. Rana said that Apple's decision to partner with Micron is to make sure that they have access to the pipeline of memory component parts for new tech and AI, and ",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/video/micon-apple-enter-8-5b-151344147.html",
+   "fecha": "2026-12-16T15:13+00:00",
+   "tipo": "noticia",
+   "cambio": -1.2,
+   "puntos": 5.96
+  },
+  {
+   "empresa": "Morgan Stanley",
+   "isin": "US6174464486",
+   "simbolo": "MS",
+   "base": false,
+   "tam": 6,
+   "titulo": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
+   "resumen": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-16T15:18+00:00",
+   "tipo": "rating",
+   "cambio": 0.77,
+   "puntos": 5.96
+  },
+  {
+   "empresa": "Westpac Banking Corporation",
+   "isin": "AU000000WBC1",
+   "simbolo": "WBC.AX",
    "base": false,
    "tam": 5,
-   "titulo": "HEICO stock drops despite fourth-quarter earnings beat",
-   "resumen": "Investing.com -- Heico Corporation (NYSE:HEI) reported fourth-quarter fiscal 2026 earnings per share of $1.77, beating the analyst consensus estimate of $1.65 by $0.12, as revenue rose 21% YoY to a record $1.46 billion, above the consensus estimate of $1.43 billion. Net income for the quarter climbed 33% to $250.4 million compared to the same perio",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html",
-   "fecha": "2026-12-15T22:36+00:00",
-   "tipo": "resultados",
-   "cambio": -2.05,
-   "puntos": 5.88
+   "titulo": "Australia's Westpac warns of rising stress among home and business borrowers",
+   "resumen": "By Roshan Thomas and Christine Chen SYDNEY, Dec 16 (Reuters) - Australia's Westpac Banking Corp warned on Wednesday that home and business lending stress was likely to worsen as higher interest rates",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/economy/policy/articles/australias-westpac-warns-higher-bad-230946505.html",
+   "fecha": "2026-12-16T02:32+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.28,
+   "puntos": 5.93
   },
   {
    "empresa": "Nordson Corporation",
@@ -209,8 +359,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-fiscal-q4-earnings-snapshot-214925422.html",
    "fecha": "2026-12-15T21:49+00:00",
    "tipo": "resultados",
-   "cambio": -1.67,
-   "puntos": 5.85
+   "cambio": 0.76,
+   "puntos": 5.74
   },
   {
    "empresa": "Samsung Electronics Co., Ltd.",
@@ -224,8 +374,8 @@
    "url": "https://www.wsj.com/business/telecom/samsung-freezes-pay-for-executives-in-struggling-units-21afa2c9?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T08:54+00:00",
    "tipo": "noticia",
-   "cambio": 1.34,
-   "puntos": 5.81
+   "cambio": -2.17,
+   "puntos": 5.7
   },
   {
    "empresa": "Nestle S.A.",
@@ -239,53 +389,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html",
    "fecha": "2026-12-15T08:24+00:00",
    "tipo": "rating",
-   "cambio": -0.87,
-   "puntos": 5.79
+   "cambio": -1.28,
+   "puntos": 5.68
   },
   {
-   "empresa": "Strategy Inc",
-   "isin": "US5949724083",
-   "simbolo": "MSTR",
+   "empresa": "Stellantis N.V.",
+   "isin": "NL00150001Q9",
+   "simbolo": "8TI.DE",
    "base": false,
    "tam": 5,
-   "titulo": "Stocks to Watch Recap: Oracle, Anthropic, Strategy",
-   "resumen": "↗️ Oracle (ORCL): The company reported higher-than-expected quarterly revenue growth, especially in its cloud division.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-15T22:05+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 5.66
-  },
-  {
-   "empresa": "Salesforce, Inc.",
-   "isin": "US79466L3024",
-   "simbolo": "CRM",
-   "base": false,
-   "tam": 5,
-   "titulo": "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software",
-   "resumen": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-16T13:11+00:00",
-   "tipo": "rating",
-   "cambio": -2.07,
-   "puntos": 5.49
-  },
-  {
-   "empresa": "PepsiCo, Inc.",
-   "isin": "US7134481081",
-   "simbolo": "PEP",
-   "base": false,
-   "tam": 5,
-   "titulo": "Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo",
-   "resumen": "Investing.com -- Piper Sandler has reshuffled its consumer staples ratings, upgrading Procter & Gamble (NYSE: PG) to Overweight while downgrading Hershey (NYSE: HSY) and PepsiCo (NASDAQ: PEP) to Neutral.",
+   "titulo": "Stellantis shares fall as suppliers face payment delays",
+   "resumen": "Investing.com -- Stellantis shares were down 7% today, adding to pressure on the Jeep and Fiat owner as some suppliers face delays in getting paid.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html",
-   "fecha": "2026-12-16T13:02+00:00",
-   "tipo": "rating",
-   "cambio": -1.04,
-   "puntos": 5.48
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-shares-fall-suppliers-face-151353492.html",
+   "fecha": "2026-12-16T15:13+00:00",
+   "tipo": "movimiento",
+   "cambio": -8.22,
+   "puntos": 5.46
+  },
+  {
+   "empresa": "Coinbase Global, Inc. Class A",
+   "isin": "US19260Q1076",
+   "simbolo": "COIN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Coinbase Hops on the Trading Card Trend",
+   "resumen": "Users pay to open a virtual trading card pack and receive a random card.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/coinbase-trading-card-30dd0b6f?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T15:00+00:00",
+   "tipo": "movimiento",
+   "cambio": -5.59,
+   "puntos": 5.45
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -293,265 +428,137 @@
    "simbolo": "PRAX",
    "base": false,
    "tam": 5,
-   "titulo": "Praxis shares slide 14% after FDA rejects epilepsy drug application",
-   "resumen": "Investing.com -- Praxis Precision Medicines (NASDAQ: PRAX) shares fell 14% after the FDA rejected the company’s application for epilepsy drug relutrigine, raising uncertainty over the treatment’s regulatory path.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/healthcare/articles/praxis-shares-slide-14-fda-124847075.html",
-   "fecha": "2026-12-16T12:48+00:00",
+   "titulo": "Praxis Stock Falls: A $5B Epilepsy Drug Opportunity Might Have to Wait Another Year",
+   "resumen": "The FDA raises concerns about the design of Praxis’ drug trial, but Wall Street sees another study paving the way for approval.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/praxis-stock-epilepsy-drug-trial-relutrigine-ae0f53de?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T14:58+00:00",
    "tipo": "movimiento",
-   "cambio": 7.04,
-   "puntos": 5.47
+   "cambio": -7.64,
+   "puntos": 5.45
   },
   {
-   "empresa": "LyondellBasell Industries NV",
-   "isin": "NL0009434992",
-   "simbolo": "0EDD.L",
+   "empresa": "Cerebras Systems Inc.",
+   "isin": "US15675D1037",
+   "simbolo": "CBRS",
    "base": false,
    "tam": 5,
-   "titulo": "LyondellBasell (LYB) valuation at a cycle trough with a dividend cut looming",
-   "resumen": "Investing.com -- LyondellBasell Industries (LYB) closed at $46.",
+   "titulo": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+   "resumen": "Investing.com -- Cerebras Systems (NASDAQ: CBRS) shares rose 8% after Susquehanna initiated coverage with a Positive rating and a $150 price target, offering a welcome boost for investors in the AI chipmaker, whose shares remain well below their $185 IPO price.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/lyondellbasell-lyb-valuation-cycle-trough-122513402.html",
-   "fecha": "2026-12-15T12:25+00:00",
-   "tipo": "dividendo",
-   "cambio": 0.67,
-   "puntos": 5.46
-  },
-  {
-   "empresa": "Jabil Inc.",
-   "isin": "US4663131039",
-   "simbolo": "JBL",
-   "base": false,
-   "tam": 5,
-   "titulo": "Jabil stock surges on strong Q1 beat, raised outlook",
-   "resumen": "Investing.com -- Jabil Inc. (NYSE: JBL) shares surged 8.8% premarket on Wednesday after the electronics manufacturing company reported first quarter fiscal 2027 results that topped analyst estimates on both revenue and earnings, and raised its full-year outlook.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html",
-   "fecha": "2026-12-16T13:08+00:00",
-   "tipo": "resultados",
-   "cambio": 1.75,
-   "puntos": 5.29
-  },
-  {
-   "empresa": "Walt Disney Company",
-   "isin": "US2546871060",
-   "simbolo": "DIS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Update: BofA Securities Adjusts Price Target on Walt Disney to $195 From $135, Maintains Buy Rating",
-   "resumen": "(Updated to include BofA's commentary) BofA Securities raised its price target on Walt Disney (DI",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-170313882.html",
-   "fecha": "2026-12-15T17:03+00:00",
-   "tipo": "rating",
-   "cambio": -1.88,
-   "puntos": 5.15
-  },
-  {
-   "empresa": "Slb N.V.",
-   "isin": "AN8068571086",
-   "simbolo": "SCL.BE",
-   "base": false,
-   "tam": 5,
-   "titulo": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
-   "resumen": "SLB's (SLB) Q4 results are likely to land at the low end of the company's guidance on weakness in No",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/slb-apos-q4-results-likely-194037359.html",
-   "fecha": "2026-12-15T19:40+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 4.76
-  },
-  {
-   "empresa": "Nike, Inc.",
-   "isin": "US6541061031",
-   "simbolo": "NKE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Nike Fiscal Second-Quarter Results Could Miss Street Views, Oppenheimer Says",
-   "resumen": "Nike's (NKE) fiscal second-quarter results could fall short of Wall Street's expectations amid ongoi",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-fiscal-second-quarter-results-190028249.html",
-   "fecha": "2026-12-15T19:00+00:00",
-   "tipo": "resultados",
-   "cambio": -2.09,
-   "puntos": 4.73
-  },
-  {
-   "empresa": "HF Sinclair Corporation",
-   "isin": "US4039491000",
-   "simbolo": "DINO",
-   "base": false,
-   "tam": 5,
-   "titulo": "HF Sinclair Punches Above Its Weight on Refining Earnings Per Barrel, RBC Says",
-   "resumen": "HF Sinclair (DINO) is the smallest refiner by footprint in RBC Capital Markets' coverage, but the co",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/energy/articles/hf-sinclair-punches-above-weight-155832019.html",
-   "fecha": "2026-12-15T15:58+00:00",
-   "tipo": "resultados",
-   "cambio": -1.85,
-   "puntos": 4.6
-  },
-  {
-   "empresa": "Ovintiv Inc. (DE)",
-   "isin": "US69047Q1022",
-   "simbolo": "OVV",
-   "base": false,
-   "tam": 5,
-   "titulo": "Goldman starts California Resources at Buy, downgrades Ovintiv",
-   "resumen": "Investing.com -- Goldman Sachs has started coverage of California Resources (NYSE: CRC) with a Buy rating and a 12-month price target of $54, while downgrading Ovintiv to Neutral from Buy in a note Tuesday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-starts-california-resources-buy-132109482.html",
-   "fecha": "2026-12-15T13:21+00:00",
-   "tipo": "rating",
-   "cambio": -4.05,
-   "puntos": 4.49
-  },
-  {
-   "empresa": "McCormick & Company, Incorporated",
-   "isin": "US5797802064",
-   "simbolo": "MKC",
-   "base": false,
-   "tam": 5,
-   "titulo": "Bernstein upgrades 3 food stocks, cuts McCormick as sector splits",
-   "resumen": "Investing.com -- Bernstein told clients in a note on Tuesday that the U.S. packaged food sector will keep dividing into winners and losers, with the firm upgrading Tyson Foods, Lamb Weston and BellRing Brands to Outperform while cutting McCormick to Market-Perform.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-upgrades-3-food-stocks-125159253.html",
-   "fecha": "2026-12-15T12:51+00:00",
-   "tipo": "rating",
-   "cambio": -1.44,
-   "puntos": 4.47
-  },
-  {
-   "empresa": "ASM International N.V.",
-   "isin": "NL0000334118",
-   "simbolo": "ASM.AS",
-   "base": false,
-   "tam": 5,
-   "titulo": "Wall Street split on ASM: UBS downgrades to Neutral, BofA names it a top pick",
-   "resumen": "Investing.com -- UBS downgraded ASM International to Neutral from Buy on Tuesday, while Bank of America reiterated its Buy rating and named the chip equipment maker its top pick in semiconductor capital equipment.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-split-asm-ubs-110505442.html",
-   "fecha": "2026-12-15T11:05+00:00",
-   "tipo": "rating",
-   "cambio": 1.75,
-   "puntos": 4.4
-  },
-  {
-   "empresa": "UBS Group AG",
-   "isin": "CH0244767585",
-   "simbolo": "UBSG.SW",
-   "base": false,
-   "tam": 5,
-   "titulo": "Shipping and Logistics for 2027, Ranked by UBS",
-   "resumen": "Investing.com -- UBS has released its European Logistics and Shipping outlook for 2027, asking whether the sector is close to peak earnings. The bank holds an overall cautious view, noting that while freight conditions remain favorable, valuation levels are near historical peaks for several names.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/shipping-logistics-2027-ranked-ubs-153453371.html",
-   "fecha": "2026-12-15T15:34+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 4.39
+   "url": "https://finance.yahoo.com/technology/ai/articles/cerebras-shares-jump-8-susquehanna-143617499.html",
+   "fecha": "2026-12-16T14:36+00:00",
+   "tipo": "movimiento",
+   "cambio": 9.67,
+   "puntos": 5.43
   }
  ],
  "movimientos": [
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "cambio": 9.86,
-   "dia": "2026-12-15"
-  },
-  {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": 7.23,
-   "dia": "2026-12-16"
-  },
-  {
-   "empresa": "MediaTek Inc.",
-   "isin": "TW0002454006",
-   "simbolo": "2454.TW",
-   "base": false,
-   "cambio": 4.62,
-   "dia": "2026-12-16"
-  },
   {
    "empresa": "Sandisk Corporation",
    "isin": "US80004C2008",
    "simbolo": "SNDK",
    "base": true,
-   "cambio": -4.58,
-   "dia": "2026-12-15"
+   "cambio": 6.19,
+   "dia": "2026-12-16"
   },
   {
    "empresa": "Lam Research Corporation",
    "isin": "US5128073062",
    "simbolo": "0JT5.L",
    "base": false,
-   "cambio": 3.83,
+   "cambio": 5.59,
    "dia": "2026-12-16"
   },
   {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
-   "base": true,
-   "cambio": -3.56,
-   "dia": "2026-12-15"
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "cambio": 5.21,
+   "dia": "2026-12-16"
   },
   {
-   "empresa": "American Express Company",
-   "isin": "US0258161092",
-   "simbolo": "AXP",
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": -4.93,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Advanced Micro Devices, Inc.",
+   "isin": "US0079031078",
+   "simbolo": "AMD",
+   "base": true,
+   "cambio": 4.45,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Dell Technologies Inc.",
+   "isin": "US24703L2025",
+   "simbolo": "DELL",
    "base": false,
-   "cambio": -3.51,
-   "dia": "2026-12-15"
+   "cambio": 4.28,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Texas Instruments Incorporated",
+   "isin": "US8825081040",
+   "simbolo": "TXN",
+   "base": false,
+   "cambio": 3.84,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Applied Materials, Inc.",
+   "isin": "US0382221051",
+   "simbolo": "AMAT",
+   "base": false,
+   "cambio": 3.5,
+   "dia": "2026-12-16"
   },
   {
    "empresa": "ASML Holding N.V.",
    "isin": "NL0010273215",
    "simbolo": "ASML.AS",
    "base": false,
-   "cambio": 3.44,
+   "cambio": 3.37,
    "dia": "2026-12-16"
   },
   {
-   "empresa": "Zoetis Inc.",
-   "isin": "US98978V1035",
-   "simbolo": "ZTS",
-   "base": true,
-   "cambio": -3.41,
-   "dia": "2026-12-15"
-  },
-  {
-   "empresa": "Gilead Sciences, Inc.",
-   "isin": "US3755581036",
-   "simbolo": "GILD",
+   "empresa": "LVMH Moët Hennessy - Louis Vuitton, Societe Europeenne",
+   "isin": "FR0000121014",
+   "simbolo": "MC.PA",
    "base": false,
-   "cambio": -3.25,
-   "dia": "2026-12-15"
-  },
-  {
-   "empresa": "Toyota Motor Corporation",
-   "isin": "JP3633400001",
-   "simbolo": "7203.T",
-   "base": false,
-   "cambio": -3.21,
+   "cambio": -3.19,
    "dia": "2026-12-16"
   },
   {
-   "empresa": "ExxonMobil Holdings Corporation",
-   "isin": "CA30233X1033",
-   "simbolo": "XOM.TO",
+   "empresa": "Arista Networks, Inc.",
+   "isin": "US0404132054",
+   "simbolo": "ANET",
    "base": false,
-   "cambio": -3.18,
-   "dia": "2026-12-15"
+   "cambio": 3.13,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Thermo Fisher Scientific Inc.",
+   "isin": "US8835561023",
+   "simbolo": "TMO",
+   "base": false,
+   "cambio": 3.04,
+   "dia": "2026-12-16"
   }
  ],
  "generales": [
+  {
+   "titulo": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+   "resumen": "Futures are largely in the green this morning. Will it hold? Will we finally see some conviction?",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "fecha": "2026-12-16T14:06+00:00"
+  },
   {
    "titulo": "Can the government, and billions of dollars, make flying safer and more efficient?",
    "resumen": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
@@ -614,13 +621,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
    "fecha": "2026-12-15T20:27+00:00"
-  },
-  {
-   "titulo": "How falling oil prices can take pressure off the Fed and help stocks",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
-   "fecha": "2026-12-15T19:55+00:00"
   }
  ],
  "fuentes": {
