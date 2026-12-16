@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T15:17+00:00",
+ "actualizado": "2026-12-16T12:28+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Nvidia stock hits lowest level since May 2025",
+     "resumen": "Yahoo Finance's Deirdre Bosa reports that Nvidia (NVDA) is reportedly behind the $15.7 billion in vendor financing disclosed by Oracle (ORCL) in its latest earnings, while its stock hits its lowest close since May 2025 and slips to fourth in market cap. ",
+     "fecha": "2026-12-15T21:58:40Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/nvidia-stock-hits-lowest-level-since-may-2025-215840343.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -429,15 +437,7 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Oracle, Tesla, Anthropic, Cloudflare, and More Stocks That Explain Today’s Market",
-     "resumen": "Oracle’s strong second-quarter results boost its shares, as well as other AI stocks including Broadcom, Coherent, Micron, and Sandisk.",
-     "fecha": "2026-12-15T11:54:00Z",
-     "medio": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -629,7 +629,7 @@
    "proximos": [
     {
      "fecha": "2027-01-27T21:00+00:00",
-     "bpa_est": 0.5,
+     "bpa_est": 0.51,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
