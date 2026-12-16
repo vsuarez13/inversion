@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:24+00:00",
+ "actualizado": "2026-12-16T13:27+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -14,8 +14,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-zoetis-may-face-183759259.html",
    "fecha": "2026-12-15T18:37+00:00",
    "tipo": "legal",
-   "cambio": -1.28,
-   "puntos": 11.72
+   "cambio": -3.41,
+   "puntos": 11.21
   },
   {
    "empresa": "DoorDash, Inc.",
@@ -29,23 +29,38 @@
    "url": "https://www.wsj.com/business/doordash-merger-attracts-scrutiny-from-congressional-democrats-5dd085bf?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-15T17:08+00:00",
    "tipo": "operacion",
-   "cambio": 0.02,
-   "puntos": 10.15
+   "cambio": -2.62,
+   "puntos": 9.65
   },
   {
-   "empresa": "Altria Group, Inc.",
-   "isin": "US02209S1033",
-   "simbolo": "MO",
+   "empresa": "Imperial Brands PLC",
+   "isin": "GB0004544929",
+   "simbolo": "IMB.L",
    "base": false,
    "tam": 5,
-   "titulo": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports",
-   "resumen": "Investing.com -- Imperial Brands rejected an initial takeover offer from Altria and Japan Tobacco, with the two companies preparing an improved bid ahead of a December 24 deadline, the Financial Times reported Tuesday.",
+   "titulo": "Japan Tobacco shares fall on report of Imperial Brands rejecting takeover bid",
+   "resumen": "Investing.com-- Japan Tobacco Inc (TYO:2914) shares fell on Wednesday after a report that British cigarette maker Imperial Brands (LON:IMB) had rejected an initial takeover proposal from Japan Tobacco and U.S. tobacco group Altria (NYSE:MO).",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-175729449.html",
-   "fecha": "2026-12-15T17:57+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-fall-report-052410769.html",
+   "fecha": "2026-12-16T05:24+00:00",
    "tipo": "operacion",
-   "cambio": 0.65,
-   "puntos": 9.19
+   "cambio": 1.62,
+   "puntos": 9.16
+  },
+  {
+   "empresa": "Cloudflare, Inc.",
+   "isin": "US18915M1071",
+   "simbolo": "NET",
+   "base": false,
+   "tam": 5,
+   "titulo": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
+   "resumen": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-15T21:27+00:00",
+   "tipo": "resultados",
+   "cambio": 10.27,
+   "puntos": 8.63
   },
   {
    "empresa": "Apollo Global Management, Inc.",
@@ -59,13 +74,28 @@
    "url": "https://www.wsj.com/pro/bankruptcy/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T01:10+00:00",
    "tipo": "legal",
-   "cambio": -3.93,
-   "puntos": 8.49
+   "cambio": -0.53,
+   "puntos": 7.99
   },
   {
-   "empresa": "Imperial Brands PLC",
-   "isin": "GB0004544929",
-   "simbolo": "IMB.L",
+   "empresa": "Altria Group, Inc.",
+   "isin": "US02209S1033",
+   "simbolo": "MO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
+   "resumen": "Shares were trading at near ten-year highs following a report that the Davidoff cigarette maker’s board had rejected an initial takeover offer proposal from Altria Group and Japan Tobacco.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T09:55+00:00",
+   "tipo": "operacion",
+   "cambio": -2.99,
+   "puntos": 7.95
+  },
+  {
+   "empresa": "Japan Tobacco Inc.",
+   "isin": "JP3726800000",
+   "simbolo": "2914.T",
    "base": false,
    "tam": 5,
    "titulo": "Update: Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands",
@@ -74,8 +104,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-altria-japan-tobacco-183419308.html",
    "fecha": "2026-12-15T18:34+00:00",
    "tipo": "operacion",
-   "cambio": 0.71,
-   "puntos": 8.21
+   "cambio": -3.42,
+   "puntos": 7.71
   },
   {
    "empresa": "Merck & Co., Inc.",
@@ -89,8 +119,8 @@
    "url": "https://www.barrons.com/articles/merck-blood-cancer-drug-embibatinib-trial-deaths-3870bdde?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-15T15:56+00:00",
    "tipo": "operacion",
-   "cambio": -0.13,
-   "puntos": 8.2
+   "cambio": -2.19,
+   "puntos": 7.7
   },
   {
    "empresa": "MTN Group Limited",
@@ -105,22 +135,7 @@
    "fecha": "2026-12-14T16:55+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 8.14
-  },
-  {
-   "empresa": "Chipotle Mexican Grill, Inc.",
-   "isin": "US1696561059",
-   "simbolo": "CMG",
-   "base": false,
-   "tam": 5,
-   "titulo": "Chipotle unveils $1.3 billion buyback boost after grill backlash sinks shares",
-   "resumen": "Investing.com -- Chipotle Mexican Grill (NYSE:CMG) disclosed an additional $1.3 billion in share repurchase authority in a filing Tuesday, after a social media backlash over its nonstick cooking surfaces sent the burrito chain’s shares tumbling.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/chipotle-unveils-1-3-billion-143006843.html",
-   "fecha": "2026-12-15T14:30+00:00",
-   "tipo": "dividendo",
-   "cambio": -5.8,
-   "puntos": 8.04
+   "puntos": 7.64
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -134,8 +149,23 @@
    "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html",
    "fecha": "2026-12-15T23:26+00:00",
    "tipo": "resultados",
-   "cambio": -0.55,
-   "puntos": 7.92
+   "cambio": -0.61,
+   "puntos": 7.41
+  },
+  {
+   "empresa": "Caterpillar Inc.",
+   "isin": "US1491231015",
+   "simbolo": "CAT",
+   "base": false,
+   "tam": 6,
+   "titulo": "Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars",
+   "resumen": "Investing.com - U.S. stock index futures pared earlier gains on Wednesday, as investors assessed a tentative recovery in technology shares following a recent selloff driven by concerns over artificial intelligence spending and the prospect of higher interest rates.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html",
+   "fecha": "2026-12-16T12:58+00:00",
+   "tipo": "rating",
+   "cambio": -0.7,
+   "puntos": 6.98
   },
   {
    "empresa": "American Express Company",
@@ -149,23 +179,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/american-express-falls-2-8-200931804.html",
    "fecha": "2026-12-15T20:09+00:00",
    "tipo": "resultados",
-   "cambio": -0.14,
-   "puntos": 6.58
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
-   "resumen": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
-   "fecha": "2026-12-15T14:16+00:00",
-   "tipo": "resultados",
-   "cambio": 1.46,
-   "puntos": 6.53
+   "cambio": -3.51,
+   "puntos": 6.08
   },
   {
    "empresa": "HEICO Corporation",
@@ -179,8 +194,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/heico-stock-drops-despite-fourth-223626133.html",
    "fecha": "2026-12-15T22:36+00:00",
    "tipo": "resultados",
-   "cambio": 0.29,
-   "puntos": 6.38
+   "cambio": -2.05,
+   "puntos": 5.88
   },
   {
    "empresa": "Nordson Corporation",
@@ -194,8 +209,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nordson-fiscal-q4-earnings-snapshot-214925422.html",
    "fecha": "2026-12-15T21:49+00:00",
    "tipo": "resultados",
-   "cambio": -0.45,
-   "puntos": 6.35
+   "cambio": -1.67,
+   "puntos": 5.85
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Samsung Freezes Pay for Executives in Struggling Units",
+   "resumen": "The Korean tech company’s move underscores the struggles of its once-core operations even as its semiconductor business continues to thrive.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/telecom/samsung-freezes-pay-for-executives-in-struggling-units-21afa2c9?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T08:54+00:00",
+   "tipo": "noticia",
+   "cambio": 1.34,
+   "puntos": 5.81
   },
   {
    "empresa": "Nestle S.A.",
@@ -209,8 +239,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html",
    "fecha": "2026-12-15T08:24+00:00",
    "tipo": "rating",
-   "cambio": 0.07,
-   "puntos": 6.29
+   "cambio": -0.87,
+   "puntos": 5.79
   },
   {
    "empresa": "Strategy Inc",
@@ -224,23 +254,53 @@
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/stocks-to-watch-oracle-astrazeneca-strategy-x8UsdGHsFBkcU5BgvwKR?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-15T22:05+00:00",
    "tipo": "resultados",
-   "cambio": -1.85,
-   "puntos": 6.16
+   "cambio": null,
+   "puntos": 5.66
   },
   {
-   "empresa": "Principal Financial Group, Inc.",
-   "isin": "US74251V1026",
-   "simbolo": "PFG",
+   "empresa": "Salesforce, Inc.",
+   "isin": "US79466L3024",
+   "simbolo": "CRM",
    "base": false,
    "tam": 5,
-   "titulo": "Principal Financial Back Online After 12-Day Outage",
-   "resumen": "Principal Financial said its systems are back online, after a nearly two-week outage that left many customers locked out of their retirement savings accounts.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-15-2026/card/principal-financial-back-online-after-12-day-outage-INShZnTkr5rETralx04s?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-15T15:23+00:00",
+   "titulo": "Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software",
+   "resumen": "KeyBanc downgrades Salesforce as more businesses look to cut spending on traditional software.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/salesforce-stock-sell-ai-software-55c5694e?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-16T13:11+00:00",
+   "tipo": "rating",
+   "cambio": -2.07,
+   "puntos": 5.49
+  },
+  {
+   "empresa": "PepsiCo, Inc.",
+   "isin": "US7134481081",
+   "simbolo": "PEP",
+   "base": false,
+   "tam": 5,
+   "titulo": "Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo",
+   "resumen": "Investing.com -- Piper Sandler has reshuffled its consumer staples ratings, upgrading Procter & Gamble (NYSE: PG) to Overweight while downgrading Hershey (NYSE: HSY) and PepsiCo (NASDAQ: PEP) to Neutral.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/piper-sandler-shakes-staples-coverage-130244338.html",
+   "fecha": "2026-12-16T13:02+00:00",
+   "tipo": "rating",
+   "cambio": -1.04,
+   "puntos": 5.48
+  },
+  {
+   "empresa": "Praxis Precision Medicines, Inc.",
+   "isin": "US74006W2070",
+   "simbolo": "PRAX",
+   "base": false,
+   "tam": 5,
+   "titulo": "Praxis shares slide 14% after FDA rejects epilepsy drug application",
+   "resumen": "Investing.com -- Praxis Precision Medicines (NASDAQ: PRAX) shares fell 14% after the FDA rejected the company’s application for epilepsy drug relutrigine, raising uncertainty over the treatment’s regulatory path.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/healthcare/articles/praxis-shares-slide-14-fda-124847075.html",
+   "fecha": "2026-12-16T12:48+00:00",
    "tipo": "movimiento",
-   "cambio": 5.0,
-   "puntos": 6.08
+   "cambio": 7.04,
+   "puntos": 5.47
   },
   {
    "empresa": "LyondellBasell Industries NV",
@@ -254,8 +314,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/lyondellbasell-lyb-valuation-cycle-trough-122513402.html",
    "fecha": "2026-12-15T12:25+00:00",
    "tipo": "dividendo",
-   "cambio": -1.01,
-   "puntos": 5.96
+   "cambio": 0.67,
+   "puntos": 5.46
+  },
+  {
+   "empresa": "Jabil Inc.",
+   "isin": "US4663131039",
+   "simbolo": "JBL",
+   "base": false,
+   "tam": 5,
+   "titulo": "Jabil stock surges on strong Q1 beat, raised outlook",
+   "resumen": "Investing.com -- Jabil Inc. (NYSE: JBL) shares surged 8.8% premarket on Wednesday after the electronics manufacturing company reported first quarter fiscal 2027 results that topped analyst estimates on both revenue and earnings, and raised its full-year outlook.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jabil-stock-surges-strong-q1-130856239.html",
+   "fecha": "2026-12-16T13:08+00:00",
+   "tipo": "resultados",
+   "cambio": 1.75,
+   "puntos": 5.29
   },
   {
    "empresa": "Walt Disney Company",
@@ -269,8 +344,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-securities-adjusts-price-target-170313882.html",
    "fecha": "2026-12-15T17:03+00:00",
    "tipo": "rating",
-   "cambio": 0.39,
-   "puntos": 5.65
+   "cambio": -1.88,
+   "puntos": 5.15
   },
   {
    "empresa": "Slb N.V.",
@@ -285,7 +360,7 @@
    "fecha": "2026-12-15T19:40+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 5.26
+   "puntos": 4.76
   },
   {
    "empresa": "Nike, Inc.",
@@ -299,53 +374,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nike-fiscal-second-quarter-results-190028249.html",
    "fecha": "2026-12-15T19:00+00:00",
    "tipo": "resultados",
-   "cambio": 1.05,
-   "puntos": 5.23
-  },
-  {
-   "empresa": "Alibaba Group Holding Limited",
-   "isin": "KYG017191142",
-   "simbolo": "9988.HK",
-   "base": false,
-   "tam": 6,
-   "titulo": "Alibaba Executive's Firm Was a Client of Alleged Nvidia Smuggler",
-   "resumen": "A Shanghai firm controlled by an Alibaba Group Holding Ltd. executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei \"Sam\" Shao, central figures of investigations into diversion of Nvidia Corp. chips to China.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-executive-firm-client-alleged-063600520.html",
-   "fecha": "2026-12-15T06:36+00:00",
-   "tipo": "noticia",
    "cambio": -2.09,
-   "puntos": 5.21
-  },
-  {
-   "empresa": "Stellantis N.V.",
-   "isin": "NL00150001Q9",
-   "simbolo": "8TI.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Stellantis to pause production at 9 North American assembly plants to cut inventory",
-   "resumen": "Automaker Stellantis plans to temporarily pause production at nine North American assembly locations starting next month to reduce inventory and cut costs, the company said this week.“We are taking deliberate steps to align North American production with market conditions and reduce inventories, which will help improve efficiency, manage costs, str",
-   "medio": "Associated Press",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-pause-production-9-north-164524618.html",
-   "fecha": "2026-12-15T16:45+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.78,
-   "puntos": 5.14
-  },
-  {
-   "empresa": "Cloudflare, Inc.",
-   "isin": "US18915M1071",
-   "simbolo": "NET",
-   "base": false,
-   "tam": 5,
-   "titulo": "Oracle, Nvidia, Anthropic, Cloudflare, Pfizer, Grail, and More Stocks That Explain Today’s Market",
-   "resumen": "Oracle rises after posting strong fiscal second-quarter earnings. It is lifting other AI stocks.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-15T21:27+00:00",
-   "tipo": "resultados",
-   "cambio": 0.68,
-   "puntos": 5.13
+   "puntos": 4.73
   },
   {
    "empresa": "HF Sinclair Corporation",
@@ -359,8 +389,8 @@
    "url": "https://finance.yahoo.com/energy/articles/hf-sinclair-punches-above-weight-155832019.html",
    "fecha": "2026-12-15T15:58+00:00",
    "tipo": "resultados",
-   "cambio": -0.43,
-   "puntos": 5.11
+   "cambio": -1.85,
+   "puntos": 4.6
   },
   {
    "empresa": "Ovintiv Inc. (DE)",
@@ -374,8 +404,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-starts-california-resources-buy-132109482.html",
    "fecha": "2026-12-15T13:21+00:00",
    "tipo": "rating",
-   "cambio": -1.62,
-   "puntos": 5.0
+   "cambio": -4.05,
+   "puntos": 4.49
   },
   {
    "empresa": "McCormick & Company, Incorporated",
@@ -389,8 +419,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-upgrades-3-food-stocks-125159253.html",
    "fecha": "2026-12-15T12:51+00:00",
    "tipo": "rating",
-   "cambio": 0.52,
-   "puntos": 4.98
+   "cambio": -1.44,
+   "puntos": 4.47
   },
   {
    "empresa": "ASM International N.V.",
@@ -404,23 +434,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-split-asm-ubs-110505442.html",
    "fecha": "2026-12-15T11:05+00:00",
    "tipo": "rating",
-   "cambio": 0.39,
-   "puntos": 4.9
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Zscaler CEO Chaudhry on Crowdstrike Deal",
-   "resumen": "Zscaler CEO Jay Chaudhry says the company has been helping customers find and fix vulnerabilities exposed by powerful AI tools, while using zero-trust security to protect them. He described the agreement to combine Zscaler with CrowdStrike as a way to bring together complementary cybersecurity platforms: attackers exploit gaps between products, he ",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html",
-   "fecha": "2026-12-14T22:43+00:00",
-   "tipo": "noticia",
-   "cambio": -1.75,
-   "puntos": 4.89
+   "cambio": 1.75,
+   "puntos": 4.4
   },
   {
    "empresa": "UBS Group AG",
@@ -434,105 +449,98 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/shipping-logistics-2027-ranked-ubs-153453371.html",
    "fecha": "2026-12-15T15:34+00:00",
    "tipo": "resultados",
-   "cambio": -0.86,
-   "puntos": 4.89
-  },
-  {
-   "empresa": "adidas AG",
-   "isin": "DE000A1EWWW0",
-   "simbolo": "ADS.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Adidas vs Puma: fundamentals, valuation, and brand momentum compared",
-   "resumen": "Investing.com -- Adidas AG (ADSGn) is the stronger fundamental choice today. It combines positive earnings, stronger margins, and improving revenue. Puma SE (PUMG) offers more recovery potential, but its earnings are still negative.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/adidas-vs-puma-fundamentals-valuation-133744843.html",
-   "fecha": "2026-12-15T13:37+00:00",
-   "tipo": "resultados",
-   "cambio": -0.88,
-   "puntos": 4.81
+   "cambio": null,
+   "puntos": 4.39
   }
  ],
  "movimientos": [
   {
-   "empresa": "Intel Corporation",
-   "isin": "US4581401001",
-   "simbolo": "INTC",
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
    "base": false,
-   "cambio": -5.11,
-   "dia": "2026-12-14"
+   "cambio": 9.86,
+   "dia": "2026-12-15"
   },
   {
-   "empresa": "Texas Instruments Incorporated",
-   "isin": "US8825081040",
-   "simbolo": "TXN",
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
    "base": false,
-   "cambio": -5.08,
-   "dia": "2026-12-14"
+   "cambio": 7.23,
+   "dia": "2026-12-16"
   },
   {
-   "empresa": "Shell plc",
-   "isin": "US7802593050",
-   "simbolo": "L3H.F",
+   "empresa": "MediaTek Inc.",
+   "isin": "TW0002454006",
+   "simbolo": "2454.TW",
    "base": false,
-   "cambio": -5.0,
-   "dia": "2026-12-14"
+   "cambio": 4.62,
+   "dia": "2026-12-16"
   },
   {
-   "empresa": "Meta Platforms, Inc.",
-   "isin": "US30303M1027",
-   "simbolo": "META",
-   "base": false,
-   "cambio": -4.1,
-   "dia": "2026-12-14"
+   "empresa": "Sandisk Corporation",
+   "isin": "US80004C2008",
+   "simbolo": "SNDK",
+   "base": true,
+   "cambio": -4.58,
+   "dia": "2026-12-15"
   },
   {
-   "empresa": "Applied Materials, Inc.",
-   "isin": "US0382221051",
-   "simbolo": "AMAT",
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
    "base": false,
-   "cambio": -4.07,
-   "dia": "2026-12-14"
+   "cambio": 3.83,
+   "dia": "2026-12-16"
   },
   {
-   "empresa": "Netflix, Inc.",
-   "isin": "US64110L1061",
-   "simbolo": "NFLX",
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
+   "base": true,
+   "cambio": -3.56,
+   "dia": "2026-12-15"
+  },
+  {
+   "empresa": "American Express Company",
+   "isin": "US0258161092",
+   "simbolo": "AXP",
    "base": false,
-   "cambio": -4.01,
-   "dia": "2026-12-14"
+   "cambio": -3.51,
+   "dia": "2026-12-15"
+  },
+  {
+   "empresa": "ASML Holding N.V.",
+   "isin": "NL0010273215",
+   "simbolo": "ASML.AS",
+   "base": false,
+   "cambio": 3.44,
+   "dia": "2026-12-16"
+  },
+  {
+   "empresa": "Zoetis Inc.",
+   "isin": "US98978V1035",
+   "simbolo": "ZTS",
+   "base": true,
+   "cambio": -3.41,
+   "dia": "2026-12-15"
   },
   {
    "empresa": "Gilead Sciences, Inc.",
    "isin": "US3755581036",
    "simbolo": "GILD",
    "base": false,
-   "cambio": -3.98,
-   "dia": "2026-12-14"
+   "cambio": -3.25,
+   "dia": "2026-12-15"
   },
   {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
-   "cambio": 3.84,
-   "dia": "2026-12-14"
-  },
-  {
-   "empresa": "Clínica Baviera, S.A.",
-   "isin": "ES0119037010",
-   "simbolo": "CBAV.MC",
-   "base": true,
-   "cambio": -3.64,
-   "dia": "2026-12-14"
-  },
-  {
-   "empresa": "Victorias Secret & Co.",
-   "isin": "US9264001028",
-   "simbolo": "VSXY",
-   "base": true,
-   "cambio": 3.56,
-   "dia": "2026-12-14"
+   "empresa": "Toyota Motor Corporation",
+   "isin": "JP3633400001",
+   "simbolo": "7203.T",
+   "base": false,
+   "cambio": -3.21,
+   "dia": "2026-12-16"
   },
   {
    "empresa": "ExxonMobil Holdings Corporation",
@@ -541,23 +549,57 @@
    "base": false,
    "cambio": -3.18,
    "dia": "2026-12-15"
-  },
-  {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
-   "base": true,
-   "cambio": -3.07,
-   "dia": "2026-12-14"
   }
  ],
  "generales": [
+  {
+   "titulo": "Can the government, and billions of dollars, make flying safer and more efficient?",
+   "resumen": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+   "fecha": "2026-12-16T12:00+00:00"
+  },
+  {
+   "titulo": "The mortgage market is 'frozen,' says MBA economist",
+   "resumen": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
+   "fecha": "2026-12-16T12:00+00:00"
+  },
+  {
+   "titulo": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts",
+   "resumen": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
+   "fecha": "2026-12-16T11:04+00:00"
+  },
+  {
+   "titulo": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+   "resumen": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+   "fecha": "2026-12-16T10:46+00:00"
+  },
+  {
+   "titulo": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+   "resumen": "Wall Street is limping toward the end of 2026 as inflation, interest rate and AI worries weigh on stocks.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/16/stock-markets-outperform-wall-street-dow-nasdaq.html",
+   "fecha": "2026-12-16T10:12+00:00"
+  },
   {
    "titulo": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April",
    "resumen": "COMMENTARY: Trading Day: S&P 500 posts lowest close since April  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5",
-   "fecha": "2026-12-15T22:20+00:00"
+   "fecha": "2026-12-16T08:42+00:00"
+  },
+  {
+   "titulo": "Japan's November oil import price in yen hits record as Iran war drags on",
+   "resumen": "Japan's November oil import price in yen hits record as Iran war drags on  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
+   "fecha": "2026-12-16T04:30+00:00"
   },
   {
    "titulo": "Iraq PM escalates crackdown on powerful Iran-backed militia",
@@ -579,48 +621,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
    "fecha": "2026-12-15T19:55+00:00"
-  },
-  {
-   "titulo": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
-   "resumen": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-   "fecha": "2026-12-15T19:19+00:00"
-  },
-  {
-   "titulo": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries",
-   "resumen": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUlONURYTzhPZUtGcnVQb1JyRTlHeVlmN2VXbDRrMGNpMWUzenVmNUJiN3E2TEFZRzNMb0JaWmx3dGItYXFOWnFLLWxxQ0VPdnVLV2REczZWRU9VSEtkU1BHMkRBUDZyVHo2TTJ1NjFXUGZoZW01WUVra2QwQzd3YVQ1NlJrWEk5MVZySXdFOVpyUUxicFlZZFZhZktnR0JUM3dGNEY2blpOTlN5Q2pSamI4MXE4bVhXdW1LMHN0NktTSzItYm5QUVpSMWY?oc=5",
-   "fecha": "2026-12-15T17:29+00:00"
-  },
-  {
-   "titulo": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
-   "fecha": "2026-12-15T16:49+00:00"
-  },
-  {
-   "titulo": "Drone hits tanker near Iraq's Basra oil port, officials say",
-   "resumen": "Drone hits tanker near Iraq's Basra oil port, officials say  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
-   "fecha": "2026-12-15T16:47+00:00"
-  },
-  {
-   "titulo": "We're buying more of a newer position as the market enters oversold territory",
-   "resumen": "Our discipline dictates that when the S&P Oscillator breaches the minus-4% threshold, we look for some buy opportunities.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
-   "fecha": "2026-12-15T14:27+00:00"
-  },
-  {
-   "titulo": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-   "resumen": "The market is coming to its senses on Oracle's strong quarter.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "fecha": "2026-12-15T13:51+00:00"
   }
  ],
  "fuentes": {
