@@ -1,11 +1,79 @@
 {
- "fecha": "2026-12-15T08:06+01:00",
- "titular": "Oracle no calma las dudas sobre la IA: caen Nvidia y los chips, Wall Street y Asia retroceden y un miembro de la Fed pide más subidas de tipos",
+ "fecha": "2026-12-16T07:58+01:00",
+ "titular": "Las bolsas caen por las dudas sobre la IA y el miedo a más subidas de tipos, en la semana en que el BCE, el Banco de Inglaterra y el Banco de Japón deciden; Nvidia sigue en mínimos y Zoetis, en el punto de mira de Bruselas",
  "claves": [
   {
-   "titulo": "Los resultados de Oracle no calman las dudas sobre la IA y Asia cae a mínimos de tres semanas",
-   "texto": "Según Reuters, las bolsas asiáticas bajaron este martes porque las cuentas de Oracle no despejaron el miedo a que el auge de la inteligencia artificial no sea sostenible; esas dudas ya habían tumbado a Nvidia y a Wall Street. Según los datos de precios de esta web, el S&P 500 cerró el lunes con una caída de alrededor del 1,2%, el Nasdaq 100 del 1,4%, el Nikkei bajaba un 0,6% y el Hang Seng un 0,4%. Si tienes un fondo indexado global, una parte importante de tu dinero está en estas grandes tecnológicas de EE. UU., así que te afecta directamente. (Hoy no hemos podido abrir las noticias completas: solo usamos el titular y el resumen.)",
+   "titulo": "Wall Street cierra en mínimos desde abril y Europa también cae",
+   "texto": "El S&P 500 bajó un 1,3% el martes y marcó su cierre más bajo desde abril; el Nasdaq 100 cedió un 0,9%. Pesaron las dudas sobre si el auge de la inteligencia artificial es sostenible y unos datos de inflación que refuerzan la idea de que la Reserva Federal (Fed, el banco central de EE. UU.) volverá a subir tipos en enero. En Europa, el Euro Stoxx 50 cayó un 1,1%, el DAX un 0,85% y el Ibex 35 un 0,7%; para una cartera indexada global, es una semana de números rojos.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5"
+    },
+    {
+     "nombre": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+    },
+    {
+     "nombre": "IC Markets",
+     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "El BCE, el Banco de Inglaterra y el Banco de Japón, a punto de subir tipos",
+   "texto": "Según Bloomberg, se espera que los tres bancos centrales suban los tipos de interés esta semana, y la Fed podría hacerlo en enero tras las subidas de septiembre y diciembre. Subir tipos encarece el crédito para frenar la inflación, pero suele presionar a la bolsa y a los bonos ya emitidos. La rentabilidad del bono a 10 años de EE. UU. sube al 4,85%.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+    },
+    {
+     "nombre": "IC Markets",
+     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Asia toca mínimos de ocho meses y luego rebota",
+   "texto": "El índice MSCI Asia Pacífico llegó a caer casi un 2% hasta mínimos de ocho meses, pero borró las pérdidas; Bloomberg cita informaciones de que el fondo de estabilización de Taiwán compró acciones de TSMC (el fondo no lo confirmó). Los futuros de Wall Street apuntaban a subidas en la sesión asiática, aunque otra fuente más temprana los daba a la baja, así que la apertura es incierta. Hoy se publican las ventas minoristas de EE. UU. de noviembre.",
    "empresas": [
+    {
+     "nombre": "Taiwan Semiconductor Manufacturing (TSMC)"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+    },
+    {
+     "nombre": "IC Markets",
+     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Nvidia, a la mitad de su máximo; Oracle anima a parte de los chips",
+   "texto": "Nvidia ha marcado mínimos del año y cotiza alrededor de un 50% por debajo de su máximo histórico, en medio del escrutinio sobre su consejero delegado Jensen Huang tras un reportaje del New York Times, según Bloomberg; en la sesión nocturna rebotaba un 1,5%. Los buenos resultados de Oracle impulsaron a otros valores ligados a la IA: Barron's cita a Micron y Sandisk, y Bloomberg indica que AMD subió más de un 3%. Para ti afecta directamente a Nvidia, AMD y Sandisk, y también a tus fondos de EE. UU., donde Nvidia pesa mucho. Nvidia pagará su dividendo trimestral el 23 de diciembre.",
+   "empresas": [
+    {
+     "nombre": "NVIDIA Corporation",
+     "isin": "US67066G1040"
+    },
+    {
+     "nombre": "Advanced Micro Devices, Inc.",
+     "isin": "US0079031078"
+    },
+    {
+     "nombre": "Sandisk Corporation",
+     "isin": "US80004C2008"
+    },
     {
      "nombre": "Oracle Corporation",
      "isin": "US68389X1054"
@@ -13,106 +81,44 @@
    ],
    "fuentes": [
     {
-     "nombre": "Reuters (vía Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-near-3-week-020207579.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Nvidia cae un 3% y arrastra a todo el sector de chips",
-   "texto": "Nvidia bajó un 3,07% el lunes. Evercore (un banco de inversión) rebajó su precio objetivo, es decir, el precio al que cree que debería cotizar la acción, por los problemas de financiación de los «neoclouds», empresas que alquilan capacidad de cálculo para IA y que son grandes clientes de Nvidia. Además, la china DeepSeek ha lanzado una nueva versión de su modelo de IA entrenada con chips de Nvidia y de Huawei (The Wall Street Journal). También cayeron con fuerza Intel (−5,1%), Texas Instruments (−5,1%) y Applied Materials (−4,1%). Tienes Nvidia en tu base, y también AMD y un ETF de computación cuántica, ambos ligados a los semiconductores. (Solo titular y resumen; noticia completa no verificada.)",
-   "empresas": [
-    {
-     "nombre": "NVIDIA Corporation",
-     "isin": "US67066G1040"
+     "nombre": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
     },
     {
-     "nombre": "Intel Corporation",
-     "isin": "US4581401001"
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo"
     },
-    {
-     "nombre": "Texas Instruments Incorporated",
-     "isin": "US8825081040"
-    },
-    {
-     "nombre": "Applied Materials, Inc.",
-     "isin": "US0382221051"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html"
-    },
-    {
-     "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Un miembro de la Fed pide más subidas de tipos",
-   "texto": "Alberto Musalem, presidente de la Reserva Federal de San Luis, dijo a CNBC que los tipos de interés tienen que subir y que ve «unas cuantas» subidas más para controlar la inflación. Según Reuters, el oro bajó por la fortaleza del dólar y porque los precios de la energía más altos alimentan las apuestas por una Fed más dura («hawkish», es decir, partidaria de subir tipos). Unos tipos más altos encarecen el crédito y suelen pesar sobre la bolsa, sobre todo sobre las empresas de crecimiento como las tecnológicas. (Solo titular y resumen; noticia completa no verificada.)",
-   "empresas": [],
-   "fuentes": [
     {
      "nombre": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+     "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html"
     },
     {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Caídas del servicio en Microsoft y Meta",
-   "texto": "Según The Wall Street Journal, Microsoft y Meta sufrieron caídas de sus servicios durante la noche y cerraron el lunes con bajadas del 2,7% y del 4%. Además, el regulador de la competencia británico (CMA) obliga a Meta a dejar que agentes de IA de la competencia funcionen en WhatsApp mientras dura su investigación. Tienes Microsoft en tu base: el titular no aclara qué servicios fallaron ni durante cuánto tiempo. (Solo titular y resumen; noticia completa no verificada.)",
-   "empresas": [
-    {
-     "nombre": "Microsoft Corporation",
-     "isin": "US5949181045"
-    },
-    {
-     "nombre": "Meta Platforms, Inc.",
-     "isin": "US30303M1027"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "The Wall Street Journal",
-     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-14-2026/card/stocks-to-watch-astrazeneca-anthropic-trump-media-1SKwTnD3TpFxFVZfGSpW?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-     "nombre": "MT Newswires (vía Yahoo Finance)",
-     "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-must-keep-whatsapp-223951911.html"
+     "nombre": "IC Markets",
+     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Tesla pierde la prima por la fusión con SpaceX que no fue",
-   "texto": "Una semana después de que Tesla y SpaceX cancelaran sus conversaciones de fusión, Tesla ya ha perdido lo que había subido por ese motivo (la «prima» de la fusión) y SpaceX ha recuperado casi todo lo que había caído; las dos cotizan por debajo de su punto de partida, según Yahoo Finance. Aun así, Tesla, que está en tu base, rebotó un 3,84% el lunes según los datos de precios de esta web. (Solo titular y resumen; noticia completa no verificada.)",
+   "titulo": "Zoetis podría enfrentarse a cargos de competencia en la UE",
+   "texto": "Según rumores de mercado recogidos por MT Newswires, la Comisión Europea podría acusar a Zoetis de prácticas contra la competencia (antimonopolio) relacionadas con un medicamento rival para el dolor en perros. No hemos podido abrir la noticia, así que no hay más detalles verificados (qué fármaco, ni posible multa). La acción cayó un 1,3%; para ti, como accionista, es un riesgo legal a vigilar, no un hecho consumado.",
    "empresas": [
     {
-     "nombre": "Tesla, Inc.",
-     "isin": "US88160R1014"
+     "nombre": "Zoetis Inc.",
+     "isin": "US98978V1035"
     }
    ],
    "fuentes": [
     {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html"
+     "nombre": "MT Newswires (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-zoetis-may-face-183759259.html"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "El petróleo, cerca de mínimos de cuatro meses",
-   "texto": "Según Reuters, el crudo se mantiene cerca de sus mínimos de cuatro meses porque se espera que haya más oferta que demanda (un «exceso de oferta»), a pesar de que Arabia Saudí recortó con fuerza su producción en noviembre. Trump dijo además que EE. UU. trabaja en un acuerdo para vender petróleo a China. Un petróleo barato perjudica a las petroleras como TotalEnergies, que está en tu base y cayó un 4,56% el viernes 11 de diciembre. Los titulares no dan cifras de precio. (Solo titular y resumen; noticia completa no verificada.)",
+   "titulo": "El petróleo, en mínimos de cuatro meses",
+   "texto": "Reuters informó de que el crudo cayó a mínimos de cuatro meses porque los temores sobre la demanda pesan más que las amenazas al transporte marítimo en Oriente Medio. Esta mañana repunta algo: el Brent ronda los 84 dólares. Un petróleo más barato ayuda a contener la inflación, pero resta ingresos a las petroleras como TotalEnergies, que está en tu base.",
    "empresas": [
     {
      "nombre": "TotalEnergies",
@@ -122,68 +128,100 @@
    "fuentes": [
     {
      "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFlmTG1pZkViOENRS1BubGd1S1d2RkRFNm5sbFdYRTdhSVI1Q0RwbHJ1SkZVUGJ4T1luZnFVbkdoWUMtdXdIR3kxbndIM1dPMjd3MjFQOFR2LXpBUFRMekFqckxGNUNydGZtRkFrVW1DNHplbHJvOHZGU2VWREtwZDBzY2ZQT2pSdnBmY3JUTWcwQThIZTE4Z0l1WXAyWnBDMkRlZzlrZ3A?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5"
     },
     {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5"
-    },
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "CrowdStrike y Zscaler acuerdan unirse",
-   "texto": "El consejero delegado de Zscaler, Jay Chaudhry, explicó en Bloomberg el acuerdo para combinar Zscaler con CrowdStrike, dos de las mayores empresas de ciberseguridad: dice que sus plataformas se complementan porque los atacantes aprovechan los huecos entre productos de distintos proveedores. Es una de las grandes operaciones del sector tecnológico; el resumen no da el importe ni las condiciones de la operación. (Solo titular y resumen; noticia completa no verificada.)",
-   "empresas": [
-    {
-     "nombre": "CrowdStrike Holdings, Inc. Class A",
-     "isin": "US22788C1053"
-    },
-    {
-     "nombre": "Zscaler"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg (vía Yahoo Finance)",
-     "url": "https://finance.yahoo.com/video/zscaler-ceo-chaudhry-crowdstrike-deal-224343945.html"
+     "nombre": "Bloomberg vía swissinfo",
+     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Arabia Saudí, a un paso de comprar 48 cazas F-35 a Lockheed Martin",
-   "texto": "Según Bloomberg, citado por Investing.com, Arabia Saudí y EE. UU. han alcanzado un acuerdo que abre la puerta a que el reino compre hasta 48 cazas F-35 en un paquete de defensa valorado en hasta 24.300 millones de dólares. Es otra muestra de que el gasto en defensa sigue creciendo en el mundo, un tema que mueve a todo el sector (en tu base tienes empresas ligadas a la defensa, como Indra, aunque esta noticia no les afecta directamente). (Solo titular y resumen; noticia completa no verificada.)",
+   "titulo": "Imperial Brands rechaza la oferta de Altria y Japan Tobacco",
+   "texto": "La tabaquera británica Imperial Brands rechazó una primera oferta de compra conjunta de Altria y Japan Tobacco, según el Financial Times; los dos compradores preparan una oferta mejorada antes del plazo del 24 de diciembre. Sería una de las grandes operaciones del sector en Europa.",
    "empresas": [
     {
-     "nombre": "Lockheed Martin Corporation",
-     "isin": "US5398301094"
+     "nombre": "Imperial Brands PLC",
+     "isin": "GB0004544929"
+    },
+    {
+     "nombre": "Altria Group, Inc.",
+     "isin": "US02209S1033"
+    },
+    {
+     "nombre": "Japan Tobacco"
     }
    ],
    "fuentes": [
     {
-     "nombre": "Investing.com",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/saudi-arabia-takes-final-step-172543959.html"
+     "nombre": "Investing.com (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-175729449.html"
+    },
+    {
+     "nombre": "MT Newswires (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-altria-japan-tobacco-183419308.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Victoria's Secret sube un 3,6% sin una noticia clara",
-   "texto": "Victoria's Secret, que está en tu base, subió un 3,56% el lunes según los datos de precios de esta web. No hemos encontrado ninguna noticia entre las fuentes revisadas que explique el movimiento, así que puede deberse a la evolución general del mercado o del sector del comercio minorista.",
+   "titulo": "Stellantis parará nueve fábricas en Norteamérica",
+   "texto": "Stellantis (Peugeot, Fiat, Jeep) detendrá temporalmente la producción en nueve plantas de Norteamérica a partir del mes que viene para reducir inventario (coches fabricados sin vender) y recortar costes. Es una señal de que la demanda de coches en EE. UU. se ha enfriado; en los datos de la web la acción aparece con una caída cercana al 6%.",
    "empresas": [
     {
-     "nombre": "Victorias Secret & Co.",
-     "isin": "US9264001028"
+     "nombre": "Stellantis N.V.",
+     "isin": "NL00150001Q9"
     }
    ],
-   "fuentes": [],
-   "tuyo": true
+   "fuentes": [
+    {
+     "nombre": "Associated Press (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-pause-production-9-north-164524618.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Golpe para Merck: tres muertes en un ensayo clave",
+   "texto": "Los investigadores comunicaron tres fallecimientos entre 128 pacientes en un ensayo de embibatinib, un fármaco contra un cáncer de la sangre que es la pieza central de la compra de Terns Pharmaceuticals por 6.700 millones de dólares. Pone en duda el valor de esa adquisición; la acción apenas se movió (-0,1%).",
+   "empresas": [
+    {
+     "nombre": "Merck & Co., Inc.",
+     "isin": "US58933Y1055"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Barron's",
+     "url": "https://www.barrons.com/articles/merck-blood-cancer-drug-embibatinib-trial-deaths-3870bdde?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Deutsche Bank reordena el consumo básico europeo",
+   "texto": "Deutsche Bank sube la recomendación de Nestlé a «comprar» (precio objetivo de 93 francos, desde 82) y la de L'Oréal a «mantener» (415 euros, desde 360), y rebaja la de Danone. El consumo básico (alimentación, higiene) es un sector defensivo, que suele aguantar mejor cuando la bolsa cae. Son opiniones de un analista, no garantías.",
+   "empresas": [
+    {
+     "nombre": "Nestlé S.A.",
+     "isin": "CH0038863350"
+    },
+    {
+     "nombre": "L'Oréal"
+    },
+    {
+     "nombre": "Danone"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investing.com (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html"
+    }
+   ],
+   "tuyo": false
   }
  ],
- "proximos": "Esta semana presentan resultados en EE. UU. General Mills (hoy, 15 de diciembre), Nike y Lennar (16), Micron, Accenture, Cintas y Paychex (17) y Carnival y Darden (18); Micron es la más seguida por su relación con la IA. Las fechas son las del calendario de la web; en General Mills, Nike y Paychex las fuentes no coinciden, así que tómalas como estimadas. De tu base no hay resultados, pero Sagicor paga dividendo el 16 de diciembre y Nueva Expresión Textil celebra el 22 una junta extraordinaria para emitir obligaciones convertibles (bonos que pueden transformarse en acciones)."
+ "proximos": "Hoy publican Jabil (antes de la apertura), Lennar y Nike (tras el cierre; las fuentes no coinciden en la fecha de Nike); el jueves 17, Micron (clave para los chips y la IA), Accenture, Cintas, FactSet y Paychex, y el viernes 18, Carnival y Darden. Ninguna empresa de tu base presenta resultados estos días: hoy Sagicor paga su dividendo, Nextil celebra junta extraordinaria el 22 y Nvidia paga dividendo el 23 de diciembre."
 }
