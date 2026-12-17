@@ -1,227 +1,243 @@
 {
- "fecha": "2026-12-16T07:58+01:00",
- "titular": "Las bolsas caen por las dudas sobre la IA y el miedo a más subidas de tipos, en la semana en que el BCE, el Banco de Inglaterra y el Banco de Japón deciden; Nvidia sigue en mínimos y Zoetis, en el punto de mira de Bruselas",
- "claves": [
-  {
-   "titulo": "Wall Street cierra en mínimos desde abril y Europa también cae",
-   "texto": "El S&P 500 bajó un 1,3% el martes y marcó su cierre más bajo desde abril; el Nasdaq 100 cedió un 0,9%. Pesaron las dudas sobre si el auge de la inteligencia artificial es sostenible y unos datos de inflación que refuerzan la idea de que la Reserva Federal (Fed, el banco central de EE. UU.) volverá a subir tipos en enero. En Europa, el Euro Stoxx 50 cayó un 1,1%, el DAX un 0,85% y el Ibex 35 un 0,7%; para una cartera indexada global, es una semana de números rojos.",
-   "empresas": [],
-   "fuentes": [
+  "fecha": "2026-12-17T08:05:00+01:00",
+  "titular": "Día de bancos centrales: el BCE decide hoy (se espera una subida), el petróleo se dispara por ataques a petroleros y los chips de tu cartera rebotan con fuerza mientras Europa cae.",
+  "claves": [
     {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX09PUVhLMVZhUjgtdk1ldDdFSVQ4cU9BMU9PbVFtcjJaQjVIT1JWaHNPNUZuLWlSRlhSSUpJR0ZtSkdFSHVwMmltUEhKc250b0tOTFdmMmpmN05VdEpmNlpXZWFuSF9XLWUtU3hGanhRY2lHVWUwN21zbUVxTFlKMHdoYnJmMnpuUjh1Y08xY25jS3RJLU9EMUxxZmd4dnhRUV9fQUVn?oc=5"
+      "titulo": "El BCE decide hoy sus tipos de interés y el Banco de Inglaterra también se reúne",
+      "texto": "Este jueves 17 de diciembre el Banco Central Europeo anuncia su decisión sobre los tipos de interés (el precio oficial del dinero, que influye en el euríbor, las hipotecas y la rentabilidad de los depósitos). Según titulares de la prensa española, los analistas esperan una subida al 2,75 %, que sería la tercera del año; Reuters apunta a que el Banco de Inglaterra también subiría pese a señales de frenazo. Son previsiones, no decisiones: no hemos podido abrir los artículos y el dato no está verificado. Subidas de tipos suelen pesar sobre las bolsas y sobre los bonos ya emitidos, así que conviene seguir el anuncio de la tarde.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "El Debate",
+          "url": "https://www.eldebate.com/economia/20261217/bce-prepara-tercera-subida-tipos-ano-podria-encarecer-hipotecas-1000-euros_492492.html"
+        },
+        {
+          "nombre": "Moncloa.com",
+          "url": "https://www.moncloa.com/2026/12/13/bce-tipos-interes-subida-diciembre-3486253/"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Bloomberg vía swissinfo",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+      "titulo": "Ataques a petroleros en Oriente Medio disparan el crudo",
+      "texto": "Según Reuters, dos petroleros fueron alcanzados por drones cerca del puerto iraquí de Basora e Irán afirma que hay petroleros en llamas en el estrecho de Ormuz, paso clave para el petróleo mundial. El crudo cerró el miércoles un 3 % más caro (ayudado también por una caída inesperada de las reservas en EE. UU.) y sigue subiendo esta mañana. Un petróleo más caro encarece el transporte y la energía, puede avivar la inflación y suele favorecer a petroleras como TotalEnergies, que está en tu base (hoy sin noticia propia).",
+      "empresas": [
+        {
+          "nombre": "TotalEnergies",
+          "isin": "FR0000120271"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObG4xeUNlUFNQZHBsbHgzZWUwZHlmUDRFNW8xeXhUdWJLR1hkakRocE1MZ1VseWtHa1VScm9ET2QxLVBMNHhqdHhmYXljaTBwR0JsT2hFNnl2ek5BT2RHMnJ1WW5VUk1JcUg4Z3o1Nm1wOTFTdU9USWZSVWpveWRnY1BBZ2tyZnRPTzN5eDRSelNIRkwyak03T2hSSlZSRnA1SVdsSGYwdkFrZ0hCRVI2Y3FCZWFQNDNsNXc?oc=5"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "IC Markets",
-     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "El BCE, el Banco de Inglaterra y el Banco de Japón, a punto de subir tipos",
-   "texto": "Según Bloomberg, se espera que los tres bancos centrales suban los tipos de interés esta semana, y la Fed podría hacerlo en enero tras las subidas de septiembre y diciembre. Subir tipos encarece el crédito para frenar la inflación, pero suele presionar a la bolsa y a los bonos ya emitidos. La rentabilidad del bono a 10 años de EE. UU. sube al 4,85%.",
-   "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg vía swissinfo",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+      "titulo": "Europa cae con fuerza mientras Wall Street rebota con la IA",
+      "texto": "Según los datos de precios de esta web, el miércoles el DAX alemán cayó un 2,1 %, el Ibex 35 un 2,0 % y el EuroStoxx 50 un 1,0 %, mientras el Nasdaq 100 subió alrededor de un 2 % y el S&P 500 quedó casi plano. Investor's Business Daily atribuye el rebote de EE. UU. a los valores de inteligencia artificial, tras una racha de ventas por dudas sobre el gasto en IA y por la posibilidad de tipos más altos. Las fuentes disponibles no explican la caída europea, así que no podemos atribuirla a una causa concreta; tus fondos indexados de Europa y el ETF del Ibex se mueven con estos índices.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "Investor's Business Daily",
+          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo"
+        },
+        {
+          "nombre": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-caterpillar-ciena-rise-125845904.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "IC Markets",
-     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Asia toca mínimos de ocho meses y luego rebota",
-   "texto": "El índice MSCI Asia Pacífico llegó a caer casi un 2% hasta mínimos de ocho meses, pero borró las pérdidas; Bloomberg cita informaciones de que el fondo de estabilización de Taiwán compró acciones de TSMC (el fondo no lo confirmó). Los futuros de Wall Street apuntaban a subidas en la sesión asiática, aunque otra fuente más temprana los daba a la baja, así que la apertura es incierta. Hoy se publican las ventas minoristas de EE. UU. de noviembre.",
-   "empresas": [
-    {
-     "nombre": "Taiwan Semiconductor Manufacturing (TSMC)"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg vía swissinfo",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+      "titulo": "Nvidia sube un 3,4 % por un posible pedido de chips de Anthropic",
+      "texto": "Anthropic estaría negociando la compra de unos 17.000 millones de dólares en chips de Nvidia, según Yahoo Finance; Investing.com matiza, citando a Bloomberg, que se trataría de captar financiación para esas compras, no de un pedido ya firmado. La acción de Nvidia subió un 3,41 % y el impulso se contagió a proveedores como SK hynix (+4 % hoy en Corea). Para ti, como accionista de Nvidia, es una señal de que la demanda de chips para IA sigue fuerte, aunque la operación no está cerrada.",
+      "empresas": [
+        {
+          "nombre": "NVIDIA Corporation",
+          "isin": "US67066G1040"
+        },
+        {
+          "nombre": "SK hynix Inc.",
+          "isin": "KR7000660001"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html"
+        },
+        {
+          "nombre": "Investing.com",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "IC Markets",
-     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Nvidia, a la mitad de su máximo; Oracle anima a parte de los chips",
-   "texto": "Nvidia ha marcado mínimos del año y cotiza alrededor de un 50% por debajo de su máximo histórico, en medio del escrutinio sobre su consejero delegado Jensen Huang tras un reportaje del New York Times, según Bloomberg; en la sesión nocturna rebotaba un 1,5%. Los buenos resultados de Oracle impulsaron a otros valores ligados a la IA: Barron's cita a Micron y Sandisk, y Bloomberg indica que AMD subió más de un 3%. Para ti afecta directamente a Nvidia, AMD y Sandisk, y también a tus fondos de EE. UU., donde Nvidia pesa mucho. Nvidia pagará su dividendo trimestral el 23 de diciembre.",
-   "empresas": [
-    {
-     "nombre": "NVIDIA Corporation",
-     "isin": "US67066G1040"
+      "titulo": "Sandisk (+11,9 %) y AMD (+9,3 %) lideran el rebote de los chips",
+      "texto": "Dos empresas de tu base estuvieron entre las que más subieron del día entre las grandes del mundo: Sandisk, fabricante de memoria flash, ganó un 11,87 % y AMD un 9,3 %, junto a Micron, Dell, Arista o Applied Materials. El Wall Street Journal las cita entre los valores destacados de la sesión, aunque no hemos podido abrir el artículo para confirmar el motivo concreto de cada subida. Son movimientos muy fuertes en un solo día, típicos de un sector volátil (con grandes vaivenes de precio) como el de los semiconductores.",
+      "empresas": [
+        {
+          "nombre": "Sandisk Corporation",
+          "isin": "US80004C2008"
+        },
+        {
+          "nombre": "Advanced Micro Devices, Inc.",
+          "isin": "US0079031078"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026/card/stocks-to-watch-anthropic-nvidia-amd-AecfO24XBlrv2feVIK0o?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "Advanced Micro Devices, Inc.",
-     "isin": "US0079031078"
+      "titulo": "Micron presenta resultados hoy tras cerrar un acuerdo ampliado con Apple",
+      "texto": "Micron, gran fabricante de memoria, subió un 7,87 % tras anunciar un acuerdo ampliado con Apple, en la víspera de unos resultados muy esperados que publica hoy tras el cierre de Wall Street (madrugada del viernes en España). Sus cifras sirven de termómetro para toda la industria de la memoria, por lo que pueden mover a Sandisk, que está en tu base, y a otros fabricantes de chips.",
+      "empresas": [
+        {
+          "nombre": "Micron Technology, Inc.",
+          "isin": "US5951121038"
+        },
+        {
+          "nombre": "Sandisk Corporation",
+          "isin": "US80004C2008"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-surges-on-expanded-deal-with-apple-ahead-of-highly-anticipated-earnings-180652688.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Sandisk Corporation",
-     "isin": "US80004C2008"
+      "titulo": "Zoetis podría enfrentarse a cargos antimonopolio en la UE",
+      "texto": "Según MT Newswires, la Comisión Europea podría acusar a Zoetis de prácticas contrarias a la competencia relacionadas con un medicamento rival contra el dolor en perros; la noticia se basa en rumores de mercado y Zoetis respondió a la petición de comentarios, pero no conocemos el contenido de su respuesta. La acción cayó un 1,61 %. Como empresa de tu base, conviene saber que un expediente de este tipo puede tardar años y acabar en multa o compromisos, pero de momento no hay cargos formales confirmados.",
+      "empresas": [
+        {
+          "nombre": "Zoetis Inc.",
+          "isin": "US98978V1035"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "MT Newswires (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-zoetis-may-face-183759259.html"
+        }
+      ],
+      "tuyo": true
     },
     {
-     "nombre": "Oracle Corporation",
-     "isin": "US68389X1054"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Bloomberg vía swissinfo",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
+      "titulo": "Ola de fusiones con sello europeo: Imperial Brands, Akzo Nobel, Criteo y Armani",
+      "texto": "The Telegraph informa de una oferta mejorada por la tabacalera británica Imperial Brands que la valora en 28.500 millones de libras, en la que participan el propietario estadounidense de Marlboro y Japan Tobacco. Además, Akzo Nobel y Axalta detallan su fusión de 25.000 millones de dólares (la nueva empresa se llamaría Axanzo), AppLovin ofrece 1.500 millones de dólares por la francesa Criteo y L'Oréal y EssilorLuxottica comprarán juntas un 12 % de Giorgio Armani. Muchas operaciones corporativas suelen indicar confianza de las empresas en el ciclo económico.",
+      "empresas": [
+        {
+          "nombre": "Imperial Brands PLC",
+          "isin": "GB0004544929"
+        },
+        {
+          "nombre": "Akzo Nobel N.V.",
+          "isin": "NL0013267909"
+        },
+        {
+          "nombre": "AppLovin Corp. Class A",
+          "isin": "US03831W1080"
+        },
+        {
+          "nombre": "EssilorLuxottica Societe anonyme",
+          "isin": "FR0000121667"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Telegraph (Yahoo Finance)",
+          "url": "https://uk.finance.yahoo.com/news/us-tobacco-giant-swoops-imperial-175731909.html"
+        },
+        {
+          "nombre": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "nombre": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/applovin-stock-1-5-billion-takeover-offer-for-parisian-ad-play-criteo/?src=A00220&yptr=yahoo"
+        },
+        {
+          "nombre": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/l-al-essilorluxottica-buy-12-182536095.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "Barron's",
-     "url": "https://www.barrons.com/articles/stock-movers-8909fb64?siteid=yhoof2&yptr=yahoo"
+      "titulo": "Morgan Stanley se vuelve más selectivo con la defensa",
+      "texto": "Morgan Stanley rebajó dos escalones la recomendación de General Dynamics (de comprar a vender) y recortó precios objetivo del sector de defensa, argumentando que en 2027 habrá que elegir valores con más cuidado. Indra, de tu base y muy ligada al gasto en defensa, cayó un 2,96 % el miércoles según los datos de la web, aunque ninguna fuente relaciona directamente ambos hechos.",
+      "empresas": [
+        {
+          "nombre": "General Dynamics Corporation",
+          "isin": "US3695501086"
+        },
+        {
+          "nombre": "Indra Sistemas",
+          "isin": "ES0118594417"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Barron's",
+          "url": "https://www.barrons.com/articles/general-dynamics-boeing-airbus-defense-stocks-2027-2e1d3325?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "nombre": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo"
+        }
+      ],
+      "tuyo": false
     },
     {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html"
-    },
-    {
-     "nombre": "IC Markets",
-     "url": "https://www.icmarkets.com.au/blog/us-stock-futures-fall-as-market-losses-deepen-16th-december-2026-ic-markets/"
+      "titulo": "Vivienda débil en EE. UU.: el beneficio de Lennar se hunde",
+      "texto": "La constructora Lennar ganó 14 millones de dólares en su cuarto trimestre fiscal, frente a 490,2 millones un año antes, por la debilidad del mercado inmobiliario estadounidense, que sufre con hipotecas caras. Por su parte, UnitedHealth anunció la reestructuración de su división de farmacia y publicó nuevas previsiones de beneficio para 2027 (sin cifras verificadas aquí).",
+      "empresas": [
+        {
+          "nombre": "Lennar Corporation",
+          "isin": "US5260571048"
+        },
+        {
+          "nombre": "UnitedHealth Group Incorporated",
+          "isin": "US91324P1021"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "The Wall Street Journal",
+          "url": "https://www.wsj.com/business/earnings/lennar-fourth-quarter-profit-revenue-fall-on-weak-housing-market-091c5d39?siteid=yhoof2&yptr=yahoo"
+        },
+        {
+          "nombre": "Barron's",
+          "url": "https://www.barrons.com/articles/unitedhealth-boosts-earnings-expectations-2027-regulatory-washington-e4798f12?siteid=yhoof2&yptr=yahoo"
+        }
+      ],
+      "tuyo": false
     }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Zoetis podría enfrentarse a cargos de competencia en la UE",
-   "texto": "Según rumores de mercado recogidos por MT Newswires, la Comisión Europea podría acusar a Zoetis de prácticas contra la competencia (antimonopolio) relacionadas con un medicamento rival para el dolor en perros. No hemos podido abrir la noticia, así que no hay más detalles verificados (qué fármaco, ni posible multa). La acción cayó un 1,3%; para ti, como accionista, es un riesgo legal a vigilar, no un hecho consumado.",
-   "empresas": [
-    {
-     "nombre": "Zoetis Inc.",
-     "isin": "US98978V1035"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "MT Newswires (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/healthcare/articles/market-chatter-zoetis-may-face-183759259.html"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "El petróleo, en mínimos de cuatro meses",
-   "texto": "Reuters informó de que el crudo cayó a mínimos de cuatro meses porque los temores sobre la demanda pesan más que las amenazas al transporte marítimo en Oriente Medio. Esta mañana repunta algo: el Brent ronda los 84 dólares. Un petróleo más barato ayuda a contener la inflación, pero resta ingresos a las petroleras como TotalEnergies, que está en tu base.",
-   "empresas": [
-    {
-     "nombre": "TotalEnergies",
-     "isin": "FR0000120271"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5"
-    },
-    {
-     "nombre": "Bloomberg vía swissinfo",
-     "url": "https://www.swissinfo.ch/eng/asian-stocks-bounce-off-8-month-low,-us-futures-up:-markets-wrap/92549032"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Imperial Brands rechaza la oferta de Altria y Japan Tobacco",
-   "texto": "La tabaquera británica Imperial Brands rechazó una primera oferta de compra conjunta de Altria y Japan Tobacco, según el Financial Times; los dos compradores preparan una oferta mejorada antes del plazo del 24 de diciembre. Sería una de las grandes operaciones del sector en Europa.",
-   "empresas": [
-    {
-     "nombre": "Imperial Brands PLC",
-     "isin": "GB0004544929"
-    },
-    {
-     "nombre": "Altria Group, Inc.",
-     "isin": "US02209S1033"
-    },
-    {
-     "nombre": "Japan Tobacco"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-rejects-takeover-bid-175729449.html"
-    },
-    {
-     "nombre": "MT Newswires (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-altria-japan-tobacco-183419308.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Stellantis parará nueve fábricas en Norteamérica",
-   "texto": "Stellantis (Peugeot, Fiat, Jeep) detendrá temporalmente la producción en nueve plantas de Norteamérica a partir del mes que viene para reducir inventario (coches fabricados sin vender) y recortar costes. Es una señal de que la demanda de coches en EE. UU. se ha enfriado; en los datos de la web la acción aparece con una caída cercana al 6%.",
-   "empresas": [
-    {
-     "nombre": "Stellantis N.V.",
-     "isin": "NL00150001Q9"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Associated Press (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-pause-production-9-north-164524618.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Golpe para Merck: tres muertes en un ensayo clave",
-   "texto": "Los investigadores comunicaron tres fallecimientos entre 128 pacientes en un ensayo de embibatinib, un fármaco contra un cáncer de la sangre que es la pieza central de la compra de Terns Pharmaceuticals por 6.700 millones de dólares. Pone en duda el valor de esa adquisición; la acción apenas se movió (-0,1%).",
-   "empresas": [
-    {
-     "nombre": "Merck & Co., Inc.",
-     "isin": "US58933Y1055"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Barron's",
-     "url": "https://www.barrons.com/articles/merck-blood-cancer-drug-embibatinib-trial-deaths-3870bdde?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Deutsche Bank reordena el consumo básico europeo",
-   "texto": "Deutsche Bank sube la recomendación de Nestlé a «comprar» (precio objetivo de 93 francos, desde 82) y la de L'Oréal a «mantener» (415 euros, desde 360), y rebaja la de Danone. El consumo básico (alimentación, higiene) es un sector defensivo, que suele aguantar mejor cuando la bolsa cae. Son opiniones de un analista, no garantías.",
-   "empresas": [
-    {
-     "nombre": "Nestlé S.A.",
-     "isin": "CH0038863350"
-    },
-    {
-     "nombre": "L'Oréal"
-    },
-    {
-     "nombre": "Danone"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/deutsche-bank-upgrades-nestle-l-082405722.html"
-    }
-   ],
-   "tuyo": false
-  }
- ],
- "proximos": "Hoy publican Jabil (antes de la apertura), Lennar y Nike (tras el cierre; las fuentes no coinciden en la fecha de Nike); el jueves 17, Micron (clave para los chips y la IA), Accenture, Cintas, FactSet y Paychex, y el viernes 18, Carnival y Darden. Ninguna empresa de tu base presenta resultados estos días: hoy Sagicor paga su dividendo, Nextil celebra junta extraordinaria el 22 y Nvidia paga dividendo el 23 de diciembre."
+  ],
+  "proximos": "Hoy publican Micron (tras el cierre de EE. UU.), Accenture, Cintas y FactSet; General Mills y Paychex también figuran para hoy, pero las fuentes no coinciden en la fecha. Mañana, 18 de diciembre, presentan Carnival y Darden Restaurants. De tu base no hay resultados en los próximos 7 días: solo la junta extraordinaria de Nextil (22 de diciembre) y el pago del dividendo de Nvidia (23 de diciembre)."
 }
