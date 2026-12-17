@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-17T06:49+00:00",
+ "actualizado": "2026-12-17T11:48+00:00",
  "universo": 2246,
  "destacadas": [
   {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
+   "empresa": "Advanced Micro Devices, Inc.",
+   "isin": "US0079031078",
+   "simbolo": "AMD",
    "base": true,
    "tam": 6,
-   "titulo": "Anthropic in talks to buy $17 billion in Nvidia chips",
-   "resumen": "Anthropic is reportedly in talks to purchase some $17 billion worth of Nvidia chips. ",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html",
-   "fecha": "2026-12-16T17:13+00:00",
-   "tipo": "operacion",
-   "cambio": 3.41,
-   "puntos": 13.43
+   "titulo": "Bessent: U.S. won’t sell China AI chips more advanced than Nvidia’s H200",
+   "resumen": "Investing.com -- U.S. Treasury Secretary Scott Bessent said Washington will not sell China AI chips more advanced than Nvidia’s H200, though he signaled that limit is likely to rise as newer processors reach the market.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bessent-u-won-t-sell-105754002.html",
+   "fecha": "2026-12-17T10:57+00:00",
+   "tipo": "movimiento",
+   "cambio": 9.3,
+   "puntos": 10.96
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -30,7 +30,22 @@
    "fecha": "2026-12-17T06:16+00:00",
    "tipo": "operacion",
    "cambio": 2.48,
-   "puntos": 10.98
+   "puntos": 10.77
+  },
+  {
+   "empresa": "Altria Group, Inc.",
+   "isin": "US02209S1033",
+   "simbolo": "MO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+   "resumen": "The London-listed company said the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-17T08:16+00:00",
+   "tipo": "operacion",
+   "cambio": 1.48,
+   "puntos": 10.35
   },
   {
    "empresa": "Zoetis Inc.",
@@ -45,7 +60,37 @@
    "fecha": "2026-12-15T18:37+00:00",
    "tipo": "legal",
    "cambio": -1.61,
-   "puntos": 10.49
+   "puntos": 10.28
+  },
+  {
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
+   "base": true,
+   "tam": 6,
+   "titulo": "Exclusive-US Senate panel to seek testimony from Nvidia board chair, directors, aide says",
+   "resumen": "By Courtney Rozen WASHINGTON, Dec 17 (Reuters) - The leaders of the US Senate Banking Committee will ask Nvidia’s board chair Harvey Jones and three directors overseeing its export controls to testify",
+   "medio": "Reuters",
+   "url": "https://www.yahoo.com/news/politics/articles/exclusive-us-senate-panel-seek-113605828.html",
+   "fecha": "2026-12-17T11:45+00:00",
+   "tipo": "noticia",
+   "cambio": 3.41,
+   "puntos": 10.0
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "tam": 6,
+   "titulo": "Micron's Stock Is Caught Between Hot Growth and AI 'Tug-of-War'",
+   "resumen": "Micron Technology Inc. is expected to show strong growth when it reports its first-quarter results after the market close, yet investors don't anticipate that lifting the shares out of a second-half rut.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-caught-between-hot-100000685.html",
+   "fecha": "2026-12-17T10:00+00:00",
+   "tipo": "resultados",
+   "cambio": 7.87,
+   "puntos": 9.72
   },
   {
    "empresa": "Akzo Nobel N.V.",
@@ -59,23 +104,8 @@
    "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T14:51+00:00",
    "tipo": "operacion",
-   "cambio": -0.45,
-   "puntos": 9.83
-  },
-  {
-   "empresa": "Apple Inc.",
-   "isin": "US0378331005",
-   "simbolo": "AAPL",
-   "base": false,
-   "tam": 6,
-   "titulo": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
-   "resumen": "Now, just a year after its release, it looks like Apple's M5 Vision Pro on the way out, too.  Bloomberg found that only three of Apple's 269 US stores offered the M5 headset for online order and pickup, and even those listed February pickup dates. Employees told Bloomberg they expect Apple to sell through its stock. Apple hasn't announced a discont",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html",
-   "fecha": "2026-12-16T19:45+00:00",
-   "tipo": "operacion",
-   "cambio": -0.34,
-   "puntos": 9.54
+   "cambio": -1.16,
+   "puntos": 9.62
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -89,8 +119,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-apos-acquisition-rhythm-pharmaceuticals-154011118.html",
    "fecha": "2026-12-16T15:40+00:00",
    "tipo": "operacion",
-   "cambio": -1.74,
-   "puntos": 9.37
+   "cambio": -1.27,
+   "puntos": 9.16
   },
   {
    "empresa": "EssilorLuxottica Societe anonyme",
@@ -104,23 +134,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/l-al-essilorluxottica-buy-12-182536095.html",
    "fecha": "2026-12-16T18:25+00:00",
    "tipo": "operacion",
-   "cambio": -2.7,
-   "puntos": 8.98
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-   "resumen": "AI stocks fueled a market bounce with Micron earnings and Commerce Secretary Lutnick's testimony ahead. F5 Networks, 10X Genomics led new buys.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-ai-stocks-micron-earnings-lutnick-testimony-tesla-california/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-17T04:07+00:00",
-   "tipo": "resultados",
-   "cambio": 7.87,
-   "puntos": 8.89
+   "cambio": -1.03,
+   "puntos": 8.77
   },
   {
    "empresa": "General Dynamics Corporation",
@@ -135,7 +150,7 @@
    "fecha": "2026-12-16T16:10+00:00",
    "tipo": "operacion",
    "cambio": -1.28,
-   "puntos": 8.89
+   "puntos": 8.68
   },
   {
    "empresa": "General Motors Company",
@@ -150,7 +165,7 @@
    "fecha": "2026-12-16T13:58+00:00",
    "tipo": "operacion",
    "cambio": 2.05,
-   "puntos": 8.8
+   "puntos": 8.59
   },
   {
    "empresa": "Ciena Corporation",
@@ -165,7 +180,7 @@
    "fecha": "2026-12-16T12:58+00:00",
    "tipo": "rating",
    "cambio": 13.68,
-   "puntos": 8.76
+   "puntos": 8.55
   },
   {
    "empresa": "SK hynix Inc.",
@@ -179,8 +194,8 @@
    "url": "https://finance.yahoo.com/technology/articles/nvidia-chip-deal-beneficiaries-tsmc-055158994.html",
    "fecha": "2026-12-17T05:51+00:00",
    "tipo": "operacion",
-   "cambio": 4.0,
-   "puntos": 8.56
+   "cambio": 4.08,
+   "puntos": 8.35
   },
   {
    "empresa": "SoftBank Group Corp.",
@@ -195,7 +210,7 @@
    "fecha": "2026-12-16T13:31+00:00",
    "tipo": "movimiento",
    "cambio": 11.23,
-   "puntos": 8.28
+   "puntos": 8.07
   },
   {
    "empresa": "DoorDash, Inc.",
@@ -210,7 +225,7 @@
    "fecha": "2026-12-15T22:48+00:00",
    "tipo": "operacion",
    "cambio": -1.08,
-   "puntos": 8.16
+   "puntos": 7.96
   },
   {
    "empresa": "Jabil Inc.",
@@ -225,7 +240,7 @@
    "fecha": "2026-12-16T21:46+00:00",
    "tipo": "movimiento",
    "cambio": 20.99,
-   "puntos": 8.12
+   "puntos": 7.91
   },
   {
    "empresa": "HEICO Corporation",
@@ -240,7 +255,7 @@
    "fecha": "2026-12-16T20:59+00:00",
    "tipo": "resultados",
    "cambio": -5.86,
-   "puntos": 8.09
+   "puntos": 7.88
   },
   {
    "empresa": "AppLovin Corp. Class A",
@@ -255,7 +270,7 @@
    "fecha": "2026-12-16T18:48+00:00",
    "tipo": "operacion",
    "cambio": 3.62,
-   "puntos": 8.0
+   "puntos": 7.79
   },
   {
    "empresa": "Nidec Corp.",
@@ -270,7 +285,7 @@
    "fecha": "2026-12-17T05:49+00:00",
    "tipo": "legal",
    "cambio": 7.77,
-   "puntos": 7.86
+   "puntos": 7.65
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -285,7 +300,7 @@
    "fecha": "2026-12-16T14:45+00:00",
    "tipo": "dividendo",
    "cambio": 8.63,
-   "puntos": 7.83
+   "puntos": 7.62
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -300,22 +315,7 @@
    "fecha": "2026-12-16T15:02+00:00",
    "tipo": "resultados",
    "cambio": 0.33,
-   "puntos": 7.34
-  },
-  {
-   "empresa": "Apollo Global Management, Inc.",
-   "isin": "US03769M1062",
-   "simbolo": "APO",
-   "base": false,
-   "tam": 5,
-   "titulo": "Apollo $4 Billion Brightspeed Bet at Stake in Bankruptcy",
-   "resumen": "The broadband provider’s senior lenders providing $2.5 billion to fund operations and its fiber build-out are positioned to take control if a sale fails.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/pro/bankruptcy/brightspeed-gets-2-5-billion-bankruptcy-loan-as-it-files-for-chapter-11-b3d1fd71?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-16T01:10+00:00",
-   "tipo": "legal",
-   "cambio": 0.4,
-   "puntos": 7.26
+   "puntos": 7.13
   },
   {
    "empresa": "Lennar Corporation",
@@ -330,7 +330,7 @@
    "fecha": "2026-12-16T22:12+00:00",
    "tipo": "resultados",
    "cambio": -2.14,
-   "puntos": 7.14
+   "puntos": 6.93
   },
   {
    "empresa": "MTN Group Limited",
@@ -345,7 +345,7 @@
    "fecha": "2026-12-14T16:55+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 6.92
+   "puntos": 6.71
   },
   {
    "empresa": "Cerebras Systems Inc.",
@@ -360,7 +360,22 @@
    "fecha": "2026-12-16T14:36+00:00",
    "tipo": "movimiento",
    "cambio": 17.11,
-   "puntos": 6.82
+   "puntos": 6.61
+  },
+  {
+   "empresa": "Nike, Inc.",
+   "isin": "US6541061031",
+   "simbolo": "NKE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Nike Investors Aren’t Expecting a Merry Earnings Report",
+   "resumen": "Analysts expect Nike to earn 39 cents a share on revenue of $11.1 billion in its fiscal-second-quarter.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/nike-earnings-stock-price-5e6bf7e1?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-17T09:30+00:00",
+   "tipo": "resultados",
+   "cambio": -0.62,
+   "puntos": 6.4
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -375,7 +390,22 @@
    "fecha": "2026-12-16T15:09+00:00",
    "tipo": "rating",
    "cambio": 3.05,
-   "puntos": 6.35
+   "puntos": 6.14
+  },
+  {
+   "empresa": "JPMorgan Chase & Co.",
+   "isin": "US46625H1005",
+   "simbolo": "JPM",
+   "base": false,
+   "tam": 6,
+   "titulo": "JPMorgan Strategists See $140 Billion Stock Buying Into Year End",
+   "resumen": "Global stocks look set to receive a last-minute driver for a year-end rally as fund managers overhaul their portfolios in the final days of this quarter.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-strategists-see-140-billion-093251198.html",
+   "fecha": "2026-12-17T09:32+00:00",
+   "tipo": "noticia",
+   "cambio": 0.55,
+   "puntos": 5.9
   },
   {
    "empresa": "Korea Electric Power Corporation",
@@ -390,67 +420,37 @@
    "fecha": "2026-12-16T20:31+00:00",
    "tipo": "resultados",
    "cambio": 0.55,
-   "puntos": 6.07
+   "puntos": 5.86
   },
   {
-   "empresa": "Amazon.com, Inc.",
-   "isin": "US0231351067",
-   "simbolo": "AMZN",
+   "empresa": "Novartis AG",
+   "isin": "CH0012005267",
+   "simbolo": "NOVN.SW",
    "base": false,
    "tam": 6,
-   "titulo": "How Mamdani’s Amazon Delivery Bill Could Reverberate Across America",
-   "resumen": "The law tying the tech giant more closely to the drivers who wear its blue vests would likely be the first of many, say both fans and critics.",
+   "titulo": "Novartis Gets Positive Results for Rhapsido in Skin-Disease Trial",
+   "resumen": "The company said the drug showed clinically meaningful symptom improvement in a trial for the treatment of skin disease chronic spontaneous urticaria in adolescents.",
    "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T01:00+00:00",
+   "url": "https://www.wsj.com/health/pharma/novartis-gets-positive-results-for-rhapsido-in-skin-disease-trial-29a65f94?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-17T07:01+00:00",
    "tipo": "noticia",
-   "cambio": -0.23,
-   "puntos": 5.76
+   "cambio": -0.37,
+   "puntos": 5.8
   },
   {
-   "empresa": "JPMorgan Chase & Co.",
-   "isin": "US46625H1005",
-   "simbolo": "JPM",
-   "base": false,
-   "tam": 6,
-   "titulo": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-   "resumen": "U.S. Attorney Jeanine Pirro in a new report details instances where banks allegedly cut off customers for political or religious reasons.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-16T22:49+00:00",
-   "tipo": "noticia",
-   "cambio": 0.55,
-   "puntos": 5.67
-  },
-  {
-   "empresa": "Morgan Stanley",
-   "isin": "US6174464486",
-   "simbolo": "MS",
-   "base": false,
-   "tam": 6,
-   "titulo": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
-   "resumen": "Morgan Stanley cuts defense targets, hits General Dynamics with double downgrade as 2027 requires more careful stock selection.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/defense-stocks-morgan-stanley-rating-update-general-dynamics-boeing-lockheed-martin-northrop-grumman/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-16T21:47+00:00",
-   "tipo": "rating",
-   "cambio": 1.97,
-   "puntos": 5.62
-  },
-  {
-   "empresa": "Imperial Brands PLC",
-   "isin": "GB0004544929",
-   "simbolo": "IMB.L",
+   "empresa": "STMicroelectronics N.V.",
+   "isin": "NL0000226223",
+   "simbolo": "SGM.DE",
    "base": false,
    "tam": 5,
-   "titulo": "US tobacco giant swoops on Imperial Brands with £28bn offer",
-   "resumen": "The US owner of Marlboro cigarettes and Japan Tobacco have launched a sweetened takeover offer for its London-listed rival Imperial Brands, valuing the company at £28.5bn.",
-   "medio": "The Telegraph",
-   "url": "https://uk.finance.yahoo.com/news/us-tobacco-giant-swoops-imperial-175731909.html",
-   "fecha": "2026-12-16T17:57+00:00",
-   "tipo": "operacion",
-   "cambio": -1.19,
-   "puntos": 5.56
+   "titulo": "Anthropic Rebounds; STMicroelectronics Moves on Amazon Deal | Stock Movers",
+   "resumen": "On this episode of Stock Movers:\n\n- Anthropic (ANT) shares are rebounding along with the general tech sector this morning. Technology stocks drove US equity futures higher in the latest attempt at a recovery after strong early gains gave way to losses in each of the past two sessions.\n- STMicroelectronics (STM) sis moving after it announced it has ",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/video/anthropic-rebounds-stmicroelectronics-moves-amazon-161231132.html",
+   "fecha": "2026-12-16T16:12+00:00",
+   "tipo": "movimiento",
+   "cambio": 6.76,
+   "puntos": 5.68
   }
  ],
  "movimientos": [
@@ -527,6 +527,14 @@
    "dia": "2026-12-16"
   },
   {
+   "empresa": "ASML Holding N.V.",
+   "isin": "NL0010273215",
+   "simbolo": "ASML.AS",
+   "base": false,
+   "cambio": 4.71,
+   "dia": "2026-12-17"
+  },
+  {
    "empresa": "Intel Corporation",
    "isin": "US4581401001",
    "simbolo": "INTC",
@@ -535,20 +543,12 @@
    "dia": "2026-12-16"
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
    "base": false,
-   "cambio": 4.0,
+   "cambio": 4.49,
    "dia": "2026-12-17"
-  },
-  {
-   "empresa": "Palo Alto Networks, Inc.",
-   "isin": "US6974351057",
-   "simbolo": "PANW",
-   "base": false,
-   "cambio": 3.56,
-   "dia": "2026-12-16"
   }
  ],
  "generales": [
@@ -557,7 +557,14 @@
    "resumen": "Oil prices extend gains as Middle East tanker attacks fan supply concerns  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "fecha": "2026-12-17T03:56+00:00"
+   "fecha": "2026-12-17T09:43+00:00"
+  },
+  {
+   "titulo": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
+   "resumen": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+   "fecha": "2026-12-17T04:07+00:00"
   },
   {
    "titulo": "Bank of England set to raise rates even as slowdown signs gather",
@@ -593,13 +600,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
    "fecha": "2026-12-16T20:23+00:00"
-  },
-  {
-   "titulo": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say",
-   "resumen": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
-   "fecha": "2026-12-16T20:17+00:00"
   },
   {
    "titulo": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
