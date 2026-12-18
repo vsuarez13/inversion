@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:49+00:00",
+ "actualizado": "2026-12-18T11:29+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -8,14 +8,14 @@
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
-   "resumen": "Sen. Jim Banks called for the Justice Department to investigate Nvidia CEO Jensen Huang on Thursday.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html",
-   "fecha": "2026-12-17T18:15+00:00",
-   "tipo": "movimiento",
+   "titulo": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia Leads Nasdaq Surge",
+   "resumen": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T11:17+00:00",
+   "tipo": "resultados",
    "cambio": 11.75,
-   "puntos": 11.48
+   "puntos": 14.99
   },
   {
    "empresa": "Renesas Electronics Corporation",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-18T05:47+00:00",
    "tipo": "operacion",
    "cambio": -8.02,
-   "puntos": 11.46
+   "puntos": 11.26
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -45,7 +45,22 @@
    "fecha": "2026-12-18T06:01+00:00",
    "tipo": "operacion",
    "cambio": 2.72,
-   "puntos": 10.97
+   "puntos": 10.77
+  },
+  {
+   "empresa": "Reddit Inc.",
+   "isin": "US75734B1008",
+   "simbolo": "RDDT",
+   "base": false,
+   "tam": 5,
+   "titulo": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
+   "resumen": "Stocks that get sold for tax reasons often bounce once the year is over and the seasonal selling abates.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T10:00+00:00",
+   "tipo": "operacion",
+   "cambio": 2.75,
+   "puntos": 9.44
   },
   {
    "empresa": "Altria Group, Inc.",
@@ -60,22 +75,7 @@
    "fecha": "2026-12-17T08:16+00:00",
    "tipo": "operacion",
    "cambio": 1.39,
-   "puntos": 9.56
-  },
-  {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
-   "tam": 6,
-   "titulo": "Tesla Cybercab Crashes in Austin Suburb After Taking ‘Evasive Action’",
-   "resumen": "The driverless car, which didn’t have occupants, hit a road barrier in one of the worst crashes it has suffered on public roads to date.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/autos/tesla-cybercab-crashes-in-austin-suburb-after-taking-evasive-action-4d3b0016?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T19:21+00:00",
-   "tipo": "noticia",
-   "cambio": 3.43,
-   "puntos": 9.52
+   "puntos": 9.36
   },
   {
    "empresa": "Zoetis Inc.",
@@ -90,7 +90,7 @@
    "fecha": "2026-12-15T18:37+00:00",
    "tipo": "legal",
    "cambio": 3.05,
-   "puntos": 9.49
+   "puntos": 9.3
   },
   {
    "empresa": "UBS Group AG",
@@ -105,7 +105,7 @@
    "fecha": "2026-12-18T05:36+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 9.45
+   "puntos": 9.25
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -119,8 +119,23 @@
    "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 9.35
+   "cambio": 2.62,
+   "puntos": 9.15
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "tam": 6,
+   "titulo": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+   "resumen": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+   "fecha": "2026-12-18T09:15+00:00",
+   "tipo": "resultados",
+   "cambio": 7.24,
+   "puntos": 8.91
   },
   {
    "empresa": "Akzo Nobel N.V.",
@@ -134,8 +149,8 @@
    "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T14:51+00:00",
    "tipo": "operacion",
-   "cambio": -1.23,
-   "puntos": 8.83
+   "cambio": 0.15,
+   "puntos": 8.64
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -149,8 +164,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-apos-acquisition-rhythm-pharmaceuticals-154011118.html",
    "fecha": "2026-12-16T15:40+00:00",
    "tipo": "operacion",
-   "cambio": -1.88,
-   "puntos": 8.37
+   "cambio": -0.01,
+   "puntos": 8.17
   },
   {
    "empresa": "Lennar Corporation",
@@ -165,7 +180,7 @@
    "fecha": "2026-12-17T20:48+00:00",
    "tipo": "resultados",
    "cambio": -5.49,
-   "puntos": 8.08
+   "puntos": 7.89
   },
   {
    "empresa": "EssilorLuxottica Societe anonyme",
@@ -179,8 +194,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/l-al-essilorluxottica-buy-12-182536095.html",
    "fecha": "2026-12-16T18:25+00:00",
    "tipo": "operacion",
-   "cambio": -3.11,
-   "puntos": 7.98
+   "cambio": -1.35,
+   "puntos": 7.79
   },
   {
    "empresa": "General Dynamics Corporation",
@@ -195,7 +210,7 @@
    "fecha": "2026-12-16T16:10+00:00",
    "tipo": "operacion",
    "cambio": 0.08,
-   "puntos": 7.89
+   "puntos": 7.69
   },
   {
    "empresa": "Block Inc.",
@@ -210,7 +225,22 @@
    "fecha": "2026-12-17T21:37+00:00",
    "tipo": "legal",
    "cambio": 1.07,
-   "puntos": 7.12
+   "puntos": 6.92
+  },
+  {
+   "empresa": "Skydance Corporation",
+   "isin": "US69932A2042",
+   "simbolo": "SKYD",
+   "base": false,
+   "tam": 5,
+   "titulo": "‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance",
+   "resumen": "Will Hollywood’s latest double-debut weekend drive domestic box office sales past this critical threshold?",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/dunesday-movies-disney-skydance-competition-stakes-001b1aa6?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-17T19:48+00:00",
+   "tipo": "movimiento",
+   "cambio": 10.6,
+   "puntos": 6.85
   },
   {
    "empresa": "Arm Holdings plc",
@@ -225,22 +255,22 @@
    "fecha": "2026-12-17T17:10+00:00",
    "tipo": "movimiento",
    "cambio": 12.77,
-   "puntos": 6.93
+   "puntos": 6.74
   },
   {
-   "empresa": "NXP Semiconductors N.V.",
-   "isin": "NL0009538784",
-   "simbolo": "0EDE.L",
+   "empresa": "Carnival Corporation & plc",
+   "isin": "GB0031215220",
+   "simbolo": "0EV1.L",
    "base": false,
    "tam": 5,
-   "titulo": "Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028",
-   "resumen": "Investing.com -- Roth Capital Partners initiated coverage of NXP Semiconductors at Buy with a $300 price target in a new note, arguing rising chip content per vehicle and accelerating buybacks can compound earnings even if car production stays flat.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/roth-bullish-nxp-semiconductors-sees-151310394.html",
-   "fecha": "2026-12-17T15:13+00:00",
+   "titulo": "Carnival Earnings Can Send Cruise Stocks Sailing Higher Into 2027",
+   "resumen": "It's been anything but smooth sailing for Carnival and other cruise stocks this year.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/carnival-earnings-stock-price-02156644?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T10:01+00:00",
    "tipo": "resultados",
-   "cambio": 6.04,
-   "puntos": 6.65
+   "cambio": 1.41,
+   "puntos": 6.44
   },
   {
    "empresa": "Dollar General Corporation",
@@ -255,7 +285,7 @@
    "fecha": "2026-12-17T17:40+00:00",
    "tipo": "operacion",
    "cambio": 2.31,
-   "puntos": 6.55
+   "puntos": 6.36
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -270,7 +300,7 @@
    "fecha": "2026-12-17T16:54+00:00",
    "tipo": "resultados",
    "cambio": 3.03,
-   "puntos": 6.42
+   "puntos": 6.22
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -285,7 +315,7 @@
    "fecha": "2026-12-17T20:57+00:00",
    "tipo": "resultados",
    "cambio": 3.65,
-   "puntos": 6.39
+   "puntos": 6.19
   },
   {
    "empresa": "Moderna, Inc.",
@@ -300,7 +330,7 @@
    "fecha": "2026-12-17T22:53+00:00",
    "tipo": "movimiento",
    "cambio": 9.61,
-   "puntos": 6.17
+   "puntos": 5.97
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -315,7 +345,7 @@
    "fecha": "2026-12-17T22:19+00:00",
    "tipo": "dividendo",
    "cambio": 4.97,
-   "puntos": 6.14
+   "puntos": 5.95
   },
   {
    "empresa": "Robinhood Markets Inc.",
@@ -330,7 +360,22 @@
    "fecha": "2026-12-17T19:02+00:00",
    "tipo": "movimiento",
    "cambio": 12.12,
-   "puntos": 6.01
+   "puntos": 5.81
+  },
+  {
+   "empresa": "HSBC Holdings Plc",
+   "isin": "GB0005405286",
+   "simbolo": "HSBA.L",
+   "base": false,
+   "tam": 6,
+   "titulo": "Citi and HSBC See Record Winning Streak for European Stocks",
+   "resumen": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/citi-hsbc-see-record-winning-064501368.html",
+   "fecha": "2026-12-18T06:45+00:00",
+   "tipo": "noticia",
+   "cambio": 0.66,
+   "puntos": 5.8
   },
   {
    "empresa": "General Mills, Inc.",
@@ -345,7 +390,7 @@
    "fecha": "2026-12-17T15:22+00:00",
    "tipo": "resultados",
    "cambio": 1.68,
-   "puntos": 5.86
+   "puntos": 5.66
   },
   {
    "empresa": "ExxonMobil Holdings Corporation",
@@ -360,22 +405,22 @@
    "fecha": "2026-12-18T00:51+00:00",
    "tipo": "noticia",
    "cambio": 2.14,
-   "puntos": 5.75
+   "puntos": 5.56
   },
   {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
+   "empresa": "Nike, Inc.",
+   "isin": "US6541061031",
+   "simbolo": "NKE",
    "base": false,
-   "tam": 6,
-   "titulo": "Micron stock falls despite handily topping estimates amid high expectations",
-   "resumen": "Micron shares fell in extended trading Thursday despite the memory chipmaker's results and guidance beating estimates.",
+   "tam": 5,
+   "titulo": "Nike's earnings disaster shows its turnaround is going nowhere",
+   "resumen": "Nike remains in trouble.",
    "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html",
-   "fecha": "2026-12-17T21:21+00:00",
-   "tipo": "movimiento",
-   "cambio": 7.24,
-   "puntos": 5.6
+   "url": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
+   "fecha": "2026-12-18T10:34+00:00",
+   "tipo": "resultados",
+   "cambio": 1.25,
+   "puntos": 5.46
   },
   {
    "empresa": "Morgan Stanley",
@@ -390,7 +435,7 @@
    "fecha": "2026-12-17T21:16+00:00",
    "tipo": "noticia",
    "cambio": 3.99,
-   "puntos": 5.6
+   "puntos": 5.41
   },
   {
    "empresa": "AppLovin Corp. Class A",
@@ -405,52 +450,7 @@
    "fecha": "2026-12-17T17:19+00:00",
    "tipo": "operacion",
    "cambio": 0.42,
-   "puntos": 5.54
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Oracle stock rises on OpenAI data center gas pipeline approval",
-   "resumen": "Oracle shares rose Thursday amid a broader tech rally as federal regulators approved a natural gas pipeline to help power Project Jupiter, a sprawling data center campus in southern New Mexico that will supply computing power to OpenAI as part of its Stargate build-out.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html",
-   "fecha": "2026-12-17T17:34+00:00",
-   "tipo": "movimiento",
-   "cambio": 6.75,
-   "puntos": 5.45
-  },
-  {
-   "empresa": "Walmart Inc.",
-   "isin": "US9311421039",
-   "simbolo": "WMT",
-   "base": false,
-   "tam": 6,
-   "titulo": "The Walmart Heiress Paying $13 Billion to Expand a Sports Empire",
-   "resumen": "Nancy Walton Laurie and her husband will soon take control of an NBA expansion franchise in Las Vegas. Laurie joins a growing list of Walmart heirs who have bought sports teams.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/sports/basketball/nancy-walton-laurie-walmart-nba-las-vegas-510b4b17?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T17:27+00:00",
-   "tipo": "noticia",
-   "cambio": 0.58,
-   "puntos": 5.44
-  },
-  {
-   "empresa": "Broadcom Inc.",
-   "isin": "US11135F1012",
-   "simbolo": "AVGO",
-   "base": false,
-   "tam": 6,
-   "titulo": "Musk disputes SpaceX chip report as Broadcom says 5 customers drive half its sales",
-   "resumen": "SpaceX CEO Elon Musk disputed a Reuters report Wednesday night that the company is developing a custom AI chip with Broadcom.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/musk-disputes-spacex-chip-report-as-broadcom-says-5-customers-drive-half-its-sales-165851446.html",
-   "fecha": "2026-12-17T13:12+00:00",
-   "tipo": "movimiento",
-   "cambio": 7.87,
-   "puntos": 5.27
+   "puntos": 5.34
   }
  ],
  "movimientos": [
@@ -553,11 +553,18 @@
  ],
  "generales": [
   {
-   "titulo": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
-   "resumen": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium  Reuters",
+   "titulo": "Oil prices pull back after gains on Middle East tanker attacks",
+   "resumen": "Oil prices pull back after gains on Middle East tanker attacks  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "fecha": "2026-12-18T04:34+00:00"
+   "fecha": "2026-12-18T10:10+00:00"
+  },
+  {
+   "titulo": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts",
+   "resumen": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
+   "fecha": "2026-12-18T08:08+00:00"
   },
   {
    "titulo": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
@@ -609,18 +616,11 @@
    "fecha": "2026-12-17T18:17+00:00"
   },
   {
-   "titulo": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
-   "fecha": "2026-12-17T17:44+00:00"
-  },
-  {
-   "titulo": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-   "resumen": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "fecha": "2026-12-17T16:04+00:00"
+   "titulo": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns",
+   "resumen": "Ageing populations could push 75% of sovereigns into 'junk' territory, S&P warns  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5",
+   "fecha": "2026-12-17T17:58+00:00"
   }
  ],
  "fuentes": {
