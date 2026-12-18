@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T09:10+00:00",
+ "actualizado": "2026-12-18T07:07+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -345,18 +345,25 @@
    ],
    "noticias": [
     {
-     "titulo": "Volatility and stagflation ahead for markets, Nvidia pares back all gains from Huang's return",
-     "resumen": "Market Hang host and SlateStone Wealth chief market strategist Kenny Polcari and his panel of experts weigh in on what the volatility index (^VIX) may be indicating about the trajectory of US markets. Plus, in his closed testimony to the US House Intelligence Committee, Nvidia (NVDA) CEO Jensen Huang has admitted to more affairs with foreign nationals, according to The New York Times.Today's Marke",
-     "fecha": "2026-12-16T18:39:15Z",
+     "titulo": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
+     "resumen": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
+     "fecha": "2026-12-17T22:10:08Z",
      "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/volatility-and-stagflation-ahead-for-markets-nvidia-pares-back-all-gains-from-huangs-return-183915938.html"
+     "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
     },
     {
-     "titulo": "Nvidia stock is down 42%: Can it stage a comeback?",
-     "resumen": "Nvidia (NVDA) has had a rocky fourth quarter. The GPU maker has lost $3 trillion in market cap and is down 42% over the last six months.\n\nSlateStone Wealth chief market strategist Kenny Polcari and his panel of experts weigh in on what's next for the company. Today's Market Hang panel consists of Yahoo Finance's Julie Hyman, Strategas Asset Management chief ETF strategist Todd Sohn, RBC Capital Ma",
-     "fecha": "2026-12-16T18:33:32Z",
+     "titulo": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
+     "resumen": "Deirdre Bosa breaks down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.  With Nvidia (NVDA) up 11% and Anthropic (ANT) at fresh highs, Deirdre Bosa argues the AI trade's real problem was never demand but financing, and Wall Street may finally be solving it.\n\nCreative Strategies CEO and Principal Analyst Ben Bajarin joins Deirdre Bosa Live to break down Mic",
+     "fecha": "2026-12-17T22:09:24Z",
      "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/nvidia-stock-is-down-42-can-it-stage-a-comeback-183332548.html"
+     "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
+    },
+    {
+     "titulo": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
+     "resumen": "Investing.com-- Huawei Technologies aims to more than double shipments of its artificial intelligence chips to over 2 million units in 2027, seeking to gain market share from U.S. rival Nvidia (NASDAQ:NVDA) in China, Reuters reported on Friday, citing people familiar with the matter.",
+     "fecha": "2026-12-18T06:32:24Z",
+     "medio": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html"
     }
    ],
    "fuente": {
@@ -408,12 +415,12 @@
    "proximos": [
     {
      "fecha": "2027-02-10T21:00+00:00",
-     "bpa_est": 7.14,
+     "bpa_est": 7.12,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 12486089980,
+     "ingresos_est": 12468345610,
      "bpa_alto": 7.51,
      "bpa_bajo": 7.0
     }
@@ -503,7 +510,15 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
+     "resumen": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have in",
+     "fecha": "2026-12-17T22:53:50Z",
+     "medio": "Investing.com",
+     "url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
