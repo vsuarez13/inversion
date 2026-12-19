@@ -46,14 +46,14 @@
   "media": 1.75,
   "clave": "buy",
   "objetivo": {
-   "media": 74.7,
+   "media": 76.2625,
    "alto": 91.5,
-   "bajo": 50.0,
+   "bajo": 56.0,
    "mediana": 77.75,
    "moneda": "EUR"
   },
-  "precio": 66.74,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 67.52,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/IDR.MC/analysis"
@@ -104,8 +104,8 @@
    "mediana": 89.5,
    "moneda": "EUR"
   },
-  "precio": 90.1,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 88.9,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/VETO.PA/analysis"
@@ -155,8 +155,8 @@
    }
   ],
   "n": 13,
-  "media": 1.69231,
-  "clave": "buy",
+  "media": null,
+  "clave": "none",
   "objetivo": {
    "media": 2980.0,
    "alto": 3700.0,
@@ -164,8 +164,8 @@
    "mediana": 2980.0,
    "moneda": "GBp"
   },
-  "precio": 2120.0,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 2102.0,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/GNS.L/analysis"
@@ -224,8 +224,8 @@
    "mediana": 38.05,
    "moneda": "EUR"
   },
-  "precio": 35.62,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 35.86,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/VIE.PA/analysis"
@@ -278,14 +278,14 @@
   "media": 2.31818,
   "clave": "buy",
   "objetivo": {
-   "media": 16.81727,
+   "media": 16.84,
    "alto": 19.4,
    "bajo": 14.0,
    "mediana": 17.15,
    "moneda": "EUR"
   },
-  "precio": 16.91,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 16.94,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/RED.MC/analysis"
@@ -338,14 +338,14 @@
   "media": 1.86364,
   "clave": "buy",
   "objetivo": {
-   "media": 93.54587,
-   "alto": 101.12863,
-   "bajo": 81.94205,
-   "mediana": 94.39616,
+   "media": 94.17902,
+   "alto": 101.8131,
+   "bajo": 82.49666,
+   "mediana": 95.03506,
    "moneda": "EUR"
   },
-  "precio": 75.31,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 76.57,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/TTE.PA/analysis"
@@ -398,14 +398,14 @@
   "media": 1.66154,
   "clave": "buy",
   "objetivo": {
-   "media": 232.0731,
+   "media": 231.21103,
    "alto": 350.0,
    "bajo": 135.0,
    "mediana": 230.0,
    "moneda": "USD"
   },
-  "precio": 137.77,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 141.22,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/NVDA/analysis"
@@ -440,8 +440,8 @@
    "mediana": 1.45,
    "moneda": "EUR"
   },
-  "precio": 0.902,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 0.94,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/NXT.MC/analysis"
@@ -500,8 +500,8 @@
    "mediana": 228.125,
    "moneda": "USD"
   },
-  "precio": 96.55,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 92.32,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/SNDK/analysis"
@@ -554,14 +554,14 @@
   "media": 1.34483,
   "clave": "strong_buy",
   "objetivo": {
-   "media": 634.695,
+   "media": 634.13947,
    "alto": 870.0,
    "bajo": 440.0,
    "mediana": 630.0,
    "moneda": "USD"
   },
-  "precio": 439.2,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 452.15,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/MSFT/analysis"
@@ -620,8 +620,8 @@
    "mediana": 14.5,
    "moneda": "EUR"
   },
-  "precio": 9.346,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 9.564,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/GRF.MC/analysis"
@@ -663,8 +663,8 @@
    }
   ],
   "n": 3,
-  "media": 1.33333,
-  "clave": "strong_buy",
+  "media": null,
+  "clave": "none",
   "objetivo": {
    "media": 6.32333,
    "alto": 6.5,
@@ -672,8 +672,8 @@
    "mediana": 6.4,
    "moneda": "EUR"
   },
-  "precio": 4.77,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 4.81,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/AMP.MC/analysis"
@@ -726,14 +726,14 @@
   "media": 2.31915,
   "clave": "buy",
   "objetivo": {
-   "media": 406.72208,
+   "media": 406.90814,
    "alto": 600.0,
    "bajo": 128.11,
    "mediana": 430.0,
    "moneda": "USD"
   },
-  "precio": 376.03,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 393.33,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/TSLA/analysis"
@@ -792,8 +792,8 @@
    "mediana": 101.5,
    "moneda": "USD"
   },
-  "precio": 79.79,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 80.54,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/VSXY/analysis"
@@ -852,8 +852,8 @@
    "mediana": 85.0,
    "moneda": "USD"
   },
-  "precio": 78.7,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 80.33,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/ZTS/analysis"
@@ -912,8 +912,8 @@
    "mediana": 650.0,
    "moneda": "USD"
   },
-  "precio": 507.18,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 512.84,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/AMD/analysis"
@@ -964,8 +964,8 @@
    "mediana": 0.6,
    "moneda": "EUR"
   },
-  "precio": 0.4046,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 0.3942,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/OHLA.MC/analysis"
@@ -976,7 +976,7 @@
    "periodo": "0m",
    "strongBuy": 1,
    "buy": 4,
-   "hold": 7,
+   "hold": 8,
    "sell": 1,
    "strongSell": 0
   },
@@ -985,7 +985,7 @@
     "periodo": "0m",
     "strongBuy": 1,
     "buy": 4,
-    "hold": 7,
+    "hold": 8,
     "sell": 1,
     "strongSell": 0
    },
@@ -1014,18 +1014,18 @@
     "strongSell": 1
    }
   ],
-  "n": 12,
-  "media": null,
-  "clave": "none",
+  "n": 13,
+  "media": 2.5,
+  "clave": "buy",
   "objetivo": {
-   "media": 55.68333,
+   "media": 53.32308,
    "alto": 108.0,
-   "bajo": 30.0,
-   "mediana": 44.5,
+   "bajo": 25.0,
+   "mediana": 44.0,
    "moneda": "USD"
   },
-  "precio": 25.96,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 28.12,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/ASTS/analysis"
@@ -1076,8 +1076,8 @@
    "mediana": 12.875,
    "moneda": "CAD"
   },
-  "precio": 8.56,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 8.45,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/SFC.TO/analysis"
@@ -1111,8 +1111,8 @@
    }
   ],
   "n": 1,
-  "media": 1.0,
-  "clave": "strong_buy",
+  "media": null,
+  "clave": "none",
   "objetivo": {
    "media": 16.75,
    "alto": 16.75,
@@ -1120,8 +1120,8 @@
    "mediana": 16.75,
    "moneda": "EUR"
   },
-  "precio": 12.0,
-  "fecha": "2026-12-18T07:07+00:00",
+  "precio": 12.05,
+  "fecha": "2026-12-19T04:38+00:00",
   "fuente": {
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/PRM.MC/analysis"

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T07:07+00:00",
+ "actualizado": "2026-12-19T04:38+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -345,25 +345,11 @@
    ],
    "noticias": [
     {
-     "titulo": "Cisco's Jeetu Patel explains Nvidia's plan to rent chips abroad",
-     "resumen": "Jeetu Patel, Cisco (CSCO) President and Chief Product Officer, joins Yahoo Finance's Deirdre Bosa to break down Nvidia's (NVDA) new revenue-sharing model, arguing it is a smart way to ease data center financing worries and avoid depressing compute prices.",
-     "fecha": "2026-12-17T22:10:08Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/ciscos-jeetu-patel-explains-nvidias-plan-to-rent-chips-abroad-221008350.html"
-    },
-    {
-     "titulo": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-     "resumen": "Deirdre Bosa breaks down why tech stocks are moving higher as Wall Street's AI funding debate enters a new phase.  With Nvidia (NVDA) up 11% and Anthropic (ANT) at fresh highs, Deirdre Bosa argues the AI trade's real problem was never demand but financing, and Wall Street may finally be solving it.\n\nCreative Strategies CEO and Principal Analyst Ben Bajarin joins Deirdre Bosa Live to break down Mic",
-     "fecha": "2026-12-17T22:09:24Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/tech-stocks-gain-footing-micron-earnings-howard-lutnicks-senate-hearing-220924631.html"
-    },
-    {
-     "titulo": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
-     "resumen": "Investing.com-- Huawei Technologies aims to more than double shipments of its artificial intelligence chips to over 2 million units in 2027, seeking to gain market share from U.S. rival Nvidia (NASDAQ:NVDA) in China, Reuters reported on Friday, citing people familiar with the matter.",
-     "fecha": "2026-12-18T06:32:24Z",
-     "medio": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html"
+     "titulo": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+     "resumen": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street.",
+     "fecha": "2026-12-18T13:55:18Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
     }
    ],
    "fuente": {
@@ -420,7 +406,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 12468345610,
+     "ingresos_est": 12468370610,
      "bpa_alto": 7.51,
      "bpa_bajo": 7.0
     }
@@ -451,7 +437,22 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+     "resumen": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street.",
+     "fecha": "2026-12-18T13:55:18Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+    },
+    {
+     "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+     "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+     "fecha": "2026-12-18T22:14:00Z",
+     "medio": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -469,8 +470,8 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 96690191080,
-     "bpa_alto": 4.97073,
+     "ingresos_est": 96665390130,
+     "bpa_alto": 4.97,
      "bpa_bajo": 4.78
     },
     {
@@ -510,15 +511,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "FTC, DOJ tighten antitrust oversight on reverse acquihire transactions",
-     "resumen": "Investing.com -- The Federal Trade Commission and the U.S. Department of Justice issued a joint policy statement on Thursday requiring companies to submit certain \"reverse acquihire\" deals for mandatory federal antitrust review. The guidance closes a regulatory loophole that major technology firms, including Amazon.com Inc., Alphabet Inc.’s Google, Meta Platforms Inc., and Microsoft Corp., have in",
-     "fecha": "2026-12-17T22:53:50Z",
-     "medio": "Investing.com",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ftc-doj-tighten-antitrust-oversight-225350075.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -559,7 +552,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 2104312000,
+     "ingresos_est": 2103633000,
      "bpa_alto": 0.2788,
      "bpa_bajo": 0.2788
     },
@@ -651,12 +644,12 @@
    "proximos": [
     {
      "fecha": "2027-01-27T21:00+00:00",
-     "bpa_est": 0.51,
+     "bpa_est": 0.5,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29050181190,
+     "ingresos_est": 29089947860,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -687,7 +680,15 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+     "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+     "fecha": "2026-12-18T22:14:00Z",
+     "medio": "Barrons.com",
+     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"

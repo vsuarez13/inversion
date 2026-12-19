@@ -1,14 +1,11 @@
 {
- "fecha": "2026-12-19T01:26+00:00",
+ "fecha": "2026-12-19T04:39+00:00",
  "comprobados": {
   "series": 41,
   "fichas": 22
  },
  "errores": [],
  "avisos": {
-  "hangseng": [
-   "El % del día no coincide con Yahoo: aquí +0,23 %, en Yahoo +0,61 %."
-  ],
   "US3984382008": [
    "El precio en LS Exchange se aleja un -15,0 % del de su bolsa: puede ser un movimiento fuera de horario o un error."
   ],
