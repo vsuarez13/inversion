@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:47+00:00",
+ "actualizado": "2026-12-19T10:54+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-18T17:04+00:00",
    "tipo": "operacion",
    "cambio": -8.84,
-   "puntos": 11.84
+   "puntos": 11.76
   },
   {
    "empresa": "Reddit Inc.",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-18T10:00+00:00",
    "tipo": "operacion",
    "cambio": 7.27,
-   "puntos": 10.55
+   "puntos": 10.46
   },
   {
    "empresa": "Renesas Electronics Corporation",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-18T05:47+00:00",
    "tipo": "operacion",
    "cambio": -8.02,
-   "puntos": 10.37
+   "puntos": 10.29
   },
   {
    "empresa": "Sandisk Corporation",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-18T22:14+00:00",
    "tipo": "resultados",
    "cambio": -4.38,
-   "puntos": 10.36
+   "puntos": 10.27
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-17T08:16+00:00",
    "tipo": "operacion",
    "cambio": -1.13,
-   "puntos": 8.48
+   "puntos": 8.39
   },
   {
    "empresa": "UBS Group AG",
@@ -89,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-top-european-insurance-053606981.html",
    "fecha": "2026-12-18T05:36+00:00",
    "tipo": "operacion",
-   "cambio": 0.4,
-   "puntos": 8.37
+   "cambio": null,
+   "puntos": 8.28
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -104,8 +104,8 @@
    "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
-   "cambio": 0.53,
-   "puntos": 8.27
+   "cambio": null,
+   "puntos": 8.18
   },
   {
    "empresa": "Carnival Corporation & plc",
@@ -120,7 +120,7 @@
    "fecha": "2026-12-18T21:23+00:00",
    "tipo": "previsiones",
    "cambio": 8.26,
-   "puntos": 8.02
+   "puntos": 7.94
   },
   {
    "empresa": "Darden Restaurants, Inc.",
@@ -135,7 +135,7 @@
    "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
    "cambio": 5.99,
-   "puntos": 8.02
+   "puntos": 7.93
   },
   {
    "empresa": "AB Volvo (publ)",
@@ -150,7 +150,22 @@
    "fecha": "2026-12-18T18:38+00:00",
    "tipo": "operacion",
    "cambio": 1.31,
-   "puntos": 7.91
+   "puntos": 7.82
+  },
+  {
+   "empresa": "Nike, Inc.",
+   "isin": "US6541061031",
+   "simbolo": "NKE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Nike Stock Closes at Lowest Level in 13 Years",
+   "resumen": "Sneaker company Nike’s stock closed down 6.7% after a discouraging earnings report Thursday showed sales and profit fell in the fiscal second quarter.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/nike-stock-closes-at-lowest-level-in-13-years-dchryxI2cLed9lxb9drS?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T22:03+00:00",
+   "tipo": "resultados",
+   "cambio": -6.65,
+   "puntos": 7.76
   },
   {
    "empresa": "Akzo Nobel N.V.",
@@ -165,7 +180,7 @@
    "fecha": "2026-12-16T14:51+00:00",
    "tipo": "operacion",
    "cambio": 0.73,
-   "puntos": 7.75
+   "puntos": 7.66
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -180,22 +195,7 @@
    "fecha": "2026-12-16T15:40+00:00",
    "tipo": "operacion",
    "cambio": -0.44,
-   "puntos": 7.29
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
-   "resumen": "The memory chip giant's stock slumped Friday as Wall Street evaluated its latest earnings and guidance.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html",
-   "fecha": "2026-12-18T17:15+00:00",
-   "tipo": "resultados",
-   "cambio": -6.22,
-   "puntos": 7.15
+   "puntos": 7.2
   },
   {
    "empresa": "Palantir Technologies Inc.",
@@ -210,7 +210,7 @@
    "fecha": "2026-12-18T16:06+00:00",
    "tipo": "resultados",
    "cambio": 5.08,
-   "puntos": 7.1
+   "puntos": 7.02
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -225,7 +225,7 @@
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
    "cambio": 0.26,
-   "puntos": 7.09
+   "puntos": 7.0
   },
   {
    "empresa": "EssilorLuxottica Societe anonyme",
@@ -240,7 +240,7 @@
    "fecha": "2026-12-16T18:25+00:00",
    "tipo": "operacion",
    "cambio": -1.22,
-   "puntos": 6.9
+   "puntos": 6.81
   },
   {
    "empresa": "General Dynamics Corporation",
@@ -255,22 +255,7 @@
    "fecha": "2026-12-16T16:10+00:00",
    "tipo": "operacion",
    "cambio": 2.27,
-   "puntos": 6.81
-  },
-  {
-   "empresa": "Nike, Inc.",
-   "isin": "US6541061031",
-   "simbolo": "NKE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Nike's earnings disaster shows its turnaround is going nowhere",
-   "resumen": "Nike remains in trouble.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
-   "fecha": "2026-12-18T10:34+00:00",
-   "tipo": "resultados",
-   "cambio": -6.65,
-   "puntos": 6.57
+   "puntos": 6.72
   },
   {
    "empresa": "Visa Inc.",
@@ -285,7 +270,7 @@
    "fecha": "2026-12-18T20:49+00:00",
    "tipo": "resultados",
    "cambio": 1.08,
-   "puntos": 6.5
+   "puntos": 6.41
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -300,7 +285,7 @@
    "fecha": "2026-12-18T16:18+00:00",
    "tipo": "dividendo",
    "cambio": 1.11,
-   "puntos": 6.31
+   "puntos": 6.22
   },
   {
    "empresa": "Accenture Plc Class A",
@@ -315,7 +300,7 @@
    "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
    "cambio": 4.38,
-   "puntos": 6.02
+   "puntos": 5.93
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -330,7 +315,7 @@
    "fecha": "2026-12-18T20:17+00:00",
    "tipo": "movimiento",
    "cambio": -13.1,
-   "puntos": 5.98
+   "puntos": 5.89
   },
   {
    "empresa": "CrowdStrike Holdings, Inc. Class A",
@@ -345,7 +330,7 @@
    "fecha": "2026-12-19T02:49+00:00",
    "tipo": "movimiento",
    "cambio": 5.82,
-   "puntos": 5.75
+   "puntos": 5.66
   },
   {
    "empresa": "Amazon.com, Inc.",
@@ -360,7 +345,7 @@
    "fecha": "2026-12-19T02:00+00:00",
    "tipo": "noticia",
    "cambio": 1.91,
-   "puntos": 5.72
+   "puntos": 5.63
   },
   {
    "empresa": "Dollar General Corporation",
@@ -375,7 +360,7 @@
    "fecha": "2026-12-17T17:40+00:00",
    "tipo": "operacion",
    "cambio": 0.55,
-   "puntos": 5.47
+   "puntos": 5.38
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -390,7 +375,7 @@
    "fecha": "2026-12-17T16:54+00:00",
    "tipo": "resultados",
    "cambio": -0.54,
-   "puntos": 5.34
+   "puntos": 5.25
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -405,7 +390,7 @@
    "fecha": "2026-12-18T15:31+00:00",
    "tipo": "noticia",
    "cambio": 1.03,
-   "puntos": 5.28
+   "puntos": 5.19
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -420,7 +405,7 @@
    "fecha": "2026-12-17T22:19+00:00",
    "tipo": "dividendo",
    "cambio": 1.55,
-   "puntos": 5.06
+   "puntos": 4.97
   },
   {
    "empresa": "Uber Technologies, Inc.",
@@ -435,7 +420,7 @@
    "fecha": "2026-12-18T21:21+00:00",
    "tipo": "resultados",
    "cambio": 1.53,
-   "puntos": 5.02
+   "puntos": 4.93
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -450,7 +435,22 @@
    "fecha": "2026-12-18T06:45+00:00",
    "tipo": "noticia",
    "cambio": 1.38,
-   "puntos": 4.91
+   "puntos": 4.83
+  },
+  {
+   "empresa": "Paychex, Inc.",
+   "isin": "US7043261079",
+   "simbolo": "PAYX",
+   "base": false,
+   "tam": 5,
+   "titulo": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
+   "resumen": "Paychex stock and KB Home headline a sparse earnings calendar after a bullish week for tech stocks and the stock market overall.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/earnings-preview/paychex-stock-kb-home-earnings-calendar-christmas-week/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T17:08+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 4.76
   }
  ],
  "movimientos": [
