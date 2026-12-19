@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T10:54+00:00",
+ "actualizado": "2026-12-19T19:54+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-18T17:04+00:00",
    "tipo": "operacion",
    "cambio": -8.84,
-   "puntos": 11.76
+   "puntos": 11.38
   },
   {
    "empresa": "Reddit Inc.",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-18T10:00+00:00",
    "tipo": "operacion",
    "cambio": 7.27,
-   "puntos": 10.46
+   "puntos": 10.09
   },
   {
    "empresa": "Renesas Electronics Corporation",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-18T05:47+00:00",
    "tipo": "operacion",
    "cambio": -8.02,
-   "puntos": 10.29
+   "puntos": 9.91
   },
   {
    "empresa": "Sandisk Corporation",
@@ -60,7 +60,37 @@
    "fecha": "2026-12-18T22:14+00:00",
    "tipo": "resultados",
    "cambio": -4.38,
-   "puntos": 10.27
+   "puntos": 9.9
+  },
+  {
+   "empresa": "Bouygues SA",
+   "isin": "FR0000120503",
+   "simbolo": "EN.PA",
+   "base": false,
+   "tam": 5,
+   "titulo": "Bouygues, Iliad’s Free, Orange sign deal to buy SFR for €20.35 bln",
+   "resumen": "Investing.com -- Bouygues Telecom, Iliad’s Free and Orange signed a binding deal to buy Altice France’s SFR for an enterprise value of €20.35 billion, a move that would cut France’s mobile market from four operators to three but still needs competition approval that could take until the end of 2027.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/articles/bouygues-iliad-free-orange-sign-120933990.html",
+   "fecha": "2026-12-19T12:09+00:00",
+   "tipo": "operacion",
+   "cambio": 2.14,
+   "puntos": 9.18
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "tam": 6,
+   "titulo": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
+   "resumen": "Micron's earnings Thursday were a Wall Street head-scratcher, but memory prices themselves are flashing a warning.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
+   "fecha": "2026-12-19T14:00+00:00",
+   "tipo": "resultados",
+   "cambio": -6.22,
+   "puntos": 8.75
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -75,7 +105,7 @@
    "fecha": "2026-12-17T08:16+00:00",
    "tipo": "operacion",
    "cambio": -1.13,
-   "puntos": 8.39
+   "puntos": 8.01
   },
   {
    "empresa": "UBS Group AG",
@@ -89,8 +119,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-top-european-insurance-053606981.html",
    "fecha": "2026-12-18T05:36+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 8.28
+   "cambio": 0.4,
+   "puntos": 7.9
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -105,7 +135,7 @@
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 8.18
+   "puntos": 7.8
   },
   {
    "empresa": "Carnival Corporation & plc",
@@ -120,7 +150,7 @@
    "fecha": "2026-12-18T21:23+00:00",
    "tipo": "previsiones",
    "cambio": 8.26,
-   "puntos": 7.94
+   "puntos": 7.56
   },
   {
    "empresa": "Darden Restaurants, Inc.",
@@ -135,7 +165,7 @@
    "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
    "cambio": 5.99,
-   "puntos": 7.93
+   "puntos": 7.55
   },
   {
    "empresa": "AB Volvo (publ)",
@@ -150,67 +180,22 @@
    "fecha": "2026-12-18T18:38+00:00",
    "tipo": "operacion",
    "cambio": 1.31,
-   "puntos": 7.82
+   "puntos": 7.45
   },
   {
-   "empresa": "Nike, Inc.",
-   "isin": "US6541061031",
-   "simbolo": "NKE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Nike Stock Closes at Lowest Level in 13 Years",
-   "resumen": "Sneaker company Nike’s stock closed down 6.7% after a discouraging earnings report Thursday showed sales and profit fell in the fiscal second quarter.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/nike-stock-closes-at-lowest-level-in-13-years-dchryxI2cLed9lxb9drS?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T22:03+00:00",
-   "tipo": "resultados",
-   "cambio": -6.65,
-   "puntos": 7.76
-  },
-  {
-   "empresa": "Akzo Nobel N.V.",
-   "isin": "NL0013267909",
-   "simbolo": "AKZA.AS",
-   "base": false,
-   "tam": 5,
-   "titulo": "Akzo Nobel, Axalta Outline $25 Billion Merger Details",
-   "resumen": "EXCLUSIVE: The new company—expected to form early next year with the name Axanzo—would have Akzo’s development head Wiebe Wiechers as its chief operating officer.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/deals/akzo-nobel-axalta-outline-leadership-structure-ahead-of-25-billion-merger-c9763145?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-16T14:51+00:00",
-   "tipo": "operacion",
-   "cambio": 0.73,
-   "puntos": 7.66
-  },
-  {
-   "empresa": "AstraZeneca PLC",
-   "isin": "GB0009895292",
-   "simbolo": "AZN.L",
+   "empresa": "Chevron Corporation",
+   "isin": "US1667641005",
+   "simbolo": "CVX",
    "base": false,
    "tam": 6,
-   "titulo": "Astrazeneca's Acquisition of Rhythm Pharmaceuticals 'Strong Strategic Fit,' RBC Says",
-   "resumen": "Rhythm Pharmaceuticals (RYTM) is a \"strong strategic fit\" for AstraZeneca (AZN), adding an obesity f",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-apos-acquisition-rhythm-pharmaceuticals-154011118.html",
-   "fecha": "2026-12-16T15:40+00:00",
-   "tipo": "operacion",
-   "cambio": -0.44,
-   "puntos": 7.2
-  },
-  {
-   "empresa": "Palantir Technologies Inc.",
-   "isin": "CA7269161096",
-   "simbolo": "PLTR.NE",
-   "base": false,
-   "tam": 6,
-   "titulo": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out?",
-   "resumen": "Palantir stock has moved above an early entry after an earnings beat for its September-ended quarter.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T16:06+00:00",
+   "titulo": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+   "resumen": "Investing.com -- Iraq’s cabinet has approved preliminary terms for Chevron to develop the West Qurna 2 and Nasiriyah oilfields and for Exxon Mobil to develop Majnoon, under profit-sharing contracts that would link the U.S. majors’ earnings to crude prices, Bloomberg News reported on Saturday.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/energy/articles/iraq-clears-preliminary-chevron-exxon-163242474.html",
+   "fecha": "2026-12-19T16:32+00:00",
    "tipo": "resultados",
-   "cambio": 5.08,
-   "puntos": 7.02
+   "cambio": 1.95,
+   "puntos": 6.66
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -225,37 +210,7 @@
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
    "cambio": 0.26,
-   "puntos": 7.0
-  },
-  {
-   "empresa": "EssilorLuxottica Societe anonyme",
-   "isin": "FR0000121667",
-   "simbolo": "EL.PA",
-   "base": false,
-   "tam": 5,
-   "titulo": "L’Oréal and EssilorLuxottica to buy 12% stake in Giorgio Armani",
-   "resumen": "Investing.com -- L’Oreal SA (EPA:OREP) and EssilorLuxottica SA (EPA:ESLX) have agreed to acquire a combined 12% minority stake in Giorgio Armani S.p.A., formalizing decades-long licensing ties into direct equity ownership as the Italian luxury group charts its post-founder era. The transaction, announced Wednesday by Fondazione Giorgio Armani, posi",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/l-al-essilorluxottica-buy-12-182536095.html",
-   "fecha": "2026-12-16T18:25+00:00",
-   "tipo": "operacion",
-   "cambio": -1.22,
-   "puntos": 6.81
-  },
-  {
-   "empresa": "General Dynamics Corporation",
-   "isin": "US3695501086",
-   "simbolo": "GD",
-   "base": false,
-   "tam": 5,
-   "titulo": "General Dynamics Gets Slashed in Defense Stock Shake-Up. What to Buy Now.",
-   "resumen": "Morgan Stanley analyst Kristine Liwag double-downgraded General Dynamics stock to Sell from Buy.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/general-dynamics-boeing-airbus-defense-stocks-2027-2e1d3325?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-16T16:10+00:00",
-   "tipo": "operacion",
-   "cambio": 2.27,
-   "puntos": 6.72
+   "puntos": 6.63
   },
   {
    "empresa": "Visa Inc.",
@@ -270,7 +225,7 @@
    "fecha": "2026-12-18T20:49+00:00",
    "tipo": "resultados",
    "cambio": 1.08,
-   "puntos": 6.41
+   "puntos": 6.04
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -285,7 +240,52 @@
    "fecha": "2026-12-18T16:18+00:00",
    "tipo": "dividendo",
    "cambio": 1.11,
-   "puntos": 6.22
+   "puntos": 5.85
+  },
+  {
+   "empresa": "Exxon Mobil Corporation",
+   "isin": "US30233Q1085",
+   "simbolo": "XOM",
+   "base": false,
+   "tam": 6,
+   "titulo": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+   "resumen": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/energy/articles/iraq-lures-exxon-chevron-oil-145656948.html",
+   "fecha": "2026-12-19T14:56+00:00",
+   "tipo": "noticia",
+   "cambio": 2.78,
+   "puntos": 5.79
+  },
+  {
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
+   "base": false,
+   "tam": 6,
+   "titulo": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-19T13:03+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.82,
+   "puntos": 5.71
+  },
+  {
+   "empresa": "Palantir Technologies Inc.",
+   "isin": "CA7269161096",
+   "simbolo": "PLTR.NE",
+   "base": false,
+   "tam": 6,
+   "titulo": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
+   "resumen": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-19T13:00+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.08,
+   "puntos": 5.71
   },
   {
    "empresa": "Accenture Plc Class A",
@@ -300,7 +300,7 @@
    "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
    "cambio": 4.38,
-   "puntos": 5.93
+   "puntos": 5.56
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -315,37 +315,7 @@
    "fecha": "2026-12-18T20:17+00:00",
    "tipo": "movimiento",
    "cambio": -13.1,
-   "puntos": 5.89
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-19T02:49+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.82,
-   "puntos": 5.66
-  },
-  {
-   "empresa": "Amazon.com, Inc.",
-   "isin": "US0231351067",
-   "simbolo": "AMZN",
-   "base": false,
-   "tam": 6,
-   "titulo": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
-   "resumen": "They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-19T02:00+00:00",
-   "tipo": "noticia",
-   "cambio": 1.91,
-   "puntos": 5.63
+   "puntos": 5.52
   },
   {
    "empresa": "Dollar General Corporation",
@@ -360,7 +330,7 @@
    "fecha": "2026-12-17T17:40+00:00",
    "tipo": "operacion",
    "cambio": 0.55,
-   "puntos": 5.38
+   "puntos": 5.01
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -375,7 +345,7 @@
    "fecha": "2026-12-17T16:54+00:00",
    "tipo": "resultados",
    "cambio": -0.54,
-   "puntos": 5.25
+   "puntos": 4.87
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -390,7 +360,7 @@
    "fecha": "2026-12-18T15:31+00:00",
    "tipo": "noticia",
    "cambio": 1.03,
-   "puntos": 5.19
+   "puntos": 4.82
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -405,22 +375,7 @@
    "fecha": "2026-12-17T22:19+00:00",
    "tipo": "dividendo",
    "cambio": 1.55,
-   "puntos": 4.97
-  },
-  {
-   "empresa": "Uber Technologies, Inc.",
-   "isin": "US90353T1007",
-   "simbolo": "UBER",
-   "base": false,
-   "tam": 5,
-   "titulo": "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership",
-   "resumen": "The Olive Garden parent cleared revenue estimates, narrowed its earnings forecast up. Darden expands Uber partnership. DRI stock rallies.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/darden-restaurants-earnings-q2-2027-outlook-uber-partnership-olive-garden-dri-stock/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T21:21+00:00",
-   "tipo": "resultados",
-   "cambio": 1.53,
-   "puntos": 4.93
+   "puntos": 4.6
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -435,7 +390,7 @@
    "fecha": "2026-12-18T06:45+00:00",
    "tipo": "noticia",
    "cambio": 1.38,
-   "puntos": 4.83
+   "puntos": 4.45
   },
   {
    "empresa": "Paychex, Inc.",
@@ -449,8 +404,53 @@
    "url": "https://www.investors.com/research/earnings-preview/paychex-stock-kb-home-earnings-calendar-christmas-week/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-18T17:08+00:00",
    "tipo": "resultados",
-   "cambio": null,
-   "puntos": 4.76
+   "cambio": 1.83,
+   "puntos": 4.38
+  },
+  {
+   "empresa": "ExxonMobil Holdings Corporation",
+   "isin": "CA30233X1033",
+   "simbolo": "XOM.TO",
+   "base": false,
+   "tam": 6,
+   "titulo": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
+   "resumen": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T00:51+00:00",
+   "tipo": "noticia",
+   "cambio": 2.92,
+   "puntos": 4.21
+  },
+  {
+   "empresa": "Nike, Inc.",
+   "isin": "US6541061031",
+   "simbolo": "NKE",
+   "base": false,
+   "tam": 5,
+   "titulo": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
+   "resumen": "The CEO is pleading for more time while Nike's sales are down in almost every part of its business.",
+   "medio": "Fortune",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/two-years-turnaround-nike-ceo-100000189.html",
+   "fecha": "2026-12-19T10:00+00:00",
+   "tipo": "movimiento",
+   "cambio": -6.65,
+   "puntos": 4.09
+  },
+  {
+   "empresa": "Hasbro, Inc.",
+   "isin": "US4180561072",
+   "simbolo": "HAS",
+   "base": false,
+   "tam": 5,
+   "titulo": "Hasbro's 'Magic: The Gathering' Momentum Slowing, Seaport Says in Downgrade",
+   "resumen": "Hasbro's (HAS) revenue growth could lose steam amid slowing momentum in its \"Magic: The Gathering\" t",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hasbro-apos-apos-magic-gathering-203441160.html",
+   "fecha": "2026-12-18T20:34+00:00",
+   "tipo": "rating",
+   "cambio": -2.41,
+   "puntos": 3.53
   }
  ],
  "movimientos": [
@@ -553,6 +553,20 @@
  ],
  "generales": [
   {
+   "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "resumen": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "fecha": "2026-12-19T18:19+00:00"
+  },
+  {
+   "titulo": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+   "resumen": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "fecha": "2026-12-19T15:30+00:00"
+  },
+  {
    "titulo": "Jim Cramer’s guide to investing: two lessons every investor should learn",
    "resumen": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
    "medio": "CNBC",
@@ -560,11 +574,11 @@
    "fecha": "2026-12-18T23:14+00:00"
   },
   {
-   "titulo": "Oil set for weekly gain on Middle East tanker attacks",
-   "resumen": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
+   "titulo": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+   "resumen": "Trump says he wants Fed's Cook out, as Hassett prepares report  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "fecha": "2026-12-18T20:23+00:00"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
+   "fecha": "2026-12-18T22:54+00:00"
   },
   {
    "titulo": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
@@ -607,20 +621,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
    "fecha": "2026-12-18T15:04+00:00"
-  },
-  {
-   "titulo": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "resumen": "The central bank's famous \"dot plot\" faces an uncertain future.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-   "fecha": "2026-12-18T15:02+00:00"
-  },
-  {
-   "titulo": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "resumen": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "fecha": "2026-12-18T14:32+00:00"
   }
  ],
  "fuentes": {
