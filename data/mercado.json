@@ -1,22 +1,7 @@
 {
- "actualizado": "2026-12-18T20:39+00:00",
+ "actualizado": "2026-12-19T08:47+00:00",
  "universo": 2246,
  "destacadas": [
-  {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "tam": 6,
-   "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-   "resumen": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T17:59+00:00",
-   "tipo": "resultados",
-   "cambio": -6.14,
-   "puntos": 12.69
-  },
   {
    "empresa": "MTU Aero Engines AG",
    "isin": "DE000A0D9PT0",
@@ -30,7 +15,7 @@
    "fecha": "2026-12-18T17:04+00:00",
    "tipo": "operacion",
    "cambio": -8.84,
-   "puntos": 12.35
+   "puntos": 11.84
   },
   {
    "empresa": "Reddit Inc.",
@@ -44,23 +29,38 @@
    "url": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-18T10:00+00:00",
    "tipo": "operacion",
-   "cambio": 8.15,
-   "puntos": 11.05
+   "cambio": 7.27,
+   "puntos": 10.55
   },
   {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
+   "empresa": "Renesas Electronics Corporation",
+   "isin": "JP3164720009",
+   "simbolo": "6723.T",
+   "base": false,
+   "tam": 5,
+   "titulo": "Japan’s Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
+   "resumen": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
+   "fecha": "2026-12-18T05:47+00:00",
+   "tipo": "operacion",
+   "cambio": -8.02,
+   "puntos": 10.37
+  },
+  {
+   "empresa": "Sandisk Corporation",
+   "isin": "US80004C2008",
+   "simbolo": "SNDK",
    "base": true,
    "tam": 6,
-   "titulo": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "resumen": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
-   "fecha": "2026-12-18T13:55+00:00",
+   "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T22:14+00:00",
    "tipo": "resultados",
-   "cambio": 1.59,
-   "puntos": 9.52
+   "cambio": -4.38,
+   "puntos": 10.36
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -75,37 +75,7 @@
    "fecha": "2026-12-17T08:16+00:00",
    "tipo": "operacion",
    "cambio": -1.13,
-   "puntos": 8.98
-  },
-  {
-   "empresa": "AppLovin Corp. Class A",
-   "isin": "US03831W1080",
-   "simbolo": "APP",
-   "base": false,
-   "tam": 5,
-   "titulo": "AppLovin's Criteo Deal Could Accelerate Consumer Ads Expansion, Oppenheimer Says",
-   "resumen": "AppLovin's (APP) proposed acquisition of Criteo (CRTO) could \"significantly accelerate\" the expansio",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/media-advertising/articles/applovin-apos-criteo-deal-could-171953359.html",
-   "fecha": "2026-12-17T17:19+00:00",
-   "tipo": "operacion",
-   "cambio": 10.0,
-   "puntos": 8.96
-  },
-  {
-   "empresa": "Renesas Electronics Corporation",
-   "isin": "JP3164720009",
-   "simbolo": "6723.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Japan’s Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
-   "resumen": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-   "fecha": "2026-12-18T05:47+00:00",
-   "tipo": "operacion",
-   "cambio": 4.88,
-   "puntos": 8.88
+   "puntos": 8.48
   },
   {
    "empresa": "UBS Group AG",
@@ -120,7 +90,7 @@
    "fecha": "2026-12-18T05:36+00:00",
    "tipo": "operacion",
    "cambio": 0.4,
-   "puntos": 8.87
+   "puntos": 8.37
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -134,23 +104,38 @@
    "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 8.77
+   "cambio": 0.53,
+   "puntos": 8.27
   },
   {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
+   "empresa": "Carnival Corporation & plc",
+   "isin": "GB0031215220",
+   "simbolo": "0EV1.L",
    "base": false,
-   "tam": 6,
-   "titulo": "Stock market today: Dow, S&P 500, Nasdaq rally for third day after Micron earnings",
-   "resumen": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-   "fecha": "2026-12-18T09:15+00:00",
+   "tam": 5,
+   "titulo": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
+   "resumen": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/carnival-cruise-earnings-ccl-stock-rally-revenue-demand-raymond-james-american-airlines-alaska-rating/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T21:23+00:00",
+   "tipo": "previsiones",
+   "cambio": 8.26,
+   "puntos": 8.02
+  },
+  {
+   "empresa": "Darden Restaurants, Inc.",
+   "isin": "US2371941053",
+   "simbolo": "DRI",
+   "base": false,
+   "tam": 5,
+   "titulo": "Darden Restaurants earnings analysis: questions answered and next catalysts",
+   "resumen": "Investing.com -- Darden Restaurants (DRI) reported fiscal Q2 2027 on Dec 18, 2026. Revenue beat and EPS missed slightly. The stock is up about 6.95% at $247.61 (as of Dec 18, 3:36 PM EST), close to its 52-week high of $250.53.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/darden-restaurants-earnings-analysis-questions-211441066.html",
+   "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
-   "cambio": -6.65,
-   "puntos": 8.52
+   "cambio": 5.99,
+   "puntos": 8.02
   },
   {
    "empresa": "AB Volvo (publ)",
@@ -164,23 +149,8 @@
    "url": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-18T18:38+00:00",
    "tipo": "operacion",
-   "cambio": 1.53,
-   "puntos": 8.42
-  },
-  {
-   "empresa": "Carnival Corporation & plc",
-   "isin": "GB0031215220",
-   "simbolo": "0EV1.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
-   "resumen": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/carnival-cruise-earnings-ccl-stock-rally-revenue-demand-raymond-james-american-airlines-alaska-rating/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T17:23+00:00",
-   "tipo": "previsiones",
-   "cambio": 8.26,
-   "puntos": 8.36
+   "cambio": 1.31,
+   "puntos": 7.91
   },
   {
    "empresa": "Akzo Nobel N.V.",
@@ -195,7 +165,7 @@
    "fecha": "2026-12-16T14:51+00:00",
    "tipo": "operacion",
    "cambio": 0.73,
-   "puntos": 8.26
+   "puntos": 7.75
   },
   {
    "empresa": "AstraZeneca PLC",
@@ -210,7 +180,37 @@
    "fecha": "2026-12-16T15:40+00:00",
    "tipo": "operacion",
    "cambio": -0.44,
-   "puntos": 7.79
+   "puntos": 7.29
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "tam": 6,
+   "titulo": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
+   "resumen": "The memory chip giant's stock slumped Friday as Wall Street evaluated its latest earnings and guidance.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html",
+   "fecha": "2026-12-18T17:15+00:00",
+   "tipo": "resultados",
+   "cambio": -6.22,
+   "puntos": 7.15
+  },
+  {
+   "empresa": "Palantir Technologies Inc.",
+   "isin": "CA7269161096",
+   "simbolo": "PLTR.NE",
+   "base": false,
+   "tam": 6,
+   "titulo": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out?",
+   "resumen": "Palantir stock has moved above an early entry after an earnings beat for its September-ended quarter.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T16:06+00:00",
+   "tipo": "resultados",
+   "cambio": 5.08,
+   "puntos": 7.1
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -224,8 +224,8 @@
    "url": "https://finance.yahoo.com/video/nike-slumps-weak-sales-mining-155044025.html",
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
-   "cambio": 0.77,
-   "puntos": 7.6
+   "cambio": 0.26,
+   "puntos": 7.09
   },
   {
    "empresa": "EssilorLuxottica Societe anonyme",
@@ -240,22 +240,7 @@
    "fecha": "2026-12-16T18:25+00:00",
    "tipo": "operacion",
    "cambio": -1.22,
-   "puntos": 7.41
-  },
-  {
-   "empresa": "Darden Restaurants, Inc.",
-   "isin": "US2371941053",
-   "simbolo": "DRI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership",
-   "resumen": "The Olive Garden parent cleared revenue estimates, narrowed its earnings forecast up. Darden expands Uber partnership. DRI stock rallies.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/darden-restaurants-earnings-q2-2027-outlook-uber-partnership-olive-garden-dri-stock/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T16:22+00:00",
-   "tipo": "resultados",
-   "cambio": 7.0,
-   "puntos": 7.32
+   "puntos": 6.9
   },
   {
    "empresa": "General Dynamics Corporation",
@@ -269,8 +254,8 @@
    "url": "https://www.barrons.com/articles/general-dynamics-boeing-airbus-defense-stocks-2027-2e1d3325?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-16T16:10+00:00",
    "tipo": "operacion",
-   "cambio": 2.33,
-   "puntos": 7.31
+   "cambio": 2.27,
+   "puntos": 6.81
   },
   {
    "empresa": "Nike, Inc.",
@@ -284,8 +269,23 @@
    "url": "https://finance.yahoo.com/markets/article/nikes-earnings-disaster-shows-its-turnaround-is-going-nowhere-103407545.html",
    "fecha": "2026-12-18T10:34+00:00",
    "tipo": "resultados",
-   "cambio": -5.68,
-   "puntos": 7.08
+   "cambio": -6.65,
+   "puntos": 6.57
+  },
+  {
+   "empresa": "Visa Inc.",
+   "isin": "US92826C8394",
+   "simbolo": "V",
+   "base": false,
+   "tam": 6,
+   "titulo": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments",
+   "resumen": "Dow Jones titan Visa is in a flat base with an entry at 442.23 after an earnings beat. Visa stock has an ideal Composite Rating of 99.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/stock-lists/ibd-big-cap-20/visa-v-stock-ai-agents/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T20:49+00:00",
+   "tipo": "resultados",
+   "cambio": 1.08,
+   "puntos": 6.5
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -299,38 +299,23 @@
    "url": "https://www.investors.com/research/options/jpmorgan-jpm-stock-covered-call-options-dividend/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-18T16:18+00:00",
    "tipo": "dividendo",
-   "cambio": 1.36,
-   "puntos": 6.82
+   "cambio": 1.11,
+   "puntos": 6.31
   },
   {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
+   "empresa": "Accenture Plc Class A",
+   "isin": "IE00B4BNMY34",
+   "simbolo": "0Y0Y.L",
    "base": false,
-   "tam": 6,
-   "titulo": "Exclusive: SoftBank-backed Provable adds private trading of tokenized U.S. stocks",
-   "resumen": "Investing.com -- Provable, the SoftBank and a16z-backed company behind the Aleo blockchain, has added tokenized U.S. stocks to its Shield confidential trading platform, starting with Nvidia, Investing.com has learned.",
+   "tam": 5,
+   "titulo": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint",
+   "resumen": "Investing.com -- The week’s results showed that the surprise mattered more than the beat. Jabil jumped, Micron fell on record numbers, and Oracle rebounded from a deep slump. Figures come from the Dec 14–18, 2026 earnings calendar and Investing.com coverage published through Dec 18 (3:37 PM EST). Several reports came from Thursday after the close o",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/exclusive-softbank-backed-provable-adds-133109281.html",
-   "fecha": "2026-12-16T13:31+00:00",
-   "tipo": "movimiento",
-   "cambio": 11.23,
-   "puntos": 6.7
-  },
-  {
-   "empresa": "Palantir Technologies Inc.",
-   "isin": "CA7269161096",
-   "simbolo": "PLTR.NE",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
-   "resumen": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-nasdaq-nvidia-palantir-micron-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T13:04+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html",
+   "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
-   "cambio": 4.74,
-   "puntos": 6.68
+   "cambio": 4.38,
+   "puntos": 6.02
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -344,23 +329,38 @@
    "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-apos-recent-issues-201756357.html",
    "fecha": "2026-12-18T20:17+00:00",
    "tipo": "movimiento",
-   "cambio": -12.2,
-   "puntos": 6.48
+   "cambio": -13.1,
+   "puntos": 5.98
   },
   {
-   "empresa": "Nidec Corp.",
-   "isin": "JP3734800000",
-   "simbolo": "6594.T",
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
    "base": false,
-   "tam": 5,
-   "titulo": "Nidec shares climb on stronger outlook despite lack of auditor sign-off",
-   "resumen": "Investing.com-- Shares in Nidec Corp (TYO:6594) rose on Thursday after the Japanese motor maker raised its full-year earnings forecast, although its latest financial results remained without an auditor’s endorsement amid an ongoing investigation into accounting issues.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nidec-shares-climb-stronger-outlook-054908002.html",
-   "fecha": "2026-12-17T05:49+00:00",
-   "tipo": "legal",
-   "cambio": 7.77,
-   "puntos": 6.28
+   "tam": 6,
+   "titulo": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-19T02:49+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.82,
+   "puntos": 5.75
+  },
+  {
+   "empresa": "Amazon.com, Inc.",
+   "isin": "US0231351067",
+   "simbolo": "AMZN",
+   "base": false,
+   "tam": 6,
+   "titulo": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
+   "resumen": "They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush.",
+   "medio": "The Wall Street Journal",
+   "url": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-19T02:00+00:00",
+   "tipo": "noticia",
+   "cambio": 1.91,
+   "puntos": 5.72
   },
   {
    "empresa": "Dollar General Corporation",
@@ -374,23 +374,8 @@
    "url": "https://www.barrons.com/articles/dollar-general-stock-ceo-retail-1b829a0f?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-17T17:40+00:00",
    "tipo": "operacion",
-   "cambio": 0.93,
-   "puntos": 5.97
-  },
-  {
-   "empresa": "Amazon.com, Inc.",
-   "isin": "US0231351067",
-   "simbolo": "AMZN",
-   "base": false,
-   "tam": 6,
-   "titulo": "Amazon Picks Startup Zipline for Drone Delivery",
-   "resumen": "Under the agreement, Zipline would primarily operate from Amazon’s quick-commerce locations that offer delivery in 30 minutes or less starting in 2027.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/tech/amazon-picks-startup-zipline-for-drone-delivery-560f9aa7?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T18:33+00:00",
-   "tipo": "noticia",
-   "cambio": 2.13,
-   "puntos": 5.91
+   "cambio": 0.55,
+   "puntos": 5.47
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -404,23 +389,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html",
    "fecha": "2026-12-17T16:54+00:00",
    "tipo": "resultados",
-   "cambio": -0.73,
-   "puntos": 5.84
-  },
-  {
-   "empresa": "Cisco Systems, Inc.",
-   "isin": "US17275R1023",
-   "simbolo": "CSCO",
-   "base": false,
-   "tam": 6,
-   "titulo": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
-   "resumen": "The Dow Jones index rises Friday after the release of a key inflation survey. Micron stock dives on earnings just after the market open.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-inflation-survey-micron-stock-mu-earnings/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T20:27+00:00",
-   "tipo": "resultados",
-   "cambio": 4.4,
-   "puntos": 5.79
+   "cambio": -0.54,
+   "puntos": 5.34
   },
   {
    "empresa": "The Goldman Sachs Group, Inc.",
@@ -434,48 +404,70 @@
    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-18T15:31+00:00",
    "tipo": "noticia",
-   "cambio": 1.04,
-   "puntos": 5.79
+   "cambio": 1.03,
+   "puntos": 5.28
   },
   {
-   "empresa": "Palantir Technologies Inc. Class A",
-   "isin": "US69608A1088",
-   "simbolo": "PLTR",
+   "empresa": "GE Vernova Inc.",
+   "isin": "US36828A1016",
+   "simbolo": "GEV",
+   "base": false,
+   "tam": 5,
+   "titulo": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
+   "resumen": "GE Vernova increased its quarterly dividend by 100% to $1, sparking a stock rally that saw shares trade as high as $816 on Thursday.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-17T22:19+00:00",
+   "tipo": "dividendo",
+   "cambio": 1.55,
+   "puntos": 5.06
+  },
+  {
+   "empresa": "Uber Technologies, Inc.",
+   "isin": "US90353T1007",
+   "simbolo": "UBER",
+   "base": false,
+   "tam": 5,
+   "titulo": "Darden Extends Breakout On Q2 Results, Outlook, Uber Partnership",
+   "resumen": "The Olive Garden parent cleared revenue estimates, narrowed its earnings forecast up. Darden expands Uber partnership. DRI stock rallies.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/news/darden-restaurants-earnings-q2-2027-outlook-uber-partnership-olive-garden-dri-stock/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T21:21+00:00",
+   "tipo": "resultados",
+   "cambio": 1.53,
+   "puntos": 5.02
+  },
+  {
+   "empresa": "HSBC Holdings Plc",
+   "isin": "GB0005405286",
+   "simbolo": "HSBA.L",
    "base": false,
    "tam": 6,
-   "titulo": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out?",
-   "resumen": "Palantir stock has moved above an early entry after an earnings beat for its September-ended quarter.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T16:06+00:00",
-   "tipo": "resultados",
-   "cambio": 4.58,
-   "puntos": 5.61
+   "titulo": "Citi and HSBC See Record Winning Streak for European Stocks",
+   "resumen": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/citi-hsbc-see-record-winning-064501368.html",
+   "fecha": "2026-12-18T06:45+00:00",
+   "tipo": "noticia",
+   "cambio": 1.38,
+   "puntos": 4.91
   }
  ],
  "movimientos": [
   {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": 11.23,
-   "dia": "2026-12-17"
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": 8.32,
+   "dia": "2026-12-18"
   },
   {
    "empresa": "Micron Technology, Inc.",
    "isin": "US5951121038",
    "simbolo": "MU",
    "base": false,
-   "cambio": -6.65,
-   "dia": "2026-12-18"
-  },
-  {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
-   "base": true,
-   "cambio": 6.41,
+   "cambio": -6.22,
    "dia": "2026-12-18"
   },
   {
@@ -483,23 +475,7 @@
    "isin": "US22788C1053",
    "simbolo": "CRWD",
    "base": false,
-   "cambio": 6.33,
-   "dia": "2026-12-18"
-  },
-  {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "cambio": -6.14,
-   "dia": "2026-12-18"
-  },
-  {
-   "empresa": "Palo Alto Networks, Inc.",
-   "isin": "US6974351057",
-   "simbolo": "PANW",
-   "base": false,
-   "cambio": 4.81,
+   "cambio": 5.82,
    "dia": "2026-12-18"
   },
   {
@@ -507,7 +483,7 @@
    "isin": "CA7269161096",
    "simbolo": "PLTR.NE",
    "base": false,
-   "cambio": 4.74,
+   "cambio": 5.08,
    "dia": "2026-12-18"
   },
   {
@@ -515,7 +491,23 @@
    "isin": "US69608A1088",
    "simbolo": "PLTR",
    "base": false,
-   "cambio": 4.58,
+   "cambio": 4.86,
+   "dia": "2026-12-18"
+  },
+  {
+   "empresa": "Palo Alto Networks, Inc.",
+   "isin": "US6974351057",
+   "simbolo": "PANW",
+   "base": false,
+   "cambio": 4.61,
+   "dia": "2026-12-18"
+  },
+  {
+   "empresa": "Tesla, Inc.",
+   "isin": "US88160R1014",
+   "simbolo": "TSLA",
+   "base": true,
+   "cambio": 4.6,
    "dia": "2026-12-18"
   },
   {
@@ -523,7 +515,15 @@
    "isin": "US17275R1023",
    "simbolo": "CSCO",
    "base": false,
-   "cambio": 4.4,
+   "cambio": 4.59,
+   "dia": "2026-12-18"
+  },
+  {
+   "empresa": "Sandisk Corporation",
+   "isin": "US80004C2008",
+   "simbolo": "SNDK",
+   "base": true,
+   "cambio": -4.38,
    "dia": "2026-12-18"
   },
   {
@@ -535,23 +535,37 @@
    "dia": "2026-12-18"
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "cambio": 4.08,
-   "dia": "2026-12-17"
-  },
-  {
    "empresa": "Shell plc",
    "isin": "US7802593050",
    "simbolo": "L3H.F",
    "base": false,
    "cambio": 3.61,
    "dia": "2026-12-18"
+  },
+  {
+   "empresa": "Texas Instruments Incorporated",
+   "isin": "US8825081040",
+   "simbolo": "TXN",
+   "base": false,
+   "cambio": 3.1,
+   "dia": "2026-12-18"
   }
  ],
  "generales": [
+  {
+   "titulo": "Jim Cramer’s guide to investing: two lessons every investor should learn",
+   "resumen": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+   "fecha": "2026-12-18T23:14+00:00"
+  },
+  {
+   "titulo": "Oil set for weekly gain on Middle East tanker attacks",
+   "resumen": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "fecha": "2026-12-18T20:23+00:00"
+  },
   {
    "titulo": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
    "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
@@ -607,20 +621,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
    "fecha": "2026-12-18T14:32+00:00"
-  },
-  {
-   "titulo": "Inside Wealth: Family offices butt heads as they try to boost headcount",
-   "resumen": "As banks slim down, personal investment firms of the ultra-wealthy are continuing to hire and pay existing staff more.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-   "fecha": "2026-12-18T14:21+00:00"
-  },
-  {
-   "titulo": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-   "resumen": "Copper has been the metals market's artificial intelligence boom trade. The good times are over, and may not return in 2027, price forecasters say.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
-   "fecha": "2026-12-18T14:16+00:00"
   }
  ],
  "fuentes": {
