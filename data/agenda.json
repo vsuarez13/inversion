@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T04:38+00:00",
+ "actualizado": "2026-12-20T00:51+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -243,12 +243,12 @@
    "proximos": [
     {
      "fecha": "2027-02-10T10:00+00:00",
-     "bpa_est": 3.88,
+     "bpa_est": 4.03,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 62714588000,
+     "ingresos_est": 68508691000,
      "bpa_alto": 4.71,
      "bpa_bajo": 3.36
     },
@@ -343,15 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-     "resumen": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street.",
-     "fecha": "2026-12-18T13:55:18Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -438,13 +430,6 @@
     }
    ],
    "noticias": [
-    {
-     "titulo": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-     "resumen": "Chip stocks moved lower on Friday after Micron's earnings failed to impress Wall Street.",
-     "fecha": "2026-12-18T13:55:18Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
-    },
     {
      "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
      "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
@@ -680,15 +665,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-     "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-     "fecha": "2026-12-18T22:14:00Z",
-     "medio": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
@@ -1057,7 +1034,7 @@
    "proximos": [
     {
      "tipo": "ex_dividendo",
-     "fecha": "2026-07-13",
+     "fecha": "2026-12-21",
      "dividendo": 0.53
     }
    ],
