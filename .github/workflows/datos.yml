@@ -71,7 +71,16 @@ jobs:
           rm -f data/mapas.json
           git add data
           # los precios van a la rama «vivo»; en main solo se guarda una copia al día (y en las peticiones), para no hacer crecer el repositorio
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%H)" != "21" ]; then git reset -q -- data/precios; fi
+          # (antes solo se filtraban las ejecuciones «schedule»; las que relanza scripts/relevos.sh son «workflow_dispatch» y guardaban los precios en cada vuelta:
+          #  el repositorio creció ~5 MB en la semana del 13 al 20/12/2026). Ahora: copia diaria a partir de las 21 UTC (una vez al día, con data/precios_copia.txt) y en las peticiones.
+          peticion=0
+          if [ "${{ github.event_name }}" = "issues" ] || [ -n "${{ github.event.inputs.isin }}" ] || [ -n "${{ github.event.inputs.issue }}" ] || [ "${{ github.event.inputs.todo }}" = "true" ] || [ "${{ github.event.inputs.modo }}" = "actualizar" ]; then peticion=1; fi
+          hoy=$(date -u +%F)
+          if [ $peticion = 0 ] && { [ "$(date -u +%H)" -lt 21 ] || [ "$(cat data/precios_copia.txt 2>/dev/null)" = "$hoy" ]; }; then
+            git reset -q -- data/precios
+          else
+            echo "$hoy" > data/precios_copia.txt; git add data/precios_copia.txt
+          fi
           git diff --cached --quiet || git commit -m "Datos actualizados"
           git checkout -q -- data/precios 2>/dev/null || true
           git pull --rebase -X theirs --quiet   # si chocan dos ejecuciones, ganan los datos más nuevos

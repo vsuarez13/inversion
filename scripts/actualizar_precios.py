@@ -241,12 +241,16 @@ def ls_json(ruta):
 
 
 def ls_descargar(isin, ids):
-    if isin not in ids:
+    # isin: el código con el que se busca en LS (el vigente: tras un contrasplit puede cambiar, ver «isin_actual» en la ficha).
+    # Si no se encontró, se vuelve a buscar una vez al día (antes se guardaba «no está» para siempre y un ISIN nuevo nunca aparecía).
+    hoy = datetime.now(timezone.utc).date().isoformat()
+    info = ids.get(isin)
+    if not (info and (info.get("id") or info.get("buscado") == hoy)):
         res = ls_json("/_rpc/json/.lstc/instrument/search/main?localeId=2&q=" + urllib.parse.quote(isin)) or []
         r = next((x for x in res if x.get("isin") == isin), None)
-        ids[isin] = {"id": r["instrumentId"], "link": r.get("link")} if r else None
-    info = ids[isin]
-    if not info:
+        ids[isin] = {"id": r["instrumentId"], "link": r.get("link")} if r else {"id": None, "buscado": hoy}
+        info = ids[isin]
+    if not info.get("id"):
         return None
     j = ls_json("/_rpc/json/instrument/chart/dataForInstrument?instrumentId=%s&marketId=1&quotetype=mid&series=intraday,history&localeId=2" % info["id"])
     ser = j.get("series") or {}
@@ -660,7 +664,8 @@ def main():
             if e.get("tipo") == "fondo":
                 continue
             try:
-                d = ls_descargar(isin, ids)
+                # con «isin_actual» (cambio de código) se usa el nuevo en cuanto LS lo tenga; mientras, el de la ficha
+                d = (e.get("isin_actual") and ls_descargar(e["isin_actual"], ids)) or ls_descargar(isin, ids)
                 if d:
                     guardar(isin + "_ls", d)
                     print("ok LS", isin)

@@ -35,6 +35,17 @@
    }
   },
   {
+   "isin": "ES0170884417",
+   "nombre": "Prim, S.A.",
+   "tipo": "ex_dividendo",
+   "fecha": "2026-12-21",
+   "titulo": "Fecha ex-dividendo (0,13 € brutos por acción)",
+   "fuente": {
+    "nombre": "Corresponsables (información de Prim)",
+    "url": "https://www.corresponsables.com/actualidad/prim-remunerara-a-sus-accionistas-antes-de-finalizar-2026-con-un-dividendo-de-013-euros-por-titulo/"
+   }
+  },
+  {
    "isin": "ES0126962069",
    "nombre": "Nueva Expresión Textil, S.A.",
    "tipo": "evento",
@@ -46,6 +57,17 @@
    }
   },
   {
+   "isin": "ES0142090317",
+   "nombre": "Obrascón Huarte Lain, S.A.",
+   "tipo": "evento",
+   "fecha": "2026-12-22",
+   "titulo": "Contrasplit 1×10: primer día de cotización de las acciones nuevas (ISIN ES0142090077)",
+   "fuente": {
+    "nombre": "CNMV · OHLA, otra información relevante n.º 44111",
+    "url": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=44111"
+   }
+  },
+  {
    "isin": "US67066G1040",
    "nombre": "NVIDIA Corporation",
    "tipo": "pago_dividendo",
@@ -54,6 +76,17 @@
    "fuente": {
     "nombre": "NVIDIA · resultados del 3T del año fiscal 2027",
     "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"
+   }
+  },
+  {
+   "isin": "ES0170884417",
+   "nombre": "Prim, S.A.",
+   "tipo": "pago_dividendo",
+   "fecha": "2026-12-23",
+   "titulo": "Pago del dividendo (0,13 € brutos por acción)",
+   "fuente": {
+    "nombre": "Corresponsables (información de Prim)",
+    "url": "https://www.corresponsables.com/actualidad/prim-remunerara-a-sus-accionistas-antes-de-finalizar-2026-con-un-dividendo-de-013-euros-por-titulo/"
    }
   },
   {

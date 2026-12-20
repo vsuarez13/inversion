@@ -102,6 +102,9 @@ def conservar_notas(nueva, vieja):
     extra = [n for n in (vieja or {}).get("notas", []) if not n.startswith("Ficha automática")]
     if extra:
         nueva["notas"] = (nueva.get("notas") or []) + [n for n in extra if n not in (nueva.get("notas") or [])]
+    # ISIN vigente cuando la acción ha cambiado de código (p. ej., tras un contrasplit): se usa para buscarla en LS Exchange
+    if (vieja or {}).get("isin_actual"):
+        nueva["isin_actual"] = vieja["isin_actual"]
     return nueva
 
 
