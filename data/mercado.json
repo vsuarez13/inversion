@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T19:54+00:00",
+ "actualizado": "2026-12-20T07:59+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-18T17:04+00:00",
    "tipo": "operacion",
    "cambio": -8.84,
-   "puntos": 11.38
+   "puntos": 10.88
   },
   {
    "empresa": "Reddit Inc.",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-18T10:00+00:00",
    "tipo": "operacion",
    "cambio": 7.27,
-   "puntos": 10.09
+   "puntos": 9.58
   },
   {
    "empresa": "Renesas Electronics Corporation",
@@ -45,22 +45,7 @@
    "fecha": "2026-12-18T05:47+00:00",
    "tipo": "operacion",
    "cambio": -8.02,
-   "puntos": 9.91
-  },
-  {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "tam": 6,
-   "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-   "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T22:14+00:00",
-   "tipo": "resultados",
-   "cambio": -4.38,
-   "puntos": 9.9
+   "puntos": 9.41
   },
   {
    "empresa": "Bouygues SA",
@@ -75,22 +60,7 @@
    "fecha": "2026-12-19T12:09+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 9.18
-  },
-  {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "tam": 6,
-   "titulo": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day",
-   "resumen": "Micron's earnings Thursday were a Wall Street head-scratcher, but memory prices themselves are flashing a warning.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
-   "fecha": "2026-12-19T14:00+00:00",
-   "tipo": "resultados",
-   "cambio": -6.22,
-   "puntos": 8.75
+   "puntos": 8.67
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -105,22 +75,22 @@
    "fecha": "2026-12-17T08:16+00:00",
    "tipo": "operacion",
    "cambio": -1.13,
-   "puntos": 8.01
+   "puntos": 7.51
   },
   {
-   "empresa": "UBS Group AG",
-   "isin": "CH0244767585",
-   "simbolo": "UBSG.SW",
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
    "base": false,
-   "tam": 5,
-   "titulo": "UBS names top European insurance stocks to buy",
-   "resumen": "Investing.com -- UBS has identified its top picks in the European insurance sector, highlighting four stocks it believes offer strong return potential based on earnings growth, capital returns, and valuation.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ubs-names-top-european-insurance-053606981.html",
-   "fecha": "2026-12-18T05:36+00:00",
-   "tipo": "operacion",
-   "cambio": 0.4,
-   "puntos": 7.9
+   "tam": 6,
+   "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+   "medio": "Barrons.com",
+   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+   "fecha": "2026-12-18T22:14+00:00",
+   "tipo": "resultados",
+   "cambio": 5.82,
+   "puntos": 7.39
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -134,8 +104,8 @@
    "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 7.8
+   "cambio": 0.53,
+   "puntos": 7.3
   },
   {
    "empresa": "Carnival Corporation & plc",
@@ -150,7 +120,7 @@
    "fecha": "2026-12-18T21:23+00:00",
    "tipo": "previsiones",
    "cambio": 8.26,
-   "puntos": 7.56
+   "puntos": 7.06
   },
   {
    "empresa": "Darden Restaurants, Inc.",
@@ -165,7 +135,7 @@
    "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
    "cambio": 5.99,
-   "puntos": 7.55
+   "puntos": 7.05
   },
   {
    "empresa": "AB Volvo (publ)",
@@ -180,7 +150,7 @@
    "fecha": "2026-12-18T18:38+00:00",
    "tipo": "operacion",
    "cambio": 1.31,
-   "puntos": 7.45
+   "puntos": 6.94
   },
   {
    "empresa": "Chevron Corporation",
@@ -195,7 +165,7 @@
    "fecha": "2026-12-19T16:32+00:00",
    "tipo": "resultados",
    "cambio": 1.95,
-   "puntos": 6.66
+   "puntos": 6.16
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -210,7 +180,7 @@
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
    "cambio": 0.26,
-   "puntos": 6.63
+   "puntos": 6.13
   },
   {
    "empresa": "Visa Inc.",
@@ -225,7 +195,7 @@
    "fecha": "2026-12-18T20:49+00:00",
    "tipo": "resultados",
    "cambio": 1.08,
-   "puntos": 6.04
+   "puntos": 5.53
   },
   {
    "empresa": "JPMorgan Chase & Co.",
@@ -240,7 +210,7 @@
    "fecha": "2026-12-18T16:18+00:00",
    "tipo": "dividendo",
    "cambio": 1.11,
-   "puntos": 5.85
+   "puntos": 5.35
   },
   {
    "empresa": "Exxon Mobil Corporation",
@@ -255,22 +225,7 @@
    "fecha": "2026-12-19T14:56+00:00",
    "tipo": "noticia",
    "cambio": 2.78,
-   "puntos": 5.79
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-19T13:03+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.82,
-   "puntos": 5.71
+   "puntos": 5.29
   },
   {
    "empresa": "Palantir Technologies Inc.",
@@ -285,7 +240,7 @@
    "fecha": "2026-12-19T13:00+00:00",
    "tipo": "movimiento",
    "cambio": 5.08,
-   "puntos": 5.71
+   "puntos": 5.21
   },
   {
    "empresa": "Accenture Plc Class A",
@@ -300,7 +255,7 @@
    "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
    "cambio": 4.38,
-   "puntos": 5.56
+   "puntos": 5.06
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -315,7 +270,7 @@
    "fecha": "2026-12-18T20:17+00:00",
    "tipo": "movimiento",
    "cambio": -13.1,
-   "puntos": 5.52
+   "puntos": 5.01
   },
   {
    "empresa": "Dollar General Corporation",
@@ -330,7 +285,7 @@
    "fecha": "2026-12-17T17:40+00:00",
    "tipo": "operacion",
    "cambio": 0.55,
-   "puntos": 5.01
+   "puntos": 4.5
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -345,22 +300,7 @@
    "fecha": "2026-12-17T16:54+00:00",
    "tipo": "resultados",
    "cambio": -0.54,
-   "puntos": 4.87
-  },
-  {
-   "empresa": "The Goldman Sachs Group, Inc.",
-   "isin": "US38141G1040",
-   "simbolo": "GS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Exclusive: JPMorgan Trumps Goldman Sachs for Top Deal Fee",
-   "resumen": "I wrote a story earlier this week reporting that Goldman Sachs was in line to score one of the biggest deal fees ever.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/exclusive-jpmorgan-trumps-goldman-sachs-for-top-deal-fee-2PwNao810GSmd3smbch9?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T15:31+00:00",
-   "tipo": "noticia",
-   "cambio": 1.03,
-   "puntos": 4.82
+   "puntos": 4.37
   },
   {
    "empresa": "GE Vernova Inc.",
@@ -375,7 +315,22 @@
    "fecha": "2026-12-17T22:19+00:00",
    "tipo": "dividendo",
    "cambio": 1.55,
-   "puntos": 4.6
+   "puntos": 4.1
+  },
+  {
+   "empresa": "UBS Group AG",
+   "isin": "CH0244767585",
+   "simbolo": "UBSG.SW",
+   "base": false,
+   "tam": 5,
+   "titulo": "Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says",
+   "resumen": "Micron Technology's (MU) conviction in DRAM demand through 2028, along with a steep acceleration in",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apos-dram-confidence-offsets-200645857.html",
+   "fecha": "2026-12-18T20:06+00:00",
+   "tipo": "dividendo",
+   "cambio": null,
+   "puntos": 4.0
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -390,7 +345,7 @@
    "fecha": "2026-12-18T06:45+00:00",
    "tipo": "noticia",
    "cambio": 1.38,
-   "puntos": 4.45
+   "puntos": 3.95
   },
   {
    "empresa": "Paychex, Inc.",
@@ -405,7 +360,7 @@
    "fecha": "2026-12-18T17:08+00:00",
    "tipo": "resultados",
    "cambio": 1.83,
-   "puntos": 4.38
+   "puntos": 3.88
   },
   {
    "empresa": "ExxonMobil Holdings Corporation",
@@ -420,7 +375,7 @@
    "fecha": "2026-12-18T00:51+00:00",
    "tipo": "noticia",
    "cambio": 2.92,
-   "puntos": 4.21
+   "puntos": 3.7
   },
   {
    "empresa": "Nike, Inc.",
@@ -435,7 +390,7 @@
    "fecha": "2026-12-19T10:00+00:00",
    "tipo": "movimiento",
    "cambio": -6.65,
-   "puntos": 4.09
+   "puntos": 3.58
   },
   {
    "empresa": "Hasbro, Inc.",
@@ -450,7 +405,52 @@
    "fecha": "2026-12-18T20:34+00:00",
    "tipo": "rating",
    "cambio": -2.41,
-   "puntos": 3.53
+   "puntos": 3.02
+  },
+  {
+   "empresa": "Rubrik Inc.",
+   "isin": "US7811541090",
+   "simbolo": "RBRK",
+   "base": false,
+   "tam": 5,
+   "titulo": "IPO Stock Of The Week: Cybersecurity Leader Rubrik Hits Early Buy Point As Market Strengthens",
+   "resumen": "Cybersecurity leader Rubrik stock is hitting a new buy point Friday, as the stock market rally continues to strengthen.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/stock-lists/ipo-analysis/rubrik-stock-rbrk-cybersecurity-tech-buy-point-markets/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T20:22+00:00",
+   "tipo": "movimiento",
+   "cambio": 9.67,
+   "puntos": 3.02
+  },
+  {
+   "empresa": "ATI Inc.",
+   "isin": "US01741R1023",
+   "simbolo": "ATI",
+   "base": false,
+   "tam": 5,
+   "titulo": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
+   "resumen": "Aerospace and defense leader ATI stock is positioned to hit a new buy point as quarterly earnings and sales growth accelerate.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/research/the-new-america/ati-stock-aerospace-defense-leader/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-18T22:27+00:00",
+   "tipo": "resultados",
+   "cambio": 1.15,
+   "puntos": 2.9
+  },
+  {
+   "empresa": "Rocket Lab USA Inc.",
+   "isin": "US7731211089",
+   "simbolo": "RKLB",
+   "base": false,
+   "tam": 5,
+   "titulo": "SpaceX goes for first-ever Starship double rocket catch this weekend",
+   "resumen": "SpaceX is going for another unprecedented feat in the space industry.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
+   "fecha": "2026-12-18T17:05+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.6,
+   "puntos": 2.88
   }
  ],
  "movimientos": [
@@ -519,14 +519,6 @@
    "dia": "2026-12-18"
   },
   {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "cambio": -4.38,
-   "dia": "2026-12-18"
-  },
-  {
    "empresa": "Nueva Expresión Textil, S.A.",
    "isin": "ES0126962069",
    "simbolo": "NXT.MC",
@@ -549,9 +541,24 @@
    "base": false,
    "cambio": 3.1,
    "dia": "2026-12-18"
+  },
+  {
+   "empresa": "Arista Networks, Inc.",
+   "isin": "US0404132054",
+   "simbolo": "ANET",
+   "base": false,
+   "cambio": 2.97,
+   "dia": "2026-12-18"
   }
  ],
  "generales": [
+  {
+   "titulo": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+   "resumen": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+   "fecha": "2026-12-20T01:44+00:00"
+  },
   {
    "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "resumen": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
@@ -565,6 +572,13 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
    "fecha": "2026-12-19T15:30+00:00"
+  },
+  {
+   "titulo": "Judge orders Trump tariff refunds in class action opposed by US",
+   "resumen": "US Judge orders Trump administration to speed up tariff refunds for importers, expanding class-action coverage despite ongoing legal debates.",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
+   "fecha": "2026-12-19T07:12+00:00"
   },
   {
    "titulo": "Jim Cramer’s guide to investing: two lessons every investor should learn",
@@ -602,25 +616,11 @@
    "fecha": "2026-12-18T18:15+00:00"
   },
   {
-   "titulo": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "resumen": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "fecha": "2026-12-18T17:09+00:00"
-  },
-  {
-   "titulo": "We're buying again in a market still oversold even after Thursday's incredible rally",
-   "resumen": "We first started putting money to work when the market tipped into oversold on Tuesday.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-   "fecha": "2026-12-18T16:59+00:00"
-  },
-  {
-   "titulo": "In Lebanon, Hezbollah unrest casts shadow over festive season",
-   "resumen": "In Lebanon, Hezbollah unrest casts shadow over festive season  Reuters",
+   "titulo": "Oil set for weekly gain on Middle East tanker attacks",
+   "resumen": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUtMN2pHTVotYVRUOVlWM19WaG12TkNvUTZjeE9oRFBlSDRuV0diR1dKOWtxYWtzVjJGU0tQc1JEaEJsNk93dE9OZWN0VjNFajNPdGlGZ1BDQ3FJbU5Ec1VPNjBhR2IxWGZxOFJWOWJSQ0RhU1lTbEpsRGxtd3pzc1gyTE0zZElyMFk4dFdENWl1T1BUMVl2S2JWZUxfVG95bnI4YlRwZUtqbXBoaHdiMg?oc=5",
-   "fecha": "2026-12-18T15:04+00:00"
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
+   "fecha": "2026-12-18T17:47+00:00"
   }
  ],
  "fuentes": {
