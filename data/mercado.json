@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:57+00:00",
+ "actualizado": "2026-12-20T20:12+00:00",
  "universo": 2246,
  "destacadas": [
   {
@@ -15,7 +15,22 @@
    "fecha": "2026-12-18T17:04+00:00",
    "tipo": "operacion",
    "cambio": -8.84,
-   "puntos": 10.75
+   "puntos": 10.37
+  },
+  {
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
+   "base": true,
+   "tam": 6,
+   "titulo": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+   "resumen": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended up in China.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html",
+   "fecha": "2026-12-20T18:24+00:00",
+   "tipo": "noticia",
+   "cambio": 2.5,
+   "puntos": 9.92
   },
   {
    "empresa": "Reddit Inc.",
@@ -30,7 +45,7 @@
    "fecha": "2026-12-18T10:00+00:00",
    "tipo": "operacion",
    "cambio": 7.27,
-   "puntos": 9.46
+   "puntos": 9.07
   },
   {
    "empresa": "Renesas Electronics Corporation",
@@ -45,7 +60,7 @@
    "fecha": "2026-12-18T05:47+00:00",
    "tipo": "operacion",
    "cambio": -8.02,
-   "puntos": 9.28
+   "puntos": 8.9
   },
   {
    "empresa": "Bouygues SA",
@@ -60,22 +75,7 @@
    "fecha": "2026-12-19T12:09+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 8.55
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-   "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T22:14+00:00",
-   "tipo": "resultados",
-   "cambio": 5.82,
-   "puntos": 7.27
+   "puntos": 8.16
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -90,7 +90,7 @@
    "fecha": "2026-12-18T03:12+00:00",
    "tipo": "operacion",
    "cambio": 0.53,
-   "puntos": 7.18
+   "puntos": 6.79
   },
   {
    "empresa": "Carnival Corporation & plc",
@@ -105,7 +105,7 @@
    "fecha": "2026-12-18T21:23+00:00",
    "tipo": "previsiones",
    "cambio": 8.26,
-   "puntos": 6.93
+   "puntos": 6.55
   },
   {
    "empresa": "Darden Restaurants, Inc.",
@@ -120,7 +120,7 @@
    "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
    "cambio": 5.99,
-   "puntos": 6.93
+   "puntos": 6.54
   },
   {
    "empresa": "AB Volvo (publ)",
@@ -135,7 +135,22 @@
    "fecha": "2026-12-18T18:38+00:00",
    "tipo": "operacion",
    "cambio": 1.31,
-   "puntos": 6.82
+   "puntos": 6.43
+  },
+  {
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
+   "base": false,
+   "tam": 6,
+   "titulo": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+   "medio": "Investor's Business Daily",
+   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "fecha": "2026-12-20T14:12+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.82,
+   "puntos": 5.75
   },
   {
    "empresa": "Chevron Corporation",
@@ -150,7 +165,7 @@
    "fecha": "2026-12-19T16:32+00:00",
    "tipo": "resultados",
    "cambio": 1.95,
-   "puntos": 6.03
+   "puntos": 5.65
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -165,7 +180,7 @@
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
    "cambio": 0.26,
-   "puntos": 6.0
+   "puntos": 5.62
   },
   {
    "empresa": "Visa Inc.",
@@ -180,7 +195,7 @@
    "fecha": "2026-12-18T20:49+00:00",
    "tipo": "resultados",
    "cambio": 1.08,
-   "puntos": 5.41
+   "puntos": 5.03
   },
   {
    "empresa": "Exxon Mobil Corporation",
@@ -195,7 +210,7 @@
    "fecha": "2026-12-19T14:56+00:00",
    "tipo": "noticia",
    "cambio": 2.78,
-   "puntos": 5.17
+   "puntos": 4.78
   },
   {
    "empresa": "Palantir Technologies Inc.",
@@ -210,7 +225,7 @@
    "fecha": "2026-12-19T13:00+00:00",
    "tipo": "movimiento",
    "cambio": 5.08,
-   "puntos": 5.08
+   "puntos": 4.7
   },
   {
    "empresa": "Accenture Plc Class A",
@@ -225,7 +240,7 @@
    "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
    "cambio": 4.38,
-   "puntos": 4.93
+   "puntos": 4.55
   },
   {
    "empresa": "Praxis Precision Medicines, Inc.",
@@ -240,52 +255,7 @@
    "fecha": "2026-12-18T20:17+00:00",
    "tipo": "movimiento",
    "cambio": -13.1,
-   "puntos": 4.89
-  },
-  {
-   "empresa": "Dollar General Corporation",
-   "isin": "US2566771059",
-   "simbolo": "DG",
-   "base": false,
-   "tam": 5,
-   "titulo": "Dollar General’s Next CEO Gets a Clean Slate. Citi Says Buy.",
-   "resumen": "Citi upgrades Dollar General to Buy, betting its upcoming leadership transition won’t rock the boat.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/dollar-general-stock-ceo-retail-1b829a0f?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T17:40+00:00",
-   "tipo": "operacion",
-   "cambio": 0.55,
-   "puntos": 4.38
-  },
-  {
-   "empresa": "UnitedHealth Group Incorporated",
-   "isin": "US91324P1021",
-   "simbolo": "UNH",
-   "base": false,
-   "tam": 6,
-   "titulo": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
-   "resumen": "UnitedHealth Group (UNH) is expected to see stronger earnings growth in 2028, driven by AI-related s",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html",
-   "fecha": "2026-12-17T16:54+00:00",
-   "tipo": "resultados",
-   "cambio": -0.54,
-   "puntos": 4.25
-  },
-  {
-   "empresa": "GE Vernova Inc.",
-   "isin": "US36828A1016",
-   "simbolo": "GEV",
-   "base": false,
-   "tam": 5,
-   "titulo": "The Hidden Reason Dividend Hikes Lift Stocks, Seen in GE Vernova",
-   "resumen": "GE Vernova increased its quarterly dividend by 100% to $1, sparking a stock rally that saw shares trade as high as $816 on Thursday.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/ge-vernova-stock-dividend-hike-energy-d94fb811?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T22:19+00:00",
-   "tipo": "dividendo",
-   "cambio": 1.55,
-   "puntos": 3.97
+   "puntos": 4.5
   },
   {
    "empresa": "UBS Group AG",
@@ -299,8 +269,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apos-dram-confidence-offsets-200645857.html",
    "fecha": "2026-12-18T20:06+00:00",
    "tipo": "dividendo",
-   "cambio": null,
-   "puntos": 3.88
+   "cambio": 0.4,
+   "puntos": 3.5
   },
   {
    "empresa": "HSBC Holdings Plc",
@@ -315,7 +285,7 @@
    "fecha": "2026-12-18T06:45+00:00",
    "tipo": "noticia",
    "cambio": 1.38,
-   "puntos": 3.82
+   "puntos": 3.44
   },
   {
    "empresa": "Paychex, Inc.",
@@ -330,7 +300,7 @@
    "fecha": "2026-12-18T17:08+00:00",
    "tipo": "resultados",
    "cambio": 1.83,
-   "puntos": 3.76
+   "puntos": 3.37
   },
   {
    "empresa": "ExxonMobil Holdings Corporation",
@@ -345,22 +315,7 @@
    "fecha": "2026-12-18T00:51+00:00",
    "tipo": "noticia",
    "cambio": 2.92,
-   "puntos": 3.58
-  },
-  {
-   "empresa": "Nike, Inc.",
-   "isin": "US6541061031",
-   "simbolo": "NKE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
-   "resumen": "The CEO is pleading for more time while Nike's sales are down in almost every part of its business.",
-   "medio": "Fortune",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/two-years-turnaround-nike-ceo-100000189.html",
-   "fecha": "2026-12-19T10:00+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.65,
-   "puntos": 3.46
+   "puntos": 3.19
   },
   {
    "empresa": "Hasbro, Inc.",
@@ -375,7 +330,7 @@
    "fecha": "2026-12-18T20:34+00:00",
    "tipo": "rating",
    "cambio": -2.41,
-   "puntos": 2.9
+   "puntos": 2.51
   },
   {
    "empresa": "Rubrik Inc.",
@@ -390,7 +345,7 @@
    "fecha": "2026-12-18T20:22+00:00",
    "tipo": "movimiento",
    "cambio": 9.67,
-   "puntos": 2.89
+   "puntos": 2.51
   },
   {
    "empresa": "ATI Inc.",
@@ -405,22 +360,7 @@
    "fecha": "2026-12-18T22:27+00:00",
    "tipo": "resultados",
    "cambio": 1.15,
-   "puntos": 2.78
-  },
-  {
-   "empresa": "Rocket Lab USA Inc.",
-   "isin": "US7731211089",
-   "simbolo": "RKLB",
-   "base": false,
-   "tam": 5,
-   "titulo": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-   "resumen": "SpaceX is going for another unprecedented feat in the space industry.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html",
-   "fecha": "2026-12-18T17:05+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.6,
-   "puntos": 2.75
+   "puntos": 2.39
   },
   {
    "empresa": "Steel Dynamics, Inc.",
@@ -434,8 +374,8 @@
    "url": "https://www.barrons.com/articles/steel-dynamics-prices-stock-5bfa9688?siteid=yhoof2&yptr=yahoo",
    "fecha": "2026-12-17T20:26+00:00",
    "tipo": "resultados",
-   "cambio": null,
-   "puntos": 2.69
+   "cambio": 4.49,
+   "puntos": 2.31
   },
   {
    "empresa": "Wayfair Inc.",
@@ -449,8 +389,8 @@
    "url": "https://www.investors.com/news/wayfair-stock-upgrade-keybanc/?src=A00220&yptr=yahoo",
    "fecha": "2026-12-18T14:33+00:00",
    "tipo": "rating",
-   "cambio": null,
-   "puntos": 2.65
+   "cambio": 3.0,
+   "puntos": 2.26
   }
  ],
  "movimientos": [
@@ -553,6 +493,34 @@
  ],
  "generales": [
   {
+   "titulo": "3 big things we're watching in the holiday-shortened trading week ahead",
+   "resumen": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+   "fecha": "2026-12-20T18:18+00:00"
+  },
+  {
+   "titulo": "Two oil tankers struck by drone at Iraq's Basra ports, say sources",
+   "resumen": "Two oil tankers struck by drone at Iraq's Basra ports, say sources  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
+   "fecha": "2026-12-20T15:02+00:00"
+  },
+  {
+   "titulo": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+   "resumen": "\"Couples who hold the line and protect their downtime are the ones still enjoying each other's company when the new year arrives,\" says psychologist Mark Travers.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+   "fecha": "2026-12-20T13:04+00:00"
+  },
+  {
+   "titulo": "Running shoes are booming. Wall Street isn't sold",
+   "resumen": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+   "fecha": "2026-12-20T13:00+00:00"
+  },
+  {
    "titulo": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
    "resumen": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
    "medio": "CNBC",
@@ -565,6 +533,13 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
    "fecha": "2026-12-19T15:30+00:00"
+  },
+  {
+   "titulo": "Bitcoin paper losses top $400 billion after painful rout",
+   "resumen": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout",
+   "fecha": "2026-12-19T11:43+00:00"
   },
   {
    "titulo": "Judge orders Trump tariff refunds in class action opposed by US",
@@ -586,41 +561,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
    "fecha": "2026-12-18T22:54+00:00"
-  },
-  {
-   "titulo": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
-   "fecha": "2026-12-18T19:31+00:00"
-  },
-  {
-   "titulo": "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
-   "resumen": "Is the bottom in for bank stocks? One can only hope.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-   "fecha": "2026-12-18T18:57+00:00"
-  },
-  {
-   "titulo": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-   "resumen": "Financials have gone nowhere for a year. Pollyanna would see that glass as half full.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-   "fecha": "2026-12-18T18:15+00:00"
-  },
-  {
-   "titulo": "Oil set for weekly gain on Middle East tanker attacks",
-   "resumen": "Oil set for weekly gain on Middle East tanker attacks  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
-   "fecha": "2026-12-18T17:47+00:00"
-  },
-  {
-   "titulo": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "resumen": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "fecha": "2026-12-18T17:09+00:00"
   }
  ],
  "fuentes": {
