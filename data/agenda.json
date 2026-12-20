@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T00:51+00:00",
+ "actualizado": "2026-12-20T22:47+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+     "resumen": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
+     "fecha": "2026-12-20T18:29:42Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -429,15 +437,7 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-     "resumen": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-     "fecha": "2026-12-18T22:14:00Z",
-     "medio": "Barrons.com",
-     "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"

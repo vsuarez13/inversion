@@ -82,7 +82,10 @@
   "id": 3537840,
   "link": "/de/aktie/3537840"
  },
- "BM78669Q1007": null,
+ "BM78669Q1007": {
+  "id": null,
+  "buscado": "2026-12-20"
+ },
  "ES0119037010": {
   "id": 275895,
   "link": "/de/aktie/clinica-baviera-sashs-aktie"
@@ -90,5 +93,13 @@
  "ES0170884417": {
   "id": 276003,
   "link": "/de/aktie/prim-sa-aktie"
+ },
+ "ES0109260291": {
+  "id": 4945078,
+  "link": "/de/aktie/4945078"
+ },
+ "ES0142090077": {
+  "id": null,
+  "buscado": "2026-12-20"
  }
 }
