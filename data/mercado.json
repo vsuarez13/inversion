@@ -1,66 +1,51 @@
 {
- "actualizado": "2026-12-20T20:12+00:00",
+ "actualizado": "2026-12-21T06:49+00:00",
  "universo": 2246,
  "destacadas": [
-  {
-   "empresa": "MTU Aero Engines AG",
-   "isin": "DE000A0D9PT0",
-   "simbolo": "MTX.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose",
-   "resumen": "A potential deal would bring together two key players in the European aerospace landscape and create a group with a combined market value of more than $30 billion.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/deals/german-aircraft-engine-supplier-mtu-aero-weighs-bid-for-u-k-s-melrose-81a307be?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T17:04+00:00",
-   "tipo": "operacion",
-   "cambio": -8.84,
-   "puntos": 10.37
-  },
   {
    "empresa": "NVIDIA Corporation",
    "isin": "US67066G1040",
    "simbolo": "NVDA",
    "base": true,
    "tam": 6,
-   "titulo": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-   "resumen": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended up in China.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html",
-   "fecha": "2026-12-20T18:24+00:00",
+   "titulo": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+   "resumen": "A look at the day ahead in European and global markets from Wayne Cole.",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+   "fecha": "2026-12-21T05:33+00:00",
    "tipo": "noticia",
    "cambio": 2.5,
-   "puntos": 9.92
+   "puntos": 9.95
   },
   {
-   "empresa": "Reddit Inc.",
-   "isin": "US75734B1008",
-   "simbolo": "RDDT",
-   "base": false,
-   "tam": 5,
-   "titulo": "Reddit and 5 More Tax-Loss Selling Victims to Buy Now",
-   "resumen": "Stocks that get sold for tax reasons often bounce once the year is over and the seasonal selling abates.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/robinhood-reddit-doordash-tax-loss-harvesting-stocks-f6b47c72?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T10:00+00:00",
-   "tipo": "operacion",
-   "cambio": 7.27,
-   "puntos": 9.07
+   "empresa": "Microsoft Corporation",
+   "isin": "US5949181045",
+   "simbolo": "MSFT",
+   "base": true,
+   "tam": 6,
+   "titulo": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "resumen": "Dec 20 (Reuters) - Microsoft CEO Satya Nadella has warned that advances in AI are making cyberattacks faster and easier to carry out, urging the industry to give cybersecurity defenders earlier and",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/news/microsofts-nadella-warns-ai-making-053920513.html",
+   "fecha": "2026-12-21T05:39+00:00",
+   "tipo": "noticia",
+   "cambio": 2.95,
+   "puntos": 9.95
   },
   {
-   "empresa": "Renesas Electronics Corporation",
-   "isin": "JP3164720009",
-   "simbolo": "6723.T",
+   "empresa": "MTU Aero Engines AG",
+   "isin": "DE000A0D9PT0",
+   "simbolo": "MTX.DE",
    "base": false,
    "tam": 5,
-   "titulo": "Japan’s Renesas Electronics to buy U.S.-based Aras for $2.3 bln",
-   "resumen": "Investing.com-- Renesas Electronics (TYO:6723) said on Friday it would acquire U.S.-based software company Aras Corporation for $2.25 billion in cash, expanding its capabilities in product lifecycle management and broadening its push into digital engineering.",
+   "titulo": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
+   "resumen": "Investing.com -- MTU Aero Engines NA O.N. (ETR:MTXGn) is reportedly exploring a rival takeover bid for UK aerospace supplier Melrose Industries PLC (LON:MRON), according to Bloomberg, setting the stage for a potential bidding war in the European defense and aviation sector. The German aircraft-engine manufacturer is assessing the feasibility of an ",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/articles/japan-renesas-electronics-buy-u-054754515.html",
-   "fecha": "2026-12-18T05:47+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/mtu-aero-engines-weighs-rival-160733714.html",
+   "fecha": "2026-12-18T16:07+00:00",
    "tipo": "operacion",
-   "cambio": -8.02,
-   "puntos": 8.9
+   "cambio": -8.84,
+   "puntos": 8.89
   },
   {
    "empresa": "Bouygues SA",
@@ -75,37 +60,7 @@
    "fecha": "2026-12-19T12:09+00:00",
    "tipo": "operacion",
    "cambio": 2.14,
-   "puntos": 8.16
-  },
-  {
-   "empresa": "Truist Financial Corporation",
-   "isin": "US89832Q1094",
-   "simbolo": "TFC",
-   "base": false,
-   "tam": 5,
-   "titulo": "Truist names six energy stocks to buy for 2027 as oil volatility persists",
-   "resumen": "Investing.com -- Truist Securities has identified six U.S. energy stocks as its preferred picks for 2027, favouring low-cost oil producers with extensive drilling inventories and midstream companies positioned to benefit from growing natural gas demand.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/energy/articles/truist-names-six-energy-stocks-031242577.html",
-   "fecha": "2026-12-18T03:12+00:00",
-   "tipo": "operacion",
-   "cambio": 0.53,
-   "puntos": 6.79
-  },
-  {
-   "empresa": "Carnival Corporation & plc",
-   "isin": "GB0031215220",
-   "simbolo": "0EV1.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings",
-   "resumen": "Carnival stock bolted higher following its Friday results. Raymond James upgrades American Airlines, downgrades Alaska Air.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/carnival-cruise-earnings-ccl-stock-rally-revenue-demand-raymond-james-american-airlines-alaska-rating/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T21:23+00:00",
-   "tipo": "previsiones",
-   "cambio": 8.26,
-   "puntos": 6.55
+   "puntos": 7.72
   },
   {
    "empresa": "Darden Restaurants, Inc.",
@@ -120,37 +75,7 @@
    "fecha": "2026-12-18T21:14+00:00",
    "tipo": "resultados",
    "cambio": 5.99,
-   "puntos": 6.54
-  },
-  {
-   "empresa": "AB Volvo (publ)",
-   "isin": "US9288541082",
-   "simbolo": "VLVLY",
-   "base": false,
-   "tam": 5,
-   "titulo": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars",
-   "resumen": "Congress passed legislation that would keep Chinese cars out of the U.S. until at least 2042.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/congress-bans-chinese-cars-geely-xpeng-nio-li-auto-tesla/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T18:38+00:00",
-   "tipo": "operacion",
-   "cambio": 1.31,
-   "puntos": 6.43
-  },
-  {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
-   "base": false,
-   "tam": 6,
-   "titulo": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-   "resumen": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-20T14:12+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.82,
-   "puntos": 5.75
+   "puntos": 6.1
   },
   {
    "empresa": "Chevron Corporation",
@@ -165,7 +90,7 @@
    "fecha": "2026-12-19T16:32+00:00",
    "tipo": "resultados",
    "cambio": 1.95,
-   "puntos": 5.65
+   "puntos": 5.2
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -180,22 +105,7 @@
    "fecha": "2026-12-18T15:50+00:00",
    "tipo": "resultados",
    "cambio": 0.26,
-   "puntos": 5.62
-  },
-  {
-   "empresa": "Visa Inc.",
-   "isin": "US92826C8394",
-   "simbolo": "V",
-   "base": false,
-   "tam": 6,
-   "titulo": "Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments",
-   "resumen": "Dow Jones titan Visa is in a flat base with an entry at 442.23 after an earnings beat. Visa stock has an ideal Composite Rating of 99.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/stock-lists/ibd-big-cap-20/visa-v-stock-ai-agents/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T20:49+00:00",
-   "tipo": "resultados",
-   "cambio": 1.08,
-   "puntos": 5.03
+   "puntos": 5.18
   },
   {
    "empresa": "Exxon Mobil Corporation",
@@ -210,22 +120,7 @@
    "fecha": "2026-12-19T14:56+00:00",
    "tipo": "noticia",
    "cambio": 2.78,
-   "puntos": 4.78
-  },
-  {
-   "empresa": "Palantir Technologies Inc.",
-   "isin": "CA7269161096",
-   "simbolo": "PLTR.NE",
-   "base": false,
-   "tam": 6,
-   "titulo": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-   "resumen": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-19T13:00+00:00",
-   "tipo": "movimiento",
-   "cambio": 5.08,
-   "puntos": 4.7
+   "puntos": 4.34
   },
   {
    "empresa": "Accenture Plc Class A",
@@ -239,23 +134,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/weekly-earnings-results-jabil-surges-211945263.html",
    "fecha": "2026-12-18T21:19+00:00",
    "tipo": "resultados",
-   "cambio": 4.38,
-   "puntos": 4.55
-  },
-  {
-   "empresa": "Praxis Precision Medicines, Inc.",
-   "isin": "US74006W2070",
-   "simbolo": "PRAX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Praxis Precision's Recent Issues With Relutrigine Approval Mirror Previous Concerns, Wedbush Says",
-   "resumen": "Praxis Precision Medicines' (PRAX) recent issues with relutrigine mirrors concerns with its other dr",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/praxis-precision-apos-recent-issues-201756357.html",
-   "fecha": "2026-12-18T20:17+00:00",
-   "tipo": "movimiento",
-   "cambio": -13.1,
-   "puntos": 4.5
+   "cambio": -0.72,
+   "puntos": 4.1
   },
   {
    "empresa": "UBS Group AG",
@@ -270,52 +150,7 @@
    "fecha": "2026-12-18T20:06+00:00",
    "tipo": "dividendo",
    "cambio": 0.4,
-   "puntos": 3.5
-  },
-  {
-   "empresa": "HSBC Holdings Plc",
-   "isin": "GB0005405286",
-   "simbolo": "HSBA.L",
-   "base": false,
-   "tam": 6,
-   "titulo": "Citi and HSBC See Record Winning Streak for European Stocks",
-   "resumen": "European stocks will extend their winning streak to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/citi-hsbc-see-record-winning-064501368.html",
-   "fecha": "2026-12-18T06:45+00:00",
-   "tipo": "noticia",
-   "cambio": 1.38,
-   "puntos": 3.44
-  },
-  {
-   "empresa": "Paychex, Inc.",
-   "isin": "US7043261079",
-   "simbolo": "PAYX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?",
-   "resumen": "Paychex stock and KB Home headline a sparse earnings calendar after a bullish week for tech stocks and the stock market overall.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/research/earnings-preview/paychex-stock-kb-home-earnings-calendar-christmas-week/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T17:08+00:00",
-   "tipo": "resultados",
-   "cambio": 1.83,
-   "puntos": 3.37
-  },
-  {
-   "empresa": "ExxonMobil Holdings Corporation",
-   "isin": "CA30233X1033",
-   "simbolo": "XOM.TO",
-   "base": false,
-   "tam": 6,
-   "titulo": "ExxonMobil, Partners Reach Final Investment Decision on $13.85 Billion Papua LNG Project",
-   "resumen": "Called Papua LNG, the development is operated by ExxonMobil’s local affiliate and is expected to deliver about 6 million tons of LNG a year.",
-   "medio": "The Wall Street Journal",
-   "url": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-18T00:51+00:00",
-   "tipo": "noticia",
-   "cambio": 2.92,
-   "puntos": 3.19
+   "puntos": 3.05
   },
   {
    "empresa": "Hasbro, Inc.",
@@ -330,67 +165,7 @@
    "fecha": "2026-12-18T20:34+00:00",
    "tipo": "rating",
    "cambio": -2.41,
-   "puntos": 2.51
-  },
-  {
-   "empresa": "Rubrik Inc.",
-   "isin": "US7811541090",
-   "simbolo": "RBRK",
-   "base": false,
-   "tam": 5,
-   "titulo": "IPO Stock Of The Week: Cybersecurity Leader Rubrik Hits Early Buy Point As Market Strengthens",
-   "resumen": "Cybersecurity leader Rubrik stock is hitting a new buy point Friday, as the stock market rally continues to strengthen.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/stock-lists/ipo-analysis/rubrik-stock-rbrk-cybersecurity-tech-buy-point-markets/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T20:22+00:00",
-   "tipo": "movimiento",
-   "cambio": 9.67,
-   "puntos": 2.51
-  },
-  {
-   "empresa": "ATI Inc.",
-   "isin": "US01741R1023",
-   "simbolo": "ATI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Defense Supplier ATI Poised To Hit Buy Point As Profit Growth Accelerates",
-   "resumen": "Aerospace and defense leader ATI stock is positioned to hit a new buy point as quarterly earnings and sales growth accelerate.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/research/the-new-america/ati-stock-aerospace-defense-leader/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T22:27+00:00",
-   "tipo": "resultados",
-   "cambio": 1.15,
-   "puntos": 2.39
-  },
-  {
-   "empresa": "Steel Dynamics, Inc.",
-   "isin": "US8581191009",
-   "simbolo": "STLD",
-   "base": false,
-   "tam": 5,
-   "titulo": "Steel Prices Are Rising. Steel Dynamics’ Stock Is Falling.",
-   "resumen": "Nucor’s fourth-quarter guidance looked strong. Steel Dynamics’ didn’t.",
-   "medio": "Barrons.com",
-   "url": "https://www.barrons.com/articles/steel-dynamics-prices-stock-5bfa9688?siteid=yhoof2&yptr=yahoo",
-   "fecha": "2026-12-17T20:26+00:00",
-   "tipo": "resultados",
-   "cambio": 4.49,
-   "puntos": 2.31
-  },
-  {
-   "empresa": "Wayfair Inc.",
-   "isin": "US94419L1017",
-   "simbolo": "W",
-   "base": false,
-   "tam": 5,
-   "titulo": "Wayfair Upgraded As Winner In Weak Housing Market",
-   "resumen": "The online retailer just had its fastest quarter of growth since early 2021.",
-   "medio": "Investor's Business Daily",
-   "url": "https://www.investors.com/news/wayfair-stock-upgrade-keybanc/?src=A00220&yptr=yahoo",
-   "fecha": "2026-12-18T14:33+00:00",
-   "tipo": "rating",
-   "cambio": 3.0,
-   "puntos": 2.26
+   "puntos": 2.07
   }
  ],
  "movimientos": [
@@ -401,6 +176,14 @@
    "base": true,
    "cambio": 8.32,
    "dia": "2026-12-18"
+  },
+  {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "cambio": 6.88,
+   "dia": "2026-12-21"
   },
   {
    "empresa": "Micron Technology, Inc.",
@@ -417,6 +200,14 @@
    "base": false,
    "cambio": 5.82,
    "dia": "2026-12-18"
+  },
+  {
+   "empresa": "MediaTek Inc.",
+   "isin": "TW0002454006",
+   "simbolo": "2454.TW",
+   "base": false,
+   "cambio": 5.51,
+   "dia": "2026-12-21"
   },
   {
    "empresa": "Palantir Technologies Inc.",
@@ -467,31 +258,36 @@
    "dia": "2026-12-18"
   },
   {
-   "empresa": "Nueva Expresión Textil, S.A.",
-   "isin": "ES0126962069",
-   "simbolo": "NXT.MC",
-   "base": true,
-   "cambio": 4.21,
-   "dia": "2026-12-18"
-  },
-  {
-   "empresa": "Shell plc",
-   "isin": "US7802593050",
-   "simbolo": "L3H.F",
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
    "base": false,
-   "cambio": 3.61,
-   "dia": "2026-12-18"
-  },
-  {
-   "empresa": "Texas Instruments Incorporated",
-   "isin": "US8825081040",
-   "simbolo": "TXN",
-   "base": false,
-   "cambio": 3.1,
-   "dia": "2026-12-18"
+   "cambio": 4.38,
+   "dia": "2026-12-21"
   }
  ],
  "generales": [
+  {
+   "titulo": "Rupee trades steady as flow-spurred dollar selling blunts oil worries",
+   "resumen": "Rupee trades steady as flow-spurred dollar selling blunts oil worries  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
+   "fecha": "2026-12-21T05:41+00:00"
+  },
+  {
+   "titulo": "Indian shares fall tracking higher crude; state banks, pharma drag",
+   "resumen": "Indian shares fall tracking higher crude; state banks, pharma drag  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
+   "fecha": "2026-12-21T04:53+00:00"
+  },
+  {
+   "titulo": "Oil prices up as Middle East attacks stoke supply uncertainty",
+   "resumen": "Oil prices up as Middle East attacks stoke supply uncertainty  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "fecha": "2026-12-21T04:49+00:00"
+  },
   {
    "titulo": "3 big things we're watching in the holiday-shortened trading week ahead",
    "resumen": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
@@ -535,32 +331,11 @@
    "fecha": "2026-12-19T15:30+00:00"
   },
   {
-   "titulo": "Bitcoin paper losses top $400 billion after painful rout",
-   "resumen": "Some market participants warn that growing pressure on these investors could trigger a wave of capitulation, pushing Bitcoin even lower after this year’s decline of almost 50%",
-   "medio": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout",
-   "fecha": "2026-12-19T11:43+00:00"
-  },
-  {
-   "titulo": "Judge orders Trump tariff refunds in class action opposed by US",
-   "resumen": "US Judge orders Trump administration to speed up tariff refunds for importers, expanding class-action coverage despite ongoing legal debates.",
-   "medio": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/judge-orders-trump-tariff-refunds-in-class-action-opposed-by-us",
-   "fecha": "2026-12-19T07:12+00:00"
-  },
-  {
-   "titulo": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-   "resumen": "CNBC's Jim Cramer shared two lessons he's learned over his decades on Wall Street.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "fecha": "2026-12-18T23:14+00:00"
-  },
-  {
-   "titulo": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-   "resumen": "Trump says he wants Fed's Cook out, as Hassett prepares report  Reuters",
+   "titulo": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks",
+   "resumen": "Ukraine says it hit oil refinery in southern Russia while three injured in drone attacks  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-   "fecha": "2026-12-18T22:54+00:00"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFNPWTZzWEpmcjZHZXlRTlVDSmZXbDExVEc0MWh4bV9tcVM0UUN0MXlqTnNjTW1Dbmh0dmRuNWNVdnRyaHRYMXRmTHB4aXQ2bjREM2M3SkUxek1hS0tRZWRvMkJRNjZydkFFSTZvWDJiQjVJTHhtTnVrZ21hUkJ5MmhYUGliZTVfcjBvdVNobUM0NFRzMlg5YlNvOTBkb2ZEbE1UaGZxdUk2SlIwSFpGbmZB?oc=5",
+   "fecha": "2026-12-19T14:12+00:00"
   }
  ],
  "fuentes": {
