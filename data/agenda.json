@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T20:14+00:00",
+ "actualizado": "2026-12-22T18:56+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -343,7 +343,15 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+     "resumen": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world.",
+     "fecha": "2026-12-22T17:52:34Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -626,7 +634,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29089947860,
+     "ingresos_est": 29129106770,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -778,14 +786,14 @@
    "proximos": [
     {
      "fecha": "2027-02-02T21:00+00:00",
-     "bpa_est": 2.93,
+     "bpa_est": 2.94,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
      "ingresos_est": 17056738549,
      "bpa_alto": 3.05,
-     "bpa_bajo": 2.72
+     "bpa_bajo": 2.86
     },
     {
      "tipo": "ex_dividendo",
@@ -839,27 +847,27 @@
    "historico": [
     {
      "fecha": "2012-07-31T21:00+00:00",
-     "bpa_est": 0.75,
-     "bpa_real": 0.39,
+     "bpa_est": 7.5,
+     "bpa_real": 3.9,
      "sorpresa": -48.0
     },
     {
      "fecha": "2010-02-23T07:00+00:00",
-     "bpa_est": 0.62,
-     "bpa_real": 0.72,
+     "bpa_est": 6.2,
+     "bpa_real": 7.2,
      "sorpresa": 16.13
     },
     {
      "fecha": "2009-11-12T07:00+00:00",
-     "bpa_est": 0.53,
-     "bpa_real": 0.56,
-     "sorpresa": 6.22
+     "bpa_est": 5.3,
+     "bpa_real": 6.0,
+     "sorpresa": 13.2
     },
     {
      "fecha": "2009-07-31T06:00+00:00",
-     "bpa_est": 0.45,
-     "bpa_real": 0.38,
-     "sorpresa": -16.67
+     "bpa_est": 4.5,
+     "bpa_real": 4.0,
+     "sorpresa": -11.12
     }
    ],
    "noticias": [],
