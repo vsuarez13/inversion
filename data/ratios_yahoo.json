@@ -34,10 +34,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": {
    "per": 23.62,
    "cap": 11810000000.0,
@@ -46,14 +46,14 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 880185.0,
+   "vol_3m": 883880.0,
    "vol_10d": 972969.0,
    "acciones": 174872119.0,
    "flotante": 86586352.0,
    "pct_directivos": 35.97,
    "pct_instituciones": 46.464,
    "moneda": "EUR",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  },
  "FR0004186856": {
@@ -77,7 +77,7 @@
    "margen_fcf": 13.809,
    "roe": 10.68,
    "roic": null,
-   "rent_dividendo": 1.03,
+   "rent_dividendo": 1.05,
    "payout": 17.1,
    "beta": 0.74,
    "var_52s": 6.21
@@ -91,26 +91,26 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": {
    "per": 16.71,
    "cap": 1050000000.0,
    "beneficio": 62830000.0,
-   "bpa": 5.39,
+   "bpa": 5.43,
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 6354.0,
+   "vol_3m": 6377.0,
    "vol_10d": 5597.0,
    "acciones": 11624619.0,
    "flotante": 3652676.0,
    "pct_directivos": 67.01,
    "pct_instituciones": 9.555,
    "moneda": "EUR",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  },
  "GB0002074580": {
@@ -148,26 +148,26 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": {
    "per": 4.73,
    "cap": 1350000000.0,
    "beneficio": 285300000.0,
-   "bpa": 4.25,
+   "bpa": 4.21,
    "moneda": "GBP"
   },
   "negociacion": {
-   "vol_3m": 201025.0,
+   "vol_3m": 201480.0,
    "vol_10d": 121806.0,
    "acciones": 63690173.0,
    "flotante": 61659997.0,
    "pct_directivos": 0.775,
    "pct_instituciones": 65.718,
    "moneda": "GBp",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  },
  "FR0000124141": {
@@ -191,7 +191,7 @@
    "margen_fcf": 4.962,
    "roe": 13.43,
    "roic": null,
-   "rent_dividendo": 4.21,
+   "rent_dividendo": 4.18,
    "payout": 87.21,
    "beta": 0.95,
    "var_52s": 22.68
@@ -205,26 +205,26 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": {
    "per": 20.86,
    "cap": 26070000000.0,
    "beneficio": 1250000000.0,
-   "bpa": 1.74,
+   "bpa": 1.73,
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 1659662.0,
+   "vol_3m": 1669352.0,
    "vol_10d": 1758560.0,
    "acciones": 731998150.0,
    "flotante": 565492288.0,
    "pct_directivos": 8.362,
    "pct_instituciones": 63.553,
    "moneda": "EUR",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  },
  "ES0173093024": {
@@ -262,10 +262,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": {
    "per": 17.96,
    "cap": 9140000000.0,
@@ -274,14 +274,14 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 1398227.0,
+   "vol_3m": 1407786.0,
    "vol_10d": 1903618.0,
    "acciones": 539595901.0,
    "flotante": 405624024.0,
    "pct_directivos": 25.0,
    "pct_instituciones": 34.702,
    "moneda": "EUR",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  },
  "FR0000120271": {
@@ -305,7 +305,7 @@
    "margen_fcf": 6.521,
    "roe": 17.83,
    "roic": null,
-   "rent_dividendo": 5.4,
+   "rent_dividendo": 5.31,
    "payout": 40.0,
    "beta": 0.07,
    "var_52s": 36.88
@@ -319,20 +319,20 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
-   "fecha": "2026-12-21",
-   "hora": "2026-12-21T00:28+00:00"
+   "fecha": "2026-12-22",
+   "hora": "2026-12-22T00:30+00:00"
   },
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "control_per": null,
   "negociacion": {
-   "vol_3m": 3732728.0,
+   "vol_3m": 3745224.0,
    "vol_10d": 4364739.0,
    "acciones": 2180379851.0,
    "flotante": 2029749947.0,
    "pct_directivos": 8.854,
    "pct_instituciones": 57.638,
    "moneda": "EUR",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-22"
   }
  }
 }
