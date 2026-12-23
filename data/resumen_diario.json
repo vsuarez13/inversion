@@ -1,132 +1,243 @@
 {
-  "fecha": "2026-12-22T08:07:00+01:00",
-  "titular": "Las bolsas encadenan subidas antes de Navidad mientras el mercado espera el dato de inflación de EE. UU.; en tu base destacan el salto de AST SpaceMobile y la presión sobre NVIDIA en China, y en Europa siguen las grandes operaciones (SFR, Imperial Brands, CaixaBank).",
+  "fecha": "2026-12-23T08:05:00+01:00",
+  "titular": "EE. UU. da un paso para vetar los chips de IA a China y castiga a NVIDIA y AMD, mientras el petróleo sube y Europa resiste; en tu base, AST SpaceMobile se dispara y Grifols vuelve a caer.",
   "claves": [
     {
-      "titulo": "Wall Street suma cuatro sesiones de subidas",
-      "texto": "El S&P 500 subió un 0,66 % el lunes y el Nasdaq 100 un 0,26 %, cuarta sesión seguida al alza según Reuters, con Alphabet y Meta entre las que más tiraron. En Europa también se subió: EuroStoxx 50 +0,65 %, DAX +1,26 % e IBEX 35 +0,71 %; en Asia, el Nikkei ganó un 1,58 % el lunes. Para una cartera indexada global es un buen arranque de la semana corta de Navidad, en la que suele negociarse menos volumen y los movimientos pueden ser más bruscos.",
+      "titulo": "EE. UU. aprueba en el Congreso un veto a los chips de IA más avanzados para China",
+      "texto": "La Cámara de Representantes aprobó el lunes por unanimidad una ley que bloquearía durante al menos 18 meses la venta a China de los chips de IA más avanzados (incluidos los de NVIDIA) y endurecería la exportación de maquinaria para fabricarlos; falta la firma de Trump y China ya habla de posibles represalias, con la tregua comercial expirando el 10 de enero. El martes los semiconductores cayeron con fuerza: en la apertura NVIDIA perdía en torno a un 3,8 % y AMD un 6,5 %, y el Nasdaq un 1,2 % (cifras de media sesión, no de cierre). A ti te afecta directamente por NVIDIA, AMD y Sandisk, y de forma indirecta por tus fondos de EE. UU. y el ETF de computación cuántica, muy cargados de tecnología.",
       "empresas": [
-        {"nombre": "Alphabet Inc.", "isin": "US02079K3059"}
+        {
+          "nombre": "NVIDIA Corporation",
+          "isin": "US67066G1040"
+        },
+        {
+          "nombre": "Advanced Micro Devices, Inc.",
+          "isin": "US0079031078"
+        },
+        {
+          "nombre": "Sandisk Corporation",
+          "isin": "US80004C2008"
+        }
       ],
       "fuentes": [
-        {"nombre": "Reuters (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html"}
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Inflación de EE. UU. en el foco; oro a la baja y petróleo al alza",
-      "texto": "Según titulares de Reuters, el oro cae a su nivel más bajo en casi tres semanas mientras los inversores esperan el próximo dato de inflación de EE. UU., y el petróleo cerró al alza porque los ataques en Oriente Medio pesan más que el temor a un exceso de oferta. La inflación importa porque condiciona si la Reserva Federal (el banco central de EE. UU.) baja o no los tipos de interés, lo que mueve bolsas y bonos de todo el mundo. No hemos podido abrir los artículos, así que no damos cifras ni fecha exacta del dato.",
-      "empresas": [],
-      "fuentes": [
-        {"nombre": "Reuters · oro e inflación (titular)", "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"},
-        {"nombre": "Reuters · petróleo (titular)", "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"}
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "NVIDIA pierde terreno en China frente a Intel",
-      "texto": "Reuters publica en exclusiva, citando a tres fuentes, que Intel ha conseguido grandes compromisos de compra de sus nuevos chips de inteligencia artificial en China, aprovechando el hueco que deja NVIDIA. Además, el Congreso de EE. UU. ha aprobado una ley que busca dificultar que gigantes chinos como Alibaba, Tencent o ByteDance accedan a chips estadounidenses avanzados. Para ti, que tienes NVIDIA y AMD, supone que el mercado chino sigue siendo un riesgo para sus ventas; la acción de NVIDIA apenas se movió el lunes (+0,16 %). Esta madrugada SK hynix (−5,5 %) y Samsung (−4 %) caen en Seúl, aunque no hemos verificado el motivo.",
-      "empresas": [
-        {"nombre": "NVIDIA Corporation", "isin": "US67066G1040"},
-        {"nombre": "Advanced Micro Devices, Inc.", "isin": "US0079031078"}
-      ],
-      "fuentes": [
-        {"nombre": "Reuters (vía Yahoo Finance)", "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-intel-wins-major-china-063206159.html"},
-        {"nombre": "Reuters · explicativo sobre la ley (vía Yahoo Finance)", "url": "https://finance.yahoo.com/technology/ai/articles/explainer-us-bill-aims-limit-103143870.html"}
+        {
+          "nombre": "The Irish Times (Financial Times)",
+          "url": "https://www.irishtimes.com/business/2026/12/22/chip-stocks-fall-on-us-export-curbs/"
+        },
+        {
+          "nombre": "Invezz",
+          "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+        }
       ],
       "tuyo": true
     },
     {
-      "titulo": "AST SpaceMobile se dispara un 16,8 % por un acuerdo con las tres grandes telecos de EE. UU.",
-      "texto": "AST SpaceMobile se asocia con AT&T, Verizon y T-Mobile para llevar servicio por satélite a más zonas rurales, según Yahoo Finance, y su acción subió un 16,75 % el lunes. Para ti es una buena noticia: tener a los tres grandes operadores como socios da credibilidad a su negocio, aunque es una empresa muy volátil (su precio se mueve mucho) y aún no hemos podido leer los términos del acuerdo.",
+      "titulo": "El contagio llega a Asia y a ASML; el resto de Europa aguanta",
+      "texto": "En Asia cayeron con fuerza los fabricantes de chips (SK Hynix −5,2 %, Samsung −3,6 %, TSMC −2,3 %) y el Nikkei japonés perdió un 0,7 %. En Europa, ASML cedía un 3,3 % porque la ley presiona a Países Bajos y Japón para limitar también sus ventas de maquinaria a China, pero el resto del mercado subía por la mañana (DAX +0,9 %, Stoxx 600 +0,4 %). Lo vigilas a través de tus fondos de Japón, Pacífico, emergentes y Europa.",
       "empresas": [
-        {"nombre": "AST SpaceMobile, Inc.", "isin": "US00217D1000"}
+        {
+          "nombre": "ASML Holding"
+        },
+        {
+          "nombre": "Taiwan Semiconductor Manufacturing Company Limited",
+          "isin": "TW0002330008"
+        }
       ],
       "fuentes": [
-        {"nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html"}
+        {
+          "nombre": "AP vía BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
+        },
+        {
+          "nombre": "The Irish Times (Financial Times)",
+          "url": "https://www.irishtimes.com/business/2026/12/22/chip-stocks-fall-on-us-export-curbs/"
+        }
       ],
       "tuyo": true
+    },
+    {
+      "titulo": "Petróleo al alza y tipos de la deuda de EE. UU. por encima del 5 %",
+      "texto": "Los ataques en Oriente Medio empujaron el petróleo: el Brent subía un 1,1 % hasta unos 91,6 dólares el martes por la mañana y Reuters llegó a hablar de subidas de más del 3 %, aunque de madrugada recortaba algo después de que Trump dijera que no planea atacar Irán. El miedo a una inflación impulsada por la energía eleva la rentabilidad del bono a 10 años de EE. UU. (el interés que paga el Estado, ya en el 5,01 %) y abarata el oro. Tipos más altos suelen pesar en las acciones de crecimiento como las tecnológicas; según Invezz el mercado espera una subida de tipos de la Reserva Federal en enero (dato de prensa, no confirmado por la Fed).",
+      "empresas": [
+        {
+          "nombre": "TotalEnergies",
+          "isin": "FR0000120271"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "AP vía BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
+        },
+        {
+          "nombre": "Invezz",
+          "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
+        }
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "AST SpaceMobile se dispara un 16,8 % al ser elegida por AT&T, Verizon y T-Mobile",
+      "texto": "La empresa de telefonía por satélite cerró el lunes en 32,83 dólares (+16,75 %) después de que la sociedad conjunta de las tres grandes operadoras de EE. UU. la eligiera, en un acuerdo de principio, como su primer proveedor de conexión directa del satélite al móvil. El servicio comercial se espera para 2027 y, aun así, la acción seguía cerca de un 56 % por debajo de su nivel de inicio de año. Es una de tus acciones más volátiles: buenas noticias como esta conviven con mucho riesgo de ejecución.",
+      "empresas": [
+        {
+          "nombre": "AST SpaceMobile, Inc.",
+          "isin": "US00217D1000"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finance (The Motley Fool)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-220509651.html"
+        },
+        {
+          "nombre": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/"
+        }
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "Grifols: fuerte caída del ADR, sin causa nueva confirmada",
+      "texto": "Los datos de la web registran una bajada del 12,1 % el lunes en el ADR de Grifols (el certificado que cotiza en EE. UU.), pero no hemos encontrado una noticia nueva que lo explique, así que tómalo como dato no verificado. El contexto es la presión de todo diciembre: el 1 de diciembre Grifols anunció que no renovará a su consejero delegado, Nacho Abia, cuando acabe su contrato el 31 de marzo de 2027, sin sucesor nombrado, y hasta el 10 de diciembre la acción ya había caído más de un 16 %, con fondos bajistas aumentando sus posiciones cortas (apuestas a que baja).",
+      "empresas": [
+        {
+          "nombre": "Grifols, S.A.",
+          "isin": "ES0171996087"
+        },
+        {
+          "nombre": "Grifols, S.A. (ADR)",
+          "isin": "US3984382008"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Benzinga España",
+          "url": "https://es.benzinga.com/news/spain/stocks/grifols-acciones-caida-bajistas-posiciones-cortas-cambio-ceo-101226/"
+        }
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "Otros movimientos en tu base: Indra y Amper suben, Victoria's Secret baja",
+      "texto": "Según los datos de la web, el lunes Indra subió un 3,5 % y Amper un 2,7 %, mientras Victoria's Secret cedía un 3,2 %. No hemos encontrado noticias concretas que expliquen estos movimientos, así que no conviene sacar conclusiones de un solo día.",
+      "empresas": [
+        {
+          "nombre": "Indra Sistemas",
+          "isin": "ES0118594417"
+        },
+        {
+          "nombre": "Amper, S.A.",
+          "isin": "ES0109260531"
+        },
+        {
+          "nombre": "Victorias Secret & Co.",
+          "isin": "US9264001028"
+        }
+      ],
+      "fuentes": [],
+      "tuyo": true
+    },
+    {
+      "titulo": "UniCredit toma el mando en Commerzbank: dimite su consejera delegada",
+      "texto": "Bettina Orlopp, consejera delegada de Commerzbank, y otros tres miembros de la dirección dejarán sus cargos en plena toma de control del banco alemán por el italiano UniCredit, según AFP. Es un paso más en la consolidación de la banca europea, uno de los grandes temas del sector este año.",
+      "empresas": [
+        {
+          "nombre": "Commerzbank AG",
+          "isin": "DE000CBK1001"
+        },
+        {
+          "nombre": "UniCredit"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "AFP vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html"
+        }
+      ],
+      "tuyo": false
     },
     {
       "titulo": "Bouygues, Iliad y Orange firman la compra de SFR por 20.350 millones",
-      "texto": "Bouygues Telecom, el grupo Free-Iliad y Orange han firmado un acuerdo vinculante para comprar entre los tres SFR a Altice France por 20.350 millones de euros, deuda incluida. Es una de las mayores operaciones del año en Europa: reduce el número de grandes operadores en Francia, algo que suele traducirse en menos guerra de precios y más margen para las telecos, aunque necesitará el visto bueno de los reguladores de competencia.",
+      "texto": "Las tres operadoras francesas firmaron un acuerdo vinculante para comprar y repartirse SFR a Altice France por 20.350 millones de euros, deuda incluida. Si sale adelante, Francia pasaría de cuatro a tres grandes operadoras, algo que suele mejorar los precios y márgenes del sector (está pendiente de las autoridades de competencia).",
       "empresas": [
-        {"nombre": "Bouygues SA", "isin": "FR0000120503"}
+        {
+          "nombre": "Bouygues SA",
+          "isin": "FR0000120503"
+        },
+        {
+          "nombre": "Orange"
+        },
+        {
+          "nombre": "Iliad"
+        }
       ],
       "fuentes": [
-        {"nombre": "Investing.com (vía Yahoo Finance)", "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html"}
+        {
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html"
+        }
       ],
       "tuyo": false
     },
     {
       "titulo": "Imperial Brands rechaza una cuarta oferta de 29.100 millones de libras",
-      "texto": "La tabaquera británica Imperial Brands ha rechazado la cuarta propuesta de compra de la estadounidense Altria y Japan Tobacco, que la valoraba en unos 29.100 millones de libras (unos 49 dólares por acción, según MT Newswires). Cuando una empresa rechaza varias ofertas, el mercado suele esperar una subida del precio o que el comprador desista, por eso su acción se mueve al ritmo de cada noticia.",
+      "texto": "La tabacalera británica rechazó la cuarta propuesta de compra de Altria y Japan Tobacco, que la valoraba en unos 29.100 millones de libras; según los datos de la web, su acción cayó un 4,7 %. Las guerras de ofertas como esta suelen mover a todo el sector del tabaco.",
       "empresas": [
-        {"nombre": "Imperial Brands PLC", "isin": "GB0004544929"},
-        {"nombre": "Altria Group, Inc.", "isin": "US02209S1033"},
-        {"nombre": "Japan Tobacco Inc.", "isin": "JP3726800000"}
+        {
+          "nombre": "Imperial Brands PLC",
+          "isin": "GB0004544929"
+        },
+        {
+          "nombre": "Japan Tobacco Inc.",
+          "isin": "JP3726800000"
+        },
+        {
+          "nombre": "Altria"
+        }
       ],
       "fuentes": [
-        {"nombre": "AFP (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-considers-29-1-131504129.html"},
-        {"nombre": "MT Newswires (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/altria-raises-imperial-brands-takeover-085600188.html"}
+        {
+          "nombre": "AFP vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-considers-29-1-131504129.html"
+        }
       ],
       "tuyo": false
     },
     {
-      "titulo": "CaixaBank compra el negocio de crédito al consumo de BNP Paribas en Portugal",
-      "texto": "BNP Paribas y CaixaBank han llegado a un acuerdo en exclusiva para que CaixaBank adquiera las operaciones de BNP Paribas Personal Finance (préstamos al consumo) en Portugal. Es una operación que refuerza el negocio de CaixaBank en Portugal; el precio no aparece en el resumen de la noticia y no hemos podido abrir el artículo.",
+      "titulo": "SAP negocia en exclusiva la compra de la francesa Pigment",
+      "texto": "SAP, la mayor tecnológica europea, anunció el martes negociaciones exclusivas para comprar Pigment, una plataforma de planificación empresarial con inteligencia artificial con sede en París. No hemos podido abrir la noticia completa, así que no conocemos el precio. Refuerza la apuesta del software europeo por la IA.",
       "empresas": [
-        {"nombre": "BNP Paribas", "isin": "FR0000131104"},
-        {"nombre": "CaixaBank"}
+        {
+          "nombre": "SAP SE",
+          "isin": "DE0007164600"
+        }
       ],
       "fuentes": [
-        {"nombre": "Investing.com (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html"}
+        {
+          "nombre": "MT Newswires vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html"
+        }
       ],
       "tuyo": false
-    },
-    {
-      "titulo": "Amazon financia 12 pequeños reactores nucleares y Vistra sube un 6,5 %",
-      "texto": "Amazon financia los primeros trabajos de 12 pequeños reactores nucleares en Pensilvania, y la eléctrica Vistra subió un 6,46 % el lunes. Es otra señal de que la inteligencia artificial dispara la demanda de electricidad de los centros de datos, algo que beneficia a eléctricas y empresas de energía.",
-      "empresas": [
-        {"nombre": "Vistra Corp.", "isin": "US92840M1027"},
-        {"nombre": "Amazon.com, Inc."}
-      ],
-      "fuentes": [
-        {"nombre": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"}
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Compras en EE. UU.: Capital One se queda Cars.com y DuPont compra Nelipak",
-      "texto": "Capital One comprará Cars.com en efectivo por unos 993 millones de dólares para reforzar su negocio de financiación de coches, y DuPont adquirirá la empresa de envases sanitarios Nelipak por 1.630 millones de dólares. Son operaciones medianas, pero confirman que el apetito por fusiones y adquisiciones sigue vivo a final de año.",
-      "empresas": [
-        {"nombre": "Capital One Financial Corporation", "isin": "US14040H1059"},
-        {"nombre": "DuPont de Nemours, Inc.", "isin": "US26614N1028"}
-      ],
-      "fuentes": [
-        {"nombre": "Associated Press (vía Yahoo Finance)", "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-buying-cars-171227365.html"},
-        {"nombre": "MT Newswires (vía Yahoo Finance)", "url": "https://finance.yahoo.com/healthcare/articles/dupont-acquire-nelipak-1-63-143733096.html"}
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Tus empresas hoy y mañana: contrasplit de OHLA, junta de Nextil y dividendos",
-      "texto": "Hoy empiezan a cotizar las nuevas acciones de OHLA tras su contrasplit 1×10 (agrupar 10 acciones viejas en 1 nueva, con nuevo ISIN ES0142090077): verás el precio unas 10 veces más alto y 10 veces menos acciones, pero tu inversión vale lo mismo. Nextil celebra hoy junta extraordinaria para aprobar una emisión de obligaciones convertibles (deuda que puede convertirse en acciones). Mañana, 23 de diciembre, NVIDIA paga su dividendo trimestral y Prim 0,13 € brutos por acción. Ojo: el ADR de Grifols en EE. UU. (GIKLY, poco negociado) marca −12 %, mientras que la acción en Madrid subió un 1,4 %; no hemos encontrado noticia que lo explique, así que probablemente sea un precio poco fiable.",
-      "empresas": [
-        {"nombre": "Obrascón Huarte Lain, S.A.", "isin": "ES0142090317"},
-        {"nombre": "Nueva Expresión Textil, S.A.", "isin": "ES0126962069"},
-        {"nombre": "NVIDIA Corporation", "isin": "US67066G1040"},
-        {"nombre": "Prim, S.A.", "isin": "ES0170884417"},
-        {"nombre": "Grifols, S.A.", "isin": "ES0171996087"}
-      ],
-      "fuentes": [
-        {"nombre": "CNMV · OHLA, otra información relevante n.º 44111", "url": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=44111"},
-        {"nombre": "Nextil · Juntas generales", "url": "https://www.nextil.com/juntas-generales-de-accionistas/"},
-        {"nombre": "NVIDIA · resultados del 3T del año fiscal 2027", "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx"},
-        {"nombre": "Corresponsables (información de Prim)", "url": "https://www.corresponsables.com/actualidad/prim-remunerara-a-sus-accionistas-antes-de-finalizar-2026-con-un-dividendo-de-013-euros-por-titulo/"}
-      ],
-      "tuyo": true
     }
   ],
-  "proximos": "Semana muy tranquila por Navidad: el único resultado grande es Paychex, hoy 22 de diciembre (fecha de una sola fuente, no confirmada). Ninguna empresa de tu base presenta resultados en los próximos 7 días; lo más cercano es el ex-dividendo de TotalEnergies el 31 de diciembre y los resultados de Microsoft y Tesla hacia el 26 de enero (fechas estimadas)."
+  "proximos": "Semana de Navidad sin resultados importantes: según el calendario, la siguiente gran cita es Constellation Brands el 5 de enero (fecha estimada). En tu base, hoy 23 de diciembre NVIDIA y Prim pagan dividendo y el 31 de diciembre TotalEnergies cotiza sin su segundo dividendo a cuenta (fecha ex-dividendo: quien compre desde ese día ya no lo cobra)."
 }
