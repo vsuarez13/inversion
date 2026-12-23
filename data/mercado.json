@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T21:35+00:00",
+ "actualizado": "2026-12-23T06:49+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -14,8 +14,8 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html",
    "fecha": "2026-12-22T18:05+00:00",
    "tipo": "operacion",
-   "cambio": -1.41,
-   "puntos": 9.85
+   "cambio": 1.58,
+   "puntos": 9.47
   },
   {
    "empresa": "Zscaler, Inc.",
@@ -29,8 +29,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
    "fecha": "2026-12-22T20:51+00:00",
    "tipo": "operacion",
-   "cambio": -1.21,
-   "puntos": 9.47
+   "cambio": null,
+   "puntos": 9.08
   },
   {
    "empresa": "Commerzbank AG",
@@ -44,8 +44,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html",
    "fecha": "2026-12-22T09:28+00:00",
    "tipo": "operacion",
-   "cambio": 2.12,
-   "puntos": 8.99
+   "cambio": 0.72,
+   "puntos": 8.61
   },
   {
    "empresa": "Sony Group Corporation",
@@ -59,23 +59,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/tamron-shares-plunge-17-sony-024421371.html",
    "fecha": "2026-12-22T02:44+00:00",
    "tipo": "operacion",
-   "cambio": 1.38,
-   "puntos": 8.71
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "ASML vs SK Hynix: which holds up better amid sector volatility",
-   "resumen": "Investing.com -- For a risk-adjusted long-term holding, ASML Holding NV (ASML) looks superior. SK Hynix Inc (000660) offers more upside, but its earnings are deeply tied to the memory cycle.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-vs-sk-hynix-holds-132332970.html",
-   "fecha": "2026-12-22T13:23+00:00",
-   "tipo": "resultados",
-   "cambio": -5.21,
-   "puntos": 8.46
+   "cambio": null,
+   "puntos": 8.33
   },
   {
    "empresa": "Amrize AG",
@@ -89,23 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/amrize-faces-management-execution-issues-195610193.html",
    "fecha": "2026-12-22T19:56+00:00",
    "tipo": "operacion",
-   "cambio": 3.48,
-   "puntos": 8.43
-  },
-  {
-   "empresa": "Capital One Financial Corporation",
-   "isin": "US14040H1059",
-   "simbolo": "COF",
-   "base": false,
-   "tam": 5,
-   "titulo": "Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles",
-   "resumen": "Capital One Financial is buying Cars.com in an all-cash deal valued at about $993 million as it places greater emphasis on its auto financing business.",
-   "medio": "Associated Press",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-buying-cars-171227365.html",
-   "fecha": "2026-12-21T17:12+00:00",
-   "tipo": "operacion",
-   "cambio": -0.29,
-   "puntos": 8.32
+   "cambio": 0.48,
+   "puntos": 8.05
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -119,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-considers-29-1-131504129.html",
    "fecha": "2026-12-21T16:39+00:00",
    "tipo": "operacion",
-   "cambio": 0.47,
-   "puntos": 8.29
+   "cambio": -4.67,
+   "puntos": 7.91
   },
   {
    "empresa": "Bouygues SA",
@@ -134,8 +104,8 @@
    "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html",
    "fecha": "2026-12-21T09:36+00:00",
    "tipo": "operacion",
-   "cambio": 1.64,
-   "puntos": 8.0
+   "cambio": 0.43,
+   "puntos": 7.62
   },
   {
    "empresa": "BNP Paribas",
@@ -149,8 +119,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html",
    "fecha": "2026-12-21T07:33+00:00",
    "tipo": "operacion",
-   "cambio": 0.77,
-   "puntos": 7.91
+   "cambio": 1.06,
+   "puntos": 7.53
+  },
+  {
+   "empresa": "Capital One Financial Corporation",
+   "isin": "US14040H1059",
+   "simbolo": "COF",
+   "base": false,
+   "tam": 5,
+   "titulo": "Capital One Financial to Buy Cars.com in $993 Million Deal",
+   "resumen": "Capital One Financial (COF) agreed to acquire Cars.com (CARS) for $17 per share in cash, or a total",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/capital-one-financial-buy-cars-190628978.html",
+   "fecha": "2026-12-21T19:06+00:00",
+   "tipo": "operacion",
+   "cambio": -0.34,
+   "puntos": 7.01
   },
   {
    "empresa": "DuPont de Nemours, Inc.",
@@ -164,23 +149,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/dupont-acquire-nelipak-1-63-143733096.html",
    "fecha": "2026-12-21T14:37+00:00",
    "tipo": "operacion",
-   "cambio": -0.15,
-   "puntos": 7.21
-  },
-  {
-   "empresa": "Reckitt Benckiser Group plc",
-   "isin": "GB00B24CGK77",
-   "simbolo": "RKT.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4; shares fall",
-   "resumen": "Investing.com -- Reckitt Benckiser shares tumbled more than 7% Tuesday after the company cut its full-year revenue growth outlook for its core business, citing weaker trading in China through the fourth quarter. The consumer health and hygiene group kept its profit margin and earnings expectations unchanged.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-cuts-2026-sales-growth-080553787.html",
-   "fecha": "2026-12-22T08:05+00:00",
-   "tipo": "resultados",
-   "cambio": -7.72,
-   "puntos": 6.74
+   "cambio": -2.31,
+   "puntos": 6.82
   },
   {
    "empresa": "Japan Tobacco Inc.",
@@ -194,53 +164,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-lift-imperial-110014089.html",
    "fecha": "2026-12-21T11:00+00:00",
    "tipo": "operacion",
-   "cambio": -1.22,
-   "puntos": 6.66
-  },
-  {
-   "empresa": "Synopsys, Inc.",
-   "isin": "US8716071076",
-   "simbolo": "SNPS",
-   "base": false,
-   "tam": 5,
-   "titulo": "Anthropic latest launch hits Autodesk, Synopsys shares Monday",
-   "resumen": "Investing.com -- Shares of Autodesk and Synopsys fell Monday after Anthropic released two new artificial intelligence models that showed major advances in 3D modeling, spatial awareness, and physics simulation, capabilities that sit at the core of both companies’ software businesses.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-latest-launch-hits-autodesk-211616350.html",
-   "fecha": "2026-12-21T21:16+00:00",
-   "tipo": "movimiento",
-   "cambio": -10.68,
-   "puntos": 6.49
-  },
-  {
-   "empresa": "Paychex, Inc.",
-   "isin": "US7043261079",
-   "simbolo": "PAYX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Paychex: Fiscal Q2 Earnings Snapshot",
-   "resumen": "(PAYX) on Tuesday reported fiscal second-quarter earnings of $401.The Rochester, New York-based company said it had profit of $1.",
-   "medio": "Associated Press",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-fiscal-q2-earnings-snapshot-134839691.html",
-   "fecha": "2026-12-22T13:48+00:00",
-   "tipo": "resultados",
-   "cambio": 1.9,
-   "puntos": 6.17
-  },
-  {
-   "empresa": "Roblox Corporation",
-   "isin": "US7710491033",
-   "simbolo": "RBLX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Update: Roblox Faces FTC Lawsuit Over Alleged Child Safety Failures",
-   "resumen": "(Updates with response from Roblox spokesperson from the sixth paragraph onwards.) Roblox (RBLX)",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/articles/roblox-faces-ftc-lawsuit-over-115053826.html",
-   "fecha": "2026-12-22T11:50+00:00",
-   "tipo": "legal",
-   "cambio": -3.39,
-   "puntos": 6.09
+   "cambio": 0.96,
+   "puntos": 6.27
   },
   {
    "empresa": "Spotify Technology S.A.",
@@ -254,8 +179,8 @@
    "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-spotify-google-tiktok-111614648.html",
    "fecha": "2026-12-22T11:16+00:00",
    "tipo": "legal",
-   "cambio": 2.28,
-   "puntos": 6.07
+   "cambio": null,
+   "puntos": 5.68
   },
   {
    "empresa": "Morgan Stanley",
@@ -269,23 +194,38 @@
    "url": "https://finance.yahoo.com/real-estate/articles/lennar-faces-weaker-demand-margin-160125448.html",
    "fecha": "2026-12-22T16:01+00:00",
    "tipo": "resultados",
-   "cambio": -0.66,
-   "puntos": 5.57
+   "cambio": 0.11,
+   "puntos": 5.18
   },
   {
-   "empresa": "SharkNinja Inc.",
-   "isin": "KYG8068L1086",
-   "simbolo": "SN",
+   "empresa": "Coles Group Limited",
+   "isin": "AU0000030678",
+   "simbolo": "COL.AX",
    "base": false,
    "tam": 5,
-   "titulo": "SharkNinja shares drop after FDA flags LED mask safety concerns",
-   "resumen": "Investing.com -- Shares of SharkNinja fell to session lows Tuesday, dropping roughly 5.5% after the U.S. Food and Drug Administration said it is evaluating safety concerns linked to the company’s Shark CryoGlow and Shark CryoGlow Plus LED face masks.",
+   "titulo": "Coles sees sales boost from rival Woolworths’ cyber disruption",
+   "resumen": "Investing.com-- Australian supermarket chain Coles Group (ASX:COL) said on Wednesday it expected a boost to first-half earnings after a cyber security incident at rival Woolworths disrupted its competitor’s operations, prompting customers to shift their shopping.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/healthcare/articles/sharkninja-shares-drop-fda-flags-195119529.html",
-   "fecha": "2026-12-22T19:51+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.95,
-   "puntos": 5.43
+   "url": "https://finance.yahoo.com/markets/stocks/articles/coles-sees-sales-boost-rival-002327699.html",
+   "fecha": "2026-12-23T00:23+00:00",
+   "tipo": "resultados",
+   "cambio": 1.87,
+   "puntos": 5.03
+  },
+  {
+   "empresa": "Paychex, Inc.",
+   "isin": "US7043261079",
+   "simbolo": "PAYX",
+   "base": false,
+   "tam": 5,
+   "titulo": "Paychex Narrows Full-Year Profit Outlook as Second-Quarter Results Top Views",
+   "resumen": "Paychex (PAYX) narrowed its full-year earnings outlook on Tuesday as fiscal second-quarter results e",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-narrows-full-profit-outlook-170250491.html",
+   "fecha": "2026-12-22T17:02+00:00",
+   "tipo": "resultados",
+   "cambio": -2.14,
+   "puntos": 4.93
   },
   {
    "empresa": "Technoprobe S.p.A.",
@@ -299,23 +239,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/technoprobe-launches-buyback-program-shares-100149963.html",
    "fecha": "2026-12-21T10:01+00:00",
    "tipo": "dividendo",
-   "cambio": -3.39,
-   "puntos": 5.02
+   "cambio": null,
+   "puntos": 4.63
   },
   {
-   "empresa": "CXMT Corp.",
-   "isin": "CNE100007WP2",
-   "simbolo": "688825.SS",
+   "empresa": "Reckitt Benckiser Group plc",
+   "isin": "GB00B24CGK77",
+   "simbolo": "RKT.L",
    "base": false,
    "tam": 5,
-   "titulo": "China summons CXMT, YMTC over U.S. chip equipment curbs, Financial Times reports",
-   "resumen": "Investing.com -- China’s state planner has summoned the country’s two largest memory-chip makers to assess the potential impact of new U.S. export restrictions on semiconductor manufacturing equipment, the Financial Times reported on Tuesday, citing people familiar with the matter.",
+   "titulo": "Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4; shares fall",
+   "resumen": "Investing.com -- Reckitt Benckiser shares tumbled more than 7% Tuesday after the company cut its full-year revenue growth outlook for its core business, citing weaker trading in China through the fourth quarter. The consumer health and hygiene group kept its profit margin and earnings expectations unchanged.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/articles/china-summons-cxmt-ymtc-over-071001453.html",
-   "fecha": "2026-12-22T07:10+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.7,
-   "puntos": 4.9
+   "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-cuts-2026-sales-growth-080553787.html",
+   "fecha": "2026-12-22T08:05+00:00",
+   "tipo": "resultados",
+   "cambio": 0.7,
+   "puntos": 4.35
   },
   {
    "empresa": "Roche Holding AG",
@@ -329,8 +269,8 @@
    "url": "https://www.yahoo.com/news/articles/roche-ends-investment-freeze-germany-081849338.html",
    "fecha": "2026-12-21T08:18+00:00",
    "tipo": "noticia",
-   "cambio": 0.58,
-   "puntos": 4.45
+   "cambio": 0.49,
+   "puntos": 4.06
   },
   {
    "empresa": "Danaher Corporation",
@@ -344,8 +284,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/danaher-poised-growth-earnings-expansion-173946003.html",
    "fecha": "2026-12-21T17:39+00:00",
    "tipo": "resultados",
-   "cambio": -0.45,
-   "puntos": 4.33
+   "cambio": 2.29,
+   "puntos": 3.95
   },
   {
    "empresa": "Carlisle Companies Incorporated",
@@ -359,8 +299,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/carlisle-positioned-2027-earnings-recovery-163932744.html",
    "fecha": "2026-12-21T16:39+00:00",
    "tipo": "resultados",
-   "cambio": -0.14,
-   "puntos": 4.29
+   "cambio": -1.27,
+   "puntos": 3.91
   },
   {
    "empresa": "Dollar General Corporation",
@@ -374,38 +314,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-upgraded-stifel-higher-133009398.html",
    "fecha": "2026-12-21T13:30+00:00",
    "tipo": "rating",
-   "cambio": 1.07,
-   "puntos": 4.16
-  },
-  {
-   "empresa": "Ibiden Co. Ltd.",
-   "isin": "JP3148800000",
-   "simbolo": "4062.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
-   "resumen": "Nvidia (NVDA) supplier Ibiden's existing and planned production capacity is almost fully booked thro",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html",
-   "fecha": "2026-12-22T09:43+00:00",
-   "tipo": "movimiento",
-   "cambio": -5.28,
-   "puntos": 4.0
-  },
-  {
-   "empresa": "Anglo American plc",
-   "isin": "GB00BTK05J60",
-   "simbolo": "AAL.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Anglo American suspends Chile copper mine for 10 days over river contamination",
-   "resumen": "Investing.com -- Anglo American has suspended operations at its Los Bronces copper mine in Chile for 10 days after runoff from the site contaminated a river near the capital, Santiago.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/energy/articles/anglo-american-suspends-chile-copper-083751768.html",
-   "fecha": "2026-12-21T08:37+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.05,
-   "puntos": 3.96
+   "cambio": -1.57,
+   "puntos": 3.78
   },
   {
    "empresa": "Bristol-Myers Squibb Company",
@@ -419,8 +329,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bmy-vs-mrk-bristol-myers-130824994.html",
    "fecha": "2026-12-21T13:08+00:00",
    "tipo": "resultados",
-   "cambio": 0.56,
-   "puntos": 3.95
+   "cambio": 1.4,
+   "puntos": 3.56
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -435,10 +345,18 @@
    "fecha": "2026-12-21T20:19+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.25
+   "puntos": 2.86
   }
  ],
  "movimientos": [
+  {
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": 16.75,
+   "dia": "2026-12-21"
+  },
   {
    "empresa": "Grifols, S.A.",
    "isin": "US3984382008",
@@ -448,101 +366,121 @@
    "dia": "2026-12-21"
   },
   {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
-   "base": true,
-   "cambio": -8.25,
-   "dia": "2026-12-22"
+   "empresa": "MediaTek Inc.",
+   "isin": "TW0002454006",
+   "simbolo": "2454.TW",
+   "base": false,
+   "cambio": -5.9,
+   "dia": "2026-12-23"
   },
   {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
-   "base": true,
-   "cambio": -6.0,
-   "dia": "2026-12-22"
+   "empresa": "Shopify Inc.",
+   "isin": "CA82509L1076",
+   "simbolo": "SHOP.TO",
+   "base": false,
+   "cambio": 4.39,
+   "dia": "2026-12-21"
   },
   {
-   "empresa": "Advanced Micro Devices, Inc.",
-   "isin": "US0079031078",
-   "simbolo": "AMD",
+   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
+   "isin": "TW0002330008",
+   "simbolo": "2330.TW",
+   "base": false,
+   "cambio": -3.73,
+   "dia": "2026-12-23"
+  },
+  {
+   "empresa": "Indra Sistemas",
+   "isin": "ES0118594417",
+   "simbolo": "IDR.MC",
    "base": true,
-   "cambio": -5.8,
-   "dia": "2026-12-22"
+   "cambio": 3.47,
+   "dia": "2026-12-21"
+  },
+  {
+   "empresa": "Victorias Secret & Co.",
+   "isin": "US9264001028",
+   "simbolo": "VSXY",
+   "base": true,
+   "cambio": -3.23,
+   "dia": "2026-12-21"
   },
   {
    "empresa": "Applied Materials, Inc.",
    "isin": "US0382221051",
    "simbolo": "AMAT",
    "base": false,
-   "cambio": -5.6,
-   "dia": "2026-12-22"
+   "cambio": -3.2,
+   "dia": "2026-12-21"
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
+   "empresa": "PetroChina Co., Ltd.",
+   "isin": "CNE1000003W8",
+   "simbolo": "0857.HK",
    "base": false,
-   "cambio": -5.21,
-   "dia": "2026-12-22"
+   "cambio": 2.96,
+   "dia": "2026-12-23"
   },
   {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
+   "empresa": "GE Aerospace",
+   "isin": "US3696043013",
+   "simbolo": "GE",
+   "base": false,
+   "cambio": 2.88,
+   "dia": "2026-12-21"
+  },
+  {
+   "empresa": "Alphabet Inc.",
+   "isin": "US02079K3059",
+   "simbolo": "GOOGL",
+   "base": false,
+   "cambio": 2.72,
+   "dia": "2026-12-21"
+  },
+  {
+   "empresa": "Amper, S.A.",
+   "isin": "ES0109260531",
+   "simbolo": "AMP.MC",
    "base": true,
-   "cambio": -4.6,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "Lam Research Corporation",
-   "isin": "US5128073062",
-   "simbolo": "0JT5.L",
-   "base": false,
-   "cambio": -4.25,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "Intel Corporation",
-   "isin": "US4581401001",
-   "simbolo": "INTC",
-   "base": false,
-   "cambio": -3.94,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "Toyota Motor Corporation",
-   "isin": "JP3633400001",
-   "simbolo": "7203.T",
-   "base": false,
-   "cambio": 3.87,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
-   "base": false,
-   "cambio": -3.61,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "Alibaba Group Holding Limited",
-   "isin": "KYG017191142",
-   "simbolo": "9988.HK",
-   "base": false,
-   "cambio": -3.49,
-   "dia": "2026-12-22"
+   "cambio": 2.7,
+   "dia": "2026-12-21"
   }
  ],
  "generales": [
+  {
+   "titulo": "Stocks stumble as sweeping US chip curbs rattle sentiment",
+   "resumen": "Stocks stumble as sweeping US chip curbs rattle sentiment  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "fecha": "2026-12-23T03:53+00:00"
+  },
+  {
+   "titulo": "Oil prices fall slightly after Trump says no Iran attack plan",
+   "resumen": "Oil prices fall slightly after Trump says no Iran attack plan  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "fecha": "2026-12-23T01:58+00:00"
+  },
+  {
+   "titulo": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "resumen": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "fecha": "2026-12-22T23:12+00:00"
+  },
   {
    "titulo": "Oil prices up more than 3% on escalating Middle East attacks",
    "resumen": "Oil prices up more than 3% on escalating Middle East attacks  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "fecha": "2026-12-22T19:04+00:00"
+   "fecha": "2026-12-22T20:54+00:00"
+  },
+  {
+   "titulo": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
+   "resumen": "Gold hits more than three-week low as energy-driven inflation fears lift yields  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+   "fecha": "2026-12-22T19:42+00:00"
   },
   {
    "titulo": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices",
@@ -573,39 +511,11 @@
    "fecha": "2026-12-22T16:25+00:00"
   },
   {
-   "titulo": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-   "resumen": "Semis are getting rocked after the House on Monday passed a package of AI export bills.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "fecha": "2026-12-22T14:06+00:00"
-  },
-  {
-   "titulo": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "resumen": "Inflation, AI and debt will test central bankers' mettle in 2027  Reuters",
+   "titulo": "Supertanker rates likely to stay elevated after soaring in 2026",
+   "resumen": "Supertanker rates likely to stay elevated after soaring in 2026  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "fecha": "2026-12-22T13:16+00:00"
-  },
-  {
-   "titulo": "Four investing themes emerging on Wall Street for 2027",
-   "resumen": "Mike Santoli breaks down 'Own the AI adopters' and the other major investing themes that appear to be the consensus views on Wall Street.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
-   "fecha": "2026-12-22T12:41+00:00"
-  },
-  {
-   "titulo": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar",
-   "resumen": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1WM2hTX2t6QklCc2pxQVN6TzNIdGdzcTUtRk9rcWJvZkR5UDdFanRuYUFyM3pRSC0zUEFCV2QzODdBcWRZV011WmZ6XzRkMzczR2U0clBxOUZ1aE9SWWJoa0E0MHdGb1RJdzFBeFp0WURkUDRVWlNaMmc0V0kxb1IxMVBkT2E2dlY2NEZRT0JLaHBIdGhGQlVKX0tFVzlnY1pqSXdIcDFNUm1fRGJIbW8yWWQ?oc=5",
-   "fecha": "2026-12-22T10:10+00:00"
-  },
-  {
-   "titulo": "Euro finds small relief ahead of this week's US inflation print",
-   "resumen": "Euro finds small relief ahead of this week's US inflation print  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
-   "fecha": "2026-12-22T09:54+00:00"
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZOWTFKMVVUcWpmRTNMWmx1ZTZjTXFrZjc0VlJfVTBTd3hVZWRERmZMYnpqQkdweHdodmV1VjBTNnl6YTZzZE9CaElMMDAyZjJEM1hGWmVWdTdDQ1Vndi02MnhxU3Q4NVoyUGM4bW5ob3dpNVBXckxKMERIUXZiRUNVVlYwXzQzQW9YUGNtNXBCQ25kZVJwX0Y4N04zN3daV2dvNlJnbVhHVW5ueWc?oc=5",
+   "fecha": "2026-12-22T14:45+00:00"
   }
  ],
  "fuentes": {
