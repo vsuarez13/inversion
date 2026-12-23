@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T18:56+00:00",
+ "actualizado": "2026-12-23T16:43+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -345,11 +345,18 @@
    ],
    "noticias": [
     {
-     "titulo": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
-     "resumen": "Nvidia CEO Jensen Huang says the company's new business for regional neoclouds could become one of the biggest recurring models in the world.",
-     "fecha": "2026-12-22T17:52:34Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html"
+     "titulo": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "resumen": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027. ",
+     "fecha": "2026-12-23T15:07:33Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html"
+    },
+    {
+     "titulo": "S&P's credit downgrade of Nvidia should not be ignored",
+     "resumen": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations.",
+     "fecha": "2026-12-23T14:53:16Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html"
     }
    ],
    "fuente": {
@@ -841,7 +848,7 @@
     {
      "tipo": "ex_dividendo",
      "fecha": "2016-07-04",
-     "dividendo": 0.035942
+     "dividendo": 0.359418
     }
    ],
    "historico": [
