@@ -1,7 +1,22 @@
 {
- "actualizado": "2026-12-23T06:49+00:00",
+ "actualizado": "2026-12-23T12:31+00:00",
  "universo": 2239,
  "destacadas": [
+  {
+   "empresa": "Novartis AG",
+   "isin": "CH0012005267",
+   "simbolo": "NOVN.SW",
+   "base": false,
+   "tam": 6,
+   "titulo": "Italy antitrust finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules",
+   "resumen": "ROME, Dec 23 () - Italy's antitrust authority said on Wednesday that Samsung Bioepis, Biogen, ‌Roche's Genentech and Novartis breached EU ‌competition rules. The authority said it found the companies entered a \"pay-for-delay\" ​deal aimed at dividing up US and European markets for ranibizumab-based drugs used to treat eye diseases.",
+   "medio": "Reuters",
+   "url": "https://www.yahoo.com/news/articles/italy-antitrust-finds-samsung-bioepis-085840289.html",
+   "fecha": "2026-12-23T08:58+00:00",
+   "tipo": "legal",
+   "cambio": 0.57,
+   "puntos": 9.85
+  },
   {
    "empresa": "SAP SE",
    "isin": "DE0007164600",
@@ -14,8 +29,8 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html",
    "fecha": "2026-12-22T18:05+00:00",
    "tipo": "operacion",
-   "cambio": 1.58,
-   "puntos": 9.47
+   "cambio": 2.13,
+   "puntos": 9.23
   },
   {
    "empresa": "Zscaler, Inc.",
@@ -30,7 +45,22 @@
    "fecha": "2026-12-22T20:51+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 9.08
+   "puntos": 8.85
+  },
+  {
+   "empresa": "Alibaba Group Holding Limited",
+   "isin": "KYG017191142",
+   "simbolo": "9988.HK",
+   "base": false,
+   "tam": 6,
+   "titulo": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+   "resumen": "Investing.com -- Tencent shares jumped 4.4% and Alibaba gained 2.6% in Hong Kong on Wednesday morning after Reuters reported they are among Chinese customers that have committed to buy more than 2 million of Intel’s new AI chips, a potential $16 billion to $22 billion deal, though no firm orders have been placed.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
+   "fecha": "2026-12-23T07:02+00:00",
+   "tipo": "operacion",
+   "cambio": 2.88,
+   "puntos": 8.37
   },
   {
    "empresa": "Commerzbank AG",
@@ -44,8 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html",
    "fecha": "2026-12-22T09:28+00:00",
    "tipo": "operacion",
-   "cambio": 0.72,
-   "puntos": 8.61
+   "cambio": 2.56,
+   "puntos": 8.37
   },
   {
    "empresa": "Sony Group Corporation",
@@ -60,7 +90,7 @@
    "fecha": "2026-12-22T02:44+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 8.33
+   "puntos": 8.09
   },
   {
    "empresa": "Amrize AG",
@@ -74,8 +104,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/amrize-faces-management-execution-issues-195610193.html",
    "fecha": "2026-12-22T19:56+00:00",
    "tipo": "operacion",
-   "cambio": 0.48,
-   "puntos": 8.05
+   "cambio": 2.11,
+   "puntos": 7.81
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -89,8 +119,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-considers-29-1-131504129.html",
    "fecha": "2026-12-21T16:39+00:00",
    "tipo": "operacion",
-   "cambio": -4.67,
-   "puntos": 7.91
+   "cambio": 1.28,
+   "puntos": 7.67
   },
   {
    "empresa": "Bouygues SA",
@@ -104,8 +134,8 @@
    "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html",
    "fecha": "2026-12-21T09:36+00:00",
    "tipo": "operacion",
-   "cambio": 0.43,
-   "puntos": 7.62
+   "cambio": 1.3,
+   "puntos": 7.38
   },
   {
    "empresa": "BNP Paribas",
@@ -119,8 +149,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html",
    "fecha": "2026-12-21T07:33+00:00",
    "tipo": "operacion",
-   "cambio": 1.06,
-   "puntos": 7.53
+   "cambio": 1.82,
+   "puntos": 7.29
+  },
+  {
+   "empresa": "Broadcom Inc.",
+   "isin": "US11135F1012",
+   "simbolo": "AVGO",
+   "base": false,
+   "tam": 6,
+   "titulo": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+   "resumen": "Investing.com -- Erste Group has a positive outlook for stock markets in 2027, favoring technology, healthcare, financials and industrials, and has upgraded Broadcom, SpaceX and Inditex to Buy from Hold.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
+   "fecha": "2026-12-23T12:07+00:00",
+   "tipo": "rating",
+   "cambio": 2.24,
+   "puntos": 6.98
+  },
+  {
+   "empresa": "KKR & Co. Inc.",
+   "isin": "US48251W1045",
+   "simbolo": "KKR",
+   "base": false,
+   "tam": 5,
+   "titulo": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
+   "resumen": "Investing.com -- Australia’s Perpetual said a KKR affiliate has launched court proceedings over the termination of a proposed acquisition of its wealth management and corporate trust businesses, reopening a dispute over a deal that collapsed last year.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/australia-perpetual-faces-kkr-court-071920602.html",
+   "fecha": "2026-12-23T07:19+00:00",
+   "tipo": "operacion",
+   "cambio": 1.67,
+   "puntos": 6.88
   },
   {
    "empresa": "Capital One Financial Corporation",
@@ -135,7 +195,7 @@
    "fecha": "2026-12-21T19:06+00:00",
    "tipo": "operacion",
    "cambio": -0.34,
-   "puntos": 7.01
+   "puntos": 6.77
   },
   {
    "empresa": "DuPont de Nemours, Inc.",
@@ -150,7 +210,7 @@
    "fecha": "2026-12-21T14:37+00:00",
    "tipo": "operacion",
    "cambio": -2.31,
-   "puntos": 6.82
+   "puntos": 6.59
   },
   {
    "empresa": "Japan Tobacco Inc.",
@@ -165,7 +225,37 @@
    "fecha": "2026-12-21T11:00+00:00",
    "tipo": "operacion",
    "cambio": 0.96,
-   "puntos": 6.27
+   "puntos": 6.04
+  },
+  {
+   "empresa": "Reckitt Benckiser Group plc",
+   "isin": "GB00B24CGK77",
+   "simbolo": "RKT.L",
+   "base": false,
+   "tam": 5,
+   "titulo": "Morgan Stanley downgrades Reckitt after profit warning",
+   "resumen": "Investing.com -- Morgan Stanley downgraded Reckitt Benckiser to Equal-weight from Overweight and slashed its price target to 5,400 pence from 6,200 pence, after the household products maker issued a profit warning on Wednesday.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html",
+   "fecha": "2026-12-23T12:26+00:00",
+   "tipo": "rating",
+   "cambio": null,
+   "puntos": 5.5
+  },
+  {
+   "empresa": "Truist Financial Corporation",
+   "isin": "US89832Q1094",
+   "simbolo": "TFC",
+   "base": false,
+   "tam": 5,
+   "titulo": "KB Home Unlikely to Deliver Fiscal First-Quarter Profit Amid Weak Housing Market, Truist Says",
+   "resumen": "KB Home (KBH) is unlikely to turn a profit in its fiscal first quarter as a challenging homebuying e",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/real-estate/articles/kb-home-unlikely-deliver-fiscal-121919958.html",
+   "fecha": "2026-12-23T12:19+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 5.49
   },
   {
    "empresa": "Spotify Technology S.A.",
@@ -180,7 +270,7 @@
    "fecha": "2026-12-22T11:16+00:00",
    "tipo": "legal",
    "cambio": null,
-   "puntos": 5.68
+   "puntos": 5.45
   },
   {
    "empresa": "Morgan Stanley",
@@ -195,7 +285,7 @@
    "fecha": "2026-12-22T16:01+00:00",
    "tipo": "resultados",
    "cambio": 0.11,
-   "puntos": 5.18
+   "puntos": 4.94
   },
   {
    "empresa": "Coles Group Limited",
@@ -210,7 +300,7 @@
    "fecha": "2026-12-23T00:23+00:00",
    "tipo": "resultados",
    "cambio": 1.87,
-   "puntos": 5.03
+   "puntos": 4.79
   },
   {
    "empresa": "Paychex, Inc.",
@@ -225,7 +315,7 @@
    "fecha": "2026-12-22T17:02+00:00",
    "tipo": "resultados",
    "cambio": -2.14,
-   "puntos": 4.93
+   "puntos": 4.69
   },
   {
    "empresa": "Technoprobe S.p.A.",
@@ -239,23 +329,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/technoprobe-launches-buyback-program-shares-100149963.html",
    "fecha": "2026-12-21T10:01+00:00",
    "tipo": "dividendo",
-   "cambio": null,
-   "puntos": 4.63
-  },
-  {
-   "empresa": "Reckitt Benckiser Group plc",
-   "isin": "GB00B24CGK77",
-   "simbolo": "RKT.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Reckitt cuts 2026 sales growth outlook as China trading weakens in Q4; shares fall",
-   "resumen": "Investing.com -- Reckitt Benckiser shares tumbled more than 7% Tuesday after the company cut its full-year revenue growth outlook for its core business, citing weaker trading in China through the fourth quarter. The consumer health and hygiene group kept its profit margin and earnings expectations unchanged.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-cuts-2026-sales-growth-080553787.html",
-   "fecha": "2026-12-22T08:05+00:00",
-   "tipo": "resultados",
-   "cambio": 0.7,
-   "puntos": 4.35
+   "cambio": 0.61,
+   "puntos": 4.4
   },
   {
    "empresa": "Roche Holding AG",
@@ -269,8 +344,8 @@
    "url": "https://www.yahoo.com/news/articles/roche-ends-investment-freeze-germany-081849338.html",
    "fecha": "2026-12-21T08:18+00:00",
    "tipo": "noticia",
-   "cambio": 0.49,
-   "puntos": 4.06
+   "cambio": 0.77,
+   "puntos": 3.82
   },
   {
    "empresa": "Danaher Corporation",
@@ -285,7 +360,7 @@
    "fecha": "2026-12-21T17:39+00:00",
    "tipo": "resultados",
    "cambio": 2.29,
-   "puntos": 3.95
+   "puntos": 3.71
   },
   {
    "empresa": "Carlisle Companies Incorporated",
@@ -300,7 +375,7 @@
    "fecha": "2026-12-21T16:39+00:00",
    "tipo": "resultados",
    "cambio": -1.27,
-   "puntos": 3.91
+   "puntos": 3.67
   },
   {
    "empresa": "Dollar General Corporation",
@@ -315,7 +390,7 @@
    "fecha": "2026-12-21T13:30+00:00",
    "tipo": "rating",
    "cambio": -1.57,
-   "puntos": 3.78
+   "puntos": 3.54
   },
   {
    "empresa": "Bristol-Myers Squibb Company",
@@ -330,22 +405,7 @@
    "fecha": "2026-12-21T13:08+00:00",
    "tipo": "resultados",
    "cambio": 1.4,
-   "puntos": 3.56
-  },
-  {
-   "empresa": "Truist Financial Corporation",
-   "isin": "US89832Q1094",
-   "simbolo": "TFC",
-   "base": false,
-   "tam": 5,
-   "titulo": "Danaher Set to Accelerate Growth Amid Bioprocessing Recovery, Broadening Diagnostic Testing, Truist Says",
-   "resumen": "Danaher (DHR) is poised for accelerating growth and higher earnings driven by recovering bioprocessi",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/danaher-set-accelerate-growth-amid-201935271.html",
-   "fecha": "2026-12-21T20:19+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 2.86
+   "puntos": 3.32
   }
  ],
  "movimientos": [
@@ -364,6 +424,14 @@
    "base": true,
    "cambio": -12.1,
    "dia": "2026-12-21"
+  },
+  {
+   "empresa": "Amper, S.A.",
+   "isin": "ES0109260531",
+   "simbolo": "AMP.MC",
+   "base": true,
+   "cambio": 6.08,
+   "dia": "2026-12-23"
   },
   {
    "empresa": "MediaTek Inc.",
@@ -390,14 +458,6 @@
    "dia": "2026-12-23"
   },
   {
-   "empresa": "Indra Sistemas",
-   "isin": "ES0118594417",
-   "simbolo": "IDR.MC",
-   "base": true,
-   "cambio": 3.47,
-   "dia": "2026-12-21"
-  },
-  {
    "empresa": "Victorias Secret & Co.",
    "isin": "US9264001028",
    "simbolo": "VSXY",
@@ -414,11 +474,11 @@
    "dia": "2026-12-21"
   },
   {
-   "empresa": "PetroChina Co., Ltd.",
-   "isin": "CNE1000003W8",
-   "simbolo": "0857.HK",
+   "empresa": "Alibaba Group Holding Limited",
+   "isin": "KYG017191142",
+   "simbolo": "9988.HK",
    "base": false,
-   "cambio": 2.96,
+   "cambio": 2.88,
    "dia": "2026-12-23"
   },
   {
@@ -430,36 +490,71 @@
    "dia": "2026-12-21"
   },
   {
+   "empresa": "Grifols, S.A.",
+   "isin": "ES0171996087",
+   "simbolo": "GRF.MC",
+   "base": true,
+   "cambio": 2.81,
+   "dia": "2026-12-23"
+  },
+  {
    "empresa": "Alphabet Inc.",
    "isin": "US02079K3059",
    "simbolo": "GOOGL",
    "base": false,
    "cambio": 2.72,
    "dia": "2026-12-21"
-  },
-  {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
-   "base": true,
-   "cambio": 2.7,
-   "dia": "2026-12-21"
   }
  ],
  "generales": [
   {
-   "titulo": "Stocks stumble as sweeping US chip curbs rattle sentiment",
-   "resumen": "Stocks stumble as sweeping US chip curbs rattle sentiment  Reuters",
+   "titulo": "Dollar sits near 21-month high before last US inflation data of the year",
+   "resumen": "Dollar sits near 21-month high before last US inflation data of the year  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-   "fecha": "2026-12-23T03:53+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "fecha": "2026-12-23T12:21+00:00"
   },
   {
-   "titulo": "Oil prices fall slightly after Trump says no Iran attack plan",
-   "resumen": "Oil prices fall slightly after Trump says no Iran attack plan  Reuters",
+   "titulo": "Gold rises as softer oil offsets caution before key US inflation data",
+   "resumen": "Gold rises as softer oil offsets caution before key US inflation data  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+   "fecha": "2026-12-23T11:11+00:00"
+  },
+  {
+   "titulo": "Spain boycotts 2027 Eurovision contest over Israel's presence",
+   "resumen": "Spain boycotts 2027 Eurovision contest over Israel's presence  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q?oc=5",
+   "fecha": "2026-12-23T11:09+00:00"
+  },
+  {
+   "titulo": "Indian shares inch higher as oil retreat spurs reversal of intraday losses",
+   "resumen": "Indian shares inch higher as oil retreat spurs reversal of intraday losses  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+   "fecha": "2026-12-23T10:29+00:00"
+  },
+  {
+   "titulo": "Oil prices fall after Trump says no immediate plan on Iran",
+   "resumen": "Oil prices fall after Trump says no immediate plan on Iran  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-   "fecha": "2026-12-23T01:58+00:00"
+   "fecha": "2026-12-23T09:29+00:00"
+  },
+  {
+   "titulo": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
+   "resumen": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+   "fecha": "2026-12-23T08:43+00:00"
+  },
+  {
+   "titulo": "Stocks stumble as sweeping US chip curbs revive AI doubts",
+   "resumen": "Stocks stumble as sweeping US chip curbs revive AI doubts  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "fecha": "2026-12-23T06:36+00:00"
   },
   {
    "titulo": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
@@ -467,13 +562,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
    "fecha": "2026-12-22T23:12+00:00"
-  },
-  {
-   "titulo": "Oil prices up more than 3% on escalating Middle East attacks",
-   "resumen": "Oil prices up more than 3% on escalating Middle East attacks  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "fecha": "2026-12-22T20:54+00:00"
   },
   {
    "titulo": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
@@ -488,34 +576,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
    "fecha": "2026-12-22T18:40+00:00"
-  },
-  {
-   "titulo": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
-   "resumen": "Jim finds SpaceX increasingly compelling because some of its once-speculative growth opportunities are becoming tangible businesses with earnings potential.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-   "fecha": "2026-12-22T17:52+00:00"
-  },
-  {
-   "titulo": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
-   "resumen": "Eduardo Garcia helped grow Helados La Azteca, a Mexican ice pop company started by his father, into a five-location business that brings in millions of dollars per year.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
-   "fecha": "2026-12-22T16:54+00:00"
-  },
-  {
-   "titulo": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
-   "fecha": "2026-12-22T16:25+00:00"
-  },
-  {
-   "titulo": "Supertanker rates likely to stay elevated after soaring in 2026",
-   "resumen": "Supertanker rates likely to stay elevated after soaring in 2026  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZOWTFKMVVUcWpmRTNMWmx1ZTZjTXFrZjc0VlJfVTBTd3hVZWRERmZMYnpqQkdweHdodmV1VjBTNnl6YTZzZE9CaElMMDAyZjJEM1hGWmVWdTdDQ1Vndi02MnhxU3Q4NVoyUGM4bW5ob3dpNVBXckxKMERIUXZiRUNVVlYwXzQzQW9YUGNtNXBCQ25kZVJwX0Y4N04zN3daV2dvNlJnbVhHVW5ueWc?oc=5",
-   "fecha": "2026-12-22T14:45+00:00"
   }
  ],
  "fuentes": {
