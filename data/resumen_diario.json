@@ -1,10 +1,46 @@
 {
-  "fecha": "2026-12-23T08:05:00+01:00",
-  "titular": "EE. UU. da un paso para vetar los chips de IA a China y castiga a NVIDIA y AMD, mientras el petróleo sube y Europa resiste; en tu base, AST SpaceMobile se dispara y Grifols vuelve a caer.",
+  "fecha": "2026-12-24T08:08:00+01:00",
+  "titular": "Las bolsas rebotan antes de Navidad gracias a los chips, pero la inflación de EE. UU. sigue alta y mantiene viva la posibilidad de subidas de tipos; en tu base, S&P rebaja la nota de crédito de NVIDIA y AST SpaceMobile sigue cayendo.",
   "claves": [
     {
-      "titulo": "EE. UU. aprueba en el Congreso un veto a los chips de IA más avanzados para China",
-      "texto": "La Cámara de Representantes aprobó el lunes por unanimidad una ley que bloquearía durante al menos 18 meses la venta a China de los chips de IA más avanzados (incluidos los de NVIDIA) y endurecería la exportación de maquinaria para fabricarlos; falta la firma de Trump y China ya habla de posibles represalias, con la tregua comercial expirando el 10 de enero. El martes los semiconductores cayeron con fuerza: en la apertura NVIDIA perdía en torno a un 3,8 % y AMD un 6,5 %, y el Nasdaq un 1,2 % (cifras de media sesión, no de cierre). A ti te afecta directamente por NVIDIA, AMD y Sandisk, y de forma indirecta por tus fondos de EE. UU. y el ETF de computación cuántica, muy cargados de tecnología.",
+      "titulo": "La inflación de EE. UU. no cede y el mercado sigue temiendo más subidas de tipos",
+      "texto": "El PCE de noviembre (el índice de precios que más vigila la Reserva Federal) subió un 3,8 % interanual y la parte subyacente (sin energía ni alimentos) un 3,4 %, lejos del objetivo del 2 %; además, el PIB del tercer trimestre creció a un ritmo anualizado del 4,3 % y las peticiones de subsidio por desempleo se quedaron en 181.000. Con una economía fuerte y precios altos, varios analistas creen más probable que la Fed vuelva a subir tipos en enero, y la rentabilidad del bono a 10 años se mantuvo en torno al 5,02 %. Tipos más altos encarecen el crédito y suelen pesar sobre las acciones de crecimiento, que tienen mucho peso en tus fondos de EE. UU.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "STL.News (resumen de cierre)",
+          "url": "https://www.stl.news/stock-market-closing-report-december-23-2026/"
+        },
+        {
+          "nombre": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Rebote general en bolsa, liderado por la tecnología y la banca europea",
+      "texto": "El miércoles el S&P 500 subió un 0,82 %, el Nasdaq Composite un 1,14 % y el Dow Jones volvió a superar los 50.000 puntos; en Europa, según los datos de tu web, el DAX ganó un 1,41 %, el Euro Stoxx 50 un 1,11 % y el Ibex 35 un 0,85 %, con bancos y defensa tirando desde la apertura. Babypips atribuye parte de la subida final a que el secretario del Tesoro, Bessent, anunció que EE. UU. y China alargan seis meses su tregua comercial (hasta el 10 de julio de 2027); no hemos podido confirmarlo en otra fuente. En Asia, el Nikkei japonés cayó un 1,34 % y el Hang Seng de Hong Kong subió un 2,67 %.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "STL.News (resumen de cierre)",
+          "url": "https://www.stl.news/stock-market-closing-report-december-23-2026/"
+        },
+        {
+          "nombre": "Reuters vía Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-shares-rise-strength-banks-defence-stocks"
+        },
+        {
+          "nombre": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "S&P rebaja la nota de crédito de NVIDIA por fallos de gobierno corporativo",
+      "texto": "La agencia S&P bajó el martes la calificación de la deuda a largo plazo de NVIDIA de AA a AA- con perspectiva negativa (una nota de crédito mide el riesgo de que una empresa no pague su deuda; AA- sigue siendo muy alta). Alega dudas sobre sus controles internos, tras revelarse que la alta dirección no comunicó relaciones personales como exigen sus normas, y avisa de que podría volver a rebajarla si las investigaciones prueban que se saltó los controles de exportación; Jensen Huang presentó a la vez un plan de sucesión de emergencia. La acción cerró el martes con una caída del 4,6 % y el miércoles rebotó un 4,36 %, y AMD subió un 2,52 %: te afecta directamente por NVIDIA y AMD, y de forma indirecta por tus fondos de EE. UU.",
       "empresas": [
         {
           "nombre": "NVIDIA Corporation",
@@ -13,88 +49,23 @@
         {
           "nombre": "Advanced Micro Devices, Inc.",
           "isin": "US0079031078"
-        },
-        {
-          "nombre": "Sandisk Corporation",
-          "isin": "US80004C2008"
         }
       ],
       "fuentes": [
         {
-          "nombre": "The Irish Times (Financial Times)",
-          "url": "https://www.irishtimes.com/business/2026/12/22/chip-stocks-fall-on-us-export-curbs/"
+          "nombre": "Benzinga vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-downgrades-nvidia-credit-rating-122340983.html"
         },
         {
-          "nombre": "Invezz",
-          "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5"
+          "nombre": "Datos de precios de tu web",
+          "url": "https://vsuarez13.github.io/inversion/"
         }
       ],
       "tuyo": true
     },
     {
-      "titulo": "El contagio llega a Asia y a ASML; el resto de Europa aguanta",
-      "texto": "En Asia cayeron con fuerza los fabricantes de chips (SK Hynix −5,2 %, Samsung −3,6 %, TSMC −2,3 %) y el Nikkei japonés perdió un 0,7 %. En Europa, ASML cedía un 3,3 % porque la ley presiona a Países Bajos y Japón para limitar también sus ventas de maquinaria a China, pero el resto del mercado subía por la mañana (DAX +0,9 %, Stoxx 600 +0,4 %). Lo vigilas a través de tus fondos de Japón, Pacífico, emergentes y Europa.",
-      "empresas": [
-        {
-          "nombre": "ASML Holding"
-        },
-        {
-          "nombre": "Taiwan Semiconductor Manufacturing Company Limited",
-          "isin": "TW0002330008"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "AP vía BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
-        },
-        {
-          "nombre": "The Irish Times (Financial Times)",
-          "url": "https://www.irishtimes.com/business/2026/12/22/chip-stocks-fall-on-us-export-curbs/"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Petróleo al alza y tipos de la deuda de EE. UU. por encima del 5 %",
-      "texto": "Los ataques en Oriente Medio empujaron el petróleo: el Brent subía un 1,1 % hasta unos 91,6 dólares el martes por la mañana y Reuters llegó a hablar de subidas de más del 3 %, aunque de madrugada recortaba algo después de que Trump dijera que no planea atacar Irán. El miedo a una inflación impulsada por la energía eleva la rentabilidad del bono a 10 años de EE. UU. (el interés que paga el Estado, ya en el 5,01 %) y abarata el oro. Tipos más altos suelen pesar en las acciones de crecimiento como las tecnológicas; según Invezz el mercado espera una subida de tipos de la Reserva Federal en enero (dato de prensa, no confirmado por la Fed).",
-      "empresas": [
-        {
-          "nombre": "TotalEnergies",
-          "isin": "FR0000120271"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "AP vía BNN Bloomberg",
-          "url": "https://www.bnnbloomberg.ca/business/international/2026/12/22/global-shares-are-mixed-after-us-approves-chip-exports-controls-on-china/"
-        },
-        {
-          "nombre": "Invezz",
-          "url": "https://invezz.com/news/2026/12/22/nasdaq-opens-lower-as-us-chip-export-curbs-hit-ai-stocks-and-revive-trade-concerns/"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "AST SpaceMobile se dispara un 16,8 % al ser elegida por AT&T, Verizon y T-Mobile",
-      "texto": "La empresa de telefonía por satélite cerró el lunes en 32,83 dólares (+16,75 %) después de que la sociedad conjunta de las tres grandes operadoras de EE. UU. la eligiera, en un acuerdo de principio, como su primer proveedor de conexión directa del satélite al móvil. El servicio comercial se espera para 2027 y, aun así, la acción seguía cerca de un 56 % por debajo de su nivel de inicio de año. Es una de tus acciones más volátiles: buenas noticias como esta conviven con mucho riesgo de ejecución.",
+      "titulo": "AST SpaceMobile encadena caídas pese al acuerdo con las grandes operadoras",
+      "texto": "La acción cayó un 8,77 % el lunes y un 5,18 % el miércoles (según los datos de tu web), y acumula una caída de alrededor del 58 % en el año. El acuerdo con la empresa conjunta de AT&T, Verizon y T-Mobile anunciado el 21 de diciembre es solo un acuerdo de principio, sin contratos firmados, sin condiciones económicas públicas y no exclusivo, y las fuentes hablan de recogida de beneficios y de un mercado nervioso con la tecnología más que de una mala noticia concreta. Para ti significa más volatilidad en una posición ya muy castigada; el calendario de lanzamientos de satélites sigue siendo la clave.",
       "empresas": [
         {
           "nombre": "AST SpaceMobile, Inc.",
@@ -103,67 +74,90 @@
       ],
       "fuentes": [
         {
-          "nombre": "Yahoo Finance (The Motley Fool)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-220509651.html"
+          "nombre": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/"
         },
         {
-          "nombre": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/why-ast-spacemobile-stock-is-skyrocketing-again-today/"
+          "nombre": "TradingKey",
+          "url": "https://www.tradingkey.com/news/market-movers/262358300-market-movers-asts-20261222"
+        },
+        {
+          "nombre": "Datos de precios de tu web",
+          "url": "https://vsuarez13.github.io/inversion/"
         }
       ],
       "tuyo": true
     },
     {
-      "titulo": "Grifols: fuerte caída del ADR, sin causa nueva confirmada",
-      "texto": "Los datos de la web registran una bajada del 12,1 % el lunes en el ADR de Grifols (el certificado que cotiza en EE. UU.), pero no hemos encontrado una noticia nueva que lo explique, así que tómalo como dato no verificado. El contexto es la presión de todo diciembre: el 1 de diciembre Grifols anunció que no renovará a su consejero delegado, Nacho Abia, cuando acabe su contrato el 31 de marzo de 2027, sin sucesor nombrado, y hasta el 10 de diciembre la acción ya había caído más de un 16 %, con fondos bajistas aumentando sus posiciones cortas (apuestas a que baja).",
+      "titulo": "El petróleo corta su racha alcista",
+      "texto": "El crudo estadounidense WTI cayó un 3,71 %, hasta unos 82 dólares, después de que Trump dijera que no hay planes inmediatos de acción militar contra Irán y de que aumentaran las reservas de crudo en EE. UU. Un petróleo más barato alivia la inflación, pero suele restar a las petroleras como TotalEnergies, que está en tu base (no hay noticia concreta de la empresa).",
       "empresas": [
         {
-          "nombre": "Grifols, S.A.",
-          "isin": "ES0171996087"
-        },
-        {
-          "nombre": "Grifols, S.A. (ADR)",
-          "isin": "US3984382008"
+          "nombre": "TotalEnergies",
+          "isin": "FR0000120271"
         }
       ],
       "fuentes": [
         {
-          "nombre": "Benzinga España",
-          "url": "https://es.benzinga.com/news/spain/stocks/grifols-acciones-caida-bajistas-posiciones-cortas-cambio-ceo-101226/"
+          "nombre": "Babypips",
+          "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-23"
+        },
+        {
+          "nombre": "Reuters vía Euronext",
+          "url": "https://live.euronext.com/en/financial-news/european-shares-rise-strength-banks-defence-stocks"
         }
       ],
-      "tuyo": true
+      "tuyo": false
     },
     {
-      "titulo": "Otros movimientos en tu base: Indra y Amper suben, Victoria's Secret baja",
-      "texto": "Según los datos de la web, el lunes Indra subió un 3,5 % y Amper un 2,7 %, mientras Victoria's Secret cedía un 3,2 %. No hemos encontrado noticias concretas que expliquen estos movimientos, así que no conviene sacar conclusiones de un solo día.",
+      "titulo": "Altria y Japan Tobacco presentan una oferta «final» por Imperial Brands",
+      "texto": "Las tabaqueras Altria (EE. UU.) y Japan Tobacco han mejorado su propuesta de compra por la británica Imperial Brands, que la valora en más de 30.000 millones de libras, y dicen que es su oferta final. Es una de las mayores operaciones del año en Europa; los detalles proceden del titular y el resumen, porque no pudimos abrir el artículo completo.",
       "empresas": [
         {
-          "nombre": "Indra Sistemas",
-          "isin": "ES0118594417"
+          "nombre": "Imperial Brands PLC",
+          "isin": "GB0004544929"
         },
         {
-          "nombre": "Amper, S.A.",
-          "isin": "ES0109260531"
-        },
-        {
-          "nombre": "Victorias Secret & Co.",
-          "isin": "US9264001028"
+          "nombre": "Altria Group, Inc.",
+          "isin": "US02209S1033"
         }
       ],
-      "fuentes": [],
-      "tuyo": true
+      "fuentes": [
+        {
+          "nombre": "AFP vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-giants-submit-final-bid-141634034.html"
+        },
+        {
+          "nombre": "MT Newswires vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-raise-final-141428342.html"
+        }
+      ],
+      "tuyo": false
     },
     {
-      "titulo": "UniCredit toma el mando en Commerzbank: dimite su consejera delegada",
-      "texto": "Bettina Orlopp, consejera delegada de Commerzbank, y otros tres miembros de la dirección dejarán sus cargos en plena toma de control del banco alemán por el italiano UniCredit, según AFP. Es un paso más en la consolidación de la banca europea, uno de los grandes temas del sector este año.",
+      "titulo": "Reckitt lanza un aviso de beneficios",
+      "texto": "La británica de productos de higiene y hogar (Finish, Durex, Strepsils…) avisó de que ganará menos de lo esperado (un «profit warning»), y Morgan Stanley rebajó su recomendación a «Equal-weight» (neutral) y su precio objetivo de 6.200 a 5.400 peniques. Es una señal de que el consumo básico europeo sigue flojo; datos tomados del titular y el resumen, sin abrir el artículo completo.",
+      "empresas": [
+        {
+          "nombre": "Reckitt Benckiser Group plc",
+          "isin": "GB00B24CGK77"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "La cúpula de Commerzbank se va ante la toma de control de UniCredit",
+      "texto": "La consejera delegada de Commerzbank, Bettina Orlopp, y otros tres miembros del consejo de dirección dejarán sus cargos mientras el italiano UniCredit avanza en la compra del segundo banco privado de Alemania. Es un paso más en la concentración de la banca europea, uno de los temas del año; información del titular y el resumen, sin abrir el artículo completo.",
       "empresas": [
         {
           "nombre": "Commerzbank AG",
           "isin": "DE000CBK1001"
-        },
-        {
-          "nombre": "UniCredit"
         }
       ],
       "fuentes": [
@@ -175,69 +169,51 @@
       "tuyo": false
     },
     {
-      "titulo": "Bouygues, Iliad y Orange firman la compra de SFR por 20.350 millones",
-      "texto": "Las tres operadoras francesas firmaron un acuerdo vinculante para comprar y repartirse SFR a Altice France por 20.350 millones de euros, deuda incluida. Si sale adelante, Francia pasaría de cuatro a tres grandes operadoras, algo que suele mejorar los precios y márgenes del sector (está pendiente de las autoridades de competencia).",
+      "titulo": "Nissan se dispara por una posible fusión con Honda y alianza con Toyota",
+      "texto": "Las acciones de Nissan subieron alrededor de un 13 % tras informaciones (Nikkei y Financial Times) de que ha retomado las conversaciones para unirse a Honda y estudia una cooperación en motores, con posible entrada de capital, con Toyota. Podría reordenar el sector del automóvil japonés, que pesa en tu fondo de Japón; son informaciones de prensa, no acuerdos confirmados.",
       "empresas": [
         {
-          "nombre": "Bouygues SA",
-          "isin": "FR0000120503"
+          "nombre": "Toyota Motor Corporation",
+          "isin": "JP3633400001"
         },
         {
-          "nombre": "Orange"
-        },
-        {
-          "nombre": "Iliad"
+          "nombre": "Honda Motor Co., Ltd.",
+          "isin": "JP3854600008"
         }
       ],
       "fuentes": [
         {
           "nombre": "Investing.com vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-shares-jump-13-revived-054036416.html"
+        },
+        {
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-surges-over-10-revived-181732256.html"
         }
       ],
       "tuyo": false
     },
     {
-      "titulo": "Imperial Brands rechaza una cuarta oferta de 29.100 millones de libras",
-      "texto": "La tabacalera británica rechazó la cuarta propuesta de compra de Altria y Japan Tobacco, que la valoraba en unos 29.100 millones de libras; según los datos de la web, su acción cayó un 4,7 %. Las guerras de ofertas como esta suelen mover a todo el sector del tabaco.",
+      "titulo": "Otros movimientos en tu base: Amper y Victoria's Secret suben",
+      "texto": "Amper subió un 3,24 % el lunes y Victoria's Secret un 2,57 % el miércoles, según los datos de precios de tu web. No hemos encontrado ninguna noticia concreta que lo explique, así que conviene tomarlo como movimiento normal de mercado.",
       "empresas": [
         {
-          "nombre": "Imperial Brands PLC",
-          "isin": "GB0004544929"
+          "nombre": "Amper, S.A.",
+          "isin": "ES0109260531"
         },
         {
-          "nombre": "Japan Tobacco Inc.",
-          "isin": "JP3726800000"
-        },
-        {
-          "nombre": "Altria"
+          "nombre": "Victorias Secret & Co.",
+          "isin": "US9264001028"
         }
       ],
       "fuentes": [
         {
-          "nombre": "AFP vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-considers-29-1-131504129.html"
+          "nombre": "Datos de precios de tu web",
+          "url": "https://vsuarez13.github.io/inversion/"
         }
       ],
-      "tuyo": false
-    },
-    {
-      "titulo": "SAP negocia en exclusiva la compra de la francesa Pigment",
-      "texto": "SAP, la mayor tecnológica europea, anunció el martes negociaciones exclusivas para comprar Pigment, una plataforma de planificación empresarial con inteligencia artificial con sede en París. No hemos podido abrir la noticia completa, así que no conocemos el precio. Refuerza la apuesta del software europeo por la IA.",
-      "empresas": [
-        {
-          "nombre": "SAP SE",
-          "isin": "DE0007164600"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "MT Newswires vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html"
-        }
-      ],
-      "tuyo": false
+      "tuyo": true
     }
   ],
-  "proximos": "Semana de Navidad sin resultados importantes: según el calendario, la siguiente gran cita es Constellation Brands el 5 de enero (fecha estimada). En tu base, hoy 23 de diciembre NVIDIA y Prim pagan dividendo y el 31 de diciembre TotalEnergies cotiza sin su segundo dividendo a cuenta (fecha ex-dividendo: quien compre desde ese día ya no lo cobra)."
+  "proximos": "Semana tranquila por las fiestas: el calendario global no recoge resultados de grandes empresas hasta el 5 de enero (Constellation Brands, fecha estimada). En tu base, TotalEnergies cotiza ex-dividendo el 31 de diciembre (2.º dividendo a cuenta de 2026: quien compre ese día o después ya no lo cobra) y Redeia, el 5 de enero."
 }
