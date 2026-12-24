@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T16:43+00:00",
+ "actualizado": "2026-12-24T13:39+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -302,7 +302,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 130265250480,
+     "ingresos_est": 130445035360,
      "bpa_alto": 3.11,
      "bpa_bajo": 2.54
     },
@@ -343,22 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's  (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations. Tusk Ventures Founder and CEO, Bradley Tusk, joins the show to discuss Nvidia as well as market predictions for the tech space for 2027. ",
-     "fecha": "2026-12-23T15:07:33Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html"
-    },
-    {
-     "titulo": "S&P's credit downgrade of Nvidia should not be ignored",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi discusses S&amp;P Global (SPGI) cutting Nvidia's (NVDA) credit rating from AA to AA- with a negative outlook, citing management oversight, internal controls, and unresolved investigations.",
-     "fecha": "2026-12-23T14:53:16Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
