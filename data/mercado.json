@@ -1,7 +1,22 @@
 {
- "actualizado": "2026-12-24T06:49+00:00",
+ "actualizado": "2026-12-24T12:39+00:00",
  "universo": 2239,
  "destacadas": [
+  {
+   "empresa": "Imperial Brands PLC",
+   "isin": "GB0004544929",
+   "simbolo": "IMB.L",
+   "base": false,
+   "tam": 5,
+   "titulo": "UK tobacco firm Imperial Brands set to back £30.2 bn takeover by rivals",
+   "resumen": "British tobacco group Imperial Brands said Thursday it was inclined to accept a fifth improved takeover proposal by US rival Altria and Japan Tobacco, valuing the group at £30.2 billion ($38.6 billion).The consortium submitted a \"final\" takeover proposal for Imperial worth £40 per share on Wednesday after the British rival rejected four previous of",
+   "medio": "AFP",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uk-tobacco-firm-imperial-brands-075300731.html",
+   "fecha": "2026-12-24T07:53+00:00",
+   "tipo": "operacion",
+   "cambio": 5.07,
+   "puntos": 11.3
+  },
   {
    "empresa": "Toyota Motor Corporation",
    "isin": "JP3633400001",
@@ -15,7 +30,7 @@
    "fecha": "2026-12-24T05:40+00:00",
    "tipo": "operacion",
    "cambio": -1.22,
-   "puntos": 10.95
+   "puntos": 10.71
   },
   {
    "empresa": "Novartis AG",
@@ -29,38 +44,8 @@
    "url": "https://www.yahoo.com/news/articles/italy-antitrust-finds-samsung-bioepis-085840289.html",
    "fecha": "2026-12-23T08:58+00:00",
    "tipo": "legal",
-   "cambio": 1.92,
-   "puntos": 9.09
-  },
-  {
-   "empresa": "Honda Motor Co., Ltd.",
-   "isin": "JP3854600008",
-   "simbolo": "7267.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Nissan surges over 10% on revived Honda merger and Toyota tie-up talks",
-   "resumen": "Investing.com -- Nissan Motor is turning to domestic rivals Toyota Motor and Honda Motor in a bid to stabilize its finances and operations, with reports Wednesday pointing to both a revived Honda merger effort and a potential Toyota engine and capital tie-up. Following reporting from Nikkei and the Financial Times, Nissan Motor Co Ltd ADRs (OTC:NSA",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-surges-over-10-revived-181732256.html",
-   "fecha": "2026-12-23T18:17+00:00",
-   "tipo": "operacion",
-   "cambio": -3.15,
-   "puntos": 8.98
-  },
-  {
-   "empresa": "Imperial Brands PLC",
-   "isin": "GB0004544929",
-   "simbolo": "IMB.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Tobacco giants submit 'final' bid for UK rival Imperial Brands",
-   "resumen": "US tobacco giant Altria and Japan Tobacco on Wednesday submitted a \"final\" improved takeover proposal for Imperial Brands, valuing the British rival at more than £30 billion ($38 billion).Japan Tobacco CEO Takehiko Tsutsui said the improved bid \"delivers substantial and certain value for Imperial Brands shareholders while remaining disciplined in o",
-   "medio": "AFP",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tobacco-giants-submit-final-bid-141634034.html",
-   "fecha": "2026-12-23T14:16+00:00",
-   "tipo": "operacion",
-   "cambio": 0.47,
-   "puntos": 8.81
+   "cambio": 0.9,
+   "puntos": 8.85
   },
   {
    "empresa": "SAP SE",
@@ -74,8 +59,8 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html",
    "fecha": "2026-12-22T18:05+00:00",
    "tipo": "operacion",
-   "cambio": -1.41,
-   "puntos": 8.47
+   "cambio": 1.19,
+   "puntos": 8.22
   },
   {
    "empresa": "Zscaler, Inc.",
@@ -89,23 +74,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
    "fecha": "2026-12-22T20:51+00:00",
    "tipo": "operacion",
-   "cambio": 1.59,
-   "puntos": 8.08
+   "cambio": null,
+   "puntos": 7.84
   },
   {
-   "empresa": "Altria Group, Inc.",
-   "isin": "US02209S1033",
-   "simbolo": "MO",
+   "empresa": "The Goldman Sachs Group, Inc.",
+   "isin": "US38141G1040",
+   "simbolo": "GS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Goldman Sachs to Take Controlling Stake in Korean Navigation Service",
+   "resumen": "Goldman Sachs (GS) has agreed to acquire a controlling stake in South Korea's online navigation-serv",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-controlling-stake-korean-090549697.html",
+   "fecha": "2026-12-24T09:05+00:00",
+   "tipo": "operacion",
+   "cambio": 0.51,
+   "puntos": 7.45
+  },
+  {
+   "empresa": "Commerzbank AG",
+   "isin": "DE000CBK1001",
+   "simbolo": "CBK.DE",
    "base": false,
    "tam": 5,
-   "titulo": "Altria, Japan Tobacco Raise Final Offer to Buy Imperial Brands",
-   "resumen": "Altria Group (MO) and Japan Tobacco said Wednesday that they have submitted a final proposal of 40 B",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-raise-final-141428342.html",
-   "fecha": "2026-12-23T14:14+00:00",
+   "titulo": "Commerzbank CEO to step down amid takeover by UniCredit",
+   "resumen": "Commerzbank chief executive Bettina Orlopp and three other board members are set to step down amid Italian rival UniCredit's takeover of Germany's second-largest private bank.Orlopp, her deputy and head of corporate banking Michael Kotzbauer, chief financial officer Carsten Schmitt and chief human resources officer Sabine Mlnarsky \"have made bindin",
+   "medio": "AFP",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html",
+   "fecha": "2026-12-22T09:28+00:00",
    "tipo": "operacion",
-   "cambio": 0.56,
-   "puntos": 7.81
+   "cambio": 2.01,
+   "puntos": 7.37
   },
   {
    "empresa": "Alibaba Group Holding Limited",
@@ -120,22 +120,7 @@
    "fecha": "2026-12-23T07:02+00:00",
    "tipo": "operacion",
    "cambio": -0.12,
-   "puntos": 7.61
-  },
-  {
-   "empresa": "Commerzbank AG",
-   "isin": "DE000CBK1001",
-   "simbolo": "CBK.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Commerzbank CEO to step down amid takeover by UniCredit",
-   "resumen": "Commerzbank chief executive Bettina Orlopp and three other board members are set to step down amid Italian rival UniCredit's takeover of Germany's second-largest private bank.Orlopp, her deputy and head of corporate banking Michael Kotzbauer, chief financial officer Carsten Schmitt and chief human resources officer Sabine Mlnarsky \"have made bindin",
-   "medio": "AFP",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/commerzbank-ceo-step-down-amid-092801429.html",
-   "fecha": "2026-12-22T09:28+00:00",
-   "tipo": "operacion",
-   "cambio": 2.12,
-   "puntos": 7.61
+   "puntos": 7.36
   },
   {
    "empresa": "Sony Group Corporation",
@@ -149,8 +134,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/tamron-shares-plunge-17-sony-024421371.html",
    "fecha": "2026-12-22T02:44+00:00",
    "tipo": "operacion",
-   "cambio": 0.0,
-   "puntos": 7.33
+   "cambio": null,
+   "puntos": 7.09
+  },
+  {
+   "empresa": "Altria Group, Inc.",
+   "isin": "US02209S1033",
+   "simbolo": "MO",
+   "base": false,
+   "tam": 5,
+   "titulo": "Imperial Brands ‘minded to recommend’ fifth Altria, Japan Tobacco bid; shares jump",
+   "resumen": "Investing.com -- Imperial Brands shares jumped 5% in early trading on Thursday after the company said its board is \"minded to recommend\" a takeover offer from Altria and Japan Tobacco that values the British tobacco group at 30.2 billion pounds, after rejecting four earlier proposals.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-minded-recommend-fifth-084001190.html",
+   "fecha": "2026-12-24T08:40+00:00",
+   "tipo": "operacion",
+   "cambio": 0.56,
+   "puntos": 6.93
   },
   {
    "empresa": "Amrize AG",
@@ -165,52 +165,37 @@
    "fecha": "2026-12-22T19:56+00:00",
    "tipo": "operacion",
    "cambio": 1.39,
-   "puntos": 7.04
+   "puntos": 6.8
   },
   {
-   "empresa": "Reckitt Benckiser Group plc",
-   "isin": "GB00B24CGK77",
-   "simbolo": "RKT.L",
+   "empresa": "Honda Motor Co., Ltd.",
+   "isin": "JP3854600008",
+   "simbolo": "7267.T",
    "base": false,
    "tam": 5,
-   "titulo": "Morgan Stanley downgrades Reckitt after profit warning",
-   "resumen": "Investing.com -- Morgan Stanley downgraded Reckitt Benckiser to Equal-weight from Overweight and slashed its price target to 5,400 pence from 6,200 pence, after the household products maker issued a profit warning on Wednesday.",
+   "titulo": "Honda or Toyota: Can Nissan deal happen this time and which is more likely?",
+   "resumen": "Investing.com – Nearly two years after its attempt to merge with Honda fell apart, Nissan is back at the negotiating table, this time with both of its biggest domestic rivals.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html",
-   "fecha": "2026-12-23T12:26+00:00",
-   "tipo": "rating",
-   "cambio": -7.72,
-   "puntos": 6.73
-  },
-  {
-   "empresa": "Bouygues SA",
-   "isin": "FR0000120503",
-   "simbolo": "EN.PA",
-   "base": false,
-   "tam": 5,
-   "titulo": "Bouygues, Free-Iliad, Orange sign binding deal to buy SFR for €20.35 billion",
-   "resumen": "Investing.com -- Bouygues Telecom, the Free-Iliad Group and Orange have signed a binding agreement to jointly buy SFR from Altice France for €20.35 billion ($21.70 billion), including debt, the companies said Saturday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/articles/bouygues-free-iliad-orange-sign-093610072.html",
-   "fecha": "2026-12-21T09:36+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/honda-toyota-nissan-deal-happen-195736922.html",
+   "fecha": "2026-12-23T19:57+00:00",
    "tipo": "operacion",
-   "cambio": 1.64,
-   "puntos": 6.61
+   "cambio": -3.15,
+   "puntos": 6.4
   },
   {
-   "empresa": "BNP Paribas",
-   "isin": "FR0000131104",
-   "simbolo": "BNP.PA",
+   "empresa": "Japan Tobacco Inc.",
+   "isin": "JP3726800000",
+   "simbolo": "2914.T",
    "base": false,
    "tam": 5,
-   "titulo": "BNP Paribas agrees to sell Portugal personal finance unit to CaixaBank",
-   "resumen": "Investing.com -- BNP Paribas and CaixaBank have reached an exclusive agreement for CaixaBank to acquire BNP Paribas Personal Finance’s operations in Portugal.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-agrees-sell-portugal-073356388.html",
-   "fecha": "2026-12-21T07:33+00:00",
+   "titulo": "Altria, Japan Tobacco's Final $38.6 Billion Offer for Imperial Brands Wins Board's Conditional Support",
+   "resumen": "Altria Group (MO) and Japan Tobacco's fifth and final 30.2 billion pounds ($38.6 billion) takeover p",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-apos-final-091714036.html",
+   "fecha": "2026-12-24T09:17+00:00",
    "tipo": "operacion",
-   "cambio": 0.77,
-   "puntos": 6.53
+   "cambio": 1.1,
+   "puntos": 5.96
   },
   {
    "empresa": "KKR & Co. Inc.",
@@ -225,7 +210,7 @@
    "fecha": "2026-12-23T07:19+00:00",
    "tipo": "operacion",
    "cambio": 0.43,
-   "puntos": 6.12
+   "puntos": 5.88
   },
   {
    "empresa": "Caterpillar Inc.",
@@ -240,7 +225,7 @@
    "fecha": "2026-12-23T13:45+00:00",
    "tipo": "resultados",
    "cambio": 2.1,
-   "puntos": 6.09
+   "puntos": 5.84
   },
   {
    "empresa": "DuPont de Nemours, Inc.",
@@ -255,7 +240,7 @@
    "fecha": "2026-12-21T14:37+00:00",
    "tipo": "operacion",
    "cambio": 0.49,
-   "puntos": 5.82
+   "puntos": 5.58
   },
   {
    "empresa": "GSK plc",
@@ -269,23 +254,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/azn-vs-gsk-pipeline-valuation-133545710.html",
    "fecha": "2026-12-23T13:35+00:00",
    "tipo": "dividendo",
-   "cambio": 1.28,
-   "puntos": 5.78
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-   "resumen": "SEOUL, Dec 24 (Reuters) - SK Hynix said in a company filing on Thursday that the company will invest $10 billion in 2027 in artificial intelligence and semiconductors by setting up a fund. ",
-   "medio": "Reuters",
-   "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-says-invest-10-224954588.html",
-   "fecha": "2026-12-23T22:49+00:00",
-   "tipo": "noticia",
    "cambio": 0.34,
-   "puntos": 5.67
+   "puntos": 5.54
   },
   {
    "empresa": "Morgan Stanley",
@@ -300,7 +270,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.26,
-   "puntos": 5.64
+   "puntos": 5.4
   },
   {
    "empresa": "UBS Group AG",
@@ -314,8 +284,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-top-large-cap-062716330.html",
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
-   "cambio": 0.75,
-   "puntos": 5.28
+   "cambio": null,
+   "puntos": 5.04
   },
   {
    "empresa": "Rocket Lab USA Inc.",
@@ -329,8 +299,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-rocket-lab-211208088.html",
    "fecha": "2026-12-23T21:12+00:00",
    "tipo": "resultados",
-   "cambio": 2.05,
-   "puntos": 4.9
+   "cambio": null,
+   "puntos": 4.65
   },
   {
    "empresa": "The Allstate Corporation",
@@ -344,23 +314,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/p-c-insurance-outlook-allstate-210514516.html",
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
-   "cambio": 0.57,
-   "puntos": 4.89
+   "cambio": null,
+   "puntos": 4.65
   },
   {
-   "empresa": "Truist Financial Corporation",
-   "isin": "US89832Q1094",
-   "simbolo": "TFC",
+   "empresa": "Reckitt Benckiser Group plc",
+   "isin": "GB00B24CGK77",
+   "simbolo": "RKT.L",
    "base": false,
    "tam": 5,
-   "titulo": "KB Home Unlikely to Deliver Fiscal First-Quarter Profit Amid Weak Housing Market, Truist Says",
-   "resumen": "KB Home (KBH) is unlikely to turn a profit in its fiscal first quarter as a challenging homebuying e",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/real-estate/articles/kb-home-unlikely-deliver-fiscal-121919958.html",
-   "fecha": "2026-12-23T12:19+00:00",
-   "tipo": "resultados",
-   "cambio": 0.59,
-   "puntos": 4.73
+   "titulo": "Morgan Stanley downgrades Reckitt after profit warning",
+   "resumen": "Investing.com -- Morgan Stanley downgraded Reckitt Benckiser to Equal-weight from Overweight and slashed its price target to 5,400 pence from 6,200 pence, after the household products maker issued a profit warning on Wednesday.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html",
+   "fecha": "2026-12-23T12:26+00:00",
+   "tipo": "rating",
+   "cambio": null,
+   "puntos": 4.49
   },
   {
    "empresa": "Erste Group Bank AG",
@@ -375,7 +345,22 @@
    "fecha": "2026-12-23T12:07+00:00",
    "tipo": "rating",
    "cambio": 1.0,
-   "puntos": 4.72
+   "puntos": 4.48
+  },
+  {
+   "empresa": "Truist Financial Corporation",
+   "isin": "US89832Q1094",
+   "simbolo": "TFC",
+   "base": false,
+   "tam": 5,
+   "titulo": "KB Home Unlikely to Deliver Fiscal First-Quarter Profit Amid Weak Housing Market, Truist Says",
+   "resumen": "KB Home (KBH) is unlikely to turn a profit in its fiscal first quarter as a challenging homebuying e",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/real-estate/articles/kb-home-unlikely-deliver-fiscal-121919958.html",
+   "fecha": "2026-12-23T12:19+00:00",
+   "tipo": "resultados",
+   "cambio": null,
+   "puntos": 4.48
   },
   {
    "empresa": "Spotify Technology S.A.",
@@ -389,8 +374,8 @@
    "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-spotify-google-tiktok-111614648.html",
    "fecha": "2026-12-22T11:16+00:00",
    "tipo": "legal",
-   "cambio": 2.28,
-   "puntos": 4.68
+   "cambio": -0.86,
+   "puntos": 4.44
   },
   {
    "empresa": "Coles Group Limited",
@@ -405,37 +390,7 @@
    "fecha": "2026-12-23T00:23+00:00",
    "tipo": "resultados",
    "cambio": 1.12,
-   "puntos": 4.03
-  },
-  {
-   "empresa": "Technoprobe S.p.A.",
-   "isin": "IT0005482333",
-   "simbolo": "TPRO.MI",
-   "base": false,
-   "tam": 5,
-   "titulo": "Technoprobe launches buyback program, shares jump",
-   "resumen": "Investing.com -- Technoprobe stock rose 3% Monday after the company announced the launch of a treasury share buyback program.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/technoprobe-launches-buyback-program-shares-100149963.html",
-   "fecha": "2026-12-21T10:01+00:00",
-   "tipo": "dividendo",
-   "cambio": -3.39,
-   "puntos": 3.63
-  },
-  {
-   "empresa": "Roche Holding AG",
-   "isin": "CH0012032113",
-   "simbolo": "RO.SW",
-   "base": false,
-   "tam": 6,
-   "titulo": "Roche ends investment freeze in Germany, reports say",
-   "resumen": "ZURICH, Dec 21 () - Roche is investing in Germany again, media reports said on ‌Monday, after the Swiss drugmaker put investment ‌decisions in the country on hold over government policies aimed ​at cutting healthcare costs. • Roche will invest 200 million euros ($213.",
-   "medio": "Reuters",
-   "url": "https://www.yahoo.com/news/articles/roche-ends-investment-freeze-germany-081849338.html",
-   "fecha": "2026-12-21T08:18+00:00",
-   "tipo": "noticia",
-   "cambio": 0.58,
-   "puntos": 3.06
+   "puntos": 3.79
   },
   {
    "empresa": "Danaher Corporation",
@@ -450,7 +405,37 @@
    "fecha": "2026-12-21T17:39+00:00",
    "tipo": "resultados",
    "cambio": -0.33,
-   "puntos": 2.95
+   "puntos": 2.71
+  },
+  {
+   "empresa": "Carlisle Companies Incorporated",
+   "isin": "US1423391002",
+   "simbolo": "CSL",
+   "base": false,
+   "tam": 5,
+   "titulo": "Carlisle Positioned for 2027 Earnings Recovery, Oppenheimer Says",
+   "resumen": "Carlisle (CSL) is positioned for an earnings recovery in 2027, supported by resilient commercial rer",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/carlisle-positioned-2027-earnings-recovery-163932744.html",
+   "fecha": "2026-12-21T16:39+00:00",
+   "tipo": "resultados",
+   "cambio": 1.71,
+   "puntos": 2.67
+  },
+  {
+   "empresa": "Lennar Corporation",
+   "isin": "US5260571048",
+   "simbolo": "LEN",
+   "base": false,
+   "tam": 5,
+   "titulo": "Lennar Faces Weaker Demand, Margin Pressure, Morgan Stanley Says",
+   "resumen": "Lennar (LEN) faces continued earnings pressure from weaker demand and deteriorating home sales margi",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/real-estate/articles/lennar-faces-weaker-demand-margin-160125448.html",
+   "fecha": "2026-12-22T16:01+00:00",
+   "tipo": "resultados",
+   "cambio": 0.89,
+   "puntos": 2.44
   }
  ],
  "movimientos": [
@@ -463,6 +448,14 @@
    "dia": "2026-12-23"
   },
   {
+   "empresa": "Amper, S.A.",
+   "isin": "ES0109260531",
+   "simbolo": "AMP.MC",
+   "base": true,
+   "cambio": 4.73,
+   "dia": "2026-12-24"
+  },
+  {
    "empresa": "NVIDIA Corporation",
    "isin": "US67066G1040",
    "simbolo": "NVDA",
@@ -471,20 +464,12 @@
    "dia": "2026-12-23"
   },
   {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
+   "empresa": "Nueva Expresión Textil, S.A.",
+   "isin": "ES0126962069",
+   "simbolo": "NXT.MC",
    "base": true,
-   "cambio": 3.24,
-   "dia": "2026-12-22"
-  },
-  {
-   "empresa": "ASML Holding N.V.",
-   "isin": "NL0010273215",
-   "simbolo": "ASML.AS",
-   "base": false,
-   "cambio": -3.2,
-   "dia": "2026-12-22"
+   "cambio": 3.51,
+   "dia": "2026-12-24"
   },
   {
    "empresa": "Space Exploration Technologies Corp.",
@@ -551,7 +536,78 @@
    "dia": "2026-12-23"
   }
  ],
- "generales": [],
+ "generales": [
+  {
+   "titulo": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "resumen": "Oil steadies as Trump eases Iran fears amid tanker attacks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "fecha": "2026-12-24T11:08+00:00"
+  },
+  {
+   "titulo": "Wall Street gains, oil dips after US inflation report",
+   "resumen": "Wall Street gains, oil dips after US inflation report  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+   "fecha": "2026-12-23T21:43+00:00"
+  },
+  {
+   "titulo": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "resumen": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "fecha": "2026-12-23T20:23+00:00"
+  },
+  {
+   "titulo": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
+   "resumen": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "fecha": "2026-12-23T20:20+00:00"
+  },
+  {
+   "titulo": "Dollar gains as inflation, growth data back Fed hike bets",
+   "resumen": "Dollar gains as inflation, growth data back Fed hike bets  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+   "fecha": "2026-12-23T19:43+00:00"
+  },
+  {
+   "titulo": "Three oil tankers attacked off Iraq's Basra port",
+   "resumen": "Three oil tankers attacked off Iraq's Basra port  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
+   "fecha": "2026-12-23T18:49+00:00"
+  },
+  {
+   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "resumen": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "fecha": "2026-12-23T17:48+00:00"
+  },
+  {
+   "titulo": "UK stocks rise as banks rally; Imperial Brands surge",
+   "resumen": "UK stocks rise as banks rally; Imperial Brands surge  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
+   "fecha": "2026-12-23T17:47+00:00"
+  },
+  {
+   "titulo": "We're scooping up more of this consumer staples stock",
+   "resumen": "The risk/reward profile is highly favorable at current levels.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "fecha": "2026-12-23T17:40+00:00"
+  },
+  {
+   "titulo": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+   "resumen": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+   "fecha": "2026-12-23T16:30+00:00"
+  }
+ ],
  "fuentes": {
   "noticias": "Yahoo Finance (solo medios de referencia)",
   "generales": "Finnhub (Reuters, CNBC, Bloomberg)",
