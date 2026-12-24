@@ -1,19 +1,22 @@
 {
- "fecha": "2026-12-24T04:44+00:00",
+ "fecha": "2026-12-24T07:59+00:00",
  "comprobados": {
   "series": 41,
   "fichas": 22
  },
  "errores": [],
  "avisos": {
-  "ibex35": [
-   "El % del día no coincide con Yahoo: aquí +1,70 %, en Yahoo +0,85 %."
+  "sp500": [
+   "El % del día no coincide con Yahoo: aquí +0,40 %, en Yahoo +0,82 %."
+  ],
+  "hangseng": [
+   "El % del día no coincide con Yahoo: aquí +2,17 %, en Yahoo +0,46 %."
   ],
   "dax": [
    "El % del día no coincide con Yahoo: aquí +2,01 %, en Yahoo +1,41 %."
   ],
-  "hangseng": [
-   "El % del día no coincide con Yahoo: aquí +2,17 %, en Yahoo +0,46 %."
+  "ibex35": [
+   "El % del día no coincide con Yahoo: aquí +1,70 %, en Yahoo +0,85 %."
   ],
   "ES0109260531": [
    "El precio en LS Exchange se aleja un -18,8 % del de su bolsa: puede ser un movimiento fuera de horario o un error.",
