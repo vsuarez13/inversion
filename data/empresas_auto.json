@@ -12,8 +12,8 @@
    "industria": "Semiconductors",
    "descripcion": "",
    "precio": {
-    "v": 134.93,
-    "fecha": "2026-12-23",
+    "v": 140.81,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -36,27 +36,27 @@
     "margen_fcf": 21.376,
     "roe": 117.36,
     "roic": null,
-    "rent_dividendo": 0.37,
+    "rent_dividendo": 0.39,
     "payout": 5.59,
     "beta": 2.32,
-    "var_52s": -25.25
+    "var_52s": -25.01
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 58,
     "objetivo": 231.211,
-    "potencial": 71.36,
+    "potencial": 64.2,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 228369676.0,
-    "vol_10d": 288614490.0,
+    "vol_3m": 230676435.0,
+    "vol_10d": 289034160.0,
     "acciones": 24000000000.0,
     "flotante": 23082720000.0,
     "pct_directivos": 4.055,
     "pct_instituciones": 71.948,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -65,8 +65,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:31+00:00"
     }
    },
    "automatica": true,
@@ -74,7 +74,7 @@
     "per": 14.63,
     "cap": 3310000000000.0,
     "beneficio": 226260000000.0,
-    "bpa": 9.31,
+    "bpa": 8.88,
     "moneda": "USD"
    },
    "calculados": [
@@ -97,8 +97,8 @@
    "descripcion": "",
    "indice": "ibex35",
    "precio": {
-    "v": 501.7,
-    "fecha": "2026-12-23",
+    "v": 506.2,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -117,7 +117,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -187,7 +187,7 @@
      "Salud": 0.71,
      "Consumo básico": 0.38
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/CS1.PA/holdings"
@@ -207,8 +207,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 12.607,
-    "fecha": "2026-12-23",
+    "v": 12.563,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -227,7 +227,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -246,7 +246,7 @@
      "Inmobiliario": 1.88,
      "Materiales": 1.62
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF42.F/holdings"
@@ -265,20 +265,20 @@
    "industria": "Apparel Manufacturing",
    "descripcion": "",
    "precio": {
-    "v": 0.967,
-    "fecha": "2026-12-23",
+    "v": 0.997,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 434.44,
-    "ev": 458.01,
-    "per_ttm": 76.21,
+    "cap_bursatil": 446.92,
+    "ev": 470.49,
+    "per_ttm": 77.25,
     "per_fwd": null,
-    "peg": 7.92,
-    "ev_ebitda": 35.43,
-    "ev_ventas": 11.25,
-    "p_ventas": 10.02,
-    "p_vc": 40.48,
+    "peg": 8.03,
+    "ev_ebitda": 35.89,
+    "ev_ventas": 11.39,
+    "p_ventas": 10.16,
+    "p_vc": 41.04,
     "deuda_ebitda": 3.62,
     "deuda_patrimonio": 2.2802,
     "liquidez": 1.06,
@@ -292,24 +292,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 0.76,
-    "var_52s": 12.77
+    "var_52s": 16.23
    },
    "analistas": {
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 1.45,
-    "potencial": 49.95,
+    "potencial": 45.44,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 608462.0,
-    "vol_10d": 327129.0,
+    "vol_3m": 607890.0,
+    "vol_10d": 350395.0,
     "acciones": 462173214.0,
     "flotante": 237127211.0,
     "pct_directivos": 48.671,
     "pct_instituciones": 1.202,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -318,14 +318,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:31+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 80.15,
-    "cap": 434440000.0,
+    "per": 82.46,
+    "cap": 446920000.0,
     "beneficio": 5420000.0,
     "bpa": 0.01,
     "moneda": "EUR"
@@ -349,8 +349,8 @@
    "industria": "Computer Hardware",
    "descripcion": "",
    "precio": {
-    "v": 86.34,
-    "fecha": "2026-12-23",
+    "v": 87.315,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -376,24 +376,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": null,
-    "var_52s": 200.04
+    "var_52s": 193.83
    },
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 24,
     "objetivo": 220.4479,
-    "potencial": 155.33,
+    "potencial": 152.47,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 94397717.0,
-    "vol_10d": 105054870.0,
+    "vol_3m": 94930038.0,
+    "vol_10d": 105101090.0,
     "acciones": 1138314920.0,
     "flotante": 1123038734.0,
     "pct_directivos": 1.083,
-    "pct_instituciones": 76.968,
+    "pct_instituciones": 77.082,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -402,8 +402,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:31+00:00"
     }
    },
    "automatica": true,
@@ -411,7 +411,7 @@
     "per": 5.66,
     "cap": 109900000000.0,
     "beneficio": 19420000000.0,
-    "bpa": 15.64,
+    "bpa": 14.95,
     "moneda": "USD"
    },
    "calculados": [
@@ -433,8 +433,8 @@
    "industria": "Software - Infrastructure",
    "descripcion": "",
    "precio": {
-    "v": 458.91,
-    "fecha": "2026-12-23",
+    "v": 460.21,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -460,24 +460,24 @@
     "rent_dividendo": 0.81,
     "payout": 19.0,
     "beta": 1.06,
-    "var_52s": -5.77
+    "var_52s": -6.0
    },
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 54,
-    "objetivo": 634.1395,
-    "potencial": 38.18,
+    "objetivo": 635.3247,
+    "potencial": 38.05,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 26391350.0,
-    "vol_10d": 32337140.0,
+    "vol_3m": 26504256.0,
+    "vol_10d": 32342580.0,
     "acciones": 7426194552.0,
     "flotante": 7415500832.0,
     "pct_directivos": 0.116,
-    "pct_instituciones": 76.983,
+    "pct_instituciones": 76.984,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -486,8 +486,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:31+00:00"
     }
    },
    "automatica": true,
@@ -518,8 +518,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 12.476,
-    "fecha": "2026-12-23",
+    "v": 12.445,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -538,7 +538,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -608,7 +608,7 @@
      "Inmobiliario": 1.82,
      "Utilities": 1.78
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF41.F/holdings"
@@ -628,8 +628,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 13.098,
-    "fecha": "2026-12-23",
+    "v": 12.897,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -648,7 +648,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -713,7 +713,7 @@
      "Utilities": 1.87,
      "Inmobiliario": 1.02
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001XF3Z.F/holdings"
@@ -733,8 +733,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 10.4884,
-    "fecha": "2026-12-23",
+    "v": 10.529,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -753,7 +753,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -823,7 +823,7 @@
      "Utilities": 1.03,
      "Energía": 0.89
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CLDI.F/holdings"
@@ -843,8 +843,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 10.9204,
-    "fecha": "2026-12-23",
+    "v": 10.9796,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -863,7 +863,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -933,7 +933,7 @@
      "Comunicaciones": 3.35,
      "Inmobiliario": 0.65
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001CJGN.F/holdings"
@@ -953,8 +953,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 50.2752,
-    "fecha": "2026-12-23",
+    "v": 50.0575,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -973,7 +973,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -1043,7 +1043,7 @@
      "Inmobiliario": 1.87,
      "Materiales": 1.62
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P00006TV8.F/holdings"
@@ -1063,8 +1063,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 7.7196,
-    "fecha": "2026-12-23",
+    "v": 7.763,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -1083,7 +1083,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del fondo (automática)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -1153,7 +1153,7 @@
      "Comunicaciones": 2.26,
      "Tecnología": 1.05
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/0P0001COSJ/holdings"
@@ -1173,7 +1173,7 @@
    "descripcion": "",
    "precio": {
     "v": 5.23,
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1216,7 +1216,7 @@
     "pct_directivos": 0.0,
     "pct_instituciones": 0.0,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -1226,8 +1226,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GIKLY/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -1251,15 +1251,15 @@
    "industria": "Drug Manufacturers - General",
    "descripcion": "",
    "precio": {
-    "v": 9.692,
-    "fecha": "2026-12-23",
+    "v": 9.858,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 5630.0,
-    "ev": 16630.0,
-    "per_ttm": 13.63,
-    "per_fwd": 10.4,
+    "cap_bursatil": 5710.0,
+    "ev": 16710.0,
+    "per_ttm": 13.62,
+    "per_fwd": 10.53,
     "peg": 0.46,
     "ev_ebitda": 10.4,
     "ev_ventas": 2.2,
@@ -1278,24 +1278,24 @@
     "rent_dividendo": 0.0,
     "payout": 11.57,
     "beta": 1.1,
-    "var_52s": -11.09
+    "var_52s": -11.81
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 11,
     "objetivo": 14.8364,
-    "potencial": 53.08,
+    "potencial": 50.5,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 1943294.0,
-    "vol_10d": 1974608.0,
+    "vol_3m": 1948978.0,
+    "vol_10d": 1905060.0,
     "acciones": 422427433.0,
     "flotante": 418223708.0,
     "pct_directivos": 31.194,
-    "pct_instituciones": 43.12,
+    "pct_instituciones": 43.073,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -1305,14 +1305,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 11.51,
-    "cap": 5630000000.0,
+    "per": 11.68,
+    "cap": 5710000000.0,
     "beneficio": 489000000.0,
     "bpa": 0.71,
     "moneda": "EUR"
@@ -1336,20 +1336,20 @@
    "industria": "Information Technology Services",
    "descripcion": "",
    "precio": {
-    "v": 5.1,
-    "fecha": "2026-12-23",
+    "v": 5.5,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 474.73,
-    "ev": 588.47,
-    "per_ttm": 199.65,
-    "per_fwd": 40.08,
-    "peg": 17.77,
-    "ev_ebitda": 12.62,
-    "ev_ventas": 2.5,
-    "p_ventas": 1.78,
-    "p_vc": 3.09,
+    "cap_bursatil": 503.36,
+    "ev": 617.09,
+    "per_ttm": 206.12,
+    "per_fwd": 42.5,
+    "peg": 18.35,
+    "ev_ebitda": 12.95,
+    "ev_ventas": 2.57,
+    "p_ventas": 1.84,
+    "p_vc": 3.19,
     "deuda_ebitda": 3.54,
     "deuda_patrimonio": 1.6976,
     "liquidez": 1.48,
@@ -1363,24 +1363,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 0.72,
-    "var_52s": 32.8
+    "var_52s": 36.36
    },
    "analistas": {
     "consenso": "Sin dato",
     "n": 3,
     "objetivo": 6.3233,
-    "potencial": 23.99,
+    "potencial": 14.97,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 229679.0,
-    "vol_10d": 215616.0,
+    "vol_3m": 232162.0,
+    "vol_10d": 248905.0,
     "acciones": 98697140.0,
     "flotante": 65779986.0,
     "pct_directivos": 20.561,
     "pct_instituciones": 13.007,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -1391,14 +1391,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 224.99,
-    "cap": 474730000.0,
+    "per": 238.56,
+    "cap": 503360000.0,
     "beneficio": 2110000.0,
     "bpa": 0.02,
     "moneda": "EUR"
@@ -1424,8 +1424,8 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 29.83,
-    "fecha": "2026-12-23",
+    "v": 29.595,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "etf": {
@@ -1445,7 +1445,7 @@
     "yf": {
      "nombre": "Yahoo Finance · ficha del ETF (automática)",
      "url": "https://finance.yahoo.com/quote/WQTM.DE/",
-     "fecha": "2026-12-23"
+     "fecha": "2026-12-24"
     }
    },
    "automatica": true,
@@ -1508,7 +1508,7 @@
      "Industria": 4.65,
      "Consumo cíclico": 3.3
     },
-    "fecha": "2026-12-23",
+    "fecha": "2026-12-24",
     "fuente": {
      "nombre": "Yahoo Finance · composición (top 10)",
      "url": "https://finance.yahoo.com/quote/WQTM.DE/holdings"
@@ -1527,8 +1527,8 @@
    "industria": "Auto Manufacturers",
    "descripcion": "",
    "precio": {
-    "v": 392.16,
-    "fecha": "2026-12-23",
+    "v": 394.02,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1554,24 +1554,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 1.71,
-    "var_52s": -19.36
+    "var_52s": -19.34
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 43,
     "objetivo": 407.3733,
-    "potencial": 3.88,
+    "potencial": 3.39,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 36482963.0,
-    "vol_10d": 35784590.0,
+    "vol_3m": 36531848.0,
+    "vol_10d": 35791630.0,
     "acciones": 3952757946.0,
     "flotante": 2822387756.0,
     "pct_directivos": 17.825,
     "pct_instituciones": 44.861,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -1581,8 +1581,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:27+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -1590,7 +1590,7 @@
     "per": 462.73,
     "cap": 1490000000000.0,
     "beneficio": 3220000000.0,
-    "bpa": 0.9,
+    "bpa": 0.95,
     "moneda": "USD"
    },
    "calculados": [
@@ -1612,8 +1612,8 @@
    "industria": "Apparel Retail",
    "descripcion": "",
    "precio": {
-    "v": 75.62,
-    "fecha": "2026-12-23",
+    "v": 77.56,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1639,24 +1639,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 2.09,
-    "var_52s": 42.67
+    "var_52s": 43.62
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 12,
     "objetivo": 94.9167,
-    "potencial": 25.52,
+    "potencial": 22.38,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 1838266.0,
+    "vol_3m": 1852187.0,
     "vol_10d": 1965080.0,
     "acciones": 79867862.0,
     "flotante": 70923460.0,
     "pct_directivos": 10.384,
     "pct_instituciones": 109.832,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -1665,8 +1665,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -1674,7 +1674,7 @@
     "per": 15.54,
     "cap": 6370000000.0,
     "beneficio": 410000000.0,
-    "bpa": 4.88,
+    "bpa": 4.73,
     "moneda": "USD"
    },
    "calculados": [
@@ -1696,8 +1696,8 @@
    "industria": "Drug Manufacturers - Specialty & Generic",
    "descripcion": "",
    "precio": {
-    "v": 82.76,
-    "fecha": "2026-12-23",
+    "v": 82.91,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1720,27 +1720,27 @@
     "margen_fcf": 21.602,
     "roe": 57.63,
     "roic": null,
-    "rent_dividendo": 2.56,
+    "rent_dividendo": 2.53,
     "payout": 35.24,
     "beta": 0.66,
-    "var_52s": -33.88
+    "var_52s": -34.91
    },
    "analistas": {
     "consenso": "Mantener",
     "n": 13,
     "objetivo": 90.0769,
-    "potencial": 8.84,
+    "potencial": 8.64,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 4595890.0,
+    "vol_3m": 4608266.0,
     "vol_10d": 5515310.0,
     "acciones": 406316147.0,
     "flotante": 405515704.0,
     "pct_directivos": 0.231,
-    "pct_instituciones": 98.967,
+    "pct_instituciones": 98.963,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -1749,8 +1749,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -1780,8 +1780,8 @@
    "industria": "Semiconductors",
    "descripcion": "",
    "precio": {
-    "v": 475.64,
-    "fecha": "2026-12-23",
+    "v": 487.62,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1807,24 +1807,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 2.57,
-    "var_52s": 134.97
+    "var_52s": 134.81
    },
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 49,
     "objetivo": 643.3347,
-    "potencial": 35.26,
+    "potencial": 31.93,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 30074073.0,
-    "vol_10d": 25812770.0,
+    "vol_3m": 30296387.0,
+    "vol_10d": 25817530.0,
     "acciones": 1655065573.0,
     "flotante": 1631722806.0,
     "pct_directivos": 0.44,
-    "pct_instituciones": 75.322,
+    "pct_instituciones": 75.327,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -1833,8 +1833,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMD/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -1864,20 +1864,20 @@
    "industria": "Engineering & Construction",
    "descripcion": "",
    "precio": {
-    "v": 4.0195,
-    "fecha": "2026-12-23",
+    "v": 4.01,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 544.96,
-    "ev": 191.16,
-    "per_ttm": 11.2,
+    "cap_bursatil": 555.67,
+    "ev": 201.87,
+    "per_ttm": 11.37,
     "per_fwd": null,
-    "peg": 0.76,
-    "ev_ebitda": 0.94,
-    "ev_ventas": 0.05,
+    "peg": 0.78,
+    "ev_ebitda": 0.98,
+    "ev_ventas": 0.06,
     "p_ventas": 0.16,
-    "p_vc": 0.9,
+    "p_vc": 0.91,
     "deuda_ebitda": 2.23,
     "deuda_patrimonio": 0.7052,
     "liquidez": 1.27,
@@ -1891,24 +1891,24 @@
     "rent_dividendo": 0.0,
     "payout": 0.0,
     "beta": 1.07,
-    "var_52s": 1031.43
+    "var_52s": 1053.37
    },
    "analistas": {
     "consenso": "Compra fuerte",
     "n": 3,
     "objetivo": 6.2833,
-    "potencial": 56.32,
+    "potencial": 56.69,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 6271596.0,
-    "vol_10d": 8226510.0,
+    "vol_3m": 6180808.0,
+    "vol_10d": 8113494.0,
     "acciones": 138244795.0,
     "flotante": 84456510.0,
     "pct_directivos": null,
     "pct_instituciones": null,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -1919,14 +1919,14 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/OHLA.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 12.99,
-    "cap": 544960000.0,
+    "per": 13.25,
+    "cap": 555670000.0,
     "beneficio": 41950000.0,
     "bpa": 0.35,
     "moneda": "EUR"
@@ -1951,8 +1951,8 @@
    "industria": "Communication Equipment",
    "descripcion": "",
    "precio": {
-    "v": 30.12,
-    "fecha": "2026-12-23",
+    "v": 28.56,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
@@ -1978,24 +1978,24 @@
     "rent_dividendo": 0.0,
     "payout": null,
     "beta": 2.94,
-    "var_52s": -61.68
+    "var_52s": -57.94
    },
    "analistas": {
     "consenso": "Comprar",
     "n": 13,
     "objetivo": 53.3231,
-    "potencial": 77.04,
+    "potencial": 86.71,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 17453395.0,
-    "vol_10d": 17188360.0,
+    "vol_3m": 17599261.0,
+    "vol_10d": 17201830.0,
     "acciones": 311349798.0,
     "flotante": 273581424.0,
     "pct_directivos": 7.783,
     "pct_instituciones": 51.474,
     "moneda": "USD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -2004,8 +2004,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/ASTS/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -2029,16 +2029,16 @@
    "industria": "Insurance - Life",
    "descripcion": "",
    "precio": {
-    "v": 8.46,
-    "fecha": "2026-12-23",
+    "v": 8.48,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 1150.0,
+    "cap_bursatil": 1160.0,
     "ev": 7620.0,
-    "per_ttm": 57.3,
-    "per_fwd": 5.77,
-    "peg": 4.26,
+    "per_ttm": 56.97,
+    "per_fwd": 5.73,
+    "peg": 4.24,
     "ev_ebitda": 16.35,
     "ev_ventas": 2.7,
     "p_ventas": 0.42,
@@ -2053,27 +2053,27 @@
     "margen_fcf": 13.567,
     "roe": 3.56,
     "roic": null,
-    "rent_dividendo": 3.44,
+    "rent_dividendo": 3.46,
     "payout": 273.36,
     "beta": 0.02,
-    "var_52s": -9.18
+    "var_52s": -9.76
    },
    "analistas": {
     "consenso": "Sin dato",
     "n": 4,
     "objetivo": 12.4375,
-    "potencial": 47.02,
+    "potencial": 46.67,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 60490.0,
+    "vol_3m": 61024.0,
     "vol_10d": 54100.0,
     "acciones": 136062912.0,
     "flotante": 90804480.0,
     "pct_directivos": 31.494,
     "pct_instituciones": 1.39,
     "moneda": "CAD",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -2083,8 +2083,8 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SFC.TO/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
@@ -2108,20 +2108,20 @@
    "industria": "Diagnostics & Research",
    "descripcion": "",
    "precio": {
-    "v": 53.4,
-    "fecha": "2026-12-23",
+    "v": 53.0,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 865.74,
-    "ev": 824.68,
-    "per_ttm": 18.82,
+    "cap_bursatil": 856.12,
+    "ev": 815.06,
+    "per_ttm": 18.61,
     "per_fwd": null,
-    "peg": 1.61,
-    "ev_ebitda": 8.98,
-    "ev_ventas": 2.6,
-    "p_ventas": 2.73,
-    "p_vc": 7.76,
+    "peg": 1.59,
+    "ev_ebitda": 8.87,
+    "ev_ventas": 2.57,
+    "p_ventas": 2.7,
+    "p_vc": 7.67,
     "deuda_ebitda": 0.78,
     "deuda_patrimonio": 0.5942,
     "liquidez": 1.06,
@@ -2135,7 +2135,7 @@
     "rent_dividendo": 0.0,
     "payout": 54.7,
     "beta": 0.78,
-    "var_52s": 13.92
+    "var_52s": 11.95
    },
    "analistas": {
     "consenso": "Sin dato",
@@ -2145,14 +2145,14 @@
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 2392.0,
-    "vol_10d": 2605.0,
+    "vol_3m": 2383.0,
+    "vol_10d": 2591.0,
     "acciones": 16032195.0,
     "flotante": 2975006.0,
     "pct_directivos": 81.55,
-    "pct_instituciones": 11.718,
+    "pct_instituciones": 11.754,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
@@ -2161,16 +2161,16 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/CBAV.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 18.4,
-    "cap": 865740000.0,
+    "per": 18.19,
+    "cap": 856120000.0,
     "beneficio": 47060000.0,
-    "bpa": 2.9,
+    "bpa": 2.87,
     "moneda": "EUR"
    },
    "calculados": [
@@ -2192,20 +2192,20 @@
    "industria": "Medical Instruments & Supplies",
    "descripcion": "",
    "precio": {
-    "v": 11.95,
-    "fecha": "2026-12-23",
+    "v": 11.8,
+    "fecha": "2026-12-24",
     "fuente": "yf"
    },
    "ratios": {
-    "cap_bursatil": 204.56,
-    "ev": 194.04,
-    "per_ttm": 15.65,
+    "cap_bursatil": 202.87,
+    "ev": 192.34,
+    "per_ttm": 15.52,
     "per_fwd": null,
-    "peg": 0.8,
-    "ev_ebitda": 6.54,
+    "peg": 0.79,
+    "ev_ebitda": 6.48,
     "ev_ventas": 0.78,
-    "p_ventas": 0.83,
-    "p_vc": 1.49,
+    "p_ventas": 0.82,
+    "p_vc": 1.48,
     "deuda_ebitda": 0.78,
     "deuda_patrimonio": 0.1411,
     "liquidez": 2.57,
@@ -2216,27 +2216,27 @@
     "margen_fcf": 6.2,
     "roe": 9.65,
     "roic": null,
-    "rent_dividendo": 3.31,
+    "rent_dividendo": 3.34,
     "payout": 63.51,
     "beta": 0.5,
-    "var_52s": -8.71
+    "var_52s": -9.47
    },
    "analistas": {
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 16.75,
-    "potencial": 40.17,
+    "potencial": 41.95,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 3232.0,
-    "vol_10d": 3982.0,
+    "vol_3m": 3246.0,
+    "vol_10d": 4619.0,
     "acciones": 16976198.0,
     "flotante": 15991006.0,
     "pct_directivos": 59.759,
     "pct_instituciones": 12.324,
     "moneda": "EUR",
-    "fecha": "2026-12-23"
+    "fecha": "2026-12-24"
    },
    "notas": [
     "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla.",
@@ -2246,16 +2246,16 @@
     "yf": {
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/PRM.MC/key-statistics/",
-     "fecha": "2026-12-23",
-     "hora": "2026-12-23T01:28+00:00"
+     "fecha": "2026-12-24",
+     "hora": "2026-12-24T01:32+00:00"
     }
    },
    "automatica": true,
    "control_per": {
-    "per": 15.7,
-    "cap": 204560000.0,
+    "per": 15.57,
+    "cap": 202870000.0,
     "beneficio": 13030000.0,
-    "bpa": 0.78,
+    "bpa": 0.77,
     "moneda": "EUR"
    },
    "calculados": [

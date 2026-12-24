@@ -1,24 +1,24 @@
 {
- "fecha": "2026-12-23T22:23+00:00",
+ "fecha": "2026-12-24T01:32+00:00",
  "comprobados": {
   "series": 41,
   "fichas": 22
  },
  "errores": [],
  "avisos": {
-  "hangseng": [
-   "El % del día no coincide con Yahoo: aquí +2,67 %, en Yahoo +1,63 %."
-  ],
   "ES0109260531": [
    "El precio en LS Exchange se aleja un -18,8 % del de su bolsa: puede ser un movimiento fuera de horario o un error.",
-   "Yahoo publica un PER de 199,7x, pero con su propia capitalización y su beneficio neto de 12 meses sale 225,0x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 206,1x, pero con su propia capitalización y su beneficio neto de 12 meses sale 238,6x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "ES0142090317": [
    "El precio en LS Exchange se aleja un -90,1 % del de su bolsa: puede ser un movimiento fuera de horario o un error.",
-   "Yahoo publica un PER de 11,2x, pero con su propia capitalización y su beneficio neto de 12 meses sale 13,0x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 11,4x, pero con su propia capitalización y su beneficio neto de 12 meses sale 13,2x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ],
+  "ES0118594417": [
+   "Yahoo publica un PER de 21,3x, pero con su propia capitalización y su beneficio neto de 12 meses sale 24,5x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ],
   "ES0171996087": [
-   "Yahoo publica un PER de 13,6x, pero con su propia capitalización y su beneficio neto de 12 meses sale 11,5x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+   "Yahoo publica un PER de 13,6x, pero con su propia capitalización y su beneficio neto de 12 meses sale 11,7x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
   ]
  }
 }
