@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:22+00:00",
+ "actualizado": "2026-12-25T06:49+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -14,8 +14,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-shares-jump-13-revived-054036416.html",
    "fecha": "2026-12-24T05:40+00:00",
    "tipo": "operacion",
-   "cambio": 0.62,
-   "puntos": 10.35
+   "cambio": -0.31,
+   "puntos": 9.95
+  },
+  {
+   "empresa": "Imperial Brands PLC",
+   "isin": "GB0004544929",
+   "simbolo": "IMB.L",
+   "base": false,
+   "tam": 5,
+   "titulo": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+   "resumen": "Investing.com-- Japan Tobacco shares rose on Friday after Britain’s Imperial Brands signalled it was prepared to back a takeover proposal from the Japanese company and U.S. partner Altria.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
+   "fecha": "2026-12-25T06:08+00:00",
+   "tipo": "operacion",
+   "cambio": 6.68,
+   "puntos": 9.07
   },
   {
    "empresa": "SK hynix Inc.",
@@ -29,23 +44,8 @@
    "url": "https://finance.yahoo.com/video/xplr-infrastructure-soars-sk-hynix-154415904.html",
    "fecha": "2026-12-24T15:44+00:00",
    "tipo": "operacion",
-   "cambio": -0.42,
-   "puntos": 9.36
-  },
-  {
-   "empresa": "Imperial Brands PLC",
-   "isin": "GB0004544929",
-   "simbolo": "IMB.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "UK tobacco firm Imperial Brands set to back £30.2 bn takeover by rivals",
-   "resumen": "British tobacco group Imperial Brands said Thursday it was inclined to accept a fifth improved takeover proposal by US rival Altria and Japan Tobacco, valuing the group at £30.2 billion ($38.6 billion).The consortium submitted a \"final\" takeover proposal for Imperial worth £40 per share on Wednesday after the British rival rejected four previous of",
-   "medio": "AFP",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/uk-tobacco-firm-imperial-brands-075300731.html",
-   "fecha": "2026-12-24T07:53+00:00",
-   "tipo": "operacion",
-   "cambio": 4.87,
-   "puntos": 8.94
+   "cambio": 0.08,
+   "puntos": 8.97
   },
   {
    "empresa": "Novartis AG",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-23T08:58+00:00",
    "tipo": "legal",
    "cambio": 0.9,
-   "puntos": 8.48
+   "puntos": 8.09
   },
   {
    "empresa": "SAP SE",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-22T18:05+00:00",
    "tipo": "operacion",
    "cambio": 1.19,
-   "puntos": 7.86
+   "puntos": 7.47
   },
   {
    "empresa": "Zscaler, Inc.",
@@ -89,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
    "fecha": "2026-12-22T20:51+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 7.48
+   "cambio": 0.76,
+   "puntos": 7.08
   },
   {
    "empresa": "Alibaba Group Holding Limited",
@@ -104,8 +104,8 @@
    "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
    "fecha": "2026-12-23T07:02+00:00",
    "tipo": "operacion",
-   "cambio": 2.88,
-   "puntos": 7.0
+   "cambio": -0.24,
+   "puntos": 6.61
   },
   {
    "empresa": "Commerzbank AG",
@@ -120,7 +120,7 @@
    "fecha": "2026-12-22T09:28+00:00",
    "tipo": "operacion",
    "cambio": 2.01,
-   "puntos": 7.0
+   "puntos": 6.61
   },
   {
    "empresa": "Ares Management Corporation",
@@ -135,37 +135,7 @@
    "fecha": "2026-12-24T14:11+00:00",
    "tipo": "operacion",
    "cambio": 1.24,
-   "puntos": 6.8
-  },
-  {
-   "empresa": "Sony Group Corporation",
-   "isin": "JP3435000009",
-   "simbolo": "6758.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Tamron shares plunge 17% after Sony scraps takeover proposal",
-   "resumen": "Investing.com -- Tamron shares plunged as much as 17% on Tuesday after Sony Group withdrew its proposal to acquire the Japanese camera-lens maker, ending a potential deal that would have made it a wholly owned subsidiary of the electronics and entertainment group.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tamron-shares-plunge-17-sony-024421371.html",
-   "fecha": "2026-12-22T02:44+00:00",
-   "tipo": "operacion",
-   "cambio": null,
-   "puntos": 6.72
-  },
-  {
-   "empresa": "Japan Tobacco Inc.",
-   "isin": "JP3726800000",
-   "simbolo": "2914.T",
-   "base": false,
-   "tam": 5,
-   "titulo": "Imperial Brands ‘minded to recommend’ fifth Altria, Japan Tobacco bid; shares jump",
-   "resumen": "Investing.com -- Imperial Brands shares jumped 5% in early trading on Thursday after the company said its board is \"minded to recommend\" a takeover offer from Altria and Japan Tobacco that values the British tobacco group at 30.2 billion pounds, after rejecting four earlier proposals.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-minded-recommend-fifth-084001190.html",
-   "fecha": "2026-12-24T08:40+00:00",
-   "tipo": "operacion",
-   "cambio": 0.96,
-   "puntos": 6.57
+   "puntos": 6.41
   },
   {
    "empresa": "Amrize AG",
@@ -180,7 +150,22 @@
    "fecha": "2026-12-22T19:56+00:00",
    "tipo": "operacion",
    "cambio": 1.39,
-   "puntos": 6.44
+   "puntos": 6.05
+  },
+  {
+   "empresa": "Japan Tobacco Inc.",
+   "isin": "JP3726800000",
+   "simbolo": "2914.T",
+   "base": false,
+   "tam": 5,
+   "titulo": "Altria, Japan Tobacco's Final $38.6 Billion Offer for Imperial Brands Wins Board's Conditional Support",
+   "resumen": "Altria Group (MO) and Japan Tobacco's fifth and final 30.2 billion pounds ($38.6 billion) takeover p",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-apos-final-091714036.html",
+   "fecha": "2026-12-24T09:17+00:00",
+   "tipo": "operacion",
+   "cambio": 1.52,
+   "puntos": 5.2
   },
   {
    "empresa": "KKR & Co. Inc.",
@@ -195,22 +180,7 @@
    "fecha": "2026-12-23T07:19+00:00",
    "tipo": "operacion",
    "cambio": 1.27,
-   "puntos": 5.51
-  },
-  {
-   "empresa": "Caterpillar Inc.",
-   "isin": "US1491231015",
-   "simbolo": "CAT",
-   "base": false,
-   "tam": 6,
-   "titulo": "CAT vs DE: Caterpillar leads on value heading into 2027",
-   "resumen": "Investing.com -- Heading into 2027, Caterpillar Inc (CAT) looks stronger on valuation, earnings momentum, and business diversification. Deere & Company (DE) offers greater recovery leverage, but the market already prices in much of that recovery.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/cat-vs-caterpillar-leads-value-134525003.html",
-   "fecha": "2026-12-23T13:45+00:00",
-   "tipo": "resultados",
-   "cambio": 0.41,
-   "puntos": 5.48
+   "puntos": 5.12
   },
   {
    "empresa": "GSK plc",
@@ -224,8 +194,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/azn-vs-gsk-pipeline-valuation-133545710.html",
    "fecha": "2026-12-23T13:35+00:00",
    "tipo": "dividendo",
-   "cambio": 0.39,
-   "puntos": 5.18
+   "cambio": 1.13,
+   "puntos": 4.78
   },
   {
    "empresa": "Morgan Stanley",
@@ -240,7 +210,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.56,
-   "puntos": 5.04
+   "puntos": 4.64
   },
   {
    "empresa": "UBS Group AG",
@@ -254,8 +224,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-top-large-cap-062716330.html",
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
-   "cambio": 0.75,
-   "puntos": 4.68
+   "cambio": null,
+   "puntos": 4.28
   },
   {
    "empresa": "Rocket Lab USA Inc.",
@@ -270,7 +240,7 @@
    "fecha": "2026-12-23T21:12+00:00",
    "tipo": "resultados",
    "cambio": -1.66,
-   "puntos": 4.29
+   "puntos": 3.9
   },
   {
    "empresa": "The Allstate Corporation",
@@ -285,7 +255,7 @@
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 4.29
+   "puntos": 3.89
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -299,8 +269,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html",
    "fecha": "2026-12-23T12:26+00:00",
    "tipo": "rating",
-   "cambio": 0.12,
-   "puntos": 4.13
+   "cambio": 1.15,
+   "puntos": 3.73
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -314,8 +284,8 @@
    "url": "https://finance.yahoo.com/real-estate/articles/kb-home-unlikely-deliver-fiscal-121919958.html",
    "fecha": "2026-12-23T12:19+00:00",
    "tipo": "resultados",
-   "cambio": null,
-   "puntos": 4.12
+   "cambio": 0.97,
+   "puntos": 3.73
   },
   {
    "empresa": "Erste Group Bank AG",
@@ -329,8 +299,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
    "fecha": "2026-12-23T12:07+00:00",
    "tipo": "rating",
-   "cambio": 1.36,
-   "puntos": 4.11
+   "cambio": 1.45,
+   "puntos": 3.72
   },
   {
    "empresa": "Spotify Technology S.A.",
@@ -344,8 +314,8 @@
    "url": "https://finance.yahoo.com/media-advertising/articles/market-chatter-spotify-google-tiktok-111614648.html",
    "fecha": "2026-12-22T11:16+00:00",
    "tipo": "legal",
-   "cambio": null,
-   "puntos": 4.08
+   "cambio": -0.86,
+   "puntos": 3.68
   },
   {
    "empresa": "Coles Group Limited",
@@ -360,7 +330,7 @@
    "fecha": "2026-12-23T00:23+00:00",
    "tipo": "resultados",
    "cambio": 1.12,
-   "puntos": 3.42
+   "puntos": 3.03
   },
   {
    "empresa": "Lennar Corporation",
@@ -375,32 +345,16 @@
    "fecha": "2026-12-22T16:01+00:00",
    "tipo": "resultados",
    "cambio": -0.25,
-   "puntos": 2.08
+   "puntos": 1.68
   }
  ],
  "movimientos": [
-  {
-   "empresa": "MediaTek Inc.",
-   "isin": "TW0002454006",
-   "simbolo": "2454.TW",
-   "base": false,
-   "cambio": -5.9,
-   "dia": "2026-12-23"
-  },
   {
    "empresa": "Amper, S.A.",
    "isin": "ES0109260531",
    "simbolo": "AMP.MC",
    "base": true,
-   "cambio": 5.45,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
-   "isin": "TW0002330008",
-   "simbolo": "2330.TW",
-   "base": false,
-   "cambio": -3.73,
+   "cambio": 7.84,
    "dia": "2026-12-23"
   },
   {
@@ -408,16 +362,16 @@
    "isin": "ES0126962069",
    "simbolo": "NXT.MC",
    "base": true,
-   "cambio": 3.71,
-   "dia": "2026-12-24"
+   "cambio": 3.1,
+   "dia": "2026-12-23"
   },
   {
-   "empresa": "Alibaba Group Holding Limited",
-   "isin": "KYG017191142",
-   "simbolo": "9988.HK",
+   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
+   "isin": "TW0002330008",
+   "simbolo": "2330.TW",
    "base": false,
-   "cambio": 2.88,
-   "dia": "2026-12-23"
+   "cambio": 2.66,
+   "dia": "2026-12-24"
   },
   {
    "empresa": "AST SpaceMobile, Inc.",
@@ -426,14 +380,6 @@
    "base": true,
    "cambio": -2.56,
    "dia": "2026-12-24"
-  },
-  {
-   "empresa": "PetroChina Co., Ltd.",
-   "isin": "CNE1000003W8",
-   "simbolo": "0857.HK",
-   "base": false,
-   "cambio": 2.48,
-   "dia": "2026-12-23"
   },
   {
    "empresa": "Shell plc",
@@ -468,11 +414,35 @@
    "dia": "2026-12-24"
   },
   {
-   "empresa": "Cisco Systems, Inc.",
-   "isin": "US17275R1023",
-   "simbolo": "CSCO",
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
    "base": false,
-   "cambio": 1.63,
+   "cambio": -1.73,
+   "dia": "2026-12-25"
+  },
+  {
+   "empresa": "Grifols, S.A.",
+   "isin": "ES0171996087",
+   "simbolo": "GRF.MC",
+   "base": true,
+   "cambio": 1.71,
+   "dia": "2026-12-23"
+  },
+  {
+   "empresa": "Industrial & Commercial Bank of China Ltd.",
+   "isin": "CNE000001P37",
+   "simbolo": "601398.SS",
+   "base": false,
+   "cambio": 1.7,
+   "dia": "2026-12-25"
+  },
+  {
+   "empresa": "Agricultural Bank of China Limited",
+   "isin": "CNE100000Q43",
+   "simbolo": "1288.HK",
+   "base": false,
+   "cambio": 1.67,
    "dia": "2026-12-24"
   }
  ],
@@ -483,6 +453,13 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
    "fecha": "2026-12-24T20:01+00:00"
+  },
+  {
+   "titulo": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+   "resumen": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+   "fecha": "2026-12-24T18:56+00:00"
   },
   {
    "titulo": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
@@ -506,6 +483,27 @@
    "fecha": "2026-12-24T14:27+00:00"
   },
   {
+   "titulo": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "resumen": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
+   "fecha": "2026-12-24T07:58+00:00"
+  },
+  {
+   "titulo": "Carlsberg India debut to set tone for liquor makers’ IPO wave",
+   "resumen": "$398 million OFS oversubscribed 65 times; company holds 21.9% volume share as premiumisation drives growth in third-largest alcohol market",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+   "fecha": "2026-12-24T03:44+00:00"
+  },
+  {
+   "titulo": "Rare-Earth stocks retreat after US-China trade truce extension",
+   "resumen": "Under the terms, USA will maintain a freeze on high tariffs and China will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products",
+   "medio": "Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+   "fecha": "2026-12-24T03:35+00:00"
+  },
+  {
    "titulo": "Wall Street gains, oil dips after US inflation report",
    "resumen": "Wall Street gains, oil dips after US inflation report  Reuters",
    "medio": "Reuters",
@@ -518,34 +516,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
    "fecha": "2026-12-23T20:23+00:00"
-  },
-  {
-   "titulo": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran",
-   "resumen": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-   "fecha": "2026-12-23T20:20+00:00"
-  },
-  {
-   "titulo": "Dollar gains as inflation, growth data back Fed hike bets",
-   "resumen": "Dollar gains as inflation, growth data back Fed hike bets  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "fecha": "2026-12-23T19:43+00:00"
-  },
-  {
-   "titulo": "Three oil tankers attacked off Iraq's Basra port",
-   "resumen": "Three oil tankers attacked off Iraq's Basra port  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
-   "fecha": "2026-12-23T18:49+00:00"
-  },
-  {
-   "titulo": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-   "resumen": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-   "fecha": "2026-12-23T17:48+00:00"
   }
  ],
  "fuentes": {
