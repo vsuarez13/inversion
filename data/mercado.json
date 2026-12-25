@@ -1,37 +1,7 @@
 {
- "actualizado": "2026-12-25T12:26+00:00",
+ "actualizado": "2026-12-25T21:24+00:00",
  "universo": 2239,
  "destacadas": [
-  {
-   "empresa": "Toyota Motor Corporation",
-   "isin": "JP3633400001",
-   "simbolo": "7203.T",
-   "base": false,
-   "tam": 6,
-   "titulo": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
-   "resumen": "Investing.com -- Nissan shares surged on Thursday after reports that the Japanese automaker had revived discussions about a potential combination with Honda and was separately exploring engine cooperation with Toyota, raising hopes of support for the debt-laden carmaker.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nissan-shares-jump-13-revived-054036416.html",
-   "fecha": "2026-12-24T05:40+00:00",
-   "tipo": "operacion",
-   "cambio": -0.31,
-   "puntos": 9.72
-  },
-  {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "tam": 6,
-   "titulo": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-   "resumen": "On this episode of Stock Movers:\n\n- Affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure (XIFR)for $11 per unit in cash. XPLR Infrastructure shares surged around 95% premarket after a brief trading halt.\n\n- SK Hynix (000600 KS) will commit 13.4t won ($10b) to an AI and semiconductor investment fund to participate in th",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/xplr-infrastructure-soars-sk-hynix-154415904.html",
-   "fecha": "2026-12-24T15:44+00:00",
-   "tipo": "operacion",
-   "cambio": 0.08,
-   "puntos": 8.74
-  },
   {
    "empresa": "Novartis AG",
    "isin": "CH0012005267",
@@ -45,37 +15,7 @@
    "fecha": "2026-12-23T08:58+00:00",
    "tipo": "legal",
    "cambio": 0.9,
-   "puntos": 7.85
-  },
-  {
-   "empresa": "SAP SE",
-   "isin": "DE0007164600",
-   "simbolo": "SAP.DE",
-   "base": false,
-   "tam": 6,
-   "titulo": "SAP in Exclusive Talks to Acquire AI Planning Platform Pigment",
-   "resumen": "SAP (SAP) said Tuesday that it has entered exclusive talks to acquire Paris-based artificial intelli",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/technology/ai/articles/sap-exclusive-talks-acquire-ai-180508918.html",
-   "fecha": "2026-12-22T18:05+00:00",
-   "tipo": "operacion",
-   "cambio": 1.19,
-   "puntos": 7.23
-  },
-  {
-   "empresa": "Zscaler, Inc.",
-   "isin": "US98980G1022",
-   "simbolo": "ZS",
-   "base": false,
-   "tam": 5,
-   "titulo": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
-   "resumen": "Investing.com -- CrowdStrike agreed to buy Zscaler in an all-stock deal valued at $43.9B. Each Zscaler share converts into 1.135 CrowdStrike shares, and closing is expected in the second half of 2027. It is the largest cybersecurity deal on record. Read more (Nov 23, 2026)",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html",
-   "fecha": "2026-12-22T20:51+00:00",
-   "tipo": "operacion",
-   "cambio": null,
-   "puntos": 6.85
+   "puntos": 7.48
   },
   {
    "empresa": "Altria Group, Inc.",
@@ -90,7 +30,7 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 6.84
+   "puntos": 6.46
   },
   {
    "empresa": "Alibaba Group Holding Limited",
@@ -105,52 +45,7 @@
    "fecha": "2026-12-23T07:02+00:00",
    "tipo": "operacion",
    "cambio": -0.24,
-   "puntos": 6.37
-  },
-  {
-   "empresa": "Ares Management Corporation",
-   "isin": "US03990B1017",
-   "simbolo": "ARES",
-   "base": false,
-   "tam": 5,
-   "titulo": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-   "resumen": "Investing.com -- XPLR Infrastructure LP Unit (NYSE:XIFR) units surged approximately 95% in premarket trading Thursday after Ares Management Corp (NYSE:ARES) announced it will acquire all publicly traded XPLR Infrastructure common units for $11.00 per unit in cash.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-stock-soars-ares-141122050.html",
-   "fecha": "2026-12-24T14:11+00:00",
-   "tipo": "operacion",
-   "cambio": 1.24,
-   "puntos": 6.17
-  },
-  {
-   "empresa": "Amrize AG",
-   "isin": "CH1430134226",
-   "simbolo": "AMRZ.SW",
-   "base": false,
-   "tam": 5,
-   "titulo": "Amrize Faces Management, Execution Issues Following Spin-off, Truist Says",
-   "resumen": "Amrize's (AMRZ) primary challenges have been management turnover since its June 2025 spin-off and ex",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amrize-faces-management-execution-issues-195610193.html",
-   "fecha": "2026-12-22T19:56+00:00",
-   "tipo": "operacion",
-   "cambio": 1.39,
-   "puntos": 5.81
-  },
-  {
-   "empresa": "Commerzbank AG",
-   "isin": "DE000CBK1001",
-   "simbolo": "CBK.DE",
-   "base": false,
-   "tam": 5,
-   "titulo": "Commerzbank CEO to step down amid takeover by UniCredit",
-   "resumen": "Commerzbank chief executive Bettina Orlopp and three other board members are set to step down amid Italian rival UniCredit's takeover of Germany's second-largest private bank.",
-   "medio": "Euronews",
-   "url": "https://www.euronews.com/2026/12/22/commerzbank-ceo-to-step-down-amid-takeover-by-unicredit",
-   "fecha": "2026-12-22T16:40+00:00",
-   "tipo": "operacion",
-   "cambio": 2.01,
-   "puntos": 5.67
+   "puntos": 6.0
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -165,7 +60,7 @@
    "fecha": "2026-12-24T09:17+00:00",
    "tipo": "operacion",
    "cambio": 4.87,
-   "puntos": 4.97
+   "puntos": 4.59
   },
   {
    "empresa": "KKR & Co. Inc.",
@@ -180,22 +75,7 @@
    "fecha": "2026-12-23T07:19+00:00",
    "tipo": "operacion",
    "cambio": 1.27,
-   "puntos": 4.89
-  },
-  {
-   "empresa": "Strategy Inc",
-   "isin": "US5949724083",
-   "simbolo": "MSTR",
-   "base": false,
-   "tam": 5,
-   "titulo": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
-   "resumen": "Investing.com -- Bitcoin rose on Thursday, lifting shares of cryptocurrency-linked companies as digital asset prices strengthened and investor sentiment toward the sector improved.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
-   "fecha": "2026-12-24T14:14+00:00",
-   "tipo": "movimiento",
-   "cambio": 7.31,
-   "puntos": 4.57
+   "puntos": 4.51
   },
   {
    "empresa": "GSK plc",
@@ -210,7 +90,7 @@
    "fecha": "2026-12-23T13:35+00:00",
    "tipo": "dividendo",
    "cambio": 0.39,
-   "puntos": 4.55
+   "puntos": 4.17
   },
   {
    "empresa": "Morgan Stanley",
@@ -225,7 +105,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.56,
-   "puntos": 4.41
+   "puntos": 4.04
   },
   {
    "empresa": "UBS Group AG",
@@ -240,22 +120,7 @@
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
    "cambio": 0.75,
-   "puntos": 4.05
-  },
-  {
-   "empresa": "Rocket Lab USA Inc.",
-   "isin": "US7731211089",
-   "simbolo": "RKLB",
-   "base": false,
-   "tam": 5,
-   "titulo": "Firefly Aerospace vs. Rocket Lab: valuation gap and relative-value case",
-   "resumen": "Investing.com -- On the numbers fetched, Firefly Aerospace (FLY) looks cheaper. It trades at about 4.9x forward sales against roughly 29x for Rocket Lab (RKLB). The discount comes with real execution risk. Both are loss-making, hyper-growth space names (Phase 2), so forward price-to-sales is the right yardstick. P/E and P/FCF are meaningless with n",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-vs-rocket-lab-211208088.html",
-   "fecha": "2026-12-23T21:12+00:00",
-   "tipo": "resultados",
-   "cambio": -1.66,
-   "puntos": 3.66
+   "puntos": 3.68
   },
   {
    "empresa": "The Allstate Corporation",
@@ -269,8 +134,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/p-c-insurance-outlook-allstate-210514516.html",
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
-   "cambio": 1.29,
-   "puntos": 3.66
+   "cambio": null,
+   "puntos": 3.29
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -285,22 +150,7 @@
    "fecha": "2026-12-23T12:26+00:00",
    "tipo": "rating",
    "cambio": 0.12,
-   "puntos": 3.5
-  },
-  {
-   "empresa": "Erste Group Bank AG",
-   "isin": "US2960363040",
-   "simbolo": "EBKDY",
-   "base": false,
-   "tam": 5,
-   "titulo": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
-   "resumen": "Investing.com -- Erste Group has a positive outlook for stock markets in 2027, favoring technology, healthcare, financials and industrials, and has upgraded Broadcom, SpaceX and Inditex to Buy from Hold.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
-   "fecha": "2026-12-23T12:07+00:00",
-   "tipo": "rating",
-   "cambio": 1.45,
-   "puntos": 3.49
+   "puntos": 3.12
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -315,7 +165,22 @@
    "fecha": "2026-12-23T12:19+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.49
+   "puntos": 3.12
+  },
+  {
+   "empresa": "Erste Group Bank AG",
+   "isin": "US2960363040",
+   "simbolo": "EBKDY",
+   "base": false,
+   "tam": 5,
+   "titulo": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
+   "resumen": "Investing.com -- Erste Group has a positive outlook for stock markets in 2027, favoring technology, healthcare, financials and industrials, and has upgraded Broadcom, SpaceX and Inditex to Buy from Hold.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
+   "fecha": "2026-12-23T12:07+00:00",
+   "tipo": "rating",
+   "cambio": 1.45,
+   "puntos": 3.11
   },
   {
    "empresa": "Coles Group Limited",
@@ -330,22 +195,7 @@
    "fecha": "2026-12-23T00:23+00:00",
    "tipo": "resultados",
    "cambio": 1.12,
-   "puntos": 2.8
-  },
-  {
-   "empresa": "Lennar Corporation",
-   "isin": "US5260571048",
-   "simbolo": "LEN",
-   "base": false,
-   "tam": 5,
-   "titulo": "Lennar Faces Weaker Demand, Margin Pressure, Morgan Stanley Says",
-   "resumen": "Lennar (LEN) faces continued earnings pressure from weaker demand and deteriorating home sales margi",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/real-estate/articles/lennar-faces-weaker-demand-margin-160125448.html",
-   "fecha": "2026-12-22T16:01+00:00",
-   "tipo": "resultados",
-   "cambio": -0.25,
-   "puntos": 1.45
+   "puntos": 2.42
   }
  ],
  "movimientos": [
@@ -390,6 +240,14 @@
    "dia": "2026-12-23"
   },
   {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "cambio": 1.99,
+   "dia": "2026-12-24"
+  },
+  {
    "empresa": "Oracle Corporation",
    "isin": "US68389X1054",
    "simbolo": "ORCL",
@@ -412,14 +270,6 @@
    "base": true,
    "cambio": 1.74,
    "dia": "2026-12-24"
-  },
-  {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": -1.73,
-   "dia": "2026-12-25"
   },
   {
    "empresa": "Agricultural Bank of China Limited",
@@ -448,6 +298,20 @@
  ],
  "generales": [
   {
+   "titulo": "Russian government says new equipment at oil plants will boost fuel supply",
+   "resumen": "Russian government says new equipment at oil plants will boost fuel supply  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+   "fecha": "2026-12-25T13:41+00:00"
+  },
+  {
+   "titulo": "China's central bank vows to maintain financial market stability",
+   "resumen": "China's central bank vows to maintain financial market stability  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
+   "fecha": "2026-12-25T11:06+00:00"
+  },
+  {
    "titulo": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
    "resumen": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit  Reuters",
    "medio": "Reuters",
@@ -455,18 +319,11 @@
    "fecha": "2026-12-25T07:12+00:00"
   },
   {
-   "titulo": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "resumen": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "fecha": "2026-12-24T20:01+00:00"
-  },
-  {
    "titulo": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
    "resumen": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "fecha": "2026-12-24T18:56+00:00"
+   "fecha": "2026-12-24T20:36+00:00"
   },
   {
    "titulo": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
@@ -497,25 +354,18 @@
    "fecha": "2026-12-24T11:50+00:00"
   },
   {
+   "titulo": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "resumen": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+   "fecha": "2026-12-24T08:42+00:00"
+  },
+  {
    "titulo": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
    "resumen": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
    "fecha": "2026-12-24T07:58+00:00"
-  },
-  {
-   "titulo": "Carlsberg India debut to set tone for liquor makers’ IPO wave",
-   "resumen": "$398 million OFS oversubscribed 65 times; company holds 21.9% volume share as premiumisation drives growth in third-largest alcohol market",
-   "medio": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
-   "fecha": "2026-12-24T03:44+00:00"
-  },
-  {
-   "titulo": "Rare-Earth stocks retreat after US-China trade truce extension",
-   "resumen": "Under the terms, USA will maintain a freeze on high tariffs and China will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products",
-   "medio": "Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "fecha": "2026-12-24T03:35+00:00"
   }
  ],
  "fuentes": {
