@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T09:32+00:00",
+ "actualizado": "2026-12-26T11:48+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 5.96
+   "puntos": 5.86
   },
   {
    "empresa": "Ares Management Corporation",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-24T14:11+00:00",
    "tipo": "operacion",
    "cambio": 1.24,
-   "puntos": 5.29
+   "puntos": 5.2
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-24T09:17+00:00",
    "tipo": "operacion",
    "cambio": 4.87,
-   "puntos": 4.09
+   "puntos": 3.99
   },
   {
    "empresa": "GSK plc",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-23T13:35+00:00",
    "tipo": "dividendo",
    "cambio": 0.39,
-   "puntos": 3.67
+   "puntos": 3.57
   },
   {
    "empresa": "Morgan Stanley",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.56,
-   "puntos": 3.53
+   "puntos": 3.44
   },
   {
    "empresa": "UBS Group AG",
@@ -90,7 +90,7 @@
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.17
+   "puntos": 3.08
   },
   {
    "empresa": "The Allstate Corporation",
@@ -105,7 +105,7 @@
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 2.78
+   "puntos": 2.69
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -120,7 +120,7 @@
    "fecha": "2026-12-23T12:26+00:00",
    "tipo": "rating",
    "cambio": 0.12,
-   "puntos": 2.62
+   "puntos": 2.53
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -135,7 +135,7 @@
    "fecha": "2026-12-23T12:19+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 2.62
+   "puntos": 2.52
   },
   {
    "empresa": "Erste Group Bank AG",
@@ -150,7 +150,7 @@
    "fecha": "2026-12-23T12:07+00:00",
    "tipo": "rating",
    "cambio": 1.45,
-   "puntos": 2.61
+   "puntos": 2.51
   }
  ],
  "movimientos": [
