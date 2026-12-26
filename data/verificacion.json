@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-26T17:43+00:00",
+ "comprobados": {
+  "series": 41,
+  "fichas": 22
+ },
+ "errores": [],
+ "avisos": {
+  "ES0109260531": [
+   "El precio en LS Exchange se aleja un -23,0 % del de su bolsa: puede ser un movimiento fuera de horario o un error.",
+   "Yahoo publica un PER de 234,4x, pero con su propia capitalización y su beneficio neto de 12 meses sale 271,3x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ],
+  "ES0142090317": [
+   "El precio en LS Exchange se aleja un -90,0 % del de su bolsa: puede ser un movimiento fuera de horario o un error.",
+   "Yahoo publica un PER de 11,3x, pero con su propia capitalización y su beneficio neto de 12 meses sale 13,1x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ],
+  "ES0118594417": [
+   "Yahoo publica un PER de 21,7x, pero con su propia capitalización y su beneficio neto de 12 meses sale 24,9x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ],
+  "ES0171996087": [
+   "Yahoo publica un PER de 14,0x, pero con su propia capitalización y su beneficio neto de 12 meses sale 12,0x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ],
+  "US88160R1014": [
+   "Yahoo publica un PER de 432,4x, pero con su propia capitalización y su beneficio neto de 12 meses sale 484,5x: sus cifras no son coherentes entre sí (suele deberse a cómo suma los beneficios trimestrales). Contrástalo."
+  ]
+ }
+}
