@@ -1,22 +1,7 @@
 {
- "actualizado": "2026-12-25T21:24+00:00",
+ "actualizado": "2026-12-26T09:32+00:00",
  "universo": 2239,
  "destacadas": [
-  {
-   "empresa": "Novartis AG",
-   "isin": "CH0012005267",
-   "simbolo": "NOVN.SW",
-   "base": false,
-   "tam": 6,
-   "titulo": "Italy antitrust finds Samsung Bioepis, Biogen, Genentech, Novartis breached EU competition rules",
-   "resumen": "ROME, Dec 23 () - Italy's antitrust authority said on Wednesday that Samsung Bioepis, Biogen, ‌Roche's Genentech and Novartis breached EU ‌competition rules. The authority said it found the companies entered a \"pay-for-delay\" ​deal aimed at dividing up US and European markets for ranibizumab-based drugs used to treat eye diseases.",
-   "medio": "Reuters",
-   "url": "https://www.yahoo.com/news/articles/italy-antitrust-finds-samsung-bioepis-085840289.html",
-   "fecha": "2026-12-23T08:58+00:00",
-   "tipo": "legal",
-   "cambio": 0.9,
-   "puntos": 7.48
-  },
   {
    "empresa": "Altria Group, Inc.",
    "isin": "US02209S1033",
@@ -30,22 +15,22 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 6.46
+   "puntos": 5.96
   },
   {
-   "empresa": "Alibaba Group Holding Limited",
-   "isin": "KYG017191142",
-   "simbolo": "9988.HK",
+   "empresa": "Ares Management Corporation",
+   "isin": "US03990B1017",
+   "simbolo": "ARES",
    "base": false,
-   "tam": 6,
-   "titulo": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
-   "resumen": "Investing.com -- Tencent shares jumped 4.4% and Alibaba gained 2.6% in Hong Kong on Wednesday morning after Reuters reported they are among Chinese customers that have committed to buy more than 2 million of Intel’s new AI chips, a potential $16 billion to $22 billion deal, though no firm orders have been placed.",
+   "tam": 5,
+   "titulo": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
+   "resumen": "Investing.com -- XPLR Infrastructure LP Unit (NYSE:XIFR) units surged approximately 95% in premarket trading Thursday after Ares Management Corp (NYSE:ARES) announced it will acquire all publicly traded XPLR Infrastructure common units for $11.00 per unit in cash.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/ai/articles/tencent-alibaba-gain-reports-potential-070222975.html",
-   "fecha": "2026-12-23T07:02+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-stock-soars-ares-141122050.html",
+   "fecha": "2026-12-24T14:11+00:00",
    "tipo": "operacion",
-   "cambio": -0.24,
-   "puntos": 6.0
+   "cambio": 1.24,
+   "puntos": 5.29
   },
   {
    "empresa": "Imperial Brands PLC",
@@ -60,22 +45,7 @@
    "fecha": "2026-12-24T09:17+00:00",
    "tipo": "operacion",
    "cambio": 4.87,
-   "puntos": 4.59
-  },
-  {
-   "empresa": "KKR & Co. Inc.",
-   "isin": "US48251W1045",
-   "simbolo": "KKR",
-   "base": false,
-   "tam": 5,
-   "titulo": "Australia’s Perpetual faces KKR court action over scrapped A$2.18 billion deal",
-   "resumen": "Investing.com -- Australia’s Perpetual said a KKR affiliate has launched court proceedings over the termination of a proposed acquisition of its wealth management and corporate trust businesses, reopening a dispute over a deal that collapsed last year.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/australia-perpetual-faces-kkr-court-071920602.html",
-   "fecha": "2026-12-23T07:19+00:00",
-   "tipo": "operacion",
-   "cambio": 1.27,
-   "puntos": 4.51
+   "puntos": 4.09
   },
   {
    "empresa": "GSK plc",
@@ -90,7 +60,7 @@
    "fecha": "2026-12-23T13:35+00:00",
    "tipo": "dividendo",
    "cambio": 0.39,
-   "puntos": 4.17
+   "puntos": 3.67
   },
   {
    "empresa": "Morgan Stanley",
@@ -105,7 +75,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.56,
-   "puntos": 4.04
+   "puntos": 3.53
   },
   {
    "empresa": "UBS Group AG",
@@ -119,8 +89,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-top-large-cap-062716330.html",
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
-   "cambio": 0.75,
-   "puntos": 3.68
+   "cambio": null,
+   "puntos": 3.17
   },
   {
    "empresa": "The Allstate Corporation",
@@ -135,7 +105,7 @@
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.29
+   "puntos": 2.78
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -150,7 +120,7 @@
    "fecha": "2026-12-23T12:26+00:00",
    "tipo": "rating",
    "cambio": 0.12,
-   "puntos": 3.12
+   "puntos": 2.62
   },
   {
    "empresa": "Truist Financial Corporation",
@@ -165,7 +135,7 @@
    "fecha": "2026-12-23T12:19+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.12
+   "puntos": 2.62
   },
   {
    "empresa": "Erste Group Bank AG",
@@ -180,22 +150,7 @@
    "fecha": "2026-12-23T12:07+00:00",
    "tipo": "rating",
    "cambio": 1.45,
-   "puntos": 3.11
-  },
-  {
-   "empresa": "Coles Group Limited",
-   "isin": "AU0000030678",
-   "simbolo": "COL.AX",
-   "base": false,
-   "tam": 5,
-   "titulo": "Coles sees sales boost from rival Woolworths’ cyber disruption",
-   "resumen": "Investing.com-- Australian supermarket chain Coles Group (ASX:COL) said on Wednesday it expected a boost to first-half earnings after a cyber security incident at rival Woolworths disrupted its competitor’s operations, prompting customers to shift their shopping.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/coles-sees-sales-boost-rival-002327699.html",
-   "fecha": "2026-12-23T00:23+00:00",
-   "tipo": "resultados",
-   "cambio": 1.12,
-   "puntos": 2.42
+   "puntos": 2.61
   }
  ],
  "movimientos": [
@@ -240,14 +195,6 @@
    "dia": "2026-12-23"
   },
   {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": 1.99,
-   "dia": "2026-12-24"
-  },
-  {
    "empresa": "Oracle Corporation",
    "isin": "US68389X1054",
    "simbolo": "ORCL",
@@ -270,6 +217,14 @@
    "base": true,
    "cambio": 1.74,
    "dia": "2026-12-24"
+  },
+  {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "cambio": -1.73,
+   "dia": "2026-12-25"
   },
   {
    "empresa": "Agricultural Bank of China Limited",
@@ -305,6 +260,13 @@
    "fecha": "2026-12-25T13:41+00:00"
   },
   {
+   "titulo": "UAE markets subdued as US interest rate expectations weigh",
+   "resumen": "UAE markets subdued as US interest rate expectations weigh  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
+   "fecha": "2026-12-25T12:46+00:00"
+  },
+  {
    "titulo": "China's central bank vows to maintain financial market stability",
    "resumen": "China's central bank vows to maintain financial market stability  Reuters",
    "medio": "Reuters",
@@ -319,11 +281,32 @@
    "fecha": "2026-12-25T07:12+00:00"
   },
   {
+   "titulo": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
+   "resumen": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+   "fecha": "2026-12-24T21:39+00:00"
+  },
+  {
+   "titulo": "No precious metals market report on Friday, Dec 25",
+   "resumen": "No precious metals market report on Friday, Dec 25  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+   "fecha": "2026-12-24T20:36+00:00"
+  },
+  {
    "titulo": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
    "resumen": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
    "fecha": "2026-12-24T20:36+00:00"
+  },
+  {
+   "titulo": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
+   "resumen": "Wall Street higher, dollar dips as Trump to sign chip crackdown  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "fecha": "2026-12-24T19:41+00:00"
   },
   {
    "titulo": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
@@ -333,39 +316,11 @@
    "fecha": "2026-12-24T16:44+00:00"
   },
   {
-   "titulo": "Stocks get Christmas boost from US-China trade truce, dollar firm",
-   "resumen": "Stocks get Christmas boost from US-China trade truce, dollar firm  Reuters",
+   "titulo": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+   "resumen": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "fecha": "2026-12-24T15:31+00:00"
-  },
-  {
-   "titulo": "Our top 10 things to watch in the stock market Thursday",
-   "resumen": "Wall Street looks to keep its December rebound going.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-   "fecha": "2026-12-24T14:27+00:00"
-  },
-  {
-   "titulo": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
-   "resumen": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
-   "fecha": "2026-12-24T11:50+00:00"
-  },
-  {
-   "titulo": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "resumen": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-   "fecha": "2026-12-24T08:42+00:00"
-  },
-  {
-   "titulo": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "resumen": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5",
-   "fecha": "2026-12-24T07:58+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "fecha": "2026-12-24T16:20+00:00"
   }
  ],
  "fuentes": {
