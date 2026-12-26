@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T11:48+00:00",
+ "actualizado": "2026-12-26T20:14+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -15,52 +15,22 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 5.86
+   "puntos": 5.51
   },
   {
-   "empresa": "Ares Management Corporation",
-   "isin": "US03990B1017",
-   "simbolo": "ARES",
+   "empresa": "Strategy Inc",
+   "isin": "US5949724083",
+   "simbolo": "MSTR",
    "base": false,
    "tam": 5,
-   "titulo": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit",
-   "resumen": "Investing.com -- XPLR Infrastructure LP Unit (NYSE:XIFR) units surged approximately 95% in premarket trading Thursday after Ares Management Corp (NYSE:ARES) announced it will acquire all publicly traded XPLR Infrastructure common units for $11.00 per unit in cash.",
+   "titulo": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
+   "resumen": "Investing.com -- Bitcoin rose on Thursday, lifting shares of cryptocurrency-linked companies as digital asset prices strengthened and investor sentiment toward the sector improved.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/xplr-infrastructure-stock-soars-ares-141122050.html",
-   "fecha": "2026-12-24T14:11+00:00",
-   "tipo": "operacion",
-   "cambio": 1.24,
-   "puntos": 5.2
-  },
-  {
-   "empresa": "Imperial Brands PLC",
-   "isin": "GB0004544929",
-   "simbolo": "IMB.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Altria, Japan Tobacco's Final $38.6 Billion Offer for Imperial Brands Wins Board's Conditional Support",
-   "resumen": "Altria Group (MO) and Japan Tobacco's fifth and final 30.2 billion pounds ($38.6 billion) takeover p",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/altria-japan-tobacco-apos-final-091714036.html",
-   "fecha": "2026-12-24T09:17+00:00",
-   "tipo": "operacion",
-   "cambio": 4.87,
-   "puntos": 3.99
-  },
-  {
-   "empresa": "GSK plc",
-   "isin": "GB00BN7SWP63",
-   "simbolo": "GSK.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "AZN vs GSK: pipeline, valuation, and dividend compared",
-   "resumen": "Investing.com -- AstraZeneca PLC (AZN) offers faster growth and stronger margin expansion. GSK plc (GSK) offers cheaper valuation and a larger dividend.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/azn-vs-gsk-pipeline-valuation-133545710.html",
-   "fecha": "2026-12-23T13:35+00:00",
-   "tipo": "dividendo",
-   "cambio": 0.39,
-   "puntos": 3.57
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
+   "fecha": "2026-12-24T14:14+00:00",
+   "tipo": "movimiento",
+   "cambio": 7.31,
+   "puntos": 3.25
   },
   {
    "empresa": "Morgan Stanley",
@@ -75,7 +45,7 @@
    "fecha": "2026-12-23T22:19+00:00",
    "tipo": "noticia",
    "cambio": 0.56,
-   "puntos": 3.44
+   "puntos": 3.09
   },
   {
    "empresa": "UBS Group AG",
@@ -90,7 +60,7 @@
    "fecha": "2026-12-24T06:27+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 3.08
+   "puntos": 2.72
   },
   {
    "empresa": "The Allstate Corporation",
@@ -105,52 +75,7 @@
    "fecha": "2026-12-23T21:05+00:00",
    "tipo": "resultados",
    "cambio": null,
-   "puntos": 2.69
-  },
-  {
-   "empresa": "Reckitt Benckiser Group plc",
-   "isin": "GB00B24CGK77",
-   "simbolo": "RKT.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Morgan Stanley downgrades Reckitt after profit warning",
-   "resumen": "Investing.com -- Morgan Stanley downgraded Reckitt Benckiser to Equal-weight from Overweight and slashed its price target to 5,400 pence from 6,200 pence, after the household products maker issued a profit warning on Wednesday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-downgrades-reckitt-profit-122608624.html",
-   "fecha": "2026-12-23T12:26+00:00",
-   "tipo": "rating",
-   "cambio": 0.12,
-   "puntos": 2.53
-  },
-  {
-   "empresa": "Truist Financial Corporation",
-   "isin": "US89832Q1094",
-   "simbolo": "TFC",
-   "base": false,
-   "tam": 5,
-   "titulo": "KB Home Unlikely to Deliver Fiscal First-Quarter Profit Amid Weak Housing Market, Truist Says",
-   "resumen": "KB Home (KBH) is unlikely to turn a profit in its fiscal first quarter as a challenging homebuying e",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/real-estate/articles/kb-home-unlikely-deliver-fiscal-121919958.html",
-   "fecha": "2026-12-23T12:19+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 2.52
-  },
-  {
-   "empresa": "Erste Group Bank AG",
-   "isin": "US2960363040",
-   "simbolo": "EBKDY",
-   "base": false,
-   "tam": 5,
-   "titulo": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
-   "resumen": "Investing.com -- Erste Group has a positive outlook for stock markets in 2027, favoring technology, healthcare, financials and industrials, and has upgraded Broadcom, SpaceX and Inditex to Buy from Hold.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
-   "fecha": "2026-12-23T12:07+00:00",
-   "tipo": "rating",
-   "cambio": 1.45,
-   "puntos": 2.51
+   "puntos": 2.33
   }
  ],
  "movimientos": [
