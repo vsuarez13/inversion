@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:14+00:00",
+ "actualizado": "2026-12-27T08:29+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 5.51
+   "puntos": 5.0
   },
   {
    "empresa": "Strategy Inc",
@@ -30,52 +30,7 @@
    "fecha": "2026-12-24T14:14+00:00",
    "tipo": "movimiento",
    "cambio": 7.31,
-   "puntos": 3.25
-  },
-  {
-   "empresa": "Morgan Stanley",
-   "isin": "US6174464486",
-   "simbolo": "MS",
-   "base": false,
-   "tam": 6,
-   "titulo": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
-   "resumen": "Morgan Stanley Private Wealth Adviser Kathy Entwistle says the stock market is resetting and predicts the S&amp;P 500 Index will end 2027 at 8,700.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/video/stocks-end-2027-significantly-morgan-221901173.html",
-   "fecha": "2026-12-23T22:19+00:00",
-   "tipo": "noticia",
-   "cambio": 0.56,
-   "puntos": 3.09
-  },
-  {
-   "empresa": "UBS Group AG",
-   "isin": "CH0244767585",
-   "simbolo": "UBSG.SW",
-   "base": false,
-   "tam": 5,
-   "titulo": "UBS names top large-cap pharma and biotech stocks to watch in 2027",
-   "resumen": "Investing.com -- UBS has identified its top picks in the pharma and large-cap biotech sector, highlighting five companies with strong growth potential heading into 2027. The rankings are based on pipeline catalysts, commercial momentum, and earnings upside.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-top-large-cap-062716330.html",
-   "fecha": "2026-12-24T06:27+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 2.72
-  },
-  {
-   "empresa": "The Allstate Corporation",
-   "isin": "US0200021014",
-   "simbolo": "ALL",
-   "base": false,
-   "tam": 5,
-   "titulo": "P&C insurance outlook and Allstate: peak profits as pricing softens",
-   "resumen": "Investing.com -- P&C insurance is at peak profitability, and pricing power is starting to fade. The tension is between record earnings and a softening market.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-c-insurance-outlook-allstate-210514516.html",
-   "fecha": "2026-12-23T21:05+00:00",
-   "tipo": "resultados",
-   "cambio": null,
-   "puntos": 2.33
+   "puntos": 2.74
   }
  ],
  "movimientos": [
@@ -178,6 +133,20 @@
  ],
  "generales": [
   {
+   "titulo": "Chilean court orders extension of shutdown at Anglo American's copper mine",
+   "resumen": "Chilean court orders extension of shutdown at Anglo American's copper mine  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+   "fecha": "2026-12-27T00:39+00:00"
+  },
+  {
+   "titulo": "Coinbase says hackers exploited bug to steal corporate cash",
+   "resumen": "Coinbase says hackers exploited bug to steal corporate cash  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
+   "fecha": "2026-12-26T23:24+00:00"
+  },
+  {
    "titulo": "Russian government says new equipment at oil plants will boost fuel supply",
    "resumen": "Russian government says new equipment at oil plants will boost fuel supply  Reuters",
    "medio": "Reuters",
@@ -232,20 +201,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
    "fecha": "2026-12-24T19:41+00:00"
-  },
-  {
-   "titulo": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
-   "fecha": "2026-12-24T16:44+00:00"
-  },
-  {
-   "titulo": "Oil steady as Iran fears ease; crude set for 40% annual gain",
-   "resumen": "Oil steady as Iran fears ease; crude set for 40% annual gain  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-   "fecha": "2026-12-24T16:20+00:00"
   }
  ],
  "fuentes": {
