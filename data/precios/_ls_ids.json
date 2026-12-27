@@ -53,7 +53,10 @@
   "id": 200287,
   "link": "/de/aktie/grifols-sa-aktie"
  },
- "ES0109260531": null,
+ "ES0109260531": {
+  "id": null,
+  "buscado": "2026-12-27"
+ },
  "US88160R1014": {
   "id": 41933,
   "link": "/de/aktie/tesla-motors-aktie"
@@ -84,7 +87,7 @@
  },
  "BM78669Q1007": {
   "id": null,
-  "buscado": "2026-12-26"
+  "buscado": "2026-12-27"
  },
  "ES0119037010": {
   "id": 275895,
