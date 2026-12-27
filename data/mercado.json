@@ -1,7 +1,22 @@
 {
- "actualizado": "2026-12-27T11:55+00:00",
+ "actualizado": "2026-12-27T20:48+00:00",
  "universo": 2239,
  "destacadas": [
+  {
+   "empresa": "Bank of America Corporation",
+   "isin": "US0605051046",
+   "simbolo": "BAC",
+   "base": false,
+   "tam": 6,
+   "titulo": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
+   "resumen": "Investing.com -- Bank of America has named its top U.S. consumer staples stocks for 2027, as the sector trades at elevated valuations following strong outperformance in 2026. With multiples now at 1.5x their relative price-to-earnings ratio versus the S&P 500, the key question heading into 2027 is whether fundamentals can catch up.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html",
+   "fecha": "2026-12-27T16:56+00:00",
+   "tipo": "resultados",
+   "cambio": 1.19,
+   "puntos": 6.64
+  },
   {
    "empresa": "Altria Group, Inc.",
    "isin": "US02209S1033",
@@ -15,22 +30,7 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 4.86
-  },
-  {
-   "empresa": "Strategy Inc",
-   "isin": "US5949724083",
-   "simbolo": "MSTR",
-   "base": false,
-   "tam": 5,
-   "titulo": "Bitcoin rally lifts Coinbase, Strategy and Robinhood shares",
-   "resumen": "Investing.com -- Bitcoin rose on Thursday, lifting shares of cryptocurrency-linked companies as digital asset prices strengthened and investor sentiment toward the sector improved.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html",
-   "fecha": "2026-12-24T14:14+00:00",
-   "tipo": "movimiento",
-   "cambio": 7.31,
-   "puntos": 2.59
+   "puntos": 4.49
   }
  ],
  "movimientos": [
@@ -133,6 +133,20 @@
  ],
  "generales": [
   {
+   "titulo": "Israel central bank chief to step down nearly two years early",
+   "resumen": "Israel central bank chief to step down nearly two years early  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+   "fecha": "2026-12-27T19:31+00:00"
+  },
+  {
+   "titulo": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+   "resumen": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
+   "fecha": "2026-12-27T13:11+00:00"
+  },
+  {
    "titulo": "Chilean court orders extension of shutdown at Anglo American's copper mine",
    "resumen": "Chilean court orders extension of shutdown at Anglo American's copper mine  Reuters",
    "medio": "Reuters",
@@ -187,20 +201,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
    "fecha": "2026-12-24T20:36+00:00"
-  },
-  {
-   "titulo": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
-   "resumen": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "fecha": "2026-12-24T20:36+00:00"
-  },
-  {
-   "titulo": "Wall Street higher, dollar dips as Trump to sign chip crackdown",
-   "resumen": "Wall Street higher, dollar dips as Trump to sign chip crackdown  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "fecha": "2026-12-24T19:41+00:00"
   }
  ],
  "fuentes": {
