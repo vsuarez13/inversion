@@ -665,10 +665,17 @@ def main():
                 continue
             try:
                 # con «isin_actual» (cambio de código) se usa el nuevo en cuanto LS lo tenga; mientras, el de la ficha
-                d = (e.get("isin_actual") and ls_descargar(e["isin_actual"], ids)) or ls_descargar(isin, ids)
+                # una serie de LS que va más de día y medio por detrás de la de Yahoo está parada (p. ej., el ISIN antiguo tras un
+                # contrasplit, o una línea que LS casi no cotiza): no se usa, porque mostraría un precio viejo como si fuera actual
+                ref = leer("precios/" + isin + ".json", {}).get("ultima_hora") or 0
+                fresca = lambda x: x if x and x.get("ultima_hora", 0) >= ref - 36 * 3600 else None
+                d = (e.get("isin_actual") and fresca(ls_descargar(e["isin_actual"], ids))) or fresca(ls_descargar(isin, ids))
                 if d:
                     guardar(isin + "_ls", d)
                     print("ok LS", isin)
+                elif os.path.exists(os.path.join(SALIDA, isin + "_ls.json")):
+                    os.remove(os.path.join(SALIDA, isin + "_ls.json"))
+                    print("LS parado o sin datos, se retira", isin)
             except Exception as ex:
                 print("LS ERROR", isin, ex, file=sys.stderr)
             time.sleep(1)

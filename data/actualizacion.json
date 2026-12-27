@@ -1,15 +1,18 @@
 {
- "fecha": "2026-12-20T10:08:00+01:00",
+ "fecha": "2026-12-27T10:04:00+01:00",
  "tipo": "Revisión semanal",
- "resumen": "Avisos de la comprobación automática (los mismos que la semana pasada, con cifras al día): (1) Grifols ADR (GIKLY): la diferencia del −15 % con LS Exchange es real; el ADR casi no se negocia y Yahoo mantiene un precio anticuado (5,95 $), mientras que por la acción A (9,564 €) valdría unos 4,78 €. Nota actualizada. (2) PER incoherente de Yahoo en Indra (20,6x frente a 23,6x), Grifols (13,4x frente a 11,5x, por sus dos clases de acciones), Amper (beneficio casi nulo: 194x frente a 225x), Tesla (413x frente a 463x, por las acciones restringidas) y OHLA (11,2x frente a 13,0x, BPA redondeado): ya explicados con fuentes; cifras de las notas actualizadas. Los datos de Yahoo no se cambian. Novedades: OHLA ejecuta el contrasplit 1×10 el 22/12/2026 (últimas acciones antiguas el 21/12; nuevo ISIN ES0142090077), según su comunicación a la CNMV del 17/12; nota y evento en la agenda. Amper cambió de ISIN (ES0109260291) tras su contrasplit 1×25 de julio, y por eso LS Exchange no la encontraba: el bot ahora busca LS con el ISIN vigente («isin_actual») y vuelve a intentar a diario las búsquedas fallidas (antes un «no encontrado» quedaba guardado para siempre). Prim: dividendo de 0,13 € (ex 21/12, pago 23/12) añadido a la agenda; el calendario de Yahoo muestra 0,53 €, que no coincide (nota). Repositorio: pasó de ≈10,7 MB a ≈16,2 MB en una semana porque las ejecuciones de «Datos de la web» relanzadas por el propio bot (workflow_dispatch) guardaban los precios en main en cada vuelta; corregido para guardar una sola copia al día (y en las peticiones). Workflows: una ejecución de «Precios en vivo» falló de madrugada el 16/12 (sin registro, fallo del ejecutor de GitHub) y la cadena se recuperó sola; sin huecos en horario de mercado. Comparación sectorial: todas las acciones tienen industria de Damodaran. No había peticiones abiertas. Sin fechas de resultados nuevas confirmadas oficialmente (Microsoft y Tesla suelen anunciarlas a primeros de enero). No se ha podido contrastar en vivo con la página de Yahoo (acceso bloqueado desde la revisión); el % del día en su moneda coincide con el cierre anterior de Yahoo en todas las series.",
+ "resumen": "Avisos de la comprobación automática: (1) OHLA, precio de LS Exchange un −90 % por debajo del de la bolsa: no era un movimiento real. Tras el contrasplit 1×10 del 22/12, el bot seguía usando la línea de LS del ISIN antiguo, que dejó de cotizar el 21/12 (0,397 €), porque la del ISIN nuevo (ES0142090077) aún no le da precios. (2) Amper, LS un −23 % por debajo: la línea de LS de su ISIN nuevo no tiene cotizaciones desde el 17/09/2026. Arreglo en el bot: ya no usa una serie de LS que vaya más de día y medio por detrás de la de Yahoo, y retira el archivo para no mostrar un precio viejo como si fuera actual (también se han quitado las dos copias paradas de main). Notas de OHLA y Amper actualizadas. (3) PER incoherente de Yahoo en Indra (21,7x frente a 24,9x), Grifols (14,0x frente a 12,0x, por sus dos clases de acciones), Amper (234x frente a 271x, beneficio casi nulo), Tesla (432x frente a 485x, acciones restringidas) y OHLA (11,3x frente a 13,1x; tras el contrasplit su BPA ya es de 0,35 €, que cuadra con el beneficio de las cuentas publicadas): ya explicados con fuentes, con las cifras de las notas al día. Los datos de Yahoo no se cambian. Grifols ADR (GIKLY): el aviso de la semana pasada ha desaparecido porque el ADR volvió a negociarse el 21/12 (5,23 $), en línea con la acción A; nota actualizada. También se han puesto al día las cifras de las notas de Genus, Redeia, TotalEnergies, Vetoquinol e Indra. Workflows: sin fallos; «Precios en vivo» ha funcionado sin cortes toda la semana (las ejecuciones programadas «canceladas» son los reinicios de seguridad, que no hacen falta mientras la cadena sigue). Repositorio: ≈10,7 MB, estable. Comparación sectorial: todas las acciones tienen industria de Damodaran. No había peticiones abiertas. Agenda: sin fechas nuevas confirmadas oficialmente (Microsoft, Tesla, AMD, Zoetis y Sandisk suelen anunciarlas a primeros de enero); no hay eventos con más de 30 días que quitar. A Vetoquinol, Genus, Veolia y Grifols les falta el BPA estimado en la agenda de Yahoo. No se ha podido contrastar en vivo con las páginas de Yahoo (acceso bloqueado desde la revisión); el % del día en su moneda coincide con el cierre anterior oficial de Yahoo en todas las series.",
  "actualizadas": [
+  "ES0142090317",
+  "ES0109260531",
   "US3984382008",
   "ES0171996087",
-  "ES0109260531",
-  "ES0118594417",
   "US88160R1014",
-  "ES0142090317",
-  "ES0170884417"
+  "ES0118594417",
+  "GB0002074580",
+  "ES0173093024",
+  "FR0000120271",
+  "FR0004186856"
  ],
  "nuevas": []
 }
