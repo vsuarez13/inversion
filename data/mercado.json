@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T08:29+00:00",
+ "actualizado": "2026-12-27T11:55+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-25T06:08+00:00",
    "tipo": "operacion",
    "cambio": 0.77,
-   "puntos": 5.0
+   "puntos": 4.86
   },
   {
    "empresa": "Strategy Inc",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-24T14:14+00:00",
    "tipo": "movimiento",
    "cambio": 7.31,
-   "puntos": 2.74
+   "puntos": 2.59
   }
  ],
  "movimientos": [
