@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T20:48+00:00",
+ "actualizado": "2026-12-28T06:49+00:00",
  "universo": 2239,
  "destacadas": [
   {
@@ -15,22 +15,7 @@
    "fecha": "2026-12-27T16:56+00:00",
    "tipo": "resultados",
    "cambio": 1.19,
-   "puntos": 6.64
-  },
-  {
-   "empresa": "Altria Group, Inc.",
-   "isin": "US02209S1033",
-   "simbolo": "MO",
-   "base": false,
-   "tam": 5,
-   "titulo": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
-   "resumen": "Investing.com-- Japan Tobacco shares rose on Friday after Britain’s Imperial Brands signalled it was prepared to back a takeover proposal from the Japanese company and U.S. partner Altria.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/japan-tobacco-shares-rise-imperial-060858499.html",
-   "fecha": "2026-12-25T06:08+00:00",
-   "tipo": "operacion",
-   "cambio": 0.77,
-   "puntos": 4.49
+   "puntos": 6.22
   }
  ],
  "movimientos": [
@@ -43,19 +28,19 @@
    "dia": "2026-12-24"
   },
   {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": -3.82,
+   "dia": "2026-12-28"
+  },
+  {
    "empresa": "Nueva Expresión Textil, S.A.",
    "isin": "ES0126962069",
    "simbolo": "NXT.MC",
    "base": true,
    "cambio": 3.71,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Taiwan Semiconductor Manufacturing Company Limited",
-   "isin": "TW0002330008",
-   "simbolo": "2330.TW",
-   "base": false,
-   "cambio": 2.66,
    "dia": "2026-12-24"
   },
   {
@@ -65,6 +50,46 @@
    "base": true,
    "cambio": -2.56,
    "dia": "2026-12-24"
+  },
+  {
+   "empresa": "Alibaba Group Holding Limited",
+   "isin": "KYG017191142",
+   "simbolo": "9988.HK",
+   "base": false,
+   "cambio": -2.51,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
+   "base": false,
+   "cambio": -2.51,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "cambio": -2.45,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "SoftBank Group Corp.",
+   "isin": "JP3436100006",
+   "simbolo": "9984.T",
+   "base": false,
+   "cambio": -2.34,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Agricultural Bank of China Limited",
+   "isin": "CNE100000Q43",
+   "simbolo": "1288.HK",
+   "base": false,
+   "cambio": -2.29,
+   "dia": "2026-12-28"
   },
   {
    "empresa": "Shell plc",
@@ -89,55 +114,43 @@
    "base": false,
    "cambio": 1.8,
    "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Zoetis Inc.",
-   "isin": "US98978V1035",
-   "simbolo": "ZTS",
-   "base": true,
-   "cambio": 1.74,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
-   "base": false,
-   "cambio": -1.73,
-   "dia": "2026-12-25"
-  },
-  {
-   "empresa": "Agricultural Bank of China Limited",
-   "isin": "CNE100000Q43",
-   "simbolo": "1288.HK",
-   "base": false,
-   "cambio": 1.67,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Cisco Systems, Inc.",
-   "isin": "US17275R1023",
-   "simbolo": "CSCO",
-   "base": false,
-   "cambio": 1.63,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Intel Corporation",
-   "isin": "US4581401001",
-   "simbolo": "INTC",
-   "base": false,
-   "cambio": -1.6,
-   "dia": "2026-12-24"
   }
  ],
  "generales": [
+  {
+   "titulo": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
+   "resumen": "Rupee hits one-month low on firm dollar, waning foreign equity inflows  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+   "fecha": "2026-12-28T05:25+00:00"
+  },
   {
    "titulo": "Israel central bank chief to step down nearly two years early",
    "resumen": "Israel central bank chief to step down nearly two years early  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-   "fecha": "2026-12-27T19:31+00:00"
+   "fecha": "2026-12-28T01:24+00:00"
+  },
+  {
+   "titulo": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+   "resumen": "Stocks hesitant as US bill to curb China's chip access casts shadow  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "fecha": "2026-12-28T01:09+00:00"
+  },
+  {
+   "titulo": "2 big things we're watching in the stock market in the week ahead",
+   "resumen": "The Federal Reserve's December meeting minutes are the main event.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+   "fecha": "2026-12-27T22:30+00:00"
+  },
+  {
+   "titulo": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
+   "resumen": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+   "fecha": "2026-12-27T22:13+00:00"
   },
   {
    "titulo": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
@@ -173,34 +186,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
    "fecha": "2026-12-25T12:46+00:00"
-  },
-  {
-   "titulo": "China's central bank vows to maintain financial market stability",
-   "resumen": "China's central bank vows to maintain financial market stability  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
-   "fecha": "2026-12-25T11:06+00:00"
-  },
-  {
-   "titulo": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit",
-   "resumen": "Japan's Eneos conducts unplanned shutdown of Negishi crude distillation unit  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c?oc=5",
-   "fecha": "2026-12-25T07:12+00:00"
-  },
-  {
-   "titulo": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "resumen": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-   "fecha": "2026-12-24T21:39+00:00"
-  },
-  {
-   "titulo": "No precious metals market report on Friday, Dec 25",
-   "resumen": "No precious metals market report on Friday, Dec 25  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-   "fecha": "2026-12-24T20:36+00:00"
   }
  ],
  "fuentes": {
