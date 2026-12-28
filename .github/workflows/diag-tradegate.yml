@@ -1,0 +1,22 @@
+name: Diagnóstico Tradegate
+on:
+  push:
+    paths: [".github/workflows/diag-tradegate.yml"]
+permissions:
+  contents: write
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out; cd out
+          for i in ES0109260291 ES0142090077 BM78669Q1007 ES0118594417; do
+            echo "== $i" >> r.txt
+            curl -s -m 20 -A "Mozilla/5.0" "https://www.tradegate.de/refresh.php?isin=$i" >> r.txt; echo >> r.txt
+          done
+          curl -s -m 20 -A "Mozilla/5.0" "https://www.tradegate.de/orderbuch.php?isin=ES0109260291" > ob.html
+          curl -s -m 20 -A "Mozilla/5.0" -o umsaetze.html "https://www.tradegate.de/orderbuch_umsaetze.php?isin=ES0109260291"
+          ls -la
+          git init -q; git checkout -q -b diag; git add -A
+          git -c user.name=bot -c user.email=bot@x commit -qm diag
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" diag
