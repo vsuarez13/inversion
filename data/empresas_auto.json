@@ -12,7 +12,7 @@
    "industria": "Semiconductors",
    "descripcion": "",
    "precio": {
-    "v": 141.83,
+    "v": 139.84,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -45,11 +45,11 @@
     "consenso": "Comprar",
     "n": 59,
     "objetivo": 233.3939,
-    "potencial": 64.56,
+    "potencial": 66.9,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 232675095.0,
+    "vol_3m": 234132043.0,
     "vol_10d": 263900880.0,
     "acciones": 24000000000.0,
     "flotante": 23084640000.0,
@@ -66,7 +66,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:13+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -97,7 +97,7 @@
    "descripcion": "",
    "indice": "ibex35",
    "precio": {
-    "v": 510.0,
+    "v": 508.2,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -265,7 +265,7 @@
    "industria": "Apparel Manufacturing",
    "descripcion": "",
    "precio": {
-    "v": 1.034,
+    "v": 1.03,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -298,11 +298,11 @@
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 1.45,
-    "potencial": 40.23,
+    "potencial": 40.78,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 639431.0,
+    "vol_3m": 636950.0,
     "vol_10d": 577738.0,
     "acciones": 462173214.0,
     "flotante": 237127211.0,
@@ -319,7 +319,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/NXT.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:13+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -349,7 +349,7 @@
    "industria": "Computer Hardware",
    "descripcion": "",
    "precio": {
-    "v": 87.46,
+    "v": 86.3501,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -382,11 +382,11 @@
     "consenso": "Compra fuerte",
     "n": 24,
     "objetivo": 220.4479,
-    "potencial": 152.06,
+    "potencial": 155.3,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 94683728.0,
+    "vol_3m": 95351246.0,
     "vol_10d": 94715130.0,
     "acciones": 1138314920.0,
     "flotante": 1123255014.0,
@@ -403,7 +403,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:13+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -433,7 +433,7 @@
    "industria": "Software - Infrastructure",
    "descripcion": "",
    "precio": {
-    "v": 466.63,
+    "v": 464.625,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -457,7 +457,7 @@
     "margen_fcf": 0.863,
     "roe": 34.22,
     "roic": null,
-    "rent_dividendo": 0.81,
+    "rent_dividendo": 0.8,
     "payout": 19.0,
     "beta": 1.06,
     "var_52s": -4.2
@@ -466,11 +466,11 @@
     "consenso": "Compra fuerte",
     "n": 54,
     "objetivo": 635.3247,
-    "potencial": 36.15,
+    "potencial": 36.74,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 25815363.0,
+    "vol_3m": 25915177.0,
     "vol_10d": 28131330.0,
     "acciones": 7426194552.0,
     "flotante": 7415500832.0,
@@ -487,7 +487,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:13+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1172,7 +1172,7 @@
    "industria": "Drug Manufacturers - General",
    "descripcion": "",
    "precio": {
-    "v": 5.23,
+    "v": 4.99,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1227,7 +1227,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GIKLY/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1251,7 +1251,7 @@
    "industria": "Drug Manufacturers - General",
    "descripcion": "",
    "precio": {
-    "v": 9.98,
+    "v": 10.0,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1284,11 +1284,11 @@
     "consenso": "Comprar",
     "n": 11,
     "objetivo": 14.8364,
-    "potencial": 48.66,
+    "potencial": 48.36,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 1957084.0,
+    "vol_3m": 1964611.0,
     "vol_10d": 1797634.0,
     "acciones": 422427433.0,
     "flotante": 418223708.0,
@@ -1306,7 +1306,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/GRF.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1336,7 +1336,7 @@
    "industria": "Information Technology Services",
    "descripcion": "",
    "precio": {
-    "v": 5.8,
+    "v": 5.84,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1369,11 +1369,11 @@
     "consenso": "Sin dato",
     "n": 3,
     "objetivo": 6.3233,
-    "potencial": 9.02,
+    "potencial": 8.28,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 260962.0,
+    "vol_3m": 262709.0,
     "vol_10d": 415905.0,
     "acciones": 98697140.0,
     "flotante": 65779986.0,
@@ -1392,7 +1392,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMP.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1424,7 +1424,7 @@
    "descripcion": "",
    "indice": null,
    "precio": {
-    "v": 29.595,
+    "v": 28.93,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1527,7 +1527,7 @@
    "industria": "Auto Manufacturers",
    "descripcion": "",
    "precio": {
-    "v": 393.52,
+    "v": 383.36,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1560,11 +1560,11 @@
     "consenso": "Comprar",
     "n": 43,
     "objetivo": 407.3733,
-    "potencial": 3.52,
+    "potencial": 6.26,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 35649398.0,
+    "vol_3m": 35588051.0,
     "vol_10d": 29814970.0,
     "acciones": 3952757946.0,
     "flotante": 3246123408.0,
@@ -1582,7 +1582,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1612,7 +1612,7 @@
    "industria": "Apparel Retail",
    "descripcion": "",
    "precio": {
-    "v": 77.17,
+    "v": 76.625,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1645,11 +1645,11 @@
     "consenso": "Sin dato",
     "n": 12,
     "objetivo": 94.9167,
-    "potencial": 23.0,
+    "potencial": 23.87,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 1848753.0,
+    "vol_3m": 1842577.0,
     "vol_10d": 1658880.0,
     "acciones": 79867862.0,
     "flotante": 70923460.0,
@@ -1666,7 +1666,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/VSXY/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1696,7 +1696,7 @@
    "industria": "Drug Manufacturers - Specialty & Generic",
    "descripcion": "",
    "precio": {
-    "v": 84.35,
+    "v": 84.545,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1720,7 +1720,7 @@
     "margen_fcf": 21.602,
     "roe": 57.63,
     "roic": null,
-    "rent_dividendo": 2.52,
+    "rent_dividendo": 2.48,
     "payout": 35.24,
     "beta": 0.66,
     "var_52s": -33.04
@@ -1729,11 +1729,11 @@
     "consenso": "Mantener",
     "n": 13,
     "objetivo": 90.0769,
-    "potencial": 6.79,
+    "potencial": 6.54,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 4548611.0,
+    "vol_3m": 4558953.0,
     "vol_10d": 5085070.0,
     "acciones": 406316147.0,
     "flotante": 405515704.0,
@@ -1750,7 +1750,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/ZTS/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1780,7 +1780,7 @@
    "industria": "Semiconductors",
    "descripcion": "",
    "precio": {
-    "v": 481.1,
+    "v": 469.59,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1813,11 +1813,11 @@
     "consenso": "Compra fuerte",
     "n": 49,
     "objetivo": 643.3347,
-    "potencial": 33.72,
+    "potencial": 37.0,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 29924923.0,
+    "vol_3m": 30050743.0,
     "vol_10d": 23716030.0,
     "acciones": 1655065573.0,
     "flotante": 1631739207.0,
@@ -1834,7 +1834,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/AMD/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1864,7 +1864,7 @@
    "industria": "Engineering & Construction",
    "descripcion": "",
    "precio": {
-    "v": 3.98,
+    "v": 4.0285,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1897,11 +1897,11 @@
     "consenso": "Sin dato",
     "n": 3,
     "objetivo": 6.2833,
-    "potencial": 57.87,
+    "potencial": 55.97,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 676041.0,
+    "vol_3m": 676507.0,
     "vol_10d": 687451.0,
     "acciones": 138244795.0,
     "flotante": 84456510.0,
@@ -1920,7 +1920,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/OHLA.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -1951,7 +1951,7 @@
    "industria": "Communication Equipment",
    "descripcion": "",
    "precio": {
-    "v": 27.83,
+    "v": 26.22,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -1984,11 +1984,11 @@
     "consenso": "Comprar",
     "n": 13,
     "objetivo": 53.3231,
-    "potencial": 91.6,
+    "potencial": 103.37,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 17804057.0,
+    "vol_3m": 17969472.0,
     "vol_10d": 18459960.0,
     "acciones": 311349798.0,
     "flotante": 273587438.0,
@@ -2005,7 +2005,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/ASTS/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -2066,7 +2066,7 @@
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 57328.0,
+    "vol_3m": 57754.0,
     "vol_10d": 48430.0,
     "acciones": 136062912.0,
     "flotante": 90799040.0,
@@ -2084,7 +2084,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/SFC.TO/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -2108,7 +2108,7 @@
    "industria": "Diagnostics & Research",
    "descripcion": "",
    "precio": {
-    "v": 53.2,
+    "v": 54.0,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -2145,7 +2145,7 @@
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 2387.0,
+    "vol_3m": 2403.0,
     "vol_10d": 2272.0,
     "acciones": 16032195.0,
     "flotante": 2975006.0,
@@ -2162,7 +2162,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/CBAV.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,
@@ -2192,7 +2192,7 @@
    "industria": "Medical Instruments & Supplies",
    "descripcion": "",
    "precio": {
-    "v": 11.95,
+    "v": 11.8,
     "fecha": "2026-12-28",
     "fuente": "yf"
    },
@@ -2216,7 +2216,7 @@
     "margen_fcf": 6.2,
     "roe": 9.65,
     "roic": null,
-    "rent_dividendo": 3.38,
+    "rent_dividendo": 3.34,
     "payout": 63.51,
     "beta": 0.5,
     "var_52s": -7.72
@@ -2225,11 +2225,11 @@
     "consenso": "Sin dato",
     "n": 1,
     "objetivo": 16.75,
-    "potencial": 40.17,
+    "potencial": 41.95,
     "fuente": "yf"
    },
    "negociacion": {
-    "vol_3m": 3272.0,
+    "vol_3m": 3317.0,
     "vol_10d": 4810.0,
     "acciones": 16976198.0,
     "flotante": 15991006.0,
@@ -2247,7 +2247,7 @@
      "nombre": "Yahoo Finance · estadísticas (ficha automática)",
      "url": "https://finance.yahoo.com/quote/PRM.MC/key-statistics/",
      "fecha": "2026-12-28",
-     "hora": "2026-12-28T01:14+00:00"
+     "hora": "2026-12-28T17:57+00:00"
     }
    },
    "automatica": true,

@@ -35,7 +35,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:57+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": {
@@ -46,7 +46,7 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 887978.0,
+   "vol_3m": 892689.0,
    "vol_10d": 895206.0,
    "acciones": 174872119.0,
    "flotante": 86586352.0,
@@ -92,7 +92,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:57+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": {
@@ -103,7 +103,7 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 6192.0,
+   "vol_3m": 6173.0,
    "vol_10d": 5768.0,
    "acciones": 11624619.0,
    "flotante": 3652676.0,
@@ -149,7 +149,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:57+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": {
@@ -160,7 +160,7 @@
    "moneda": "GBP"
   },
   "negociacion": {
-   "vol_3m": 191015.0,
+   "vol_3m": 190613.0,
    "vol_10d": 86735.0,
    "acciones": 63690173.0,
    "flotante": 61659997.0,
@@ -191,7 +191,7 @@
    "margen_fcf": 4.962,
    "roe": 13.43,
    "roic": null,
-   "rent_dividendo": 4.17,
+   "rent_dividendo": 4.16,
    "payout": 87.21,
    "beta": 0.95,
    "var_52s": 21.87
@@ -206,7 +206,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:57+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": {
@@ -217,7 +217,7 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 1659764.0,
+   "vol_3m": 1665129.0,
    "vol_10d": 1614441.0,
    "acciones": 731998150.0,
    "flotante": 565492288.0,
@@ -263,7 +263,7 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:58+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": {
@@ -274,7 +274,7 @@
    "moneda": "EUR"
   },
   "negociacion": {
-   "vol_3m": 1402834.0,
+   "vol_3m": 1414234.0,
    "vol_10d": 1459754.0,
    "acciones": 539595901.0,
    "flotante": 405624024.0,
@@ -305,7 +305,7 @@
    "margen_fcf": 6.521,
    "roe": 17.83,
    "roic": null,
-   "rent_dividendo": 5.14,
+   "rent_dividendo": 5.15,
    "payout": 40.0,
    "beta": 0.07,
    "var_52s": 41.0
@@ -320,12 +320,12 @@
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
    "fecha": "2026-12-28",
-   "hora": "2026-12-28T01:14+00:00"
+   "hora": "2026-12-28T17:58+00:00"
   },
   "fecha": "2026-12-28",
   "control_per": null,
   "negociacion": {
-   "vol_3m": 3664941.0,
+   "vol_3m": 3665835.0,
    "vol_10d": 4007598.0,
    "acciones": 2180379851.0,
    "flotante": 2027675666.0,
