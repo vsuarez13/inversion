@@ -60,13 +60,14 @@
   }
 
   /* Estado del mercado (aprox., hora de Madrid) */
-  const HORARIO = { ls: [[7, 30], [23, 0]], us: [[15, 30], [22, 0]], eu: [[9, 0], [17, 30]], jp: [[1, 0], [7, 30]], hk: [[2, 30], [9, 0]] };
+  const HORARIO = { ls: [[7, 30], [23, 0]], tradegate: [[8, 0], [22, 0]], us: [[15, 30], [22, 0]], eu: [[9, 0], [17, 30]], jp: [[1, 0], [7, 30]], hk: [[2, 30], [9, 0]] };
   const FESTIVOS = {
     us: { "2026-11-26": "Acción de Gracias", "2026-12-25": "Navidad", "2027-01-01": "Año Nuevo", "2027-01-18": "Martin Luther King", "2027-02-15": "Día de los Presidentes",
       "2027-03-26": "Viernes Santo", "2027-05-31": "Memorial Day", "2027-06-18": "Juneteenth", "2027-07-05": "Independencia", "2027-09-06": "Día del Trabajo", "2027-11-25": "Acción de Gracias", "2027-12-24": "Navidad" },
     eu: { "2026-12-24": "Nochebuena", "2026-12-25": "Navidad", "2026-12-31": "Nochevieja", "2027-01-01": "Año Nuevo", "2027-03-26": "Viernes Santo", "2027-03-29": "Lunes de Pascua", "2027-12-24": "Nochebuena", "2027-12-31": "Nochevieja" }
   };
   FESTIVOS.ls = { "2026-12-24": "Nochebuena", "2026-12-25": "Navidad", "2026-12-31": "Nochevieja", "2027-01-01": "Año Nuevo", "2027-03-26": "Viernes Santo", "2027-12-24": "Nochebuena", "2027-12-31": "Nochevieja" };
+  FESTIVOS.tradegate = FESTIVOS.ls;
   const MEDIA_SESION = { us: { "2026-11-27": "19:00", "2026-12-24": "19:00", "2027-11-26": "19:00" } };
   function hoyMadrid() { const a = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Madrid" })); return a; }
   function iso(d) { return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
@@ -216,9 +217,11 @@
           el.querySelectorAll(".g-rangos button").forEach((x) => x.classList.toggle("on", x === b));
           ctx.rango = b.dataset.r; pintarSerie(ctx);
         });
-        const esLS = d.fuente === "LS Exchange";
-        el.querySelector(".g-fuente").innerHTML = 'Precios: <a href="' + d.url + '" target="_blank" rel="noopener">' + (esLS ? "LS Exchange (ls-tc.de)" : "Yahoo Finance") + ' ↗</a> · datos actualizados el ' +
-          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 5 min de 7:00 a 23:00; horario de LS: 7:30–23:00, como Trade Republic)" : " (cada 5 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)") +
+        const esLS = d.fuente === "LS Exchange", esTG = d.fuente === "Tradegate";
+        el.querySelector(".g-fuente").innerHTML = 'Precios: <a href="' + d.url + '" target="_blank" rel="noopener">' + (esLS ? "LS Exchange (ls-tc.de)" : esTG ? "Tradegate (tradegatebsx.com)" : "Yahoo Finance") + ' ↗</a> · datos actualizados el ' +
+          new Date(d.actualizado).toLocaleString("es-ES", { dateStyle: "short", timeStyle: "short" }) + (esLS ? " (cada 5 min de 7:00 a 23:00; horario de LS: 7:30–23:00, como Trade Republic)"
+            : esTG ? " (Tradegate solo publica el precio del momento: el gráfico de la sesión se forma con un punto cada 5 min de 8:00 a 22:00; los rangos de 1 semana o más usan el histórico de su bolsa)"
+            : " (cada 5 min de 7:00 a 23:00, lunes a viernes; Yahoo va unos 15 min por detrás según la bolsa)") +
           (d.tipo_cambio ? " · convertido a euros con el tipo " + d.tipo_cambio.par + " de Yahoo Finance en cada fecha" : "");
         return true;
       }).catch(() => false);

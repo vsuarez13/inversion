@@ -71,7 +71,7 @@
     if (!y && !l) return null;
     const e = A().DB && A().DB.empresas[p.isin];
     const usarLS = l && l.ultimo && (!y || (l.ultima_hora || 0) >= (y.ultima_hora || 0) - 60);
-    const d = usarLS ? l : y, bolsa = usarLS ? "ls" : bolsaDe(p, e);
+    const d = usarLS ? l : y, bolsa = usarLS ? (l.bolsa || "ls") : bolsaDe(p, e);
     const esFondo = p.tipo === "fondo" || (y && y.control && y.control.fondo);
     const abierto = !esFondo && window.mercadoAbierto(bolsa, false);
     const edad = Date.now() / 1000 - (d.ultima_hora || 0);
@@ -80,9 +80,9 @@
     let estado, texto;
     if (esFondo) { estado = "fondo"; texto = "Valor liquidativo del " + hora.toLocaleDateString("es-ES", { day: "numeric", month: "short" }) + " (los fondos dan un precio al día)"; }
     else if (abierto && edad > 20 * 60) { estado = "retraso"; texto = "Mercado abierto, pero el último precio es de hace " + Math.round(edad / 60) + " min (" + horaTxt + ")"; }
-    else if (abierto) { estado = "abierto"; texto = "En mercado · " + (usarLS ? "LS Exchange" : "su bolsa") + " · " + hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + (edad >= 60 ? " (hace " + Math.round(edad / 60) + " min)" : " (ahora)"); }
+    else if (abierto) { estado = "abierto"; texto = "En mercado · " + (usarLS ? (l.fuente || "LS Exchange") : "su bolsa") + " · " + hora.toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + (edad >= 60 ? " (hace " + Math.round(edad / 60) + " min)" : " (ahora)"); }
     else { estado = "cerrado"; texto = "Cerrado · último precio: " + horaTxt; }
-    return { precio: d.ultimo, previo: d.cierre_anterior, fuente: usarLS ? "LS Exchange" : esFondo ? "Valor liquidativo" : "Yahoo Finance", estado, texto, hora: d.ultima_hora };
+    return { precio: d.ultimo, previo: d.cierre_anterior, fuente: usarLS ? (l.fuente || "LS Exchange") : esFondo ? "Valor liquidativo" : "Yahoo Finance", estado, texto, hora: d.ultima_hora };
   }
 
   /* ---------- Pestaña «Mi cartera» ---------- */

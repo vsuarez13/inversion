@@ -685,7 +685,7 @@
     }
     h += "</div>";
     h += '<p class="proxima-cita" id="proxima-cita" hidden></p>';
-    h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">LS Exchange · como Trade Republic</button></div></div>';
+    h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">Como Trade Republic</button></div></div>';
     h += '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(e.tv, e.isin);
     if (e.notas && e.notas.length) h += '<div class="notas">' + e.notas.map((n) => "<p>" + esc(n) + "</p>").join("") + "</div>";
     if (e.tipo === "etf" || e.tipo === "fondo") {
@@ -881,12 +881,17 @@
     avisosDe(e.isin).then((xs) => { const el = $("#avisos-ficha"); if (el && xs.length) el.innerHTML = '<div class="aviso-dato"><b>⚠ Dato en revisión.</b> ' + xs.map(esc).join(" ") + " Lo reviso en la próxima revisión semanal; mientras, contrástalo en la fuente.</div>"; });
     const bolsaDe = (c) => ({ US: "us", JP: "jp", HK: "hk" })[c] || "eu";
     const idx = e.indice && UNI ? UNI.indices.find((i) => i.id === e.indice) : null;
-    const dibujar = (f) => Grafico.grande($("#tv-emp"), { id: f === "ls" ? e.isin + "_ls" : e.isin, etiqueta: esc(e.nombre) + (f === "ls" ? ' <span class="fut">LS Exchange</span>' : ""),
-      bolsa: f === "ls" ? "ls" : e.tipo === "fondo" ? "fondo" : bolsaDe((e.isin || "").slice(0, 2)), comparar: idx ? { id: idx.id, nombre: esc(idx.nombre) } : null });
+    let bolsaTR = "ls", nombreTR = "LS Exchange";
+    const dibujar = (f) => Grafico.grande($("#tv-emp"), { id: f === "ls" ? e.isin + "_ls" : e.isin, etiqueta: esc(e.nombre) + (f === "ls" ? ' <span class="fut">' + nombreTR + "</span>" : ""),
+      bolsa: f === "ls" ? bolsaTR : e.tipo === "fondo" ? "fondo" : bolsaDe((e.isin || "").slice(0, 2)), comparar: idx ? { id: idx.id, nombre: esc(idx.nombre) } : null });
     Grafico.cargar(e.isin + "_ls").then((d) => {
       const pct = d.cierre_anterior ? (d.ultimo / d.cierre_anterior - 1) * 100 : null, pl = $("#precio-ls");
-      if (pl) { pl.hidden = false; pl.innerHTML = 'En <a href="' + esc(d.url) + '" target="_blank" rel="noopener">LS Exchange ↗</a> (la de Trade Republic): <b>' + nf(d.ultimo, 2) + " €</b>" +
-        (pct != null ? ' <span class="' + (pct >= 0 ? "pos" : "neg") + '">' + (pct >= 0 ? "+" : "") + nf(pct, 2) + " %</span> desde su cierre de las 23:00" : ""); }
+      const tg = d.bolsa === "tradegate";
+      if (tg) { bolsaTR = "tradegate"; nombreTR = "Tradegate"; }
+      if (pl) { pl.hidden = false; pl.innerHTML = 'En <a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + nombreTR + " ↗</a> " +
+        (tg ? "(donde la cotiza ahora Trade Republic, porque LS Exchange no la negocia)" : "(la de Trade Republic)") + ": <b>" + nf(d.ultimo, 2) + " €</b>" +
+        (pct != null ? ' <span class="' + (pct >= 0 ? "pos" : "neg") + '">' + (pct >= 0 ? "+" : "") + nf(pct, 2) + " %</span> desde su cierre " + (tg ? "anterior" : "de las 23:00") : "") +
+        (tg && d.tradegate && d.tradegate.compra && d.tradegate.venta ? ' <span class="meta">· compra ' + nf(d.tradegate.compra, 2) + " / venta " + nf(d.tradegate.venta, 2) + " €</span>" : ""); }
       const sel = $("#fuente-sel"); if (!sel) return;
       sel.hidden = false;
       const marcarF = (f) => sel.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.f === f));

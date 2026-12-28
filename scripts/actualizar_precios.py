@@ -273,6 +273,50 @@ def ls_descargar(isin, ids):
             "url": LS + (info.get("link") or "/de/"), "bolsa": "ls"}
 
 
+# ---------- Tradegate (la otra bolsa de Trade Republic, en Berlín) ----------
+# Trade Republic usa Tradegate cuando LS Exchange no cotiza un valor (p. ej., Amper tras su cambio de ISIN).
+# Su web solo da el precio del momento (refresh.php, JSON público), no el intradía: cada pasada del bot añade un punto
+# y el gráfico del día se va formando; para rangos largos se usa el histórico de su bolsa (Yahoo).
+TG = "https://www.tradegatebsx.com"
+
+
+def tg_num(v):
+    if v in (None, "", "-"):
+        return None
+    try:
+        return float(str(v).replace(".", "").replace(",", ".")) if isinstance(v, str) and "," in v else float(v)
+    except ValueError:
+        return None
+
+
+def tg_descargar(isin, isin_ficha):
+    r = urllib.request.urlopen(urllib.request.Request(TG + "/refresh.php?isin=" + urllib.parse.quote(isin), headers={"User-Agent": "Mozilla/5.0 (uso personal)"}), timeout=20)
+    j = json.loads(r.read().decode("utf-8"))
+    bid, ask, last, cierre = tg_num(j.get("bid")), tg_num(j.get("ask")), tg_num(j.get("last")), tg_num(j.get("close"))
+    precio = round((bid + ask) / 2, 4) if bid and ask else last
+    if not precio or not cierre:
+        return None
+    from zoneinfo import ZoneInfo
+    berlin = ZoneInfo("Europe/Berlin")
+    ahora = datetime.now(timezone.utc)
+    dia = ahora.astimezone(berlin).date()
+    # se sigue la serie de hoy guardada en la pasada anterior (solo si ya era de Tradegate)
+    previo = leer("precios/" + isin_ficha + "_ls.json", {})
+    intradia = [p for p in (previo.get("intradia") or []) if previo.get("bolsa") == "tradegate" and datetime.fromtimestamp(p[0], timezone.utc).astimezone(berlin).date() == dia]
+    t = int(ahora.timestamp())
+    if 8 <= ahora.astimezone(berlin).hour < 22 and (not intradia or t - intradia[-1][0] >= 120):
+        intradia.append([t, precio])
+    yh = leer("precios/" + isin_ficha + ".json", {})
+    diario = [p for p in (yh.get("diario") or []) if datetime.fromtimestamp(p[0], timezone.utc).astimezone(berlin).date() < dia]
+    corte = intradia[0][0] if intradia else t
+    semana = [p for p in (yh.get("semana") or []) if p[0] < corte and p[0] >= corte - 7 * 86400] + intradia
+    return {"simbolo": "TG:" + isin, "divisa": "EUR", "moneda_original": "EUR", "ultimo": precio, "ultimo_original": precio,
+            "cierre_anterior": cierre, "cierre_anterior_original": cierre, "ultima_hora": intradia[-1][0] if intradia else previo.get("ultima_hora") or t,
+            "intradia": intradia, "semana": semana, "diario": diario, "fuente": "Tradegate", "bolsa": "tradegate",
+            "url": TG + "/orderbuch.php?isin=" + isin, "historico_de": "su bolsa (Yahoo Finance)",
+            "tradegate": {"compra": bid, "venta": ask, "ultimo_cruce": last, "cambio_pct": tg_num(j.get("delta")), "operaciones": j.get("executions"), "isin": isin}}
+
+
 # ---------- Composición de ETF y fondos (Yahoo Finance) ----------
 SECTORES_ES = {"technology": "Tecnología", "financial_services": "Financiero", "healthcare": "Salud", "consumer_cyclical": "Consumo cíclico",
                "consumer_defensive": "Consumo básico", "industrials": "Industria", "communication_services": "Comunicaciones", "energy": "Energía",
@@ -670,9 +714,14 @@ def main():
                 ref = leer("precios/" + isin + ".json", {}).get("ultima_hora") or 0
                 fresca = lambda x: x if x and x.get("ultima_hora", 0) >= ref - 36 * 3600 else None
                 d = (e.get("isin_actual") and fresca(ls_descargar(e["isin_actual"], ids))) or fresca(ls_descargar(isin, ids))
+                if not d:   # LS no lo cotiza: se prueba Tradegate, la otra bolsa que usa Trade Republic
+                    try:
+                        d = (e.get("isin_actual") and tg_descargar(e["isin_actual"], isin)) or tg_descargar(isin, isin)
+                    except Exception as ex:
+                        print("Tradegate ERROR", isin, ex, file=sys.stderr)
                 if d:
                     guardar(isin + "_ls", d)
-                    print("ok LS", isin)
+                    print("ok", d.get("fuente"), isin)
                 elif os.path.exists(os.path.join(SALIDA, isin + "_ls.json")):
                     os.remove(os.path.join(SALIDA, isin + "_ls.json"))
                     print("LS parado o sin datos, se retira", isin)
