@@ -1,7 +1,52 @@
 {
- "actualizado": "2026-12-28T06:49+00:00",
- "universo": 2239,
+ "actualizado": "2026-12-28T14:39+00:00",
+ "universo": 2235,
  "destacadas": [
+  {
+   "empresa": "Prysmian",
+   "isin": "IT0004176001",
+   "simbolo": "PRY.MI",
+   "base": false,
+   "tam": 5,
+   "titulo": "Prysmian to buy TKH Group’s optical fiber business for 225 million euros",
+   "resumen": "Investing.com -- Prysmian said Monday it has agreed to acquire the optical fiber activities of TKH Group in an all-cash deal valued at 225 million euros, in a move to support growth in its Digital Solutions business.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
+   "fecha": "2026-12-28T09:12+00:00",
+   "tipo": "operacion",
+   "cambio": 0.19,
+   "puntos": 9.27
+  },
+  {
+   "empresa": "Intel Corporation",
+   "isin": "US4581401001",
+   "simbolo": "INTC",
+   "base": false,
+   "tam": 6,
+   "titulo": "Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks",
+   "resumen": "Investing.com -- Amid chip-export uncertainty, Micron Technology Inc (MU) currently offers the stronger operating momentum. Intel Corporation (INTC) offers more turnaround optionality, but the evidence still shows weaker earnings quality.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-intel-mu-leads-132640752.html",
+   "fecha": "2026-12-28T13:26+00:00",
+   "tipo": "resultados",
+   "cambio": -0.89,
+   "puntos": 7.95
+  },
+  {
+   "empresa": "Netflix, Inc.",
+   "isin": "US64110L1061",
+   "simbolo": "NFLX",
+   "base": false,
+   "tam": 6,
+   "titulo": "Netflix fair value and upside: what the models show",
+   "resumen": "Investing.com -- Netflix Inc (NFLX) closed at $65.59 on Dec 24, 2026. Pre-market it was $65.65 as of Dec 28, 6:19 AM EST. The InvestingPro Fair Value is $88.89 (as of Dec 28, 6:23 AM EST), or +35.5% upside. Analyst targets imply +26.9% (as of Dec 24). The stock is down about 30% year to date and about 40% below its 52-week high of $108.95. The mark",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fair-value-upside-models-115534423.html",
+   "fecha": "2026-12-28T11:55+00:00",
+   "tipo": "resultados",
+   "cambio": -1.36,
+   "puntos": 6.69
+  },
   {
    "empresa": "Bank of America Corporation",
    "isin": "US0605051046",
@@ -14,57 +59,64 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html",
    "fecha": "2026-12-27T16:56+00:00",
    "tipo": "resultados",
-   "cambio": 1.19,
-   "puntos": 6.22
+   "cambio": -0.62,
+   "puntos": 5.89
+  },
+  {
+   "empresa": "Moderna, Inc.",
+   "isin": "US60770K1079",
+   "simbolo": "MRNA",
+   "base": false,
+   "tam": 5,
+   "titulo": "How Moderna stock soared 750% to become the S&P 500's top performer",
+   "resumen": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
+   "fecha": "2026-12-28T14:27+00:00",
+   "tipo": "movimiento",
+   "cambio": -7.01,
+   "puntos": 4.49
   }
  ],
  "movimientos": [
   {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
+   "empresa": "Sandisk Corporation",
+   "isin": "US80004C2008",
+   "simbolo": "SNDK",
    "base": true,
-   "cambio": 5.45,
-   "dia": "2026-12-24"
+   "cambio": -3.85,
+   "dia": "2026-12-28"
   },
   {
    "empresa": "SK hynix Inc.",
    "isin": "KR7000660001",
    "simbolo": "000660.KS",
    "base": false,
-   "cambio": -3.82,
+   "cambio": -3.74,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Nueva Expresión Textil, S.A.",
-   "isin": "ES0126962069",
-   "simbolo": "NXT.MC",
-   "base": true,
-   "cambio": 3.71,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
-   "base": true,
-   "cambio": -2.56,
-   "dia": "2026-12-24"
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "cambio": -3.33,
+   "dia": "2026-12-28"
   },
   {
    "empresa": "Alibaba Group Holding Limited",
    "isin": "KYG017191142",
    "simbolo": "9988.HK",
    "base": false,
-   "cambio": -2.51,
+   "cambio": -2.93,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Lam Research Corporation",
-   "isin": "US5128073062",
-   "simbolo": "0JT5.L",
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
    "base": false,
-   "cambio": -2.51,
+   "cambio": -2.75,
    "dia": "2026-12-28"
   },
   {
@@ -72,7 +124,23 @@
    "isin": "KR7005930003",
    "simbolo": "005930.KS",
    "base": false,
-   "cambio": -2.45,
+   "cambio": -2.72,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": -2.62,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Advanced Micro Devices, Inc.",
+   "isin": "US0079031078",
+   "simbolo": "AMD",
+   "base": true,
+   "cambio": -2.35,
    "dia": "2026-12-28"
   },
   {
@@ -84,108 +152,100 @@
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Agricultural Bank of China Limited",
-   "isin": "CNE100000Q43",
-   "simbolo": "1288.HK",
-   "base": false,
-   "cambio": -2.29,
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
+   "base": true,
+   "cambio": -2.31,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Shell plc",
-   "isin": "US7802593050",
-   "simbolo": "L3H.F",
+   "empresa": "Tencent Holdings Limited",
+   "isin": "KYG875721634",
+   "simbolo": "0LEA.L",
    "base": false,
-   "cambio": 2.25,
-   "dia": "2026-12-23"
+   "cambio": -2.3,
+   "dia": "2026-12-28"
   },
   {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
    "base": false,
-   "cambio": 1.88,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Mastercard Incorporated Class A",
-   "isin": "US57636Q1040",
-   "simbolo": "MA",
-   "base": false,
-   "cambio": 1.8,
-   "dia": "2026-12-24"
+   "cambio": -1.88,
+   "dia": "2026-12-28"
   }
  ],
  "generales": [
   {
-   "titulo": "Rupee hits one-month low on firm dollar, waning foreign equity inflows",
-   "resumen": "Rupee hits one-month low on firm dollar, waning foreign equity inflows  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-   "fecha": "2026-12-28T05:25+00:00"
-  },
-  {
-   "titulo": "Israel central bank chief to step down nearly two years early",
-   "resumen": "Israel central bank chief to step down nearly two years early  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
-   "fecha": "2026-12-28T01:24+00:00"
-  },
-  {
-   "titulo": "Stocks hesitant as US bill to curb China's chip access casts shadow",
-   "resumen": "Stocks hesitant as US bill to curb China's chip access casts shadow  Reuters",
+   "titulo": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+   "resumen": "Stocks dip on chip worries; US attack on Cuba boosts dollar  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "fecha": "2026-12-28T01:09+00:00"
+   "fecha": "2026-12-28T13:06+00:00"
   },
   {
-   "titulo": "2 big things we're watching in the stock market in the week ahead",
-   "resumen": "The Federal Reserve's December meeting minutes are the main event.",
+   "titulo": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+   "resumen": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
    "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "fecha": "2026-12-27T22:30+00:00"
+   "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+   "fecha": "2026-12-28T13:00+00:00"
   },
   {
-   "titulo": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
-   "resumen": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike  Reuters",
+   "titulo": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba",
+   "resumen": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-   "fecha": "2026-12-27T22:13+00:00"
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5",
+   "fecha": "2026-12-28T13:00+00:00"
   },
   {
-   "titulo": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
-   "resumen": "Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5",
-   "fecha": "2026-12-27T13:11+00:00"
+   "titulo": "U.S. closes Cuba airspace to commercial flights after attack",
+   "resumen": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+   "fecha": "2026-12-28T12:25+00:00"
   },
   {
-   "titulo": "Chilean court orders extension of shutdown at Anglo American's copper mine",
-   "resumen": "Chilean court orders extension of shutdown at Anglo American's copper mine  Reuters",
+   "titulo": "Oil futures stabilise after spike from US strike on Cuba",
+   "resumen": "Oil futures stabilise after spike from US strike on Cuba  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
-   "fecha": "2026-12-27T00:39+00:00"
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "fecha": "2026-12-28T11:21+00:00"
   },
   {
-   "titulo": "Coinbase says hackers exploited bug to steal corporate cash",
-   "resumen": "Coinbase says hackers exploited bug to steal corporate cash  Reuters",
+   "titulo": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
+   "resumen": "Upbeat dollar drags rupee to one-month low, forward premiums slide  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5",
-   "fecha": "2026-12-26T23:24+00:00"
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
+   "fecha": "2026-12-28T10:06+00:00"
   },
   {
-   "titulo": "Russian government says new equipment at oil plants will boost fuel supply",
-   "resumen": "Russian government says new equipment at oil plants will boost fuel supply  Reuters",
+   "titulo": "US stock bull market under pressure as 2027 kicks off",
+   "resumen": "US stock bull market under pressure as 2027 kicks off  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
-   "fecha": "2026-12-25T13:41+00:00"
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+   "fecha": "2026-12-28T10:01+00:00"
   },
   {
-   "titulo": "UAE markets subdued as US interest rate expectations weigh",
-   "resumen": "UAE markets subdued as US interest rate expectations weigh  Reuters",
+   "titulo": "Russia to redirect LNG supplies away from Europe as EU ban looms",
+   "resumen": "Russia to redirect LNG supplies away from Europe as EU ban looms  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5",
-   "fecha": "2026-12-25T12:46+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5",
+   "fecha": "2026-12-28T09:13+00:00"
+  },
+  {
+   "titulo": "Malaysia's government to stay after king intervenes to quell political turmoil",
+   "resumen": "Malaysia's government to stay after king intervenes to quell political turmoil  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
+   "fecha": "2026-12-28T09:12+00:00"
+  },
+  {
+   "titulo": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
+   "resumen": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
+   "fecha": "2026-12-28T08:54+00:00"
   }
  ],
  "fuentes": {
