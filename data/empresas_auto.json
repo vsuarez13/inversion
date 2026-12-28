@@ -2264,6 +2264,90 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "FR0005691656": {
+   "nombre": "Trigano S.A.",
+   "ticker": "TRI",
+   "yahoo": "TRI.PA",
+   "bolsa": "Paris",
+   "tv": "EURONEXT:TRI",
+   "pais": "France",
+   "divisa": "EUR",
+   "sector": "consumo",
+   "industria": "Recreational Vehicles",
+   "descripcion": "",
+   "precio": {
+    "v": 131.2,
+    "fecha": "2026-12-28",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 2480.0,
+    "ev": 2030.0,
+    "per_ttm": 8.87,
+    "per_fwd": 8.42,
+    "peg": 1.7,
+    "ev_ebitda": 4.53,
+    "ev_ventas": 0.53,
+    "p_ventas": 0.67,
+    "p_vc": 1.12,
+    "deuda_ebitda": 0.32,
+    "deuda_patrimonio": 0.0603,
+    "liquidez": 2.49,
+    "margen_bruto": 33.421,
+    "margen_operativo": 9.57,
+    "margen_ebitda": 11.026,
+    "margen_neto": 7.52,
+    "margen_fcf": 6.987,
+    "roe": 13.24,
+    "roic": null,
+    "rent_dividendo": 3.4,
+    "payout": 26.51,
+    "beta": 1.11,
+    "var_52s": -23.85
+   },
+   "analistas": {
+    "consenso": "Compra fuerte",
+    "n": 8,
+    "objetivo": 171.5,
+    "potencial": 30.72,
+    "fuente": "yf"
+   },
+   "negociacion": {
+    "vol_3m": 19235.0,
+    "vol_10d": 19908.0,
+    "acciones": 18758866.0,
+    "flotante": 7687326.0,
+    "pct_directivos": 59.519,
+    "pct_instituciones": 20.75,
+    "moneda": "EUR",
+    "fecha": "2026-12-28"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/TRI.PA/key-statistics/",
+     "fecha": "2026-12-28",
+     "hora": "2026-12-28T23:34+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": {
+    "per": 8.68,
+    "cap": 2480000000.0,
+    "beneficio": 285600000.0,
+    "bpa": 14.9,
+    "moneda": "EUR"
+   },
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }

@@ -1126,5 +1126,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/PRM.MC/analysis"
   }
+ },
+ "FR0005691656": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 1,
+   "buy": 7,
+   "hold": 0,
+   "sell": 0,
+   "strongSell": 0
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 1,
+    "buy": 7,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 1,
+    "buy": 7,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 1,
+    "buy": 7,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 1,
+    "buy": 7,
+    "hold": 0,
+    "sell": 0,
+    "strongSell": 0
+   }
+  ],
+  "n": 8,
+  "media": 1.125,
+  "clave": "strong_buy",
+  "objetivo": {
+   "media": 171.5,
+   "alto": 200.0,
+   "bajo": 150.0,
+   "mediana": 169.5,
+   "moneda": "EUR"
+  },
+  "precio": 131.2,
+  "fecha": "2026-12-28T23:36+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/TRI.PA/analysis"
+  }
  }
 }
