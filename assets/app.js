@@ -892,13 +892,23 @@
       const marcarF = (f) => sel.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.f === f));
       const f0 = store.get("fuentePrecio", "ls"); marcarF(f0); dibujar(f0);
       sel.onclick = (ev) => { const b = ev.target.closest("button"); if (!b) return; store.set("fuentePrecio", b.dataset.f); marcarF(b.dataset.f); dibujar(b.dataset.f); };
-    }).catch(() => dibujar("origen").then((ok) => {
+    }).catch(() => (avisoSinLS(e), dibujar("origen")).then((ok) => {
       if (!ok) $("#tv-emp").innerHTML = e.origen === "finnhub"
         ? '<div class="g-sin"><p>Esta empresa aún no está en tu base. Al guardarla, en unos 3 minutos tendrás aquí su gráfico en euros y en LS Exchange, y sus ratios pasarán a ser los de Yahoo Finance (renovados cada día), con el desglose de analistas y su agenda de resultados. Recarga la página pasado ese tiempo.</p>' + botonGuardar(e.isin, e.nombre) + '<p class="meta">Se abrirá GitHub con la petición ya escrita: solo tienes que pulsar «Create» (o «Submit new issue»).</p></div>'
         : '<p class="g-sin">El gráfico se genera en la próxima actualización de datos (cada 5 min en horario de mercado).</p>';
     }));
     const rb = $("#refrescar"); if (rb) rb.onclick = () => empresa(e.isin);
     document.querySelectorAll(".hist-svg").forEach((s) => dibujarHist(s, e.hist[s.dataset.serie], s.dataset.pct === "1"));
+  }
+
+  // Sin serie de LS Exchange (p. ej., tras un cambio de ISIN que LS aún no cotiza): se explica por qué no sale el gráfico «como Trade Republic»
+  function avisoSinLS(e) {
+    const pl = $("#precio-ls");
+    if (!pl || e.tipo === "fondo") return;
+    pl.hidden = false;
+    pl.innerHTML = '<span class="meta">LS Exchange (la bolsa de Trade Republic) no está publicando precios de este valor' +
+      (e.isin_actual ? " desde su cambio de ISIN (ahora " + esc(e.isin_actual) + ", tras su agrupación de acciones)" : "") +
+      ". Aquí ves el precio y el % de su bolsa; el de la app de Trade Republic puede no coincidir porque lo toma de otro mercado y desde otra referencia.</span>";
   }
 
   function dibujarHist(svg, serie, pct) {
