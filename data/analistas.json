@@ -1186,5 +1186,65 @@
    "nombre": "Yahoo Finance · análisis de analistas",
    "url": "https://finance.yahoo.com/quote/TRI.PA/analysis"
   }
+ },
+ "JE00BN574F90": {
+  "actual": {
+   "periodo": "0m",
+   "strongBuy": 2,
+   "buy": 3,
+   "hold": 8,
+   "sell": 6,
+   "strongSell": 3
+  },
+  "historico": [
+   {
+    "periodo": "0m",
+    "strongBuy": 2,
+    "buy": 3,
+    "hold": 8,
+    "sell": 6,
+    "strongSell": 3
+   },
+   {
+    "periodo": "-1m",
+    "strongBuy": 2,
+    "buy": 3,
+    "hold": 8,
+    "sell": 6,
+    "strongSell": 3
+   },
+   {
+    "periodo": "-2m",
+    "strongBuy": 3,
+    "buy": 3,
+    "hold": 6,
+    "sell": 6,
+    "strongSell": 3
+   },
+   {
+    "periodo": "-3m",
+    "strongBuy": 3,
+    "buy": 3,
+    "hold": 6,
+    "sell": 6,
+    "strongSell": 3
+   }
+  ],
+  "n": 22,
+  "media": 3.31818,
+  "clave": "hold",
+  "objetivo": {
+   "media": 1111.4856,
+   "alto": 1504.2672,
+   "bajo": 700.5592,
+   "mediana": 1092.7579,
+   "moneda": "GBp"
+  },
+  "precio": 1123.0,
+  "fecha": "2026-12-28T23:50+00:00",
+  "fuente": {
+   "nombre": "Yahoo Finance · análisis de analistas",
+   "url": "https://finance.yahoo.com/quote/WIZZ.L/analysis"
+  }
  }
 }

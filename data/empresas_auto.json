@@ -2348,6 +2348,84 @@
     "deuda_ebitda",
     "margen_fcf"
    ]
+  },
+  "JE00BN574F90": {
+   "nombre": "Wizz Air Holdings Plc",
+   "ticker": "WIZZ",
+   "yahoo": "WIZZ.L",
+   "bolsa": "LSE",
+   "tv": "LSE:WIZZ",
+   "pais": "Hungary",
+   "divisa": "GBp",
+   "sector": "industria",
+   "industria": "Airlines",
+   "descripcion": "",
+   "precio": {
+    "v": 1123.0,
+    "fecha": "2026-12-28",
+    "fuente": "yf"
+   },
+   "ratios": {
+    "cap_bursatil": 1160.0,
+    "ev": 5600.0,
+    "per_ttm": 663.0,
+    "per_fwd": null,
+    "peg": null,
+    "ev_ebitda": 5.28,
+    "ev_ventas": 1.05,
+    "p_ventas": 0.27,
+    "p_vc": 1.27,
+    "deuda_ebitda": 23.31,
+    "deuda_patrimonio": 6.9579,
+    "liquidez": 1.01,
+    "margen_bruto": 19.675,
+    "margen_operativo": -4.73,
+    "margen_ebitda": 5.21,
+    "margen_neto": -3.53,
+    "margen_fcf": 3.65,
+    "roe": -24.23,
+    "roic": null,
+    "rent_dividendo": 0.0,
+    "payout": 0.0,
+    "beta": 1.86,
+    "var_52s": -12.4
+   },
+   "analistas": {
+    "consenso": "Mantener",
+    "n": 22,
+    "objetivo": 1111.4856,
+    "potencial": -1.03,
+    "fuente": "yf"
+   },
+   "negociacion": {
+    "vol_3m": 701103.0,
+    "vol_10d": 587485.0,
+    "acciones": 103536193.0,
+    "flotante": 87036123.0,
+    "pct_directivos": 16.185,
+    "pct_instituciones": 49.667,
+    "moneda": "GBp",
+    "fecha": "2026-12-28"
+   },
+   "notas": [
+    "Ficha automática: los ratios son los de la tabla «Statistics» de Yahoo Finance en la fecha indicada (cambian con la cotización). Margen bruto, margen EBITDA, margen de flujo de caja y Deuda/EBITDA los calculo con las cifras de esa misma tabla."
+   ],
+   "fuentes": {
+    "yf": {
+     "nombre": "Yahoo Finance · estadísticas (ficha automática)",
+     "url": "https://finance.yahoo.com/quote/WIZZ.L/key-statistics/",
+     "fecha": "2026-12-28",
+     "hora": "2026-12-28T23:48+00:00"
+    }
+   },
+   "automatica": true,
+   "control_per": null,
+   "calculados": [
+    "margen_bruto",
+    "margen_ebitda",
+    "deuda_ebitda",
+    "margen_fcf"
+   ]
   }
  }
 }
