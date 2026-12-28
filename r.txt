@@ -1,0 +1,204 @@
+===== https://www.tradegate.de/refresh.php?isin=ES0109260291
+HTTP/2 301 
+content-length: 0
+location: https://www.tradegatebsx.com/refresh.php?isin=ES0109260291
+
+HTTP/2 200 
+date: Mon, 28 Dec 2026 18:19:12 GMT
+expires: Mon, 28 Dec 2026 18:19:22 GMT
+x-robots-tag: noindex
+access-control-allow-origin: *
+content-type: application/json
+strict-transport-security: max-age=31536000; includeSubDomains; preload;
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+x-frame-options: ALLOW-FROM https://www.effektenbank.de
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ajax.googleapis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'self' www.effektenbank.de irpages2.equitystory.com www.tradegate.ag; base-uri 'self'; object-src 'self';
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(self), clipboard-write=(self), gamepad=(), hid=(), idle-detection=(), serial=(), unload=()
+
+{
+    "bid": "5,90",
+    "ask": 5.94,
+    "bidsize": 600,
+    "asksize": 600,
+    "delta": 7.64,
+    "stueck": 3073,
+    "umsatz": 17968,
+    "avg": 5.8471,
+    "executions": 10,
+    "last": 5.92,
+    "high": 5.92,
+    "low": 5.66,
+    "indication": 1,
+    "close": 5.5
+}
+===== https://www.tradegate.de/orderbuch.php?isin=ES0109260291
+HTTP/2 301 
+content-length: 0
+location: https://www.tradegatebsx.com/orderbuch.php?isin=ES0109260291
+
+HTTP/2 200 
+date: Mon, 28 Dec 2026 18:19:13 GMT
+cache-control: public, max-age=0
+link: </css/my_layout.css?260101>;rel=preload;as=style;nopush,</javascript/jquery.min.js?260101>;rel=preload;as=script;nopush,</javascript/tradegate.js?260101>;rel=preload;as=script;nopush
+x-served-by: 3
+cache-control: max-age=0
+expires: Mon, 28 Dec 2026 18:19:13 GMT
+content-type: text/html; charset=UTF-8
+strict-transport-security: max-age=31536000; includeSubDomains; preload;
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+x-frame-options: ALLOW-FROM https://www.effektenbank.de
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ajax.googleapis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'self' www.effektenbank.de irpages2.equitystory.com www.tradegate.ag; base-uri 'self'; object-src 'self';
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(self), clipboard-write=(self), gamepad=(), hid=(), idle-detection=(), serial=(), unload=()
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<title>Tradegate BSX</title>
+
+	<meta http-equiv="Content-Type"    content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Expires"         content="Mon, 28 Dec 2026 18:19:18 GMT" />
+	<meta http-equiv="Last-Modified"   content="Mon, 28 Dec 2026 18:19:13 GMT" />
+	<meta http-equiv="Cache-Control"   content="no-cache" />
+
+	<meta name="description"           content="Tradegate BSX, ES0109260291, Amper S.A." />
+	<meta name="msapplication-config"  content="none" />
+
+	<meta name="apple-itunes-app"      content="app-id=451453050" />
+	<meta name="google-play-app"       content="app-id=de.boersefrankfurt.tradegate" />
+
+	<link rel="shortcut icon"    href="/images/favicon.png" />
+
+	<link href="css/my_layout.css?260101" rel="stylesheet" type="text/css" />
+
+
+	<script type="text/javascript" src="javascript/jquery.min.js?260101"></script>
+	<script type="text/javas
+===== https://tradegate.de/refresh.php?isin=ES0118594417
+HTTP/2 301 
+content-length: 0
+location: https://www.tradegatebsx.com/refresh.php?isin=ES0118594417
+
+HTTP/2 200 
+date: Mon, 28 Dec 2026 18:19:15 GMT
+expires: Mon, 28 Dec 2026 18:19:25 GMT
+x-robots-tag: noindex
+access-control-allow-origin: *
+content-type: application/json
+strict-transport-security: max-age=31536000; includeSubDomains; preload;
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+x-frame-options: ALLOW-FROM https://www.effektenbank.de
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ajax.googleapis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'self' www.effektenbank.de irpages2.equitystory.com www.tradegate.ag; base-uri 'self'; object-src 'self';
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(self), clipboard-write=(self), gamepad=(), hid=(), idle-detection=(), serial=(), unload=()
+
+{
+    "bid": 71.46,
+    "ask": 71.74,
+    "bidsize": 80,
+    "asksize": 80,
+    "delta": 1.44,
+    "stueck": 8226,
+    "umsatz": 588094,
+    "avg": 71.4921,
+    "executions": 120,
+    "last": 71.74,
+    "high": 71.86,
+    "low": "70,70",
+    "close": 70.72
+}
+===== https://www.tradegatebsx.com/
+HTTP/2 200 
+date: Mon, 28 Dec 2026 18:19:15 GMT
+cache-control: public, max-age=0
+link: </css/my_layout.css?260101>;rel=preload;as=style;nopush,</javascript/jquery.min.js?260101>;rel=preload;as=script;nopush,</javascript/tradegate.js?260101>;rel=preload;as=script;nopush
+x-served-by: 2
+cache-control: max-age=0
+expires: Mon, 28 Dec 2026 18:19:15 GMT
+content-type: text/html; charset=UTF-8
+strict-transport-security: max-age=31536000; includeSubDomains; preload;
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+x-frame-options: ALLOW-FROM https://www.effektenbank.de
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ajax.googleapis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'self' www.effektenbank.de irpages2.equitystory.com www.tradegate.ag; base-uri 'self'; object-src 'self';
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(self), clipboard-write=(self), gamepad=(), hid=(), idle-detection=(), serial=(), unload=()
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<title>Tradegate BSX</title>
+
+	<meta http-equiv="Content-Type"    content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Expires"         content="Mon, 28 Dec 2026 18:19:20 GMT" />
+	<meta http-equiv="Last-Modified"   content="Mon, 28 Dec 2026 18:19:15 GMT" />
+	<meta http-equiv="Cache-Control"   content="no-cache" />
+
+	<meta name="description"           content="Tradegate BSX" />
+	<meta name="msapplication-config"  content="none" />
+
+	<meta name="apple-itunes-app"      content="app-id=451453050" />
+	<meta name="google-play-app"       content="app-id=de.boersefrankfurt.tradegate" />
+
+	<link rel="shortcut icon"    href="/images/favicon.png" />
+
+	<link href="css/my_layout.css?260101" rel="stylesheet" type="text/css" />
+
+
+	<script type="text/javascript" src="javascript/jquery.min.js?260101"></script>
+	<script type="text/javascript" src="javascript/tradegate.js?260101"></script>
+
+	<script type="text/javascript">
+		var lang = "de";
+		var typid = 1;
+		var an
+===== https://www.tradegate.de/
+HTTP/2 301 
+content-length: 0
+location: https://www.tradegatebsx.com/
+
+HTTP/2 200 
+date: Mon, 28 Dec 2026 18:19:17 GMT
+cache-control: public, max-age=0
+link: </css/my_layout.css?260101>;rel=preload;as=style;nopush,</javascript/jquery.min.js?260101>;rel=preload;as=script;nopush,</javascript/tradegate.js?260101>;rel=preload;as=script;nopush
+x-served-by: 3
+cache-control: max-age=0
+expires: Mon, 28 Dec 2026 18:19:17 GMT
+content-type: text/html; charset=UTF-8
+strict-transport-security: max-age=31536000; includeSubDomains; preload;
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+referrer-policy: no-referrer-when-downgrade
+x-frame-options: ALLOW-FROM https://www.effektenbank.de
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' ajax.googleapis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: 'unsafe-inline' 'unsafe-eval'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'self' www.effektenbank.de irpages2.equitystory.com www.tradegate.ag; base-uri 'self'; object-src 'self';
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(), usb=(), xr-spatial-tracking=(), clipboard-read=(self), clipboard-write=(self), gamepad=(), hid=(), idle-detection=(), serial=(), unload=()
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+	<title>Tradegate BSX</title>
+
+	<meta http-equiv="Content-Type"    content="text/html; charset=iso-8859-1" />
+	<meta http-equiv="Expires"         content="Mon, 28 Dec 2026 18:19:22 GMT" />
+	<meta http-equiv="Last-Modified"   content="Mon, 28 Dec 2026 18:19:17 GMT" />
+	<meta http-equiv="Cache-Control"   content="no-cache" />
+
+	<meta name="description"           content="Tradegate BSX" />
+	<meta name="msapplication-config"  content="none" />
+
+	<meta name="apple-itunes-app"      content="app-id=451453050" />
+	<meta name="google-play-app"       content="app-id=de.boersefrankfurt.tradegate" />
+
+	<link rel="shortcut icon"    href="/images/favicon.png" />
+
+	<link href="css/my_layout.css?260101" rel="stylesheet" type="text/css" />
+
+
+	<script type="text/javascript" src="javascript/jquery.min.js?260101"></script>
+	<script type="text/javascript" src="javascript/tradegate.js?260101"></script>
+
+	<
