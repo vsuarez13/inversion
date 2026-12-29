@@ -685,7 +685,7 @@
     }
     h += "</div>";
     h += '<p class="proxima-cita" id="proxima-cita" hidden></p>';
-    h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">Como Trade Republic</button></div></div>';
+    h += '<div class="fuente-sel" id="fuente-sel" hidden><span>Precio de:</span><div class="g-rangos"><button data-f="origen">Su bolsa (Yahoo)</button><button data-f="ls">Trade Republic</button></div></div>';
     h += '<div class="grafico-empresa g-tarjeta" id="tv-emp"></div>' + enlaceTV(e.tv, e.isin);
     if (e.notas && e.notas.length) h += '<div class="notas">' + e.notas.map((n) => "<p>" + esc(n) + "</p>").join("") + "</div>";
     if (e.tipo === "etf" || e.tipo === "fondo") {
