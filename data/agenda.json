@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T00:02+00:00",
+ "actualizado": "2026-12-29T20:40+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -243,7 +243,7 @@
    "proximos": [
     {
      "fecha": "2027-02-10T10:00+00:00",
-     "bpa_est": 4.03,
+     "bpa_est": 3.76,
      "bpa_real": null,
      "sorpresa": null,
      "tipo": "resultados",
@@ -343,29 +343,7 @@
      "sorpresa": 5.32
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-     "resumen": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
-     "fecha": "2026-12-28T17:18:22Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html"
-    },
-    {
-     "titulo": "Chip stocks are booming, but are they predictable?",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-     "fecha": "2026-12-28T17:08:20Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html"
-    },
-    {
-     "titulo": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
-     "resumen": "As bipartisan Senate scrutiny of Nvidia (NVDA) intensifies in the first 30 days of the 120th Congress, Henrietta Treyz, co-founder, managing partner, and director of economic policy at Veda Partners notes that 2028 Republican presidential hopefuls aiming to stand out as China hawks and free-market champions are likely to target the company over chip sales reaching China.",
-     "fecha": "2026-12-28T16:15:29Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/NVDA/"
@@ -451,15 +429,7 @@
      "sorpresa": 74.98
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Chip stocks are booming, but are they predictable?",
-     "resumen": "Yahoo Finance Executive Editor Brian Sozzi recaps a wild year for chip stocks, pointing to movement from the Philadelphia Semiconductor Index (^SOX), Nvidia (NVDA) shares down, Intel (INTC) issuing a summer earnings warning, and Micron (MU) and SanDisk (SNDK) surging on AI memory demand.",
-     "fecha": "2026-12-28T17:08:20Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/SNDK/"
@@ -477,9 +447,9 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 96665390130,
+     "ingresos_est": 96641584920,
      "bpa_alto": 4.97,
-     "bpa_bajo": 4.78
+     "bpa_bajo": 4.76
     },
     {
      "tipo": "ex_dividendo",
