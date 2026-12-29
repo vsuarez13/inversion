@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-28T14:39+00:00",
- "universo": 2235,
+ "actualizado": "2026-12-29T00:42+00:00",
+ "universo": 2237,
  "destacadas": [
   {
    "empresa": "Prysmian",
@@ -14,23 +14,68 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
    "fecha": "2026-12-28T09:12+00:00",
    "tipo": "operacion",
-   "cambio": 0.19,
-   "puntos": 9.27
+   "cambio": 1.84,
+   "puntos": 8.85
   },
   {
-   "empresa": "Intel Corporation",
-   "isin": "US4581401001",
-   "simbolo": "INTC",
+   "empresa": "UnitedHealth Group Incorporated",
+   "isin": "US91324P1021",
+   "simbolo": "UNH",
    "base": false,
    "tam": 6,
-   "titulo": "Micron vs. Intel: MU leads on earnings quality amid memory cycle and export risks",
-   "resumen": "Investing.com -- Amid chip-export uncertainty, Micron Technology Inc (MU) currently offers the stronger operating momentum. Intel Corporation (INTC) offers more turnaround optionality, but the evidence still shows weaker earnings quality.",
+   "titulo": "Surgery Partners Says UnitedHealth Proposal Could Lead to Superior Offer to HealthSpan Deal",
+   "resumen": "Surgery Partners (SGRY) said Monday that UnitedHealth Group's (UNH) unsolicited takeover bid for the",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html",
+   "fecha": "2026-12-28T20:28+00:00",
+   "tipo": "operacion",
+   "cambio": 1.39,
+   "puntos": 7.42
+  },
+  {
+   "empresa": "IonQ Inc.",
+   "isin": "US46222L1089",
+   "simbolo": "IONQ",
+   "base": false,
+   "tam": 5,
+   "titulo": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
+   "resumen": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prio",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-intel-mu-leads-132640752.html",
-   "fecha": "2026-12-28T13:26+00:00",
-   "tipo": "resultados",
-   "cambio": -0.89,
-   "puntos": 7.95
+   "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html",
+   "fecha": "2026-12-28T23:02+00:00",
+   "tipo": "operacion",
+   "cambio": -4.67,
+   "puntos": 7.03
+  },
+  {
+   "empresa": "JD.com, Inc. Class A",
+   "isin": "KYG8208B1014",
+   "simbolo": "013A.F",
+   "base": false,
+   "tam": 5,
+   "titulo": "Magazine Luiza shares gain on JD.com stake talk",
+   "resumen": "Investing.com -- Shares in Brazilian retailer Magazine Luiza jumped over 4% on Monday, erasing earlier losses, after a report said Chinese e-commerce company JD.com is in talks to buy a minority stake in the company.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html",
+   "fecha": "2026-12-28T19:35+00:00",
+   "tipo": "operacion",
+   "cambio": 2.39,
+   "puntos": 6.89
+  },
+  {
+   "empresa": "Strategy Inc",
+   "isin": "US5949724083",
+   "simbolo": "MSTR",
+   "base": false,
+   "tam": 5,
+   "titulo": "Strategy pauses Bitcoin buying, repurchases $243M of preferred shares",
+   "resumen": "Investing.com -- Strategy Inc. ended an eight-week streak of Bitcoin purchases on Monday, instead using proceeds from common share sales to buy back $243 million of its preferred shares and add to its cash reserves, as unrealized losses on its cryptocurrency holdings grew to around $23 billion.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html",
+   "fecha": "2026-12-28T15:53+00:00",
+   "tipo": "operacion",
+   "cambio": null,
+   "puntos": 6.73
   },
   {
    "empresa": "Netflix, Inc.",
@@ -44,23 +89,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fair-value-upside-models-115534423.html",
    "fecha": "2026-12-28T11:55+00:00",
    "tipo": "resultados",
-   "cambio": -1.36,
-   "puntos": 6.69
+   "cambio": -1.51,
+   "puntos": 6.27
   },
   {
-   "empresa": "Bank of America Corporation",
-   "isin": "US0605051046",
-   "simbolo": "BAC",
+   "empresa": "KLA Corporation",
+   "isin": "US4824801009",
+   "simbolo": "KLAC",
    "base": false,
-   "tam": 6,
-   "titulo": "Bank of America Picks Top U.S. Consumer Staples Stocks for 2027",
-   "resumen": "Investing.com -- Bank of America has named its top U.S. consumer staples stocks for 2027, as the sector trades at elevated valuations following strong outperformance in 2026. With multiples now at 1.5x their relative price-to-earnings ratio versus the S&P 500, the key question heading into 2027 is whether fundamentals can catch up.",
+   "tam": 5,
+   "titulo": "KLA Corp stock analysis: fairly valued as earnings forecasts drive the outlook",
+   "resumen": "Investing.com -- KLA Corporation (KLAC) is a process-control specialist for chipmakers. Its earnings are strong and still being revised up, but the stock has fallen hard. Price: $139.30 (as of Dec 28, 1:41 PM EST), down 26.4% over 3 months and 44.0% over 6 months, against +14.7% YTD. Its 52-week range is $121.41–$307.37.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-picks-top-u-165626159.html",
-   "fecha": "2026-12-27T16:56+00:00",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/kla-corp-stock-analysis-fairly-191229860.html",
+   "fecha": "2026-12-28T19:12+00:00",
    "tipo": "resultados",
-   "cambio": -0.62,
-   "puntos": 5.89
+   "cambio": 2.28,
+   "puntos": 6.27
+  },
+  {
+   "empresa": "Boston Scientific Corporation",
+   "isin": "US1011371077",
+   "simbolo": "BSX",
+   "base": false,
+   "tam": 5,
+   "titulo": "Boston Scientific, medtech valuations and Farapulse market share outlook",
+   "resumen": "Investing.com -- Medtech lagged other healthcare segments in 2026, and sentiment is turning constructive. Citi said that underperformance left valuations and earnings expectations more realistic going into 2027. It also pointed to pipelines nearing commercialization, stable hospital capital spending, and a more contained ACA-subsidy impact. Read mo",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
+   "fecha": "2026-12-28T18:28+00:00",
+   "tipo": "resultados",
+   "cambio": -0.02,
+   "puntos": 5.04
   },
   {
    "empresa": "Moderna, Inc.",
@@ -74,17 +134,25 @@
    "url": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
    "fecha": "2026-12-28T14:27+00:00",
    "tipo": "movimiento",
-   "cambio": -7.01,
-   "puntos": 4.49
+   "cambio": -6.39,
+   "puntos": 4.07
   }
  ],
  "movimientos": [
   {
-   "empresa": "Sandisk Corporation",
-   "isin": "US80004C2008",
-   "simbolo": "SNDK",
+   "empresa": "Amper, S.A.",
+   "isin": "ES0109260531",
+   "simbolo": "AMP.MC",
    "base": true,
-   "cambio": -3.85,
+   "cambio": 5.45,
+   "dia": "2026-12-24"
+  },
+  {
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": -4.78,
    "dia": "2026-12-28"
   },
   {
@@ -92,16 +160,16 @@
    "isin": "KR7000660001",
    "simbolo": "000660.KS",
    "base": false,
-   "cambio": -3.74,
-   "dia": "2026-12-28"
+   "cambio": 3.75,
+   "dia": "2026-12-29"
   },
   {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "cambio": -3.33,
-   "dia": "2026-12-28"
+   "empresa": "Nueva Expresión Textil, S.A.",
+   "isin": "ES0126962069",
+   "simbolo": "NXT.MC",
+   "base": true,
+   "cambio": 3.71,
+   "dia": "2026-12-24"
   },
   {
    "empresa": "Alibaba Group Holding Limited",
@@ -112,51 +180,27 @@
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
    "base": false,
-   "cambio": -2.75,
+   "cambio": 2.88,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
+   "empresa": "Intel Corporation",
+   "isin": "US4581401001",
+   "simbolo": "INTC",
    "base": false,
-   "cambio": -2.72,
+   "cambio": 2.4,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
-   "base": true,
-   "cambio": -2.62,
-   "dia": "2026-12-28"
-  },
-  {
-   "empresa": "Advanced Micro Devices, Inc.",
-   "isin": "US0079031078",
-   "simbolo": "AMD",
-   "base": true,
-   "cambio": -2.35,
-   "dia": "2026-12-28"
-  },
-  {
-   "empresa": "SoftBank Group Corp.",
-   "isin": "JP3436100006",
-   "simbolo": "9984.T",
+   "empresa": "Applied Materials, Inc.",
+   "isin": "US0382221051",
+   "simbolo": "AMAT",
    "base": false,
-   "cambio": -2.34,
-   "dia": "2026-12-28"
-  },
-  {
-   "empresa": "NVIDIA Corporation",
-   "isin": "US67066G1040",
-   "simbolo": "NVDA",
-   "base": true,
-   "cambio": -2.31,
+   "cambio": 2.17,
    "dia": "2026-12-28"
   },
   {
@@ -164,25 +208,97 @@
    "isin": "KYG875721634",
    "simbolo": "0LEA.L",
    "base": false,
-   "cambio": -2.3,
+   "cambio": -2.1,
    "dia": "2026-12-28"
   },
   {
-   "empresa": "CrowdStrike Holdings, Inc. Class A",
-   "isin": "US22788C1053",
-   "simbolo": "CRWD",
+   "empresa": "ASML Holding N.V.",
+   "isin": "NL0010273215",
+   "simbolo": "ASML.AS",
    "base": false,
-   "cambio": -1.88,
+   "cambio": 2.06,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Tesla, Inc.",
+   "isin": "US88160R1014",
+   "simbolo": "TSLA",
+   "base": true,
+   "cambio": -1.95,
+   "dia": "2026-12-28"
+  },
+  {
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
+   "base": false,
+   "cambio": -1.94,
    "dia": "2026-12-28"
   }
  ],
  "generales": [
   {
-   "titulo": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
-   "resumen": "Stocks dip on chip worries; US attack on Cuba boosts dollar  Reuters",
+   "titulo": "US stock bull market under pressure as 2027 kicks off",
+   "resumen": "US stock bull market under pressure as 2027 kicks off  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+   "fecha": "2026-12-28T22:43+00:00"
+  },
+  {
+   "titulo": "World stocks under pressure, dollar gains after US strike on Cuba",
+   "resumen": "World stocks under pressure, dollar gains after US strike on Cuba  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "fecha": "2026-12-28T13:06+00:00"
+   "fecha": "2026-12-28T21:58+00:00"
+  },
+  {
+   "titulo": "Oil prices settle lower, shaking off US strike on Cuba",
+   "resumen": "Oil prices settle lower, shaking off US strike on Cuba  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+   "fecha": "2026-12-28T20:40+00:00"
+  },
+  {
+   "titulo": "The housing market is still struggling, but prices keep rising. Here's why",
+   "resumen": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+   "fecha": "2026-12-28T18:35+00:00"
+  },
+  {
+   "titulo": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+   "resumen": "Nvidia could be the surprise 'contrarian' pick of 2027",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+   "fecha": "2026-12-28T16:59+00:00"
+  },
+  {
+   "titulo": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
+   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
+   "fecha": "2026-12-28T16:54+00:00"
+  },
+  {
+   "titulo": "We’re starting positions in what Jim Cramer calls two generational stocks",
+   "resumen": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+   "fecha": "2026-12-28T16:39+00:00"
+  },
+  {
+   "titulo": "Our top 10 things to watch in the stock market Monday",
+   "resumen": "Stock futures are pointing to a lower open after the U.S. launched an airstrike against Cuba.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+   "fecha": "2026-12-28T14:33+00:00"
+  },
+  {
+   "titulo": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
+   "resumen": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdHRV95RmRWTkM3VEg1SklybEdOeG1iazg0THhkejhveE9TMDZOcnpoVFUyemp6ZE91WUVhekhLUnAtTkFYYTBac3ZDdVhJUWZYWlJlSE5FalBGb0dybTNfQUtrUTlRaEh3Q0NYRGkxU3p6ZFBlMlRtTUQ5X0xxUmowdTdxQ2RXSm9yZ3VjbndHSXZYZ2lIdWZXR3JISGxsMjZGdTk3VE5hTXZL?oc=5",
+   "fecha": "2026-12-28T13:38+00:00"
   },
   {
    "titulo": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
@@ -190,62 +306,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
    "fecha": "2026-12-28T13:00+00:00"
-  },
-  {
-   "titulo": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba",
-   "resumen": "Spain's Air Europa cancels Monday, Tuesday flights to Cuba  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFV1VnJHWUI0eW1BRTkweHkxcmowMVpsQ3FmVmJwUmU0TWc3R0JlcDhFeFdXREpzLXhoOHdHRGhBODRrS3VxMjV3eW5wcXFlX3ZYNkMxc2o5bGRSWjA5WnI5LTFvRGx4ZzdwVWJCUGpJZUhhZEVxVDlRN29qSnBXNk5adGU0a3NaWXp2VTFXcnhhVnFvNHJrS056cTlIcTlWYTBBWU9Bdw?oc=5",
-   "fecha": "2026-12-28T13:00+00:00"
-  },
-  {
-   "titulo": "U.S. closes Cuba airspace to commercial flights after attack",
-   "resumen": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "fecha": "2026-12-28T12:25+00:00"
-  },
-  {
-   "titulo": "Oil futures stabilise after spike from US strike on Cuba",
-   "resumen": "Oil futures stabilise after spike from US strike on Cuba  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "fecha": "2026-12-28T11:21+00:00"
-  },
-  {
-   "titulo": "Upbeat dollar drags rupee to one-month low, forward premiums slide",
-   "resumen": "Upbeat dollar drags rupee to one-month low, forward premiums slide  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5",
-   "fecha": "2026-12-28T10:06+00:00"
-  },
-  {
-   "titulo": "US stock bull market under pressure as 2027 kicks off",
-   "resumen": "US stock bull market under pressure as 2027 kicks off  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-   "fecha": "2026-12-28T10:01+00:00"
-  },
-  {
-   "titulo": "Russia to redirect LNG supplies away from Europe as EU ban looms",
-   "resumen": "Russia to redirect LNG supplies away from Europe as EU ban looms  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMHhjX1BBOTBPVzJqWnhLQjBmMUQ4M3pYUmFDbUVKZU5hZjQ4Q2J4RURhRlZ3S2lDSXFtM1FIbHFwSTNYZzRSd21ESW5pWUxoWmtReFRBY1B2R2N0alBXbGpfWlZBNUtiM0dCNXdOa0trWTVDaU5uTlllVVBqd3o4am5mbHg4RTJncjBnZUZ0d1FIX1ZSZnQxRXBWRTEtXzE1ZURRUFByV0g?oc=5",
-   "fecha": "2026-12-28T09:13+00:00"
-  },
-  {
-   "titulo": "Malaysia's government to stay after king intervenes to quell political turmoil",
-   "resumen": "Malaysia's government to stay after king intervenes to quell political turmoil  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmhhNExnY2NxUlJtNmEyczBvSHBWLUxCU2JRYkRncWtxV3d2Z0JPSGVLekREWkZJQWVfVWZrSWNNeGp2ZUFuV0JaUmJWTHhIOHNnYXJCTWYybTZkbWJOSnB3dFRBOGlVMVpnMTdrb3NVWlM3UXhKX0VEMU5Oak50c203bW51WmpuQ0xWbDhLeDZvd3VyUjB1NkVRVmJQejg5T3NZaA?oc=5",
-   "fecha": "2026-12-28T09:12+00:00"
-  },
-  {
-   "titulo": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows",
-   "resumen": "Russian oil exports beyond China, India remain limited in 2026 despite new market plans, LSEG data shows  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX3FzalNOV3ZzOTZwZ1VzQ0JsVDYtU2xzeTljcWVDM2Nhd1pNcTRZbGFodHRBeXhRMzRlUHJVSmlaU2ZFQlRnRTM2enpVdnhldDE5SEw3MXF2TVNZSVdkN2Z1THBadlI3VENuTjNEd3laUjJOMTJXS1BJTkJlbGx2QmVlQnZnVzRHeC1aOGNtZ0NrQTNDRXJTcVdOREQwS3BNLXhyX19SM2xLRlBKTExVNm5QeWVIUkxCTVZLZ3FDRnFfbER2WlRuRg?oc=5",
-   "fecha": "2026-12-28T08:54+00:00"
   }
  ],
  "fuentes": {
