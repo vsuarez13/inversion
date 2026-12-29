@@ -1,88 +1,26 @@
 {
-  "fecha": "2026-12-28T08:30:00+01:00",
-  "titular": "Semana de festivos con Europa al alza, chips asiáticos a la baja por un proyecto de ley de EE. UU. contra China y las actas de la Fed como cita clave",
+  "fecha": "2026-12-29T08:05:00+01:00",
+  "titular": "El petróleo repunta por los ataques en Ormuz y el dólar se refuerza tras el ataque de EE. UU. a Cuba, mientras los chips siguen al alza y Wall Street encara 2027 con dudas",
   "claves": [
     {
-      "titulo": "Europa cerró su última sesión con fuertes subidas",
-      "texto": "En la última sesión registrada, el DAX alemán subió un 1,41 %, el Euro Stoxx 50 un 1,36 % y el IBEX 35 un 0,35 %. En EE. UU., el S&P 500 ganó un 0,71 % y el Nasdaq 100 un 0,50 % en dólares (algo menos en euros, un 0,44 % y un 0,22 %, porque el dólar se depreció frente al euro). Es una semana de festivos y poco volumen (pocas operaciones), así que los movimientos pueden ser menos representativos.",
+      "titulo": "El petróleo vuelve a subir por ataques a petroleros en Ormuz",
+      "texto": "Según Reuters, el precio del petróleo sube este martes porque los ataques a petroleros en el estrecho de Ormuz (el paso marítimo del golfo Pérsico por el que circula buena parte del crudo mundial) reavivan el miedo a que falte suministro. El lunes, en cambio, el crudo había cerrado a la baja pese al ataque de EE. UU. a Cuba. Un petróleo más caro suele favorecer a las petroleras y encarecer costes a aerolíneas, transporte e industria; Reuters no da cifras en el titular. (No se pudo abrir el artículo: esto se basa solo en el titular.)",
       "empresas": [],
       "fuentes": [
         {
-          "nombre": "Datos de índices de la web",
-          "url": "https://vsuarez13.github.io/inversion/"
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
         }
       ],
       "tuyo": false
     },
     {
-      "titulo": "Un proyecto de ley de EE. UU. contra el acceso de China a chips pesa en Asia",
-      "texto": "Según Reuters, las bolsas se mostraban dubitativas por un proyecto de ley estadounidense para limitar el acceso de China a semiconductores (chips). (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Este lunes caían en Asia grandes del sector: SK hynix (−3,82 %), Samsung (−2,45 %) y SoftBank (−2,34 %). Tienes en tu base NVIDIA, AMD y Sandisk, que venden chips o memoria en todo el mundo; el titular no dice qué empresas concretas se verían afectadas.",
-      "empresas": [
-        {
-          "nombre": "SK hynix",
-          "isin": "KR7000660001"
-        },
-        {
-          "nombre": "Samsung Electronics",
-          "isin": "KR7005930003"
-        },
-        {
-          "nombre": "SoftBank Group",
-          "isin": "JP3436100006"
-        },
-        {
-          "nombre": "NVIDIA",
-          "isin": "US67066G1040"
-        },
-        {
-          "nombre": "AMD",
-          "isin": "US0079031078"
-        },
-        {
-          "nombre": "Sandisk",
-          "isin": "US80004C2008"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Las actas de la Reserva Federal, cita clave de la semana",
-      "texto": "CNBC señala que las actas (el resumen detallado del debate) de la reunión de diciembre de la Reserva Federal, el banco central de EE. UU., son el evento principal de esta semana. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Las actas ayudan a adivinar si bajará o subirá los tipos de interés en 2027, algo que mueve tanto las bolsas como el dólar.",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Tensión en el Golfo: ataques a petroleros y riesgos con Irán",
-      "texto": "Reuters informa de que la mayoría de bolsas del Golfo cayeron por ataques a petroleros, hostilidades entre Arabia Saudí y los hutíes (milicia de Yemen) y riesgos relacionados con Irán. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Estas tensiones pueden influir en el precio del petróleo y, por tanto, en petroleras como TotalEnergies, que está en tu base; el titular no da datos sobre el crudo.",
-      "empresas": [
-        {
-          "nombre": "TotalEnergies",
-          "isin": "FR0000120271"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOThPeGxocHB4a3l6czRudTgxNW9UN1NpTXJBWW9HREQ2MkxuTUwyRTJ0cURoRTdEY044Z2ktQWRteEwxd1poUGQ2M05FUW9yTWJEM3pKR0dYWHBvaEV2QkJmdVM2Z0pLbGtVaGI4MUtOVlhqOUZ2d2kxX21rMlJnNXhQOFF3SHZDTnl6Q0RwNDFLaWtjOWRYLXVVMWV6cG5XQWdsN1Znd3BDM2lSMVE3cmNzWFpDNWZYRE1qYnhVQnM3a0ozUEV1NExIYmhHZw?oc=5"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "TotalEnergies: fecha ex-dividendo el 31 de diciembre",
-      "texto": "Según el calendario de TotalEnergies recogido en tu agenda, el 31 de diciembre es la fecha ex-dividendo del segundo dividendo a cuenta de 2026. «Ex-dividendo» significa que para cobrarlo hay que tener las acciones antes de ese día; ese día la acción suele bajar más o menos lo que vale el dividendo. El importe no se ha podido verificar hoy en la fuente oficial.",
+      "titulo": "TotalEnergies: se acerca el dividendo y el crudo sube",
+      "texto": "El 31 de diciembre es la fecha ex-dividendo del 2.º dividendo a cuenta de 2026 de TotalEnergies: quien compre la acción desde ese día ya no cobra ese pago, y la cotización suele bajar más o menos lo que vale el dividendo. Como petrolera, su negocio depende mucho del precio del crudo, que hoy sube por las tensiones en Ormuz. No hay noticias propias de la empresa en los datos de hoy.",
       "empresas": [
         {
           "nombre": "TotalEnergies",
@@ -98,9 +36,99 @@
       "tuyo": true
     },
     {
-      "titulo": "Tus valores que más se movieron: Amper, NXT y AST SpaceMobile",
-      "texto": "En la sesión del 24 de diciembre, Amper subió un 5,45 % y Nueva Expresión Textil (NXT) un 3,71 %, mientras AST SpaceMobile cayó un 2,56 %. No se ha encontrado ninguna noticia que explique estos movimientos; en valores pequeños y en días festivos, con pocas operaciones, los saltos así son más frecuentes.",
+      "titulo": "El ataque de EE. UU. a Cuba fortalece el dólar y debilita el yen",
+      "texto": "Reuters informa de que el dólar se mantiene fuerte y el yen débil tras los ataques de EE. UU. contra Cuba. Cuando hay tensión geopolítica, muchos inversores compran dólares como refugio. Para un inversor en euros importa porque cambia lo que valen en euros tus activos en otras monedas: por ejemplo, en su última sesión el Nikkei japonés cayó un 0,39 % en yenes pero un 0,89 % medido en euros, porque el yen se depreció. (No se pudo abrir el artículo: esto se basa solo en el titular.)",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Wall Street flojea y Europa sube en el último día registrado",
+      "texto": "En la última sesión, el S&P 500 bajó un 0,16 % y el Nasdaq 100 un 0,28 %, mientras el Euro Stoxx 50 subió un 0,53 %, el DAX un 0,57 % y el IBEX 35 un 0,03 %. En Asia, el Hang Seng de Hong Kong cayó un 1,38 % y el Nikkei un 0,39 % (en moneda local). Reuters titula que el mercado alcista de EE. UU. (una larga etapa de subidas) llega a 2027 «bajo presión»; el titular no da más detalles.",
+      "empresas": [],
+      "fuentes": [
+        {
+          "nombre": "Datos de índices de la web",
+          "url": "https://vsuarez13.github.io/inversion/"
+        },
+        {
+          "nombre": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Los fabricantes de chips siguen subiendo; NVIDIA, en el foco político",
+      "texto": "Las acciones de semiconductores (chips) subieron con fuerza: Lam Research (+5,17 %), MediaTek (+5,76 %), SK hynix (+2,38 %), Applied Materials (+2,17 %) y ASML (+2,06 %). A la vez, Yahoo Finance señala que posibles candidatos republicanos para 2028 critican a NVIDIA por vender chips a China, lo que recuerda el riesgo político del sector. Tienes en tu base NVIDIA, AMD y Sandisk, muy expuestas a este ciclo de chips; los titulares no dan cifras sobre ellas.",
       "empresas": [
+        {
+          "nombre": "NVIDIA",
+          "isin": "US67066G1040"
+        },
+        {
+          "nombre": "Lam Research",
+          "isin": "US5128073062"
+        },
+        {
+          "nombre": "MediaTek",
+          "isin": "TW0002454006"
+        },
+        {
+          "nombre": "SK hynix",
+          "isin": "KR7000660001"
+        },
+        {
+          "nombre": "Applied Materials",
+          "isin": "US0382221051"
+        },
+        {
+          "nombre": "ASML",
+          "isin": "NL0010273215"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html"
+        },
+        {
+          "nombre": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html"
+        }
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "Tesla: un juez cierra el fondo de 40 millones del caso con la SEC",
+      "texto": "Un juez federal de EE. UU. ha ordenado cerrar el fondo de compensación a inversores (40 millones de dólares) creado tras el acuerdo con la SEC (el regulador bursátil) por el intento de Elon Musk en 2018 de sacar Tesla de bolsa. Es el cierre de un caso antiguo, sin impacto aparente en el negocio. La acción, que está en tu base, cayó un 1,95 % el lunes; la noticia no dice que la caída se deba a esto. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
+      "empresas": [
+        {
+          "nombre": "Tesla",
+          "isin": "US88160R1014"
+        }
+      ],
+      "fuentes": [
+        {
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html"
+        }
+      ],
+      "tuyo": true
+    },
+    {
+      "titulo": "Movimientos en tu base sin noticia identificada",
+      "texto": "AST SpaceMobile cayó un 4,78 % el lunes. En la última sesión española registrada (24 de diciembre), Amper subió un 5,45 % y Nueva Expresión Textil (NXT) un 3,71 %. En los datos de hoy no aparece ninguna noticia que explique estos movimientos; en valores pequeños y en días de poco volumen (pocas operaciones) son habituales oscilaciones así.",
+      "empresas": [
+        {
+          "nombre": "AST SpaceMobile",
+          "isin": "US00217D1000"
+        },
         {
           "nombre": "Amper",
           "isin": "ES0109260531"
@@ -108,80 +136,75 @@
         {
           "nombre": "Nueva Expresión Textil",
           "isin": "ES0126962069"
-        },
-        {
-          "nombre": "AST SpaceMobile",
-          "isin": "US00217D1000"
         }
       ],
       "fuentes": [
         {
-          "nombre": "Datos de índices de la web",
+          "nombre": "Datos de cotizaciones de la web",
           "url": "https://vsuarez13.github.io/inversion/"
         }
       ],
       "tuyo": true
     },
     {
-      "titulo": "Dólar firme: la rupia india en mínimos de un mes",
-      "texto": "Reuters informa de que la rupia india tocó su nivel más bajo en un mes por la fortaleza del dólar y la menor entrada de dinero extranjero en sus acciones; otra nota de Reuters habla de bolsas de Emiratos apagadas por las expectativas sobre los tipos de interés en EE. UU. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Afecta a los fondos de mercados emergentes, como el de iShares que tienes en tu base.",
-      "empresas": [],
+      "titulo": "Cambios en el S&P 500: entra Axiom Solutions y sale Aptiv",
+      "texto": "S&P Dow Jones Indices anunció una gran reorganización de sus índices: Axiom Solutions, una escisión (spin-off, empresa que se separa de otra) de Flex que se espera completar el 4 de enero de 2027, entrará en el S&P 500 en lugar de Aptiv, e IonQ pasa al índice de medianas empresas S&P MidCap 400. Importa porque los fondos indexados al S&P 500 tienen que comprar las acciones que entran y vender las que salen. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
+      "empresas": [
+        {
+          "nombre": "IonQ",
+          "isin": "US46222L1089"
+        }
+      ],
       "fuentes": [
         {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemh3akRGSkUwdmFWZVhkQ3BCTGFJUEtpWDk2NFI3MDVETzFTV3dNU3lxdEhzWTBkLVQ2dGtxZEdmYTRwalBqeUJIQ0V3Zl85XzRQZFp3T0h3TmhQT2t2QndNOHU1Z2V1R3dxQmdmc2FVQ25XMS1BdE9KT0R4UXpQLXp1WGYyc3V2clVTb2VIRVNXNGo5bmUtcjNlc2J3cXM?oc=5"
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html"
+        }
+      ],
+      "tuyo": false
+    },
+    {
+      "titulo": "Operaciones corporativas: Prysmian compra y UnitedHealth puja",
+      "texto": "La italiana Prysmian (cables) comprará el negocio de fibra óptica de TKH Group por 225 millones de euros en efectivo para reforzar su división digital. En EE. UU., Surgery Partners dice que la oferta no solicitada de UnitedHealth podría convertirse en una propuesta mejor que el acuerdo que ya tenía con HealthSpan. Son señales de que la actividad de fusiones y adquisiciones sigue viva a final de año. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
+      "empresas": [
+        {
+          "nombre": "Prysmian",
+          "isin": "IT0004176001"
         },
         {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbzBjXzNIZW9QSDhKMFc4aFRQSlYwRm5rdXE5dVJYQ09WN19aVWd3dm0zYVpqQlFvd3ZWUHpMdEc5UnRCYnJiMnlwcm4zWFZVRjZFcFFJM0dVYjh6WFpUUXNqY2dqeWJVZmFTMWFZSFA1WmhWWFRnQTlTRFZuMDhxV2dPQmtzRmVwald4a2p2S1JVOVZEMnc0bVFjVXVpSHI5VWJjeEpGenQzVmUya0E?oc=5"
+          "nombre": "UnitedHealth Group",
+          "isin": "US91324P1021"
         }
       ],
-      "tuyo": false
-    },
-    {
-      "titulo": "El gobernador del banco central de Israel dimitirá casi dos años antes",
-      "texto": "Según Reuters, el máximo responsable del Banco de Israel dejará el cargo casi dos años antes de que termine su mandato. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Los cambios inesperados al frente de un banco central pueden generar dudas sobre su política de tipos de interés y sobre la moneda del país.",
-      "empresas": [],
       "fuentes": [
         {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5"
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html"
+        },
+        {
+          "nombre": "MT Newswires vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html"
         }
       ],
       "tuyo": false
     },
     {
-      "titulo": "Coinbase sufre un robo por un fallo informático",
-      "texto": "Reuters informa de que Coinbase, la mayor plataforma de criptomonedas de EE. UU., dice que unos hackers aprovecharon un fallo (bug) para robar dinero de la propia empresa. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) El titular no da la cantidad robada.",
+      "titulo": "Strategy deja de comprar bitcoin tras ocho semanas",
+      "texto": "Strategy, la empresa conocida por acumular bitcoin, ha cortado una racha de ocho semanas de compras: ha usado el dinero de vender acciones para recomprar 243 millones de dólares de sus acciones preferentes (un tipo de acción con derechos especiales, como dividendo fijo) y reforzar su caja. Sus pérdidas no realizadas (sobre el papel, mientras no venda) en criptomonedas rondan los 23.000 millones de dólares, según el resumen. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
       "empresas": [
         {
-          "nombre": "Coinbase"
+          "nombre": "Strategy",
+          "isin": "US5949724083"
         }
       ],
       "fuentes": [
         {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Chile alarga el cierre de una mina de cobre de Anglo American",
-      "texto": "Un tribunal chileno ha ordenado prolongar el cierre de una mina de cobre de Anglo American, según Reuters. (No se pudo abrir el artículo completo: esto se basa solo en el titular.) Chile es el mayor productor de cobre del mundo, y menos oferta de este metal, clave para redes eléctricas y coches eléctricos, puede presionar al alza su precio.",
-      "empresas": [
-        {
-          "nombre": "Anglo American"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Reuters (vía Google News)",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5"
+          "nombre": "Investing.com vía Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html"
         }
       ],
       "tuyo": false
     }
   ],
-  "proximos": "No hay resultados importantes previstos entre el 28 de diciembre y el 4 de enero; los primeros llegan a partir del 5 de enero (Constellation Brands, RPM), con fechas aún no confirmadas porque las fuentes discrepan. De tu base, lo próximo es el ex-dividendo de TotalEnergies el 31 de diciembre, y los primeros resultados, Microsoft y Tesla, se esperan el 26 de enero."
+  "proximos": "Semana festiva casi sin resultados: el calendario solo recoge a Constellation Brands y RPM International el 5 de enero, con fechas estimadas que las fuentes no confirman del todo. En tu base no hay resultados en los próximos 7 días, pero sí dos fechas ex-dividendo: TotalEnergies el 31 de diciembre y Redeia el 5 de enero (0,2040 € brutos por acción)."
 }
