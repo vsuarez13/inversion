@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T02:07:59+01:00",
+ "actualizado": "2026-12-29T08:26:55+01:00",
  "tesis": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -5408,6 +5408,326 @@
     "Primeros trimestres de 2027: si el margen EBITDA vuelve a acercarse al 13,5 % de 2025 que sirve de punto de partida del plan.",
     "Integración de Impulseo en Francia y posibles nuevas compras (precio pagado y deuda).",
     "Dividendo con cargo a 2026, tras los 0,53 € por acción de 2025."
+   ]
+  },
+  "FR0005691656": {
+   "nombre": "Trigano",
+   "fecha": "2026-12-29",
+   "resumen": "Trigano es el mayor fabricante europeo de autocaravanas y caravanas: gana más dinero, tiene más caja que deuda y cotiza a múltiplos muy bajos. El debate es si ese precio barato es una oportunidad o el descuento lógico de un negocio cíclico justo cuando el mercado europeo de autocaravanas empieza a enfriarse.",
+   "alcista": [
+    {
+     "titulo": "Más rentable aunque las ventas crezcan poco",
+     "texto": "En el ejercicio cerrado el 31/08/2026 vendió 3.800 M€ (+3,8 %), pero el resultado operativo corriente subió un 8,4 % hasta 364,2 M€ y el margen operativo (beneficio de la actividad por cada euro vendido) pasó del 9,2 % al 9,6 %. El beneficio neto creció un 19,3 % hasta 285,7 M€ y el beneficio por acción (BPA) pasó de 12,41 € a 14,90 €. El negocio principal, autocaravanas y caravanas, mejoró su resultado un 11,5 % (351,5 M€).",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (resultados anuales, 24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      },
+      {
+       "nombre": "ABC Bourse / Agefi-Dow Jones (24/11/2026)",
+       "url": "https://www.abcbourse.com/marches/trigano-ameliore-sa-rentabilite-mais-les-clients-font-preuve-d-un-certain-atten_706615"
+      }
+     ]
+    },
+    {
+     "titulo": "Balance muy sólido: más caja que deuda",
+     "texto": "A 31/08/2026 tenía una tesorería neta (caja menos deuda, sin contar alquileres) de 520 M€, 159,7 M€ más que un año antes, equivalente a más de una quinta parte de su capitalización (2.480 M€). Yahoo calcula una deuda/EBITDA de solo 0,32 veces y un ratio de liquidez (activo corriente entre pasivo corriente) de 2,49. Ese colchón le permite aguantar un bache de demanda, comprar competidores o recomprar acciones sin pedir prestado.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TRI.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Valoración muy por debajo del sector",
+     "texto": "Cotiza a un PER (precio entre beneficio por acción) de 8,9 veces el beneficio de los últimos 12 meses y 8,4 veces el esperado, y a un EV/EBITDA (valor de la empresa, incluida deuda o caja, entre el beneficio antes de intereses, impuestos y amortizaciones) de 4,5 veces. La media europea de Damodaran para autos y vehículos es de 11,6 veces EV/EBITDA y 12,2 veces PER, y la de ocio (Recreation) 13,5 veces EV/EBITDA. Paga poco más que su valor contable (precio/valor contable 1,12).",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TRI.PA/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Retribución al accionista creciente",
+     "texto": "Propone un dividendo de 4,50 € por acción frente a 3,60 € el año anterior (+25 %), una rentabilidad por dividendo cercana al 3,4 % con solo un 26,5 % del beneficio repartido (payout), lo que deja margen. Además, en el ejercicio gastó 60,5 M€ en recomprar acciones y amortizará 534.229 acciones propias (2,8 % del capital) desde el 27/11/2026, lo que aumenta el beneficio por acción del resto.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TRI.PA/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Gana cuota y los analistas ven recorrido",
+     "texto": "Mientras el mercado europeo de autocaravanas caía un 2,5 % en los nueve meses hasta septiembre (datos de la patronal CIVD), Trigano aumentó casi un 7 % las entregas de autocaravanas y un 15 % las de caravanas a concesionarios, señal de que gana cuota. La cartera de pedidos le da buena visibilidad para el primer semestre y producción estable. Los 8 analistas que recoge Yahoo la recomiendan comprar, con precio objetivo medio de 171,5 € (rango 150–200 €) frente a 131,2 €.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      },
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TRI.PA/analysis"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "El mercado europeo se enfría",
+     "texto": "Según la propia empresa, el mercado europeo de autocaravanas bajó un 2,5 % en nueve meses y un 1,0 % en los últimos 12, y viene cayendo desde abril de 2026; en Francia, su mercado clave, el descenso es del 6 %. Las ventas en los salones de otoño reflejan «un cierto attentisme» (espera) de los clientes. La visibilidad solo alcanza al primer semestre: después todo depende de la demanda final.",
+     "fuentes": [
+      {
+       "nombre": "ABC Bourse / Agefi-Dow Jones (24/11/2026)",
+       "url": "https://www.abcbourse.com/marches/trigano-ameliore-sa-rentabilite-mais-les-clients-font-preuve-d-un-certain-atten_706615"
+      },
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Resultados por debajo de lo esperado y negocio secundario débil",
+     "texto": "El resultado operativo de 364,2 M€ quedó por debajo de los 371,5 M€ que esperaba el consenso (según Bernstein) y el margen fue 9,6 % frente al 9,8 % previsto; la acción cayó a 124,80 € el 25/11/2026. La división de otros productos de ocio (mobile homes, remolques, equipamiento) redujo su resultado un 38,6 % hasta 12,7 M€ (margen del 2,7 %): las ventas de mobile homes bajaron un 6,1 % sin adquisiciones, en un mercado «en bas de cycle» y con presión en precios.",
+     "fuentes": [
+      {
+       "nombre": "ABC Bourse (25/11/2026)",
+       "url": "https://www.abcbourse.com/marches/trigano-plonge-apres-avoir-a-manque-le-consensus-en-2025-2026_706671"
+      },
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Producir más de lo que crece el mercado",
+     "texto": "La producción de autocaravanas subió un 12,6 % y las entregas a concesionarios casi un 7 %, mientras las matriculaciones en Europa bajaban. Eso mejoró los márgenes al repartir los costes fijos, pero si la demanda final no acompaña, los concesionarios pueden acumular existencias y recortar pedidos, lo que suele traer descuentos y menos margen. Su propia red de concesionarios ya vendió un 5 % menos, lastrada por Francia.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Menos caja generada que el año anterior",
+     "texto": "El flujo de caja operativo cayó de 563,9 M€ a 369,4 M€. El año anterior se benefició de 314,9 M€ liberados al reducir existencias y circulante (el dinero inmovilizado en el día a día), algo que este año casi no se repitió (2,1 M€). La caja sigue siendo holgada, pero el ritmo de 2024/25 no era repetible.",
+     "fuentes": [
+      {
+       "nombre": "Idéal Investisseur (24/11/2026)",
+       "url": "https://www.ideal-investisseur.fr/actions-b/trigano-benefice-net-en-hausse-de-193-a-2857-m-porte-par-les-camping-cars/30107.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Barato por ser cíclico, y con poca liquidez bursátil",
+     "texto": "Una autocaravana es una compra grande y aplazable, sensible a tipos de interés, confianza del consumidor y precio de la energía (riesgo que citaba TP ICAP Midcap en marzo de 2026); Test-Achats advertía en octubre de que las tensiones económicas pueden frenar las compras de los hogares. Un PER bajo en un cíclico puede reflejar que el mercado espera beneficios menores. La acción cae un 23,9 % en 52 semanas, y con directivos y personas vinculadas controlando un 59,5 % del capital según Yahoo, se negocian unas 19.000 acciones al día.",
+     "fuentes": [
+      {
+       "nombre": "Bourse Direct / Zonebourse (26/03/2026)",
+       "url": "https://www.boursedirect.fr/fr/actualites/categorie/analyse-des-valeurs-qui-font-l-actualite/trigano-delaisse-apres-ses-resultats-les-analystes-restent-confiants-zone-bourse-bbbb039f1af094faa8b20b95d6b2c000a4ceb192"
+      },
+      {
+       "nombre": "Test-Achats (06/10/2026)",
+       "url": "https://www.test-achats.be/invest/investir/actions/articles/2026/10/trigano-chiffre-affaires-changement-conseil"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/TRI.PA/key-statistics/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Ventas del primer trimestre 2026/27 (06/01/2027): si las autocaravanas mantienen la producción estable que anticipó la empresa.",
+    "Matriculaciones europeas de autocaravanas (CIVD) en primavera de 2027, sobre todo en Francia: si la caída del 2,5 % se frena o se acelera.",
+    "Resultados del primer semestre (previstos el 05/05/2027): margen operativo frente al 9,6 % y visibilidad para el segundo semestre.",
+    "Mobile homes: si el mercado sale del «bajo ciclo» y la división de ocio recupera margen desde el 2,7 %.",
+    "Uso de los 520 M€ de caja neta: adquisiciones, recompras o dividendo."
+   ]
+  },
+  "JE00BN574F90": {
+   "nombre": "Wizz Air",
+   "fecha": "2026-12-29",
+   "resumen": "Wizz Air es la aerolínea de bajo coste líder en Europa central y del este: llena sus aviones y crece a doble dígito, pero los motores averiados, el combustible y la renovación de flota han hundido sus beneficios mientras su deuda es muy alta. El debate es si 2027 marca el final de esos problemas y la vuelta a márgenes altos, o si el apalancamiento y la competencia en precios seguirán pesando.",
+   "alcista": [
+    {
+     "titulo": "La demanda responde: +26 % de pasajeros",
+     "texto": "En el semestre abril–septiembre de 2026 transportó 46,1 millones de pasajeros (+26,2 %) con una ocupación del 92,5 % de los asientos, y los ingresos subieron un 13,8 % hasta 3.801,8 M€. El segundo trimestre (verano) fue bueno: beneficio neto de 306,3 M€ (+7,4 %). En octubre el ingreso por asiento-kilómetro (RASK, cuánto ingresa por cada asiento y kilómetro volado) subía un 5 % y las reservas de noviembre–diciembre iban al nivel del año anterior con un 18 % más de capacidad.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "FlightGlobal (12/11/2026)",
+       "url": "https://www.flightglobal.com/strategy/2026/11/wizz-air-first-half-profit-plummets-as-it-aims-to-capitalise-on-romanian-airline-failures/"
+      }
+     ]
+    },
+    {
+     "titulo": "El problema de los motores tiene fecha de final",
+     "texto": "Los motores Pratt & Whitney GTF obligan a dejar aviones en tierra para revisiones. A 30/09/2026 había 22 aviones parados frente a 35 un año antes; la empresa espera 15–20 al cierre de marzo de 2027 y «ninguno a finales de 2027». Su director comercial dijo el 10/12/2026 que el GTF «fue probablemente más dañino que el COVID»: resolverlo liberaría capacidad y reduciría costes de disrupción, que ya bajaron de 86,5 a 51,8 M€ en el semestre.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "CAPA (14/12/2026)",
+       "url": "https://centreforaviation.com/news/wizz-air-cco-we-expect-gtf-engine-issue-to-be-resolved-by-the-end-of-2027-1383371"
+      }
+     ]
+    },
+    {
+     "titulo": "Flota joven y costes contenidos",
+     "texto": "Su coste por asiento-kilómetro sin combustible (CASK ex-fuel, la medida clave de eficiencia de una aerolínea) fue de 3,07 céntimos, un 0,3 % menos. Opera 276 aviones con una edad media de 4,6 años, 199 de ellos A321neo, los más eficientes de su categoría, y tiene 234 más pedidos. Retirar los A320ceo antiguos cuesta más de 100 M€ en este segundo semestre, pero deja una flota más barata de operar.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Air Journal (16/11/2026)",
+       "url": "https://www.air-journal.fr/en/2026-11-16-wizz-air-hit-by-fuel-costs-and-the-cost-of-renewing-its-fleet-5280903.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Combustible cubierto y caja holgada",
+     "texto": "Tiene asegurado el precio del 82 % del combustible del segundo semestre, con un techo de 860 $/t (la media del primer semestre fue de 1.090 $/t), y el 41 % del ejercicio 2027/28. Su caja total era de 2.394,7 M€ a 30/09/2026 (+12,6 % desde marzo), con un ratio de liquidez (caja frente a ingresos de los últimos 12 meses) del 37,6 %, por encima del 35,8 % de marzo.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Air Journal (16/11/2026)",
+       "url": "https://www.air-journal.fr/en/2026-11-16-wizz-air-hit-by-fuel-costs-and-the-cost-of-renewing-its-fleet-5280903.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Barata frente al sector y con huecos que ocupar",
+     "texto": "Cotiza a un EV/EBITDA (valor de empresa, incluida la deuda, entre beneficio antes de intereses, impuestos y amortizaciones) de 5,3 veces frente a 7,7 veces de media de las aerolíneas europeas según Damodaran, y a 0,27 veces sus ventas. Tiene el 27,8 % de los asientos de Europa central y del este, y la quiebra de las rumanas Dan Air y Animawings le abre espacio: abre base en Brasov y lanza vuelos domésticos en Rumanía.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/WIZZ.L/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      },
+      {
+       "nombre": "FlightGlobal (12/11/2026)",
+       "url": "https://www.flightglobal.com/strategy/2026/11/wizz-air-first-half-profit-plummets-as-it-aims-to-capitalise-on-romanian-airline-failures/"
+      }
+     ]
+    }
+   ],
+   "bajista": [
+    {
+     "titulo": "Los beneficios se han desplomado",
+     "texto": "En el ejercicio cerrado en marzo de 2026 ganó solo 1,3 M€ (−99,4 %) con un margen operativo del 2,5 %. En el primer semestre del actual, el resultado operativo cayó un 39,8 % hasta 264,5 M€ (margen del 7,0 % frente al 13,1 %) y el beneficio neto un 66,6 % hasta 108,1 M€. Por eso el PER de los últimos 12 meses que muestra Yahoo (663 veces) no sirve para valorarla, y su rentabilidad sobre fondos propios (ROE) es negativa (−24 %).",
+     "fuentes": [
+      {
+       "nombre": "DirectorsTalk (resultados anuales, 11/06/2026)",
+       "url": "https://www.directorstalkinterviews.com/wizz-air-reports-fy2026-revenue-growth-as-profit-declines/4121253460"
+      },
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/WIZZ.L/key-statistics/"
+      }
+     ]
+    },
+    {
+     "titulo": "Deuda muy alta para el tamaño de la empresa",
+     "texto": "La deuda neta (incluidos los alquileres de aviones) era de 5.157,3 M€ a 30/09/2026, frente a una capitalización de unos 1.160 M£; su apalancamiento (deuda neta/EBITDA) subió a 4,1 veces desde 3,7 un año antes. Con tan poco capital frente a la deuda (deuda/patrimonio de 7 veces según Yahoo, frente a 1,4 de media europea en Damodaran), pequeños cambios en el beneficio mueven mucho la acción: su beta (sensibilidad frente al mercado) es de 1,86. No paga dividendo.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Yahoo Finance · estadísticas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/WIZZ.L/key-statistics/"
+      },
+      {
+       "nombre": "Damodaran (NYU Stern), datos por industria Europa",
+       "url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Combustible y geopolítica",
+     "texto": "El coste de combustible subió un 33,7 % hasta 1.241,4 M€ en el semestre y la empresa lo llama su «principal viento en contra»; para 2027/28 solo tiene cubierto el 41 %, con un techo más alto (1.009 $/t). Su red está expuesta a Oriente Medio: el conflicto con Irán y los cierres de rutas hundieron el beneficio de 2025/26, y ha aplazado volver a Abu Dabi y Dubái. En junio no dio previsión anual por la «limitada visibilidad».",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Anadolu Agency (11/06/2026)",
+       "url": "https://www.aa.com.tr/en/economy/budget-airline-wizz-air-s-net-profit-plunges-994-amid-middle-east-disruptions/3964178"
+      }
+     ]
+    },
+    {
+     "titulo": "Crece bajando precios y con costes al alza",
+     "texto": "El ingreso medio por pasajero cayó un 9,9 % hasta 82,50 € y el RASK un 2,9 % en el semestre: llenar un 26 % más de asientos exige tarifas más bajas. Para el tercer trimestre espera una ocupación algo menor y prevé que el coste sin combustible por asiento-km de todo el ejercicio suba «un dígito medio» (una subida de un solo dígito, en la zona media) por costes de transición; el mantenimiento ya subió un 28,5 %, hasta 263,7 M€.",
+     "fuentes": [
+      {
+       "nombre": "Wizz Air, resultados semestrales (RNS, 12/11/2026)",
+       "url": "https://shareprices.com/rns/half-year-results-lyuii5pr89dsbky/"
+      },
+      {
+       "nombre": "Air Journal (16/11/2026)",
+       "url": "https://www.air-journal.fr/en/2026-11-16-wizz-air-hit-by-fuel-costs-and-the-cost-of-renewing-its-fleet-5280903.html"
+      }
+     ]
+    },
+    {
+     "titulo": "Los analistas, divididos y sin potencial medio",
+     "texto": "De los 22 analistas que recoge Yahoo, 9 recomiendan vender o vender fuerte, 8 mantener y solo 5 comprar; el precio objetivo medio (1.111,5 peniques) está ligeramente por debajo de la cotización (1.123 peniques), aunque el rango va de 700 a 1.504. Para el trimestre octubre–diciembre, el consenso recogido por Yahoo espera una pérdida de 0,24 € por acción.",
+     "fuentes": [
+      {
+       "nombre": "Yahoo Finance · análisis de analistas (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/WIZZ.L/analysis"
+      },
+      {
+       "nombre": "Yahoo Finance · calendario (29/12/2026)",
+       "url": "https://finance.yahoo.com/quote/WIZZ.L/"
+      }
+     ]
+    }
+   ],
+   "vigilar": [
+    "Resultados del tercer trimestre (28/01/2027): RASK (la empresa espera una ligera subida) y pérdida del trimestre frente a lo esperado.",
+    "Aviones en tierra por los motores GTF: 15–20 a 31/03/2027 y ninguno a finales de 2027, según la empresa.",
+    "Precio del queroseno frente a su techo de cobertura (860 $/t en este semestre, 1.009 $/t en 2027/28) y cuánto más cubre para 2027/28.",
+    "Apalancamiento: si la deuda neta/EBITDA baja desde 4,1 veces en las cuentas anuales de junio de 2027.",
+    "Situación en Oriente Medio y si reabre rutas como Abu Dabi o Dubái."
    ]
   }
  }
