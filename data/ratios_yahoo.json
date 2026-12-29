@@ -34,10 +34,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/IDR.MC/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": {
    "per": 24.92,
    "cap": 12460000000.0,
@@ -53,7 +53,7 @@
    "pct_directivos": 35.97,
    "pct_instituciones": 41.487,
    "moneda": "EUR",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  },
  "FR0004186856": {
@@ -91,15 +91,15 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VETO.PA/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": {
    "per": 16.71,
    "cap": 1050000000.0,
    "beneficio": 62830000.0,
-   "bpa": 5.44,
+   "bpa": 5.43,
    "moneda": "EUR"
   },
   "negociacion": {
@@ -110,7 +110,7 @@
    "pct_directivos": 67.01,
    "pct_instituciones": 9.555,
    "moneda": "EUR",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  },
  "GB0002074580": {
@@ -148,10 +148,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/GNS.L/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": {
    "per": 4.73,
    "cap": 1350000000.0,
@@ -167,7 +167,7 @@
    "pct_directivos": 0.775,
    "pct_instituciones": 65.719,
    "moneda": "GBp",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  },
  "FR0000124141": {
@@ -205,10 +205,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/VIE.PA/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": {
    "per": 21.12,
    "cap": 26400000000.0,
@@ -224,7 +224,7 @@
    "pct_directivos": 8.362,
    "pct_instituciones": 63.483,
    "moneda": "EUR",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  },
  "ES0173093024": {
@@ -262,10 +262,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/RED.MC/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": {
    "per": 17.98,
    "cap": 9150000000.0,
@@ -281,7 +281,7 @@
    "pct_directivos": 25.0,
    "pct_instituciones": 34.755,
    "moneda": "EUR",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  },
  "FR0000120271": {
@@ -319,10 +319,10 @@
   "fuente": {
    "nombre": "Yahoo Finance · estadísticas (ficha automática)",
    "url": "https://finance.yahoo.com/quote/TTE.PA/key-statistics/",
-   "fecha": "2026-12-28",
-   "hora": "2026-12-28T18:04+00:00"
+   "fecha": "2026-12-29",
+   "hora": "2026-12-29T00:02+00:00"
   },
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "control_per": null,
   "negociacion": {
    "vol_3m": 3665835.0,
@@ -332,7 +332,7 @@
    "pct_directivos": 8.854,
    "pct_instituciones": 57.548,
    "moneda": "EUR",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29"
   }
  }
 }

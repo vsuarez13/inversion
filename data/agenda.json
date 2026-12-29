@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T18:04+00:00",
+ "actualizado": "2026-12-29T00:02+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -518,15 +518,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount",
-     "resumen": "As Anthropic (ANT) trades near record highs and Nvidia (NVDA) stages a comeback, fresh warnings over OpenAI (OPAI.PVT)'s stalled revenue growth, Geoffrey Hinton's Chornobyl-scale disaster caution, and Microsoft (MSFT) CEO Satya Nadella's questions about AI's real-world value highlight growing risks behind the market's renewed AI euphoria.",
-     "fecha": "2026-12-28T17:18:22Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -1073,6 +1065,92 @@
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/PRM.MC/"
+   }
+  },
+  "FR0005691656": {
+   "nombre": "Trigano S.A.",
+   "yahoo": "TRI.PA",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-05-05T10:00+00:00",
+     "bpa_est": null,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": null,
+     "bpa_alto": null,
+     "bpa_bajo": null
+    },
+    {
+     "tipo": "ex_dividendo",
+     "fecha": "2026-09-29",
+     "dividendo": 4.5
+    }
+   ],
+   "historico": [],
+   "noticias": [],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/TRI.PA/"
+   }
+  },
+  "JE00BN574F90": {
+   "nombre": "Wizz Air Holdings Plc",
+   "yahoo": "WIZZ.L",
+   "moneda": "EUR",
+   "proximos": [
+    {
+     "fecha": "2027-01-28T10:00+00:00",
+     "bpa_est": -0.24,
+     "bpa_real": null,
+     "sorpresa": null,
+     "tipo": "resultados",
+     "hora_estimada": false,
+     "ingresos_est": 1472759710,
+     "bpa_alto": 4.07443,
+     "bpa_bajo": -2.50815
+    }
+   ],
+   "historico": [
+    {
+     "fecha": "2026-11-12T07:00+00:00",
+     "bpa_est": -1.29,
+     "bpa_real": 2.4,
+     "sorpresa": 286.91
+    },
+    {
+     "fecha": "2026-08-06T06:00+00:00",
+     "bpa_est": -0.06,
+     "bpa_real": -1.55,
+     "sorpresa": -2535.72
+    },
+    {
+     "fecha": "2026-06-11T06:00+00:00",
+     "bpa_est": -1.27,
+     "bpa_real": -1.44,
+     "sorpresa": -13.23
+    },
+    {
+     "fecha": "2026-01-29T07:00+00:00",
+     "bpa_est": -0.08,
+     "bpa_real": -1.1,
+     "sorpresa": -1204.28
+    }
+   ],
+   "noticias": [
+    {
+     "titulo": "Data breaches hit European budget airlines including Ryanair and Jet2",
+     "resumen": "LONDON, Dec 12 (Reuters) - The personal data of more than 575,000 passengers was stolen in cyberattacks reported on Friday by three budget airlines operating in Europe — ‌Ryanair, Jet2 and Wizz Air — with the breach focused on a third-party payment processor. Ireland-based Ryanair ‌said the data theft at London-headquartered payment processor APEXX involved passenger names, contact details and boo",
+     "fecha": "2026-12-12T15:50:55Z",
+     "medio": "Reuters",
+     "url": "https://finance.yahoo.com/news/data-breach-hits-european-airlines-013258562.html"
+    }
+   ],
+   "fuente": {
+    "nombre": "Yahoo Finance · calendario",
+    "url": "https://finance.yahoo.com/quote/WIZZ.L/"
    }
   }
  }
