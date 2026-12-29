@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T06:49+00:00",
+ "actualizado": "2026-12-29T13:46+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -8,14 +8,29 @@
    "simbolo": "TSLA",
    "base": true,
    "tam": 6,
-   "titulo": "U.S. judge closes $40 million fund from Musk, Tesla SEC settlement",
-   "resumen": "Investing.com -- A U.S. federal judge has ordered the closure of an investor compensation fund established following a securities fraud settlement involving Elon Musk and Tesla Inc., bringing an end to a case stemming from the billionaire’s 2018 proposal to take the electric vehicle maker private.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html",
-   "fecha": "2026-12-29T05:08+00:00",
+   "titulo": "US dramatically expands Tesla door handle investigation to include all 5 models",
+   "resumen": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles — more than 21 times the number initially under investigation,",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
+   "fecha": "2026-12-29T12:30+00:00",
    "tipo": "legal",
    "cambio": -1.95,
-   "puntos": 11.33
+   "puntos": 11.95
+  },
+  {
+   "empresa": "Wells Fargo & Company",
+   "isin": "US9497461015",
+   "simbolo": "WFC",
+   "base": false,
+   "tam": 6,
+   "titulo": "Recent weakness in these assets is a buying opportunity: Wells Fargo",
+   "resumen": "Investing.com -- Wells Fargo sees recent weakness in commodities as an opportunity for investors to buy, telling clients in a new note that unresolved geopolitical tensions could lead to more supply disruptions in 2027.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/recent-weakness-assets-buying-opportunity-121916147.html",
+   "fecha": "2026-12-29T12:19+00:00",
+   "tipo": "operacion",
+   "cambio": -0.29,
+   "puntos": 8.54
   },
   {
    "empresa": "Prysmian",
@@ -29,8 +44,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
    "fecha": "2026-12-28T09:12+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 8.6
+   "cambio": 0.09,
+   "puntos": 8.31
   },
   {
    "empresa": "UnitedHealth Group Incorporated",
@@ -45,7 +60,7 @@
    "fecha": "2026-12-28T20:28+00:00",
    "tipo": "operacion",
    "cambio": 1.39,
-   "puntos": 7.17
+   "puntos": 6.88
   },
   {
    "empresa": "IonQ Inc.",
@@ -60,7 +75,7 @@
    "fecha": "2026-12-28T23:02+00:00",
    "tipo": "operacion",
    "cambio": -4.67,
-   "puntos": 6.78
+   "puntos": 6.48
   },
   {
    "empresa": "JD.com, Inc. Class A",
@@ -74,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html",
    "fecha": "2026-12-28T19:35+00:00",
    "tipo": "operacion",
-   "cambio": 2.39,
-   "puntos": 6.63
+   "cambio": -1.17,
+   "puntos": 6.34
   },
   {
    "empresa": "Strategy Inc",
@@ -89,8 +104,8 @@
    "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html",
    "fecha": "2026-12-28T15:53+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 6.48
+   "cambio": -3.49,
+   "puntos": 6.19
   },
   {
    "empresa": "KLA Corporation",
@@ -105,37 +120,7 @@
    "fecha": "2026-12-28T19:12+00:00",
    "tipo": "resultados",
    "cambio": 2.28,
-   "puntos": 6.02
-  },
-  {
-   "empresa": "Netflix, Inc.",
-   "isin": "US64110L1061",
-   "simbolo": "NFLX",
-   "base": false,
-   "tam": 6,
-   "titulo": "Netflix fair value and upside: what the models show",
-   "resumen": "Investing.com -- Netflix Inc (NFLX) closed at $65.59 on Dec 24, 2026. Pre-market it was $65.65 as of Dec 28, 6:19 AM EST. The InvestingPro Fair Value is $88.89 (as of Dec 28, 6:23 AM EST), or +35.5% upside. Analyst targets imply +26.9% (as of Dec 24). The stock is down about 30% year to date and about 40% below its 52-week high of $108.95. The mark",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-fair-value-upside-models-115534423.html",
-   "fecha": "2026-12-28T11:55+00:00",
-   "tipo": "resultados",
-   "cambio": -1.51,
-   "puntos": 6.01
-  },
-  {
-   "empresa": "Apple Inc.",
-   "isin": "US0378331005",
-   "simbolo": "AAPL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
-   "resumen": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-companion-app-barred-012623439.html",
-   "fecha": "2026-12-29T01:26+00:00",
-   "tipo": "noticia",
-   "cambio": -0.55,
-   "puntos": 5.77
+   "puntos": 5.73
   },
   {
    "empresa": "Boston Scientific Corporation",
@@ -150,7 +135,7 @@
    "fecha": "2026-12-28T18:28+00:00",
    "tipo": "resultados",
    "cambio": -0.02,
-   "puntos": 4.78
+   "puntos": 4.49
   },
   {
    "empresa": "Moderna, Inc.",
@@ -165,7 +150,7 @@
    "fecha": "2026-12-28T14:27+00:00",
    "tipo": "movimiento",
    "cambio": -6.39,
-   "puntos": 3.82
+   "puntos": 3.53
   }
  ],
  "movimientos": [
@@ -178,22 +163,6 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
-   "base": true,
-   "cambio": 5.45,
-   "dia": "2026-12-24"
-  },
-  {
-   "empresa": "Lam Research Corporation",
-   "isin": "US5128073062",
-   "simbolo": "0JT5.L",
-   "base": false,
-   "cambio": 5.17,
-   "dia": "2026-12-29"
-  },
-  {
    "empresa": "AST SpaceMobile, Inc.",
    "isin": "US00217D1000",
    "simbolo": "ASTS",
@@ -202,12 +171,44 @@
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Nueva Expresión Textil, S.A.",
-   "isin": "ES0126962069",
-   "simbolo": "NXT.MC",
+   "empresa": "Amper, S.A.",
+   "isin": "ES0109260531",
+   "simbolo": "AMP.MC",
    "base": true,
-   "cambio": 3.71,
-   "dia": "2026-12-24"
+   "cambio": 4.62,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Shell plc",
+   "isin": "US7802593050",
+   "simbolo": "L3H.F",
+   "base": false,
+   "cambio": 3.28,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
+   "base": false,
+   "cambio": 2.94,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Tencent Holdings Limited",
+   "isin": "KYG875721634",
+   "simbolo": "0LEA.L",
+   "base": false,
+   "cambio": -2.71,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Clínica Baviera, S.A.",
+   "isin": "ES0119037010",
+   "simbolo": "CBAV.MC",
+   "base": true,
+   "cambio": 2.59,
+   "dia": "2026-12-29"
   },
   {
    "empresa": "Intel Corporation",
@@ -218,14 +219,6 @@
    "dia": "2026-12-28"
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
-   "base": false,
-   "cambio": 2.38,
-   "dia": "2026-12-29"
-  },
-  {
    "empresa": "Applied Materials, Inc.",
    "isin": "US0382221051",
    "simbolo": "AMAT",
@@ -234,20 +227,12 @@
    "dia": "2026-12-28"
   },
   {
-   "empresa": "Tencent Holdings Limited",
-   "isin": "KYG875721634",
-   "simbolo": "0LEA.L",
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
    "base": false,
-   "cambio": -2.1,
-   "dia": "2026-12-28"
-  },
-  {
-   "empresa": "ASML Holding N.V.",
-   "isin": "NL0010273215",
-   "simbolo": "ASML.AS",
-   "base": false,
-   "cambio": 2.06,
-   "dia": "2026-12-28"
+   "cambio": 2.03,
+   "dia": "2026-12-29"
   },
   {
    "empresa": "Tesla, Inc.",
@@ -268,18 +253,32 @@
  ],
  "generales": [
   {
-   "titulo": "Oil prices rise as Hormuz tanker attacks revive supply concern",
-   "resumen": "Oil prices rise as Hormuz tanker attacks revive supply concern  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "fecha": "2026-12-29T05:32+00:00"
-  },
-  {
-   "titulo": "Dollar stands strong, yen stays weak after US strikes on Cuba",
-   "resumen": "Dollar stands strong, yen stays weak after US strikes on Cuba  Reuters",
+   "titulo": "Dollar pauses after rally as investors take Cuba strike in stride",
+   "resumen": "Dollar pauses after rally as investors take Cuba strike in stride  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "fecha": "2026-12-29T05:04+00:00"
+   "fecha": "2026-12-29T12:33+00:00"
+  },
+  {
+   "titulo": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+   "resumen": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "fecha": "2026-12-29T11:55+00:00"
+  },
+  {
+   "titulo": "COMMENTARY: Which key trends will define energy markets in 2027?",
+   "resumen": "COMMENTARY: Which key trends will define energy markets in 2027?  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
+   "fecha": "2026-12-29T11:02+00:00"
+  },
+  {
+   "titulo": "Indonesian mining shares drop after new 60% government levy ruling",
+   "resumen": "Indonesian mining shares drop after new 60% government levy ruling  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
+   "fecha": "2026-12-29T10:02+00:00"
   },
   {
    "titulo": "Indian shares see muted start as Hormuz attacks lift oil prices",
@@ -289,11 +288,25 @@
    "fecha": "2026-12-29T03:49+00:00"
   },
   {
+   "titulo": "European Union urges de-escalation on Cuba",
+   "resumen": "European Union urges de-escalation on Cuba  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQk9EMkRORnB6aXdzeVNnTWFVbk1sOFVFRFdNYkFsWDFNOS1LN2ZkNno3MnEyeWtDSnJGTVJ2UjI4UWdrVmxUTW1nQkt3STg5MDZtdGRfZEFKV3I5QVQ5SFp3c2dGd2lWQjhkVVIwS0FBb1dIZDFER0NSZUd5R2tqTG9rZlhWZGhG?oc=5",
+   "fecha": "2026-12-29T00:11+00:00"
+  },
+  {
    "titulo": "US stock bull market under pressure as 2027 kicks off",
    "resumen": "US stock bull market under pressure as 2027 kicks off  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
    "fecha": "2026-12-28T22:43+00:00"
+  },
+  {
+   "titulo": "World stocks under pressure, dollar gains after US strike on Cuba",
+   "resumen": "World stocks under pressure, dollar gains after US strike on Cuba  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+   "fecha": "2026-12-28T21:58+00:00"
   },
   {
    "titulo": "Oil prices settle lower, shaking off US strike on Cuba",
@@ -308,34 +321,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
    "fecha": "2026-12-28T18:35+00:00"
-  },
-  {
-   "titulo": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-   "resumen": "Nvidia could be the surprise 'contrarian' pick of 2027",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
-   "fecha": "2026-12-28T16:59+00:00"
-  },
-  {
-   "titulo": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-   "fecha": "2026-12-28T16:54+00:00"
-  },
-  {
-   "titulo": "We’re starting positions in what Jim Cramer calls two generational stocks",
-   "resumen": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-   "fecha": "2026-12-28T16:39+00:00"
-  },
-  {
-   "titulo": "Our top 10 things to watch in the stock market Monday",
-   "resumen": "Stock futures are pointing to a lower open after the U.S. launched an airstrike against Cuba.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
-   "fecha": "2026-12-28T14:33+00:00"
   }
  ],
  "fuentes": {
