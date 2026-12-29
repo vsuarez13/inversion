@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T13:46+00:00",
+ "actualizado": "2026-12-29T22:17+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -14,8 +14,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
    "fecha": "2026-12-29T12:30+00:00",
    "tipo": "legal",
-   "cambio": -1.95,
-   "puntos": 11.95
+   "cambio": -0.41,
+   "puntos": 11.59
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -29,8 +29,8 @@
    "url": "https://finance.yahoo.com/markets/commodities/articles/recent-weakness-assets-buying-opportunity-121916147.html",
    "fecha": "2026-12-29T12:19+00:00",
    "tipo": "operacion",
-   "cambio": -0.29,
-   "puntos": 8.54
+   "cambio": -0.35,
+   "puntos": 8.18
   },
   {
    "empresa": "Prysmian",
@@ -44,38 +44,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
    "fecha": "2026-12-28T09:12+00:00",
    "tipo": "operacion",
-   "cambio": 0.09,
-   "puntos": 8.31
-  },
-  {
-   "empresa": "UnitedHealth Group Incorporated",
-   "isin": "US91324P1021",
-   "simbolo": "UNH",
-   "base": false,
-   "tam": 6,
-   "titulo": "Surgery Partners Says UnitedHealth Proposal Could Lead to Superior Offer to HealthSpan Deal",
-   "resumen": "Surgery Partners (SGRY) said Monday that UnitedHealth Group's (UNH) unsolicited takeover bid for the",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html",
-   "fecha": "2026-12-28T20:28+00:00",
-   "tipo": "operacion",
-   "cambio": 1.39,
-   "puntos": 6.88
-  },
-  {
-   "empresa": "IonQ Inc.",
-   "isin": "US46222L1089",
-   "simbolo": "IONQ",
-   "base": false,
-   "tam": 5,
-   "titulo": "Axiom Solutions to join S&P 500 as IonQ enters MidCap 400 in index reshuffle",
-   "resumen": "Investing.com -- S&P Dow Jones Indices announced a sweeping reshuffle across its flagship equity benchmarks on Monday, highlighted by the addition of Axiom Solutions International Inc to the S&P 500. The incoming spin-off from existing constituent Flex Ltd (NASDAQ:FLEX)), expected to close on January 4, 2027, will replace Aptiv PLC (NYSE:APTV) prio",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html",
-   "fecha": "2026-12-28T23:02+00:00",
-   "tipo": "operacion",
-   "cambio": -4.67,
-   "puntos": 6.48
+   "cambio": 0.19,
+   "puntos": 7.95
   },
   {
    "empresa": "JD.com, Inc. Class A",
@@ -90,22 +60,7 @@
    "fecha": "2026-12-28T19:35+00:00",
    "tipo": "operacion",
    "cambio": -1.17,
-   "puntos": 6.34
-  },
-  {
-   "empresa": "Strategy Inc",
-   "isin": "US5949724083",
-   "simbolo": "MSTR",
-   "base": false,
-   "tam": 5,
-   "titulo": "Strategy pauses Bitcoin buying, repurchases $243M of preferred shares",
-   "resumen": "Investing.com -- Strategy Inc. ended an eight-week streak of Bitcoin purchases on Monday, instead using proceeds from common share sales to buy back $243 million of its preferred shares and add to its cash reserves, as unrealized losses on its cryptocurrency holdings grew to around $23 billion.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html",
-   "fecha": "2026-12-28T15:53+00:00",
-   "tipo": "operacion",
-   "cambio": -3.49,
-   "puntos": 6.19
+   "puntos": 5.99
   },
   {
    "empresa": "KLA Corporation",
@@ -119,8 +74,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/kla-corp-stock-analysis-fairly-191229860.html",
    "fecha": "2026-12-28T19:12+00:00",
    "tipo": "resultados",
-   "cambio": 2.28,
-   "puntos": 5.73
+   "cambio": -1.64,
+   "puntos": 5.37
+  },
+  {
+   "empresa": "Moderna, Inc.",
+   "isin": "US60770K1079",
+   "simbolo": "MRNA",
+   "base": false,
+   "tam": 5,
+   "titulo": "Moderna stock jumps 7% after court ruling spares $1.3B patent payout",
+   "resumen": "Investing.com -- Moderna Inc (NASDAQ:MRNA) shares rose 7% in Tuesday trading after a federal appeals court ruled that the company is immune from patent infringement claims tied to its government-contracted COVID-19 vaccine doses, sparing the drugmaker a $1.3 billion settlement payment. The decision from the U.S. Court of Appeals for the Federal Cir",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-jumps-7-court-172725964.html",
+   "fecha": "2026-12-29T17:27+00:00",
+   "tipo": "movimiento",
+   "cambio": 6.89,
+   "puntos": 5.3
+  },
+  {
+   "empresa": "IonQ Inc.",
+   "isin": "US46222L1089",
+   "simbolo": "IONQ",
+   "base": false,
+   "tam": 5,
+   "titulo": "IonQ to join S&P MidCap 400, lifting quantum stocks",
+   "resumen": "Your S&P MidCap 400 fund is about to own a piece of quantum computing.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/ionq-to-join-sp-midcap-400-lifting-quantum-stocks-155636082.html",
+   "fecha": "2026-12-29T15:56+00:00",
+   "tipo": "movimiento",
+   "cambio": 8.39,
+   "puntos": 4.23
   },
   {
    "empresa": "Boston Scientific Corporation",
@@ -134,23 +119,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
    "fecha": "2026-12-28T18:28+00:00",
    "tipo": "resultados",
-   "cambio": -0.02,
-   "puntos": 4.49
-  },
-  {
-   "empresa": "Moderna, Inc.",
-   "isin": "US60770K1079",
-   "simbolo": "MRNA",
-   "base": false,
-   "tam": 5,
-   "titulo": "How Moderna stock soared 750% to become the S&P 500's top performer",
-   "resumen": "The S&P 500's best performer so far in 2026 isn't an AI play; it's a long-neglected biotech stock that has roared on the back of progress in cancer vaccines.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/how-moderna-stock-soared-750-to-become-the-sp-500s-top-performer-142715824.html",
-   "fecha": "2026-12-28T14:27+00:00",
-   "tipo": "movimiento",
-   "cambio": -6.39,
-   "puntos": 3.53
+   "cambio": -2.19,
+   "puntos": 4.14
   }
  ],
  "movimientos": [
@@ -163,19 +133,35 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "AST SpaceMobile, Inc.",
-   "isin": "US00217D1000",
-   "simbolo": "ASTS",
-   "base": true,
-   "cambio": -4.78,
-   "dia": "2026-12-28"
-  },
-  {
    "empresa": "Amper, S.A.",
    "isin": "ES0109260531",
    "simbolo": "AMP.MC",
    "base": true,
-   "cambio": 4.62,
+   "cambio": 4.97,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Micron Technology, Inc.",
+   "isin": "US5951121038",
+   "simbolo": "MU",
+   "base": false,
+   "cambio": -4.54,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Victorias Secret & Co.",
+   "isin": "US9264001028",
+   "simbolo": "VSXY",
+   "base": true,
+   "cambio": 3.76,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Tencent Holdings Limited",
+   "isin": "KYG875721634",
+   "simbolo": "0LEA.L",
+   "base": false,
+   "cambio": -3.5,
    "dia": "2026-12-29"
   },
   {
@@ -187,22 +173,6 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "Lam Research Corporation",
-   "isin": "US5128073062",
-   "simbolo": "0JT5.L",
-   "base": false,
-   "cambio": 2.94,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Tencent Holdings Limited",
-   "isin": "KYG875721634",
-   "simbolo": "0LEA.L",
-   "base": false,
-   "cambio": -2.71,
-   "dia": "2026-12-29"
-  },
-  {
    "empresa": "Clínica Baviera, S.A.",
    "isin": "ES0119037010",
    "simbolo": "CBAV.MC",
@@ -211,20 +181,28 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "Intel Corporation",
-   "isin": "US4581401001",
-   "simbolo": "INTC",
+   "empresa": "Netflix, Inc.",
+   "isin": "US64110L1061",
+   "simbolo": "NFLX",
    "base": false,
-   "cambio": 2.4,
-   "dia": "2026-12-28"
+   "cambio": -2.43,
+   "dia": "2026-12-29"
   },
   {
-   "empresa": "Applied Materials, Inc.",
-   "isin": "US0382221051",
-   "simbolo": "AMAT",
+   "empresa": "Cisco Systems, Inc.",
+   "isin": "US17275R1023",
+   "simbolo": "CSCO",
    "base": false,
-   "cambio": 2.17,
-   "dia": "2026-12-28"
+   "cambio": 2.08,
+   "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
+   "base": false,
+   "cambio": -2.08,
+   "dia": "2026-12-29"
   },
   {
    "empresa": "SK hynix Inc.",
@@ -235,36 +213,70 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
+   "empresa": "Zoetis Inc.",
+   "isin": "US98978V1035",
+   "simbolo": "ZTS",
    "base": true,
-   "cambio": -1.95,
-   "dia": "2026-12-28"
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "cambio": -1.94,
-   "dia": "2026-12-28"
+   "cambio": -2.0,
+   "dia": "2026-12-29"
   }
  ],
  "generales": [
+  {
+   "titulo": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
+   "resumen": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
+   "fecha": "2026-12-29T20:01+00:00"
+  },
+  {
+   "titulo": "Oil prices dip despite Gulf tanker attacks",
+   "resumen": "Oil prices dip despite Gulf tanker attacks  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "fecha": "2026-12-29T19:54+00:00"
+  },
+  {
+   "titulo": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+   "resumen": "Experts flag four prediction market risks, from unclear settlement rules to thin trading and parlays. Here’s what to look for before you trade.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2026/12/29/prediction-market-contracts-to-avoid.html",
+   "fecha": "2026-12-29T16:56+00:00"
+  },
+  {
+   "titulo": "Amazon shares are doing something unusual",
+   "resumen": "Amazon options are rich compared to how the underlying stock has moved. Here's how to profit.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+   "fecha": "2026-12-29T16:55+00:00"
+  },
+  {
+   "titulo": "German police suspect deliberate blast after deadly building collapse",
+   "resumen": "German police suspect deliberate blast after deadly building collapse  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+   "fecha": "2026-12-29T16:24+00:00"
+  },
+  {
+   "titulo": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+   "resumen": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+   "fecha": "2026-12-29T14:12+00:00"
+  },
+  {
+   "titulo": "Our top 10 things to watch in the stock market Tuesday",
+   "resumen": "Stock futures are muted this morning as Wall Street heads into the final few trading days of the year.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "fecha": "2026-12-29T14:10+00:00"
+  },
   {
    "titulo": "Dollar pauses after rally as investors take Cuba strike in stride",
    "resumen": "Dollar pauses after rally as investors take Cuba strike in stride  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
    "fecha": "2026-12-29T12:33+00:00"
-  },
-  {
-   "titulo": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
-   "resumen": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "fecha": "2026-12-29T11:55+00:00"
   },
   {
    "titulo": "COMMENTARY: Which key trends will define energy markets in 2027?",
@@ -279,48 +291,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
    "fecha": "2026-12-29T10:02+00:00"
-  },
-  {
-   "titulo": "Indian shares see muted start as Hormuz attacks lift oil prices",
-   "resumen": "Indian shares see muted start as Hormuz attacks lift oil prices  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-   "fecha": "2026-12-29T03:49+00:00"
-  },
-  {
-   "titulo": "European Union urges de-escalation on Cuba",
-   "resumen": "European Union urges de-escalation on Cuba  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQk9EMkRORnB6aXdzeVNnTWFVbk1sOFVFRFdNYkFsWDFNOS1LN2ZkNno3MnEyeWtDSnJGTVJ2UjI4UWdrVmxUTW1nQkt3STg5MDZtdGRfZEFKV3I5QVQ5SFp3c2dGd2lWQjhkVVIwS0FBb1dIZDFER0NSZUd5R2tqTG9rZlhWZGhG?oc=5",
-   "fecha": "2026-12-29T00:11+00:00"
-  },
-  {
-   "titulo": "US stock bull market under pressure as 2027 kicks off",
-   "resumen": "US stock bull market under pressure as 2027 kicks off  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-   "fecha": "2026-12-28T22:43+00:00"
-  },
-  {
-   "titulo": "World stocks under pressure, dollar gains after US strike on Cuba",
-   "resumen": "World stocks under pressure, dollar gains after US strike on Cuba  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-   "fecha": "2026-12-28T21:58+00:00"
-  },
-  {
-   "titulo": "Oil prices settle lower, shaking off US strike on Cuba",
-   "resumen": "Oil prices settle lower, shaking off US strike on Cuba  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "fecha": "2026-12-28T20:40+00:00"
-  },
-  {
-   "titulo": "The housing market is still struggling, but prices keep rising. Here's why",
-   "resumen": "Home sales are falling, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-   "fecha": "2026-12-28T18:35+00:00"
   }
  ],
  "fuentes": {
