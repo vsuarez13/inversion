@@ -1,210 +1,209 @@
 {
-  "fecha": "2026-12-29T08:05:00+01:00",
-  "titular": "El petróleo repunta por los ataques en Ormuz y el dólar se refuerza tras el ataque de EE. UU. a Cuba, mientras los chips siguen al alza y Wall Street encara 2027 con dudas",
-  "claves": [
+ "fecha": "2026-12-30T08:05:21+01:00",
+ "titular": "La Fed publica hoy sus actas tras subir tipos, mientras Wall Street encadena dos caídas por la tecnología y los chips de memoria, y el petróleo resiste pese a los ataques en Ormuz",
+ "claves": [
+  {
+   "titulo": "Hoy se publican las actas de la Fed, que subió tipos en diciembre",
+   "texto": "A las 20:00 (hora de Madrid) la Reserva Federal de EE. UU. publica las actas (el acta detallada de lo que se habló) de su reunión del 9 de diciembre, en la que subió los tipos de interés 0,25 puntos, hasta el 4,00–4,25 %, por unanimidad. Sus previsiones apuntaban a más subidas en 2027, y el mercado buscará pistas de si habrá otra en enero. Unos tipos más altos encarecen el dinero y suelen pesar sobre bolsa y bonos; el bono de EE. UU. a 10 años ya ronda el 5 %.",
+   "empresas": [],
+   "fuentes": [
     {
-      "titulo": "El petróleo vuelve a subir por ataques a petroleros en Ormuz",
-      "texto": "Según Reuters, el precio del petróleo sube este martes porque los ataques a petroleros en el estrecho de Ormuz (el paso marítimo del golfo Pérsico por el que circula buena parte del crudo mundial) reavivan el miedo a que falte suministro. El lunes, en cambio, el crudo había cerrado a la baja pese al ataque de EE. UU. a Cuba. Un petróleo más caro suele favorecer a las petroleras y encarecer costes a aerolíneas, transporte e industria; Reuters no da cifras en el titular. (No se pudo abrir el artículo: esto se basa solo en el titular.)",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
-        }
-      ],
-      "tuyo": false
+     "nombre": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
     },
     {
-      "titulo": "TotalEnergies: se acerca el dividendo y el crudo sube",
-      "texto": "El 31 de diciembre es la fecha ex-dividendo del 2.º dividendo a cuenta de 2026 de TotalEnergies: quien compre la acción desde ese día ya no cobra ese pago, y la cotización suele bajar más o menos lo que vale el dividendo. Como petrolera, su negocio depende mucho del precio del crudo, que hoy sube por las tensiones en Ormuz. No hay noticias propias de la empresa en los datos de hoy.",
-      "empresas": [
-        {
-          "nombre": "TotalEnergies",
-          "isin": "FR0000120271"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "TotalEnergies · calendario financiero",
-          "url": "https://totalenergies.com/media/info/calendar"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "El ataque de EE. UU. a Cuba fortalece el dólar y debilita el yen",
-      "texto": "Reuters informa de que el dólar se mantiene fuerte y el yen débil tras los ataques de EE. UU. contra Cuba. Cuando hay tensión geopolítica, muchos inversores compran dólares como refugio. Para un inversor en euros importa porque cambia lo que valen en euros tus activos en otras monedas: por ejemplo, en su última sesión el Nikkei japonés cayó un 0,39 % en yenes pero un 0,89 % medido en euros, porque el yen se depreció. (No se pudo abrir el artículo: esto se basa solo en el titular.)",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Wall Street flojea y Europa sube en el último día registrado",
-      "texto": "En la última sesión, el S&P 500 bajó un 0,16 % y el Nasdaq 100 un 0,28 %, mientras el Euro Stoxx 50 subió un 0,53 %, el DAX un 0,57 % y el IBEX 35 un 0,03 %. En Asia, el Hang Seng de Hong Kong cayó un 1,38 % y el Nikkei un 0,39 % (en moneda local). Reuters titula que el mercado alcista de EE. UU. (una larga etapa de subidas) llega a 2027 «bajo presión»; el titular no da más detalles.",
-      "empresas": [],
-      "fuentes": [
-        {
-          "nombre": "Datos de índices de la web",
-          "url": "https://vsuarez13.github.io/inversion/"
-        },
-        {
-          "nombre": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Los fabricantes de chips siguen subiendo; NVIDIA, en el foco político",
-      "texto": "Las acciones de semiconductores (chips) subieron con fuerza: Lam Research (+5,17 %), MediaTek (+5,76 %), SK hynix (+2,38 %), Applied Materials (+2,17 %) y ASML (+2,06 %). A la vez, Yahoo Finance señala que posibles candidatos republicanos para 2028 critican a NVIDIA por vender chips a China, lo que recuerda el riesgo político del sector. Tienes en tu base NVIDIA, AMD y Sandisk, muy expuestas a este ciclo de chips; los titulares no dan cifras sobre ellas.",
-      "empresas": [
-        {
-          "nombre": "NVIDIA",
-          "isin": "US67066G1040"
-        },
-        {
-          "nombre": "Lam Research",
-          "isin": "US5128073062"
-        },
-        {
-          "nombre": "MediaTek",
-          "isin": "TW0002454006"
-        },
-        {
-          "nombre": "SK hynix",
-          "isin": "KR7000660001"
-        },
-        {
-          "nombre": "Applied Materials",
-          "isin": "US0382221051"
-        },
-        {
-          "nombre": "ASML",
-          "isin": "NL0010273215"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html"
-        },
-        {
-          "nombre": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Tesla: un juez cierra el fondo de 40 millones del caso con la SEC",
-      "texto": "Un juez federal de EE. UU. ha ordenado cerrar el fondo de compensación a inversores (40 millones de dólares) creado tras el acuerdo con la SEC (el regulador bursátil) por el intento de Elon Musk en 2018 de sacar Tesla de bolsa. Es el cierre de un caso antiguo, sin impacto aparente en el negocio. La acción, que está en tu base, cayó un 1,95 % el lunes; la noticia no dice que la caída se deba a esto. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
-      "empresas": [
-        {
-          "nombre": "Tesla",
-          "isin": "US88160R1014"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/u-judge-closes-40-million-050806149.html"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Movimientos en tu base sin noticia identificada",
-      "texto": "AST SpaceMobile cayó un 4,78 % el lunes. En la última sesión española registrada (24 de diciembre), Amper subió un 5,45 % y Nueva Expresión Textil (NXT) un 3,71 %. En los datos de hoy no aparece ninguna noticia que explique estos movimientos; en valores pequeños y en días de poco volumen (pocas operaciones) son habituales oscilaciones así.",
-      "empresas": [
-        {
-          "nombre": "AST SpaceMobile",
-          "isin": "US00217D1000"
-        },
-        {
-          "nombre": "Amper",
-          "isin": "ES0109260531"
-        },
-        {
-          "nombre": "Nueva Expresión Textil",
-          "isin": "ES0126962069"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Datos de cotizaciones de la web",
-          "url": "https://vsuarez13.github.io/inversion/"
-        }
-      ],
-      "tuyo": true
-    },
-    {
-      "titulo": "Cambios en el S&P 500: entra Axiom Solutions y sale Aptiv",
-      "texto": "S&P Dow Jones Indices anunció una gran reorganización de sus índices: Axiom Solutions, una escisión (spin-off, empresa que se separa de otra) de Flex que se espera completar el 4 de enero de 2027, entrará en el S&P 500 en lugar de Aptiv, e IonQ pasa al índice de medianas empresas S&P MidCap 400. Importa porque los fondos indexados al S&P 500 tienen que comprar las acciones que entran y vender las que salen. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
-      "empresas": [
-        {
-          "nombre": "IonQ",
-          "isin": "US46222L1089"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/axiom-solutions-join-p-500-230232144.html"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Operaciones corporativas: Prysmian compra y UnitedHealth puja",
-      "texto": "La italiana Prysmian (cables) comprará el negocio de fibra óptica de TKH Group por 225 millones de euros en efectivo para reforzar su división digital. En EE. UU., Surgery Partners dice que la oferta no solicitada de UnitedHealth podría convertirse en una propuesta mejor que el acuerdo que ya tenía con HealthSpan. Son señales de que la actividad de fusiones y adquisiciones sigue viva a final de año. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
-      "empresas": [
-        {
-          "nombre": "Prysmian",
-          "isin": "IT0004176001"
-        },
-        {
-          "nombre": "UnitedHealth Group",
-          "isin": "US91324P1021"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html"
-        },
-        {
-          "nombre": "MT Newswires vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/healthcare/articles/surgery-partners-says-unitedhealth-proposal-202857522.html"
-        }
-      ],
-      "tuyo": false
-    },
-    {
-      "titulo": "Strategy deja de comprar bitcoin tras ocho semanas",
-      "texto": "Strategy, la empresa conocida por acumular bitcoin, ha cortado una racha de ocho semanas de compras: ha usado el dinero de vender acciones para recomprar 243 millones de dólares de sus acciones preferentes (un tipo de acción con derechos especiales, como dividendo fijo) y reforzar su caja. Sus pérdidas no realizadas (sobre el papel, mientras no venda) en criptomonedas rondan los 23.000 millones de dólares, según el resumen. (No se pudo abrir el artículo completo: esto se basa solo en el titular y su resumen.)",
-      "empresas": [
-        {
-          "nombre": "Strategy",
-          "isin": "US5949724083"
-        }
-      ],
-      "fuentes": [
-        {
-          "nombre": "Investing.com vía Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-pauses-bitcoin-buying-repurchases-155328397.html"
-        }
-      ],
-      "tuyo": false
+     "nombre": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-29-2026"
     }
-  ],
-  "proximos": "Semana festiva casi sin resultados: el calendario solo recoge a Constellation Brands y RPM International el 5 de enero, con fechas estimadas que las fuentes no confirman del todo. En tu base no hay resultados en los próximos 7 días, pero sí dos fechas ex-dividendo: TotalEnergies el 31 de diciembre y Redeia el 5 de enero (0,2040 € brutos por acción)."
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Wall Street cae por segundo día, arrastrada por la tecnología",
+   "texto": "El martes el S&P 500 bajó un 0,34 %, el Nasdaq un 0,61 % y el Dow Jones quedó casi plano, según StockTitan con datos de CNBC. Además, la media de 50 sesiones del S&P 500 cruzó por debajo de la de 200 sesiones, la llamada «cruz de la muerte», una señal técnica que muchos leen como pérdida de impulso (no predice por sí sola caídas). Para una cartera indexada global, EE. UU. es el mayor peso, así que estos movimientos se notan.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Más ataques en Ormuz y tensión con Cuba, pero el petróleo apenas se mueve",
+   "texto": "El lunes dos petroleros fueron atacados al cruzar el estrecho de Ormuz, el paso del golfo Pérsico por el que circula buena parte del crudo mundial; India informó de un marinero muerto. Aun así, el martes por la mañana el Brent rondaba los 88 $ y el WTI unos 80 $, casi sin cambios. A la vez, el ataque de EE. UU. a una instalación militar en La Habana afectó a aerolíneas y cruceros, que recortaron pérdidas al cierre.",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-29-2026"
+    },
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Las memorias se hunden: Micron cae un 4,5 % y Samsung va a su peor trimestre desde 2000",
+   "texto": "Micron perdió un 4,54 % el martes por el temor a la competencia de la china CXMT, después de que el Pentágono la retirara de su lista de empresas con supuestos vínculos militares chinos. Según Bloomberg (solo titular y resumen; no se pudo abrir el artículo), Samsung va camino de su peor trimestre en bolsa desde 2000 por las dudas sobre los beneficios de los chips de memoria ligados a la IA. Es un sector cercano al de Sandisk, de tu base, aunque no hay datos de su cotización en estas fuentes.",
+   "empresas": [
+    {
+     "nombre": "Micron Technology",
+     "isin": "US5951121038"
+    },
+    {
+     "nombre": "Samsung Electronics",
+     "isin": "KR7005930003"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "nombre": "Bloomberg vía Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-shares-poised-worst-quarter-030343190.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Nvidia baja y Reuters habla de que pierde terreno en la IA",
+   "texto": "Nvidia, de tu base, cayó un 1,23 % el martes. Reuters publica un análisis titulado «el dominio de Nvidia en el mercado de la IA se afloja mientras persisten los problemas de Huang» (no se pudo abrir: solo conocemos el titular). Además, la ley que limita la venta de chips de IA a China se convertirá en ley el viernes sin la firma de Trump, y China ha amenazado con «contramedidas»; esto afecta también a AMD, otra empresa de tu base.",
+   "empresas": [
+    {
+     "nombre": "NVIDIA Corporation",
+     "isin": "US67066G1040"
+    },
+    {
+     "nombre": "Advanced Micro Devices",
+     "isin": "US0079031078"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5"
+    },
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Oracle pediría hasta 16.000 millones de dólares para comprar chips de OpenAI",
+   "texto": "Según The Information, citado por Investing.com, Oracle ha conseguido un préstamo de hasta 16.000 millones de dólares de Broadcom para comprar los chips de IA a medida que se desarrollan para OpenAI. No está confirmado por las empresas y no se pudo abrir el artículo, así que se basa solo en el titular y el resumen. Refleja cuánto dinero, cada vez más prestado, sigue moviendo la carrera de la IA; Oracle cayó un 2,08 % el martes.",
+   "empresas": [
+    {
+     "nombre": "Oracle Corporation",
+     "isin": "US68389X1054"
+    },
+    {
+     "nombre": "Broadcom"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Investing.com vía Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Victoria's Secret sube un 3,8 %",
+   "texto": "Victoria's Secret, de tu base, subió un 3,76 % el 29 de diciembre según los datos de tu web. No hemos encontrado una noticia que explique la subida de ese día, así que el motivo no está verificado. Las últimas noticias localizadas son de principios de diciembre, cuando UBS mejoró su recomendación tras una fuerte caída por sus resultados.",
+   "empresas": [
+    {
+     "nombre": "Victoria's Secret & Co.",
+     "isin": "US9264001028"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Finviz (Schaeffer's)",
+     "url": "https://finviz.com/news/430252/victorias-secret-stock-rebounds-on-ubs-upgrade"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Moderna se dispara un 7 % por una victoria judicial",
+   "texto": "Un tribunal federal de apelaciones de EE. UU. dio la razón a Moderna en un caso de patentes de su vacuna de la COVID-19, al considerar que las dosis contratadas por el Gobierno están protegidas frente a esas reclamaciones. Eso le evita un pago de 1.300 millones de dólares, y la acción subió un 6,89 %; la demandante Arbutus cayó un 18,21 % y podría recurrir.",
+   "empresas": [
+    {
+     "nombre": "Moderna",
+     "isin": "US60770K1079"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "nombre": "Investing.com vía Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-jumps-7-court-172725964.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "IonQ entra en el S&P MidCap 400 y anima a la computación cuántica",
+   "texto": "IonQ subió un 8,39 % al anunciarse que entrará el 4 de enero en el S&P MidCap 400, un índice de empresas medianas de EE. UU.; entrar en un índice obliga a los fondos que lo replican a comprar la acción. El valor tira del resto de empresas cuánticas, un sector al que está expuesto el ETF WisdomTree Quantum Computing de tu base (no hemos comprobado si IonQ está entre sus posiciones).",
+   "empresas": [
+    {
+     "nombre": "IonQ",
+     "isin": "US46222L1089"
+    },
+    {
+     "nombre": "WisdomTree Quantum Computing UCITS ETF",
+     "isin": "IE000W8WMSL2"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "StockTitan",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/article/ionq-to-join-sp-midcap-400-lifting-quantum-stocks-155636082.html"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Dividendos: TotalEnergies el 31 de diciembre y Redeia el 5 de enero",
+   "texto": "Mañana, 31 de diciembre, es la fecha ex-dividendo del segundo dividendo a cuenta de 2026 de TotalEnergies: quien compre la acción desde ese día ya no cobra ese pago, y la cotización suele bajar en la misma cantidad. Redeia tiene su fecha ex-dividendo el 5 de enero, con 0,2040 € brutos por acción a cuenta de 2026. Ambas están en tu base.",
+   "empresas": [
+    {
+     "nombre": "TotalEnergies",
+     "isin": "FR0000120271"
+    },
+    {
+     "nombre": "Redeia Corporación",
+     "isin": "ES0173093024"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "TotalEnergies · calendario financiero",
+     "url": "https://totalenergies.com/media/info/calendar"
+    },
+    {
+     "nombre": "Redeia · Dividendos",
+     "url": "https://www.redeia.com/en/shareholders-and-investors/share/dividends"
+    }
+   ],
+   "tuyo": true
+  }
+ ],
+ "proximos": "Semana festiva con muy pocos resultados: el calendario recoge a Constellation Brands (antes de la apertura) y RPM International el 5 de enero y a TD SYNNEX el 6 de enero, con fechas estimadas que las fuentes no confirman del todo. En tu base no hay resultados en los próximos 7 días, solo las fechas ex-dividendo de TotalEnergies (31 de diciembre) y Redeia (5 de enero)."
 }
