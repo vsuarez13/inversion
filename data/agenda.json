@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T20:40+00:00",
+ "actualizado": "2026-12-30T17:21+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -248,8 +248,8 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 68508691000,
-     "bpa_alto": 4.71,
+     "ingresos_est": 71280154670,
+     "bpa_alto": 4.13527,
      "bpa_bajo": 3.36
     },
     {
@@ -488,7 +488,15 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Microsoft's AI chief makes 15 bold predictions for 2027",
+     "resumen": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's prediction",
+     "fecha": "2026-12-30T14:24:58Z",
+     "medio": "Yahoo Finance Video",
+     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -626,7 +634,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29129106770,
+     "ingresos_est": 29135453040,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -657,7 +665,15 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [],
+   "noticias": [
+    {
+     "titulo": "Tesla is on the cusp of record annual sales after 2 years of declines",
+     "resumen": "When Tesla (TSLA) reports its delivery numbers Saturday, the electric vehicle maker is expected to post its first annual sales growth in three years. It could even have its best year ever.",
+     "fecha": "2026-12-30T12:00:00Z",
+     "medio": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
+    }
+   ],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
