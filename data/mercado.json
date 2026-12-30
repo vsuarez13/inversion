@@ -1,21 +1,21 @@
 {
- "actualizado": "2026-12-29T22:17+00:00",
+ "actualizado": "2026-12-30T06:49+00:00",
  "universo": 2237,
  "destacadas": [
   {
-   "empresa": "Tesla, Inc.",
-   "isin": "US88160R1014",
-   "simbolo": "TSLA",
-   "base": true,
+   "empresa": "Oracle Corporation",
+   "isin": "US68389X1054",
+   "simbolo": "ORCL",
+   "base": false,
    "tam": 6,
-   "titulo": "US dramatically expands Tesla door handle investigation to include all 5 models",
-   "resumen": "US safety regulators have dramatically expanded their investigation into Tesla (TSLA)'s electronic door handles to cover 3.7 million vehicles — more than 21 times the number initially under investigation,",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html",
-   "fecha": "2026-12-29T12:30+00:00",
-   "tipo": "legal",
-   "cambio": -0.41,
-   "puntos": 11.59
+   "titulo": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
+   "resumen": "Investing.com-- Oracle (NYSE:ORCL) has secured a loan of up to $16 billion from Broadcom (NASDAQ:AVGO) to purchase custom artificial intelligence chips being developed for OpenAI, The Information reported on Wednesday, citing people familiar with the matter.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
+   "fecha": "2026-12-30T03:36+00:00",
+   "tipo": "operacion",
+   "cambio": -2.08,
+   "puntos": 10.86
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-29T12:19+00:00",
    "tipo": "operacion",
    "cambio": -0.35,
-   "puntos": 8.18
+   "puntos": 7.83
   },
   {
    "empresa": "Prysmian",
@@ -44,8 +44,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
    "fecha": "2026-12-28T09:12+00:00",
    "tipo": "operacion",
-   "cambio": 0.19,
-   "puntos": 7.95
+   "cambio": 1.05,
+   "puntos": 7.6
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "tam": 6,
+   "titulo": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
+   "resumen": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
+   "medio": "Bloomberg",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-shares-poised-worst-quarter-030343190.html",
+   "fecha": "2026-12-30T03:03+00:00",
+   "tipo": "noticia",
+   "cambio": -2.32,
+   "puntos": 5.84
+  },
+  {
+   "empresa": "Standard Chartered PLC",
+   "isin": "GB0004082847",
+   "simbolo": "STAN.L",
+   "base": false,
+   "tam": 5,
+   "titulo": "HKMA demands report from Standard Chartered after widespread outage",
+   "resumen": "Investing.com -- Hong Kong’s Monetary Authority has demanded an investigation and formal report from Standard Chartered Plc after a widespread service disruption affected its online and mobile banking operations across several markets.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/hkma-demands-report-standard-chartered-022705228.html",
+   "fecha": "2026-12-30T02:27+00:00",
+   "tipo": "legal",
+   "cambio": null,
+   "puntos": 5.72
   },
   {
    "empresa": "JD.com, Inc. Class A",
@@ -59,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html",
    "fecha": "2026-12-28T19:35+00:00",
    "tipo": "operacion",
-   "cambio": -1.17,
-   "puntos": 5.99
+   "cambio": 2.39,
+   "puntos": 5.63
   },
   {
    "empresa": "KLA Corporation",
@@ -75,7 +105,7 @@
    "fecha": "2026-12-28T19:12+00:00",
    "tipo": "resultados",
    "cambio": -1.64,
-   "puntos": 5.37
+   "puntos": 5.01
   },
   {
    "empresa": "Moderna, Inc.",
@@ -90,7 +120,7 @@
    "fecha": "2026-12-29T17:27+00:00",
    "tipo": "movimiento",
    "cambio": 6.89,
-   "puntos": 5.3
+   "puntos": 4.94
   },
   {
    "empresa": "IonQ Inc.",
@@ -105,7 +135,7 @@
    "fecha": "2026-12-29T15:56+00:00",
    "tipo": "movimiento",
    "cambio": 8.39,
-   "puntos": 4.23
+   "puntos": 3.88
   },
   {
    "empresa": "Boston Scientific Corporation",
@@ -120,26 +150,10 @@
    "fecha": "2026-12-28T18:28+00:00",
    "tipo": "resultados",
    "cambio": -2.19,
-   "puntos": 4.14
+   "puntos": 3.78
   }
  ],
  "movimientos": [
-  {
-   "empresa": "MediaTek Inc.",
-   "isin": "TW0002454006",
-   "simbolo": "2454.TW",
-   "base": false,
-   "cambio": 5.76,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
-   "base": true,
-   "cambio": 4.97,
-   "dia": "2026-12-29"
-  },
   {
    "empresa": "Micron Technology, Inc.",
    "isin": "US5951121038",
@@ -147,6 +161,14 @@
    "base": false,
    "cambio": -4.54,
    "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Contemporary Amperex Technology Co., Limited",
+   "isin": "CNE100006WS8",
+   "simbolo": "3750.HK",
+   "base": false,
+   "cambio": 4.27,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "Victorias Secret & Co.",
@@ -165,20 +187,12 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "Shell plc",
-   "isin": "US7802593050",
-   "simbolo": "L3H.F",
+   "empresa": "Kweichow Moutai Co., Ltd.",
+   "isin": "CNE0000018R8",
+   "simbolo": "600519.SS",
    "base": false,
-   "cambio": 3.28,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Clínica Baviera, S.A.",
-   "isin": "ES0119037010",
-   "simbolo": "CBAV.MC",
-   "base": true,
-   "cambio": 2.59,
-   "dia": "2026-12-29"
+   "cambio": 2.57,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "Netflix, Inc.",
@@ -187,6 +201,30 @@
    "base": false,
    "cambio": -2.43,
    "dia": "2026-12-29"
+  },
+  {
+   "empresa": "Samsung Electronics Co., Ltd.",
+   "isin": "KR7005930003",
+   "simbolo": "005930.KS",
+   "base": false,
+   "cambio": -2.32,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "PetroChina Co., Ltd.",
+   "isin": "CNE1000003W8",
+   "simbolo": "0857.HK",
+   "base": false,
+   "cambio": 2.28,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
+   "base": false,
+   "cambio": -2.25,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "Cisco Systems, Inc.",
@@ -205,23 +243,36 @@
    "dia": "2026-12-29"
   },
   {
-   "empresa": "SK hynix Inc.",
-   "isin": "KR7000660001",
-   "simbolo": "000660.KS",
+   "empresa": "ASML Holding N.V.",
+   "isin": "NL0010273215",
+   "simbolo": "ASML.AS",
    "base": false,
-   "cambio": 2.03,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Zoetis Inc.",
-   "isin": "US98978V1035",
-   "simbolo": "ZTS",
-   "base": true,
-   "cambio": -2.0,
-   "dia": "2026-12-29"
+   "cambio": 2.06,
+   "dia": "2026-12-28"
   }
  ],
  "generales": [
+  {
+   "titulo": "Indian shares gain as oil prices ease",
+   "resumen": "Indian shares gain as oil prices ease  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
+   "fecha": "2026-12-30T04:23+00:00"
+  },
+  {
+   "titulo": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+   "resumen": "EXCLUSIVE: Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "fecha": "2026-12-30T03:48+00:00"
+  },
+  {
+   "titulo": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "resumen": "Nvidia's grip on AI market loosens as Huang's troubles persist  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+   "fecha": "2026-12-30T01:41+00:00"
+  },
   {
    "titulo": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
    "resumen": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts  Reuters",
@@ -230,11 +281,11 @@
    "fecha": "2026-12-29T20:01+00:00"
   },
   {
-   "titulo": "Oil prices dip despite Gulf tanker attacks",
-   "resumen": "Oil prices dip despite Gulf tanker attacks  Reuters",
+   "titulo": "German police suspect deliberate blast after deadly building collapse",
+   "resumen": "German police suspect deliberate blast after deadly building collapse  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "fecha": "2026-12-29T19:54+00:00"
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
+   "fecha": "2026-12-29T18:26+00:00"
   },
   {
    "titulo": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
@@ -254,8 +305,8 @@
    "titulo": "German police suspect deliberate blast after deadly building collapse",
    "resumen": "German police suspect deliberate blast after deadly building collapse  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzNKWlVrSEpqZkFxcTB5QTdpR0hGX2Q3OUMtLTJISmF2dk42VU1NRjhuaVhkT2FDbEkzMWYtNC1hdVZSTWktekp6NWlpY0VDN1c5a1pFdlNWeTRpZjkybkhnZTNPVFlFQlZ4bm9fZ0JLcEdSUDlabkhsS0YyaTFHVjV5TGtFYTMwY05ZTm1vUlJvZG9uV0FGRUhjbW9URm0tZU83VThIZ3h3MmRFWVQ4QjlNSWk?oc=5",
-   "fecha": "2026-12-29T16:24+00:00"
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFNfcGlfaW1NM2Y3dklXRWwxU3FKZEZEendNcjBSdmVVNEpzZkpBb0MzenpEb3FJcm92NmNyX1hpRTAwUzhCWTB4S0EwM0FVN1poaTZpRDdxaGNDQW8yb3BSaFZOQ3BReW9MUy1VSm5SdVN0LUdtNTB3NXAtdnc5dU5hWU1uV3MzS2luWUFKLUNaVkxMU3NISlNqcTQ5ajFvZU9ZX0VrWXVjOHd6eS1hV1ZiNlkycUxCclRtR1A4RnZ4NHFFNEhZ?oc=5",
+   "fecha": "2026-12-29T15:40+00:00"
   },
   {
    "titulo": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
@@ -270,27 +321,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
    "fecha": "2026-12-29T14:10+00:00"
-  },
-  {
-   "titulo": "Dollar pauses after rally as investors take Cuba strike in stride",
-   "resumen": "Dollar pauses after rally as investors take Cuba strike in stride  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
-   "fecha": "2026-12-29T12:33+00:00"
-  },
-  {
-   "titulo": "COMMENTARY: Which key trends will define energy markets in 2027?",
-   "resumen": "COMMENTARY: Which key trends will define energy markets in 2027?  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2tjNWtlTlhWaEt5ekRKdVhxeUZNZ2txbTVPV0lTZmNuZDRDZkVrWUtnVl9sNndOYkdaN3ZQc1ZuWVA5V0lNRFBBYTJqSVVlWjVoY09WcUlxcUlKX0dDX0RjT3cwTGwzX1JHNHdZbEtHUllYMzNjZi1uclJ3X2s5eGhVZ21yazNpekdVR3lWY2tYaG5SMUdaT3lPMnk4VERMTEhXSFQ2MG0xcTZNcFNfdmhlWUs1Wmp0?oc=5",
-   "fecha": "2026-12-29T11:02+00:00"
-  },
-  {
-   "titulo": "Indonesian mining shares drop after new 60% government levy ruling",
-   "resumen": "Indonesian mining shares drop after new 60% government levy ruling  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaVFZT0EyanRXZ2Npd3Z4bTlNY0ppUzdmc0duYjVDU01pTmFmU0lNR2RUTFZia25DTzlScXFEajF0UVZ2R2JWQ2drRU1kbm5wY3VxaFhBd2gzMjExYWRZTndiT3JqVXRFUWs5amNSYmhyaGM5Z05nWUhLbFVqaGtxYUlxdk9XT1duckZoYndackZYeUJNLV9rcmUxajN0WHJmcjNFTGZ2NGIzY3hOMHlfNGJsSDM?oc=5",
-   "fecha": "2026-12-29T10:02+00:00"
   }
  ],
  "fuentes": {
