@@ -1,36 +1,21 @@
 {
- "actualizado": "2026-12-30T12:59+00:00",
+ "actualizado": "2026-12-30T22:15+00:00",
  "universo": 2237,
  "destacadas": [
   {
-   "empresa": "ASML Holding N.V.",
-   "isin": "NL0010273215",
-   "simbolo": "ASML.AS",
+   "empresa": "SK hynix Inc.",
+   "isin": "KR7000660001",
+   "simbolo": "000660.KS",
    "base": false,
    "tam": 6,
-   "titulo": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028",
-   "resumen": "Investing.com -- South Korea’s SK Hynix plans to acquire deep ultraviolet (DUV) scanners from Dutch chip-equipment maker ASML for about 9.31 trillion won, or $6.9 billion, it said in a regulatory filing on Wednesday.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/articles/sk-hynix-buy-6-9-091107732.html",
-   "fecha": "2026-12-30T09:11+00:00",
+   "titulo": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
+   "resumen": "SK Hynix is spending billions on ASML machines as the AI memory race heats up.",
+   "medio": "Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/article/sk-hynix-to-buy-7-billion-of-asml-lithography-machines-to-boost-ai-chip-output-152120310.html",
+   "fecha": "2026-12-30T15:21+00:00",
    "tipo": "operacion",
-   "cambio": 0.69,
-   "puntos": 10.84
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "tam": 6,
-   "titulo": "Oracle seeks to borrow up to $16 bln to buy OpenAI’s chips - The Information",
-   "resumen": "Investing.com-- Oracle (NYSE:ORCL) has secured a loan of up to $16 billion from Broadcom (NASDAQ:AVGO) to purchase custom artificial intelligence chips being developed for OpenAI, The Information reported on Wednesday, citing people familiar with the matter.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html",
-   "fecha": "2026-12-30T03:36+00:00",
-   "tipo": "operacion",
-   "cambio": -2.08,
-   "puntos": 10.61
+   "cambio": -2.85,
+   "puntos": 9.71
   },
   {
    "empresa": "Samsung SDI Co., Ltd.",
@@ -45,7 +30,7 @@
    "fecha": "2026-12-30T08:30+00:00",
    "tipo": "operacion",
    "cambio": null,
-   "puntos": 9.31
+   "puntos": 8.93
   },
   {
    "empresa": "Morgan Stanley",
@@ -59,8 +44,8 @@
    "url": "https://finance.yahoo.com/healthcare/articles/morgan-stanley-top-pick-calls-122930191.html",
    "fecha": "2026-12-30T12:29+00:00",
    "tipo": "resultados",
-   "cambio": -0.69,
-   "puntos": 7.98
+   "cambio": -1.45,
+   "puntos": 7.59
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -74,8 +59,8 @@
    "url": "https://finance.yahoo.com/markets/commodities/articles/recent-weakness-assets-buying-opportunity-121916147.html",
    "fecha": "2026-12-29T12:19+00:00",
    "tipo": "operacion",
-   "cambio": -0.35,
-   "puntos": 7.57
+   "cambio": -1.07,
+   "puntos": 7.19
   },
   {
    "empresa": "Prysmian",
@@ -89,23 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
    "fecha": "2026-12-28T09:12+00:00",
    "tipo": "operacion",
-   "cambio": null,
-   "puntos": 7.34
-  },
-  {
-   "empresa": "JPMorgan Chase & Co.",
-   "isin": "US46625H1005",
-   "simbolo": "JPM",
-   "base": false,
-   "tam": 6,
-   "titulo": "JPMorgan shakes up EMEA mining ratings with top picks for 2027",
-   "resumen": "Investing.com -- JPMorgan has updated its financial forecasts, price targets, and recommendations across its EMEA Mining & Metals coverage as part of its 2027 Outlook. The bank rolled price targets to December 2028 and revised earnings forecasts to reflect updated commodity and foreign exchange assumptions.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/jpmorgan-shakes-emea-mining-ratings-123639545.html",
-   "fecha": "2026-12-30T12:36+00:00",
-   "tipo": "resultados",
-   "cambio": -0.07,
-   "puntos": 6.78
+   "cambio": -0.8,
+   "puntos": 6.96
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -119,23 +89,38 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
    "fecha": "2026-12-30T08:36+00:00",
    "tipo": "dividendo",
-   "cambio": null,
-   "puntos": 6.32
+   "cambio": 1.49,
+   "puntos": 5.93
   },
   {
-   "empresa": "Samsung Electronics Co., Ltd.",
-   "isin": "KR7005930003",
-   "simbolo": "005930.KS",
+   "empresa": "IonQ Inc.",
+   "isin": "US46222L1089",
+   "simbolo": "IONQ",
    "base": false,
-   "tam": 6,
-   "titulo": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts",
-   "resumen": "Samsung Electronics Co. shares are on course for their worst quarter since 2000, as deteriorating sentiment on artificial intelligence clouds the outlook for memory-chip profits.",
-   "medio": "Bloomberg",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-shares-poised-worst-quarter-030343190.html",
-   "fecha": "2026-12-30T03:03+00:00",
-   "tipo": "noticia",
-   "cambio": -2.76,
-   "puntos": 5.59
+   "tam": 5,
+   "titulo": "IonQ valuation and catalysts: quantum growth priced at 29x forward sales",
+   "resumen": "Investing.com -- IonQ Inc (IONQ) is a hypergrowth business priced for a long runway. Revenue is rising and losses are widening, and the valuation models disagree on whether the price is justified. The stock was $34.26 (+6.90%) at 3:31 PM EST on Dec 30, 2026. It sits in a 52-week range of $20.28 to $73.65 and is up about 30.6% over 1 month, yet down",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-valuation-catalysts-quantum-growth-210752791.html",
+   "fecha": "2026-12-30T21:07+00:00",
+   "tipo": "movimiento",
+   "cambio": 5.83,
+   "puntos": 5.45
+  },
+  {
+   "empresa": "Fiserv Inc.",
+   "isin": "US3377381088",
+   "simbolo": "FISV",
+   "base": false,
+   "tam": 5,
+   "titulo": "Fiserv Has Potential to Return to Earnings Growth in 2027, B. Riley Says",
+   "resumen": "Fiserv (FISV) has the potential to return to earnings growth in 2027 amid cost-saving initiatives an",
+   "medio": "MT Newswires",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-potential-return-earnings-growth-155339223.html",
+   "fecha": "2026-12-30T15:53+00:00",
+   "tipo": "resultados",
+   "cambio": -3.62,
+   "puntos": 5.23
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -150,7 +135,7 @@
    "fecha": "2026-12-30T02:27+00:00",
    "tipo": "legal",
    "cambio": null,
-   "puntos": 5.46
+   "puntos": 5.07
   },
   {
    "empresa": "JD.com, Inc. Class A",
@@ -165,52 +150,7 @@
    "fecha": "2026-12-28T19:35+00:00",
    "tipo": "operacion",
    "cambio": -1.57,
-   "puntos": 5.37
-  },
-  {
-   "empresa": "Salesforce, Inc.",
-   "isin": "US79466L3024",
-   "simbolo": "CRM",
-   "base": false,
-   "tam": 5,
-   "titulo": "A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day",
-   "resumen": "Software stocks look like they did fine this year — until you take out the cybersecurity winners.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html",
-   "fecha": "2026-12-30T11:00+00:00",
-   "tipo": "legal",
-   "cambio": null,
-   "puntos": 4.82
-  },
-  {
-   "empresa": "KLA Corporation",
-   "isin": "US4824801009",
-   "simbolo": "KLAC",
-   "base": false,
-   "tam": 5,
-   "titulo": "KLA Corp stock analysis: fairly valued as earnings forecasts drive the outlook",
-   "resumen": "Investing.com -- KLA Corporation (KLAC) is a process-control specialist for chipmakers. Its earnings are strong and still being revised up, but the stock has fallen hard. Price: $139.30 (as of Dec 28, 1:41 PM EST), down 26.4% over 3 months and 44.0% over 6 months, against +14.7% YTD. Its 52-week range is $121.41–$307.37.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/kla-corp-stock-analysis-fairly-191229860.html",
-   "fecha": "2026-12-28T19:12+00:00",
-   "tipo": "resultados",
-   "cambio": -1.64,
-   "puntos": 4.76
-  },
-  {
-   "empresa": "Moderna, Inc.",
-   "isin": "US60770K1079",
-   "simbolo": "MRNA",
-   "base": false,
-   "tam": 5,
-   "titulo": "Update: Moderna Receives Favorable Federal Circuit Decision in Covid Vaccine Patent Case With Arbutus, Genevant Sciences",
-   "resumen": "(Updates with Arbutus Biopharma's response in the fifth paragraph.) (Updates the headline and add",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/healthcare/articles/moderna-receives-favorable-federal-circuit-125448776.html",
-   "fecha": "2026-12-30T12:54+00:00",
-   "tipo": "movimiento",
-   "cambio": 6.89,
-   "puntos": 4.5
+   "puntos": 4.99
   },
   {
    "empresa": "Boston Scientific Corporation",
@@ -224,18 +164,26 @@
    "url": "https://finance.yahoo.com/healthcare/articles/boston-scientific-medtech-valuations-farapulse-182827442.html",
    "fecha": "2026-12-28T18:28+00:00",
    "tipo": "resultados",
-   "cambio": -2.19,
-   "puntos": 3.53
+   "cambio": -1.48,
+   "puntos": 3.14
   }
  ],
  "movimientos": [
   {
-   "empresa": "Micron Technology, Inc.",
-   "isin": "US5951121038",
-   "simbolo": "MU",
-   "base": false,
-   "cambio": -4.54,
-   "dia": "2026-12-29"
+   "empresa": "AST SpaceMobile, Inc.",
+   "isin": "US00217D1000",
+   "simbolo": "ASTS",
+   "base": true,
+   "cambio": -4.84,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "Victorias Secret & Co.",
+   "isin": "US9264001028",
+   "simbolo": "VSXY",
+   "base": true,
+   "cambio": -4.43,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "Contemporary Amperex Technology Co., Limited",
@@ -246,20 +194,20 @@
    "dia": "2026-12-30"
   },
   {
-   "empresa": "Victorias Secret & Co.",
-   "isin": "US9264001028",
-   "simbolo": "VSXY",
-   "base": true,
-   "cambio": 3.76,
-   "dia": "2026-12-29"
+   "empresa": "CrowdStrike Holdings, Inc. Class A",
+   "isin": "US22788C1053",
+   "simbolo": "CRWD",
+   "base": false,
+   "cambio": 3.41,
+   "dia": "2026-12-30"
   },
   {
-   "empresa": "Tencent Holdings Limited",
-   "isin": "KYG875721634",
-   "simbolo": "0LEA.L",
+   "empresa": "Palo Alto Networks, Inc.",
+   "isin": "US6974351057",
+   "simbolo": "PANW",
    "base": false,
-   "cambio": -3.5,
-   "dia": "2026-12-29"
+   "cambio": 3.0,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "SK hynix Inc.",
@@ -267,6 +215,14 @@
    "simbolo": "000660.KS",
    "base": false,
    "cambio": -2.85,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "Lam Research Corporation",
+   "isin": "US5128073062",
+   "simbolo": "0JT5.L",
+   "base": false,
+   "cambio": -2.77,
    "dia": "2026-12-30"
   },
   {
@@ -278,12 +234,12 @@
    "dia": "2026-12-30"
   },
   {
-   "empresa": "Netflix, Inc.",
-   "isin": "US64110L1061",
-   "simbolo": "NFLX",
-   "base": false,
-   "cambio": -2.43,
-   "dia": "2026-12-29"
+   "empresa": "NVIDIA Corporation",
+   "isin": "US67066G1040",
+   "simbolo": "NVDA",
+   "base": true,
+   "cambio": -2.46,
+   "dia": "2026-12-30"
   },
   {
    "empresa": "Kweichow Moutai Co., Ltd.",
@@ -294,52 +250,71 @@
    "dia": "2026-12-30"
   },
   {
-   "empresa": "Cisco Systems, Inc.",
-   "isin": "US17275R1023",
-   "simbolo": "CSCO",
+   "empresa": "Meta Platforms, Inc.",
+   "isin": "US30303M1027",
+   "simbolo": "META",
    "base": false,
-   "cambio": 2.08,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Oracle Corporation",
-   "isin": "US68389X1054",
-   "simbolo": "ORCL",
-   "base": false,
-   "cambio": -2.08,
-   "dia": "2026-12-29"
-  },
-  {
-   "empresa": "Toyota Motor Corporation",
-   "isin": "JP3633400001",
-   "simbolo": "7203.T",
-   "base": false,
-   "cambio": 2.05,
+   "cambio": -2.34,
    "dia": "2026-12-30"
   },
   {
-   "empresa": "Zoetis Inc.",
-   "isin": "US98978V1035",
-   "simbolo": "ZTS",
-   "base": true,
-   "cambio": -2.0,
-   "dia": "2026-12-29"
+   "empresa": "Applied Materials, Inc.",
+   "isin": "US0382221051",
+   "simbolo": "AMAT",
+   "base": false,
+   "cambio": -2.32,
+   "dia": "2026-12-30"
   }
  ],
  "generales": [
   {
-   "titulo": "Gold steadies as firm dollar limits upside",
-   "resumen": "Gold steadies as firm dollar limits upside  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "fecha": "2026-12-30T11:29+00:00"
+   "titulo": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "fecha": "2026-12-30T19:43+00:00"
   },
   {
-   "titulo": "World stocks, dollar steady ahead of Fed minutes",
-   "resumen": "World stocks, dollar steady ahead of Fed minutes  Reuters",
+   "titulo": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+   "resumen": "World shares stay down after Fed minutes, oil drops as US inventories rise  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "fecha": "2026-12-30T10:28+00:00"
+   "fecha": "2026-12-30T19:43+00:00"
+  },
+  {
+   "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "resumen": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "fecha": "2026-12-30T19:13+00:00"
+  },
+  {
+   "titulo": "Markets in 2026: Bombs, bonds and bots",
+   "resumen": "Markets in 2026: Bombs, bonds and bots  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+   "fecha": "2026-12-30T18:55+00:00"
+  },
+  {
+   "titulo": "Gold nears one-month low as dollar firms ahead of Fed minutes",
+   "resumen": "Gold nears one-month low as dollar firms ahead of Fed minutes  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+   "fecha": "2026-12-30T15:28+00:00"
+  },
+  {
+   "titulo": "Our top 10 things to watch in the stock market Wednesday",
+   "resumen": "Futures are indicating a small gain for the S&P 500 at the open after back-to-back down sessions.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "fecha": "2026-12-30T14:11+00:00"
+  },
+  {
+   "titulo": "Kyiv's broken panes make 'Christmas tree of windows that never go dark'",
+   "resumen": "Kyiv's broken panes make 'Christmas tree of windows that never go dark'  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWttZ0s2d1NQdDZaZ3lzQWszTHJsRkpFS1V0cnRuV1V0ekZ5d0tFaHdkeHNGUzNYdlQxa0dVTGZqakJrUnF1T3ZxZkhSSEV3anpmS1NqWmNhTXJfa0VZYkNBdHRWbzFXZ20wYXF1cVdKZXZVZGV5TmRVblVjUkpLZ2w0U1VoT2xuQ18tNE41X2NXZ3I0UHZhNGlBSGxWQ0U0TzR2cE8wMkgxZUE?oc=5",
+   "fecha": "2026-12-30T12:59+00:00"
   },
   {
    "titulo": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms",
@@ -361,41 +336,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ1RSSWpfbUxwVHh3dUs0blFlZlNzT3hWdWpDLU5acVBfYVp3bzk4RmEtaVJ3SVBZcGNTRXhFQlFvMU4wNzdoQTFmS0V3czBZX2hwX19MQnVhZnpUMEJmS1NVdy13VHEydmNVVTdJMEZpWDhnOXFKVTZJN1FIbkd1UTFrRTA1UlJ6aks5NE5NN0N1eXk0VTBqM2ZXN2prbVpQUGxQUmJjUkM1OXlucVhuY1N0clRpRVdiUmg0cElQdTRhWFBWeFFTM21CQkxCLVE?oc=5",
    "fecha": "2026-12-30T10:04+00:00"
-  },
-  {
-   "titulo": "German police suspect blast that killed eight was deliberate",
-   "resumen": "German police suspect blast that killed eight was deliberate  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
-   "fecha": "2026-12-30T07:34+00:00"
-  },
-  {
-   "titulo": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "resumen": "Nvidia's grip on AI market loosens as Huang's troubles persist  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-   "fecha": "2026-12-30T01:41+00:00"
-  },
-  {
-   "titulo": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to",
-   "resumen": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
-   "fecha": "2026-12-30T01:07+00:00"
-  },
-  {
-   "titulo": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-   "resumen": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-   "fecha": "2026-12-29T23:30+00:00"
-  },
-  {
-   "titulo": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
-   "resumen": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-   "fecha": "2026-12-29T20:01+00:00"
   }
  ],
  "fuentes": {
