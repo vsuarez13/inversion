@@ -1,187 +1,184 @@
 {
- "fecha": "2026-12-30T08:05:21+01:00",
- "titular": "La Fed publica hoy sus actas tras subir tipos, mientras Wall Street encadena dos caídas por la tecnología y los chips de memoria, y el petróleo resiste pese a los ataques en Ormuz",
+ "fecha": "2026-12-31T08:04:31+01:00",
+ "titular": "Último día del año con la Fed avisando de más subidas de tipos, el petróleo disparado por Irán y Wall Street a la baja por la tecnología",
  "claves": [
   {
-   "titulo": "Hoy se publican las actas de la Fed, que subió tipos en diciembre",
-   "texto": "A las 20:00 (hora de Madrid) la Reserva Federal de EE. UU. publica las actas (el acta detallada de lo que se habló) de su reunión del 9 de diciembre, en la que subió los tipos de interés 0,25 puntos, hasta el 4,00–4,25 %, por unanimidad. Sus previsiones apuntaban a más subidas en 2027, y el mercado buscará pistas de si habrá otra en enero. Unos tipos más altos encarecen el dinero y suelen pesar sobre bolsa y bonos; el bono de EE. UU. a 10 años ya ronda el 5 %.",
+   "titulo": "Las actas de la Fed apuntan a más subidas de tipos",
+   "texto": "La Reserva Federal (el banco central de EE. UU.) publicó ayer las actas de su reunión del 8 y 9 de diciembre: sus responsables ven más subidas de tipos por delante y algunos están abiertos a subidas mayores, según CNBC. Subir tipos encarece el crédito y suele pesar sobre las bolsas, sobre todo en las empresas de crecimiento; el dólar mantuvo sus ganancias tras las actas, según Reuters. No se pudieron abrir los artículos, así que no damos cifras del tipo de interés.",
    "empresas": [],
    "fuentes": [
     {
-     "nombre": "Newsquawk",
-     "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+     "nombre": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
     },
     {
-     "nombre": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/before-the-bell-december-29-2026"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Wall Street cae por segundo día, arrastrada por la tecnología",
-   "texto": "El martes el S&P 500 bajó un 0,34 %, el Nasdaq un 0,61 % y el Dow Jones quedó casi plano, según StockTitan con datos de CNBC. Además, la media de 50 sesiones del S&P 500 cruzó por debajo de la de 200 sesiones, la llamada «cruz de la muerte», una señal técnica que muchos leen como pérdida de impulso (no predice por sí sola caídas). Para una cartera indexada global, EE. UU. es el mayor peso, así que estos movimientos se notan.",
+   "titulo": "Wall Street vuelve a caer; Europa y Asia suben algo",
+   "texto": "Según los datos de tu web, el 30 de diciembre el S&P 500 cayó un 0,84 % y el Nasdaq 100 un 0,72 %, mientras en Europa el Euro Stoxx 50 subió un 0,23 %, el DAX un 0,35 % y el Ibex 35 un 0,08 %. En Asia, el Nikkei ganó un 0,50 % y el Hang Seng un 1,52 %. Es una semana festiva con poco volumen (pocas operaciones), y en esas condiciones los movimientos pueden exagerarse.",
    "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    }
-   ],
+   "fuentes": [],
    "tuyo": false
   },
   {
-   "titulo": "Más ataques en Ormuz y tensión con Cuba, pero el petróleo apenas se mueve",
-   "texto": "El lunes dos petroleros fueron atacados al cruzar el estrecho de Ormuz, el paso del golfo Pérsico por el que circula buena parte del crudo mundial; India informó de un marinero muerto. Aun así, el martes por la mañana el Brent rondaba los 88 $ y el WTI unos 80 $, casi sin cambios. A la vez, el ataque de EE. UU. a una instalación militar en La Habana afectó a aerolíneas y cruceros, que recortaron pérdidas al cierre.",
-   "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "The Company Chronicle",
-     "url": "https://thecompanychronicle.com/story/before-the-bell-december-29-2026"
-    },
-    {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Las memorias se hunden: Micron cae un 4,5 % y Samsung va a su peor trimestre desde 2000",
-   "texto": "Micron perdió un 4,54 % el martes por el temor a la competencia de la china CXMT, después de que el Pentágono la retirara de su lista de empresas con supuestos vínculos militares chinos. Según Bloomberg (solo titular y resumen; no se pudo abrir el artículo), Samsung va camino de su peor trimestre en bolsa desde 2000 por las dudas sobre los beneficios de los chips de memoria ligados a la IA. Es un sector cercano al de Sandisk, de tu base, aunque no hay datos de su cotización en estas fuentes.",
+   "titulo": "El petróleo sube casi un 4 % por la tensión con Irán",
+   "texto": "Reuters informa de que el crudo sube cerca de un 4 % tras una información de que EE. UU. estudia nuevos ataques contra Irán, después de haber caído un 3 % el día anterior por el aumento de los inventarios (reservas almacenadas) en EE. UU.; aun así, acaba el año con una subida fuerte. Un petróleo más caro beneficia a petroleras como TotalEnergies, de tu base, pero alimenta la inflación. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
    "empresas": [
     {
-     "nombre": "Micron Technology",
-     "isin": "US5951121038"
-    },
-    {
-     "nombre": "Samsung Electronics",
-     "isin": "KR7005930003"
+     "nombre": "TotalEnergies",
+     "isin": "FR0000120271"
     }
    ],
    "fuentes": [
     {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
     },
     {
-     "nombre": "Bloomberg vía Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-shares-poised-worst-quarter-030343190.html"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
     }
    ],
-   "tuyo": false
+   "tuyo": true
   },
   {
-   "titulo": "Nvidia baja y Reuters habla de que pierde terreno en la IA",
-   "texto": "Nvidia, de tu base, cayó un 1,23 % el martes. Reuters publica un análisis titulado «el dominio de Nvidia en el mercado de la IA se afloja mientras persisten los problemas de Huang» (no se pudo abrir: solo conocemos el titular). Además, la ley que limita la venta de chips de IA a China se convertirá en ley el viernes sin la firma de Trump, y China ha amenazado con «contramedidas»; esto afecta también a AMD, otra empresa de tu base.",
+   "titulo": "Chips otra vez a la baja: Nvidia cae un 2,5 %",
+   "texto": "Nvidia, de tu base, cayó un 2,46 % el 30 de diciembre, y también bajaron otras empresas ligadas a los chips y la IA: Samsung Electronics (−2,76 %), SK hynix (−2,85 %), Applied Materials (−2,32 %) y Meta (−2,34 %). Son datos de tu web; no hemos podido verificar con una noticia el motivo concreto de la caída de ese día. Sigue la racha de debilidad de la tecnología de los últimos días.",
    "empresas": [
     {
      "nombre": "NVIDIA Corporation",
      "isin": "US67066G1040"
     },
     {
-     "nombre": "Advanced Micro Devices",
-     "isin": "US0079031078"
+     "nombre": "Samsung Electronics",
+     "isin": "KR7005930003"
+    },
+    {
+     "nombre": "SK hynix",
+     "isin": "KR7000660001"
+    },
+    {
+     "nombre": "Applied Materials",
+     "isin": "US0382221051"
+    },
+    {
+     "nombre": "Meta Platforms",
+     "isin": "US30303M1027"
+    }
+   ],
+   "fuentes": [],
+   "tuyo": true
+  },
+  {
+   "titulo": "Tesla publica sus entregas el sábado y apunta a un año récord",
+   "texto": "Tesla, de tu base, publicará el sábado 2 de enero sus entregas (coches vendidos) del cuarto trimestre, y según Yahoo Finance se espera que registre su primer crecimiento anual de ventas en tres años e incluso podría ser su mejor año. Es un dato que suele mover mucho la acción. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [
+    {
+     "nombre": "Tesla, Inc.",
+     "isin": "US88160R1014"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "Ciberseguridad al alza tras los avisos sobre ataques con IA",
+   "texto": "El consejero delegado de Rubrik advirtió de que algunas empresas podrían desaparecer por ciberataques hechos con IA en 2027; Rubrik subió un 10,17 % y también CrowdStrike (+3,41 %) y Palo Alto Networks (+3,0 %). El jefe de IA de Microsoft, de tu base, Mustafa Suleyman, publicó sus 15 predicciones para 2027, entre ellas más riesgos de ciberseguridad y más automatización del trabajo de oficina. La relación entre los avisos y las subidas no está confirmada. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [
+    {
+     "nombre": "Rubrik",
+     "isin": "US7811541090"
+    },
+    {
+     "nombre": "CrowdStrike",
+     "isin": "US22788C1053"
+    },
+    {
+     "nombre": "Palo Alto Networks",
+     "isin": "US6974351057"
+    },
+    {
+     "nombre": "Microsoft Corporation",
+     "isin": "US5949181045"
+    }
+   ],
+   "fuentes": [
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html"
+    },
+    {
+     "nombre": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
+    }
+   ],
+   "tuyo": true
+  },
+  {
+   "titulo": "China promete apoyar su bolsa con inversores estatales",
+   "texto": "Según Reuters, las firmas de inversión del Estado chino se han comprometido a ayudar a estabilizar el mercado de acciones, es decir, a comprar si hay caídas fuertes. Afecta a los fondos indexados de emergentes, como el iShares Emerging Markets de tu base, donde China pesa mucho. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [
+    {
+     "nombre": "iShares EmergMkts Idx (IE) S Acc EUR"
     }
    ],
    "fuentes": [
     {
      "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5"
-    },
-    {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Oracle pediría hasta 16.000 millones de dólares para comprar chips de OpenAI",
-   "texto": "Según The Information, citado por Investing.com, Oracle ha conseguido un préstamo de hasta 16.000 millones de dólares de Broadcom para comprar los chips de IA a medida que se desarrollan para OpenAI. No está confirmado por las empresas y no se pudo abrir el artículo, así que se basa solo en el titular y el resumen. Refleja cuánto dinero, cada vez más prestado, sigue moviendo la carrera de la IA; Oracle cayó un 2,08 % el martes.",
-   "empresas": [
+   "titulo": "El oro, camino de su peor año desde 2013",
+   "texto": "Reuters señala que el oro va hacia su peor año desde 2013 porque las subidas de tipos le restan atractivo (el oro no paga intereses, así que pierde frente a los bonos cuando estos rentan más), y que está en mínimos de cinco semanas por el tono duro de la Fed y la fortaleza del dólar. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [],
+   "fuentes": [
     {
-     "nombre": "Oracle Corporation",
-     "isin": "US68389X1054"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5"
     },
     {
-     "nombre": "Broadcom"
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Stellantis vende a Samsung SDI su mitad de una fábrica de baterías",
+   "texto": "Stellantis ha acordado vender su 49 % de StarPlus Energy, su empresa conjunta de baterías, a Samsung SDI, que pasará a ser su único dueño; según los datos de la web, Samsung SDI subió un 0,64 %. Es otra señal de que los fabricantes de coches recortan su apuesta por las baterías del coche eléctrico. (No se pudo abrir la noticia: solo usamos su titular y su resumen.) No conocemos el precio.",
+   "empresas": [
+    {
+     "nombre": "Samsung SDI",
+     "isin": "KR7006400006"
+    },
+    {
+     "nombre": "Stellantis"
     }
    ],
    "fuentes": [
     {
      "nombre": "Investing.com vía Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html"
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-agrees-sell-49-starplus-083014527.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Victoria's Secret sube un 3,8 %",
-   "texto": "Victoria's Secret, de tu base, subió un 3,76 % el 29 de diciembre según los datos de tu web. No hemos encontrado una noticia que explique la subida de ese día, así que el motivo no está verificado. Las últimas noticias localizadas son de principios de diciembre, cuando UBS mejoró su recomendación tras una fuerte caída por sus resultados.",
-   "empresas": [
-    {
-     "nombre": "Victoria's Secret & Co.",
-     "isin": "US9264001028"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Finviz (Schaeffer's)",
-     "url": "https://finviz.com/news/430252/victorias-secret-stock-rebounds-on-ubs-upgrade"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "Moderna se dispara un 7 % por una victoria judicial",
-   "texto": "Un tribunal federal de apelaciones de EE. UU. dio la razón a Moderna en un caso de patentes de su vacuna de la COVID-19, al considerar que las dosis contratadas por el Gobierno están protegidas frente a esas reclamaciones. Eso le evita un pago de 1.300 millones de dólares, y la acción subió un 6,89 %; la demandante Arbutus cayó un 18,21 % y podría recurrir.",
-   "empresas": [
-    {
-     "nombre": "Moderna",
-     "isin": "US60770K1079"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    },
-    {
-     "nombre": "Investing.com vía Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-jumps-7-court-172725964.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "IonQ entra en el S&P MidCap 400 y anima a la computación cuántica",
-   "texto": "IonQ subió un 8,39 % al anunciarse que entrará el 4 de enero en el S&P MidCap 400, un índice de empresas medianas de EE. UU.; entrar en un índice obliga a los fondos que lo replican a comprar la acción. El valor tira del resto de empresas cuánticas, un sector al que está expuesto el ETF WisdomTree Quantum Computing de tu base (no hemos comprobado si IonQ está entre sus posiciones).",
-   "empresas": [
-    {
-     "nombre": "IonQ",
-     "isin": "US46222L1089"
-    },
-    {
-     "nombre": "WisdomTree Quantum Computing UCITS ETF",
-     "isin": "IE000W8WMSL2"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "StockTitan",
-     "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    },
-    {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/article/ionq-to-join-sp-midcap-400-lifting-quantum-stocks-155636082.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Dividendos: TotalEnergies el 31 de diciembre y Redeia el 5 de enero",
-   "texto": "Mañana, 31 de diciembre, es la fecha ex-dividendo del segundo dividendo a cuenta de 2026 de TotalEnergies: quien compre la acción desde ese día ya no cobra ese pago, y la cotización suele bajar en la misma cantidad. Redeia tiene su fecha ex-dividendo el 5 de enero, con 0,2040 € brutos por acción a cuenta de 2026. Ambas están en tu base.",
+   "titulo": "Hoy, ex-dividendo de TotalEnergies; Redeia, el 5 de enero",
+   "texto": "Hoy, 31 de diciembre, es la fecha ex-dividendo del segundo dividendo a cuenta de 2026 de TotalEnergies: quien compre desde hoy ya no cobra ese pago, y la cotización suele bajar más o menos en esa cantidad. Redeia tiene la suya el 5 de enero (0,2040 € brutos por acción) y lo paga el 7 de enero. Además, en tu base, Amper subió un 4,97 % y Clínica Baviera un 2,59 % el 29 de diciembre, y AST SpaceMobile (−4,84 %) y Victoria's Secret (−4,43 %) cayeron el 30, sin noticia verificada que lo explique.",
    "empresas": [
     {
      "nombre": "TotalEnergies",
@@ -190,6 +187,22 @@
     {
      "nombre": "Redeia Corporación",
      "isin": "ES0173093024"
+    },
+    {
+     "nombre": "Amper, S.A.",
+     "isin": "ES0109260531"
+    },
+    {
+     "nombre": "Clínica Baviera",
+     "isin": "ES0119037010"
+    },
+    {
+     "nombre": "AST SpaceMobile",
+     "isin": "US00217D1000"
+    },
+    {
+     "nombre": "Victoria's Secret & Co.",
+     "isin": "US9264001028"
     }
    ],
    "fuentes": [
@@ -205,5 +218,5 @@
    "tuyo": true
   }
  ],
- "proximos": "Semana festiva con muy pocos resultados: el calendario recoge a Constellation Brands (antes de la apertura) y RPM International el 5 de enero y a TD SYNNEX el 6 de enero, con fechas estimadas que las fuentes no confirman del todo. En tu base no hay resultados en los próximos 7 días, solo las fechas ex-dividendo de TotalEnergies (31 de diciembre) y Redeia (5 de enero)."
+ "proximos": "Semana festiva con muy pocos resultados: Constellation Brands y RPM International el 5 de enero, TD SYNNEX el 6 y Seven & i y Avenue Supermarts el 7 (fechas estimadas; en las tres primeras las fuentes no coinciden). En tu base no hay resultados en los próximos 7 días, pero Tesla publica sus entregas el 2 de enero y Redeia tiene ex-dividendo el 5 y pago el 7."
 }
