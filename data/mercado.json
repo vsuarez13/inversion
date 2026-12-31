@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T06:49+00:00",
+ "actualizado": "2026-12-31T13:18+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-30T08:30+00:00",
    "tipo": "operacion",
    "cambio": 0.64,
-   "puntos": 8.57
+   "puntos": 8.3
   },
   {
    "empresa": "Morgan Stanley",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-30T12:29+00:00",
    "tipo": "resultados",
    "cambio": -1.45,
-   "puntos": 7.24
+   "puntos": 6.96
   },
   {
    "empresa": "Wells Fargo & Company",
@@ -45,37 +45,22 @@
    "fecha": "2026-12-29T12:19+00:00",
    "tipo": "operacion",
    "cambio": -1.07,
-   "puntos": 6.83
+   "puntos": 6.56
   },
   {
-   "empresa": "Prysmian",
-   "isin": "IT0004176001",
-   "simbolo": "PRY.MI",
+   "empresa": "WEC Energy Group Inc",
+   "isin": "US92939U1060",
+   "simbolo": "WEC",
    "base": false,
    "tam": 5,
-   "titulo": "Prysmian to buy TKH Group’s optical fiber business for 225 million euros",
-   "resumen": "Investing.com -- Prysmian said Monday it has agreed to acquire the optical fiber activities of TKH Group in an all-cash deal valued at 225 million euros, in a move to support growth in its Digital Solutions business.",
+   "titulo": "Dividend safety check: PEP, KMB, and WEC for a 2027 income portfolio",
+   "resumen": "Investing.com -- For a 2027 income portfolio, the strongest mix is durable demand, dividend history, and reasonable valuation—not simply the highest yield.",
    "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/prysmian-buy-tkh-group-optical-091246706.html",
-   "fecha": "2026-12-28T09:12+00:00",
-   "tipo": "operacion",
-   "cambio": 0.19,
-   "puntos": 6.6
-  },
-  {
-   "empresa": "Rubrik Inc.",
-   "isin": "US7811541090",
-   "simbolo": "RBRK",
-   "base": false,
-   "tam": 5,
-   "titulo": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning",
-   "resumen": "A top warning from a major player in the cybersecurity industry.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
-   "fecha": "2026-12-30T16:03+00:00",
-   "tipo": "movimiento",
-   "cambio": 10.17,
-   "puntos": 5.88
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html",
+   "fecha": "2026-12-31T13:24+00:00",
+   "tipo": "dividendo",
+   "cambio": null,
+   "puntos": 6.5
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -89,8 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
    "fecha": "2026-12-30T08:36+00:00",
    "tipo": "dividendo",
-   "cambio": -0.31,
-   "puntos": 5.57
+   "cambio": null,
+   "puntos": 5.3
   },
   {
    "empresa": "IonQ Inc.",
@@ -105,7 +90,7 @@
    "fecha": "2026-12-30T21:07+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 5.1
+   "puntos": 4.82
   },
   {
    "empresa": "Fiserv Inc.",
@@ -120,7 +105,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -3.62,
-   "puntos": 4.88
+   "puntos": 4.61
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -135,7 +120,7 @@
    "fecha": "2026-12-30T02:27+00:00",
    "tipo": "legal",
    "cambio": null,
-   "puntos": 4.72
+   "puntos": 4.45
   },
   {
    "empresa": "JD.com, Inc. Class A",
@@ -149,8 +134,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/magazine-luiza-shares-gain-jd-193514238.html",
    "fecha": "2026-12-28T19:35+00:00",
    "tipo": "operacion",
-   "cambio": -1.17,
-   "puntos": 4.63
+   "cambio": 0.0,
+   "puntos": 4.36
   },
   {
    "empresa": "Boston Scientific Corporation",
@@ -165,18 +150,10 @@
    "fecha": "2026-12-28T18:28+00:00",
    "tipo": "resultados",
    "cambio": -1.48,
-   "puntos": 2.78
+   "puntos": 2.51
   }
  ],
  "movimientos": [
-  {
-   "empresa": "Amper, S.A.",
-   "isin": "ES0109260531",
-   "simbolo": "AMP.MC",
-   "base": true,
-   "cambio": 4.97,
-   "dia": "2026-12-29"
-  },
   {
    "empresa": "AST SpaceMobile, Inc.",
    "isin": "US00217D1000",
@@ -200,14 +177,6 @@
    "base": false,
    "cambio": 3.41,
    "dia": "2026-12-30"
-  },
-  {
-   "empresa": "Shell plc",
-   "isin": "US7802593050",
-   "simbolo": "L3H.F",
-   "base": false,
-   "cambio": 3.28,
-   "dia": "2026-12-29"
   },
   {
    "empresa": "Palo Alto Networks, Inc.",
@@ -234,14 +203,6 @@
    "dia": "2026-12-30"
   },
   {
-   "empresa": "Clínica Baviera, S.A.",
-   "isin": "ES0119037010",
-   "simbolo": "CBAV.MC",
-   "base": true,
-   "cambio": 2.59,
-   "dia": "2026-12-29"
-  },
-  {
    "empresa": "NVIDIA Corporation",
    "isin": "US67066G1040",
    "simbolo": "NVDA",
@@ -264,22 +225,95 @@
    "base": false,
    "cambio": -2.32,
    "dia": "2026-12-30"
+  },
+  {
+   "empresa": "Space Exploration Technologies Corp.",
+   "isin": "US84615Q1031",
+   "simbolo": "SPCX",
+   "base": false,
+   "cambio": -2.27,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "Palantir Technologies Inc.",
+   "isin": "CA7269161096",
+   "simbolo": "PLTR.NE",
+   "base": false,
+   "cambio": 2.24,
+   "dia": "2026-12-30"
+  },
+  {
+   "empresa": "Palantir Technologies Inc. Class A",
+   "isin": "US69608A1088",
+   "simbolo": "PLTR",
+   "base": false,
+   "cambio": 2.11,
+   "dia": "2026-12-30"
   }
  ],
  "generales": [
   {
-   "titulo": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
-   "resumen": "Oil prices up nearly 4% following report that US is weighing new Iran strikes  Reuters",
+   "titulo": "Oil prices up 6% after report that US is weighing new Iran strikes",
+   "resumen": "Oil prices up 6% after report that US is weighing new Iran strikes  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "fecha": "2026-12-31T04:35+00:00"
+   "fecha": "2026-12-31T11:37+00:00"
   },
   {
-   "titulo": "Gold heads for worst year since 2013 as rate hikes dim its shine",
-   "resumen": "Gold heads for worst year since 2013 as rate hikes dim its shine  Reuters",
+   "titulo": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+   "resumen": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "fecha": "2026-12-31T11:25+00:00"
+  },
+  {
+   "titulo": "Fed tightening sets gold for worst year since 2013",
+   "resumen": "Fed tightening sets gold for worst year since 2013  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-   "fecha": "2026-12-31T03:43+00:00"
+   "fecha": "2026-12-31T11:08+00:00"
+  },
+  {
+   "titulo": "Markets in 2026: Bombs, bonds and bots",
+   "resumen": "Markets in 2026: Bombs, bonds and bots  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+   "fecha": "2026-12-31T09:46+00:00"
+  },
+  {
+   "titulo": "LVMH, Hermès heir Nicolas Puech reach settlement on lost Hermès shares",
+   "resumen": "LVMH, Hermès heir Nicolas Puech reach settlement on lost Hermès shares  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWgzd2RoZmZUOTBwa203N3J0R0lWSmdiZnF0bGFsYmNWcVRIR2JUQ2pkYVBZUzV0NU9xMU9DaGZBT1NLTXpITXJBM2dJNkh6Y1V3bUdQTkx0TmMwRkp3SlBNSUQ0Zmw4eVpteFhkeGlncy1KTnNQaGRuNF9udks5WkJJNWtla29ZMWc1cmd0c3luZVVTTG11ZU03XzZCZkZzTGlvQTdIcXY0bXVGTWY0LUFUZkUyY1RBRFl6YVFEQXRiVnhjTGc?oc=5",
+   "fecha": "2026-12-31T09:27+00:00"
+  },
+  {
+   "titulo": "Reaction to US imposing import tariffs on refined copper",
+   "resumen": "Reaction to US imposing import tariffs on refined copper  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+   "fecha": "2026-12-31T08:13+00:00"
+  },
+  {
+   "titulo": "Indian rupee set for worst month since March as dollar, oil harden",
+   "resumen": "Indian rupee set for worst month since March as dollar, oil harden  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+   "fecha": "2026-12-31T06:30+00:00"
+  },
+  {
+   "titulo": "From Gucci to Abercrombie, corporate bosses' remarks that backfired",
+   "resumen": "From Gucci to Abercrombie, corporate bosses' remarks that backfired  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
+   "fecha": "2026-12-31T06:23+00:00"
+  },
+  {
+   "titulo": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "resumen": "Oil top gainer among commodities in 2026, precious metals take a beating  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "fecha": "2026-12-31T04:46+00:00"
   },
   {
    "titulo": "China state investment firms pledge to help stabilise stock market",
@@ -287,55 +321,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
    "fecha": "2026-12-31T02:16+00:00"
-  },
-  {
-   "titulo": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-   "resumen": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-   "fecha": "2026-12-30T20:03+00:00"
-  },
-  {
-   "titulo": "Dollar holds gains after Fed meeting minutes",
-   "resumen": "Dollar holds gains after Fed meeting minutes  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-   "fecha": "2026-12-30T20:02+00:00"
-  },
-  {
-   "titulo": "Oil down 3% as US inventories rise, prices still up sharply for year",
-   "resumen": "Oil down 3% as US inventories rise, prices still up sharply for year  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-   "fecha": "2026-12-30T19:49+00:00"
-  },
-  {
-   "titulo": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-   "fecha": "2026-12-30T19:43+00:00"
-  },
-  {
-   "titulo": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-   "resumen": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-   "fecha": "2026-12-30T19:13+00:00"
-  },
-  {
-   "titulo": "Markets in 2026: Bombs, bonds and bots",
-   "resumen": "Markets in 2026: Bombs, bonds and bots  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-   "fecha": "2026-12-30T18:55+00:00"
-  },
-  {
-   "titulo": "FTSE 100 muted as consumer gains offset broader market caution in thin trading",
-   "resumen": "FTSE 100 muted as consumer gains offset broader market caution in thin trading  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDFLUXF6eF9sSG5KblIzM0RBWm1Xc1hZd19BQ211bjRVb09fQldBZWRmSm10S3czc3I5c1luM19KMUhGSnVYTVFQSnhWY3VEeU9wd1JrR0w2aEFkMXJKZTJBcklaT3loTW9zcWZzS3ExdUMzQ3A4QzRRYTBhclhQdHhiQklRQjJFVVYyWl9LSV9jZXNUNzZwcW5VeXdjVmNTOHc?oc=5",
-   "fecha": "2026-12-30T17:32+00:00"
   }
  ],
  "fuentes": {
