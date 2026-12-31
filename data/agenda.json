@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:21+00:00",
+ "actualizado": "2026-12-31T16:10+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -488,15 +488,7 @@
      "sorpresa": 5.69
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Microsoft's AI chief makes 15 bold predictions for 2027",
-     "resumen": "Microsoft (MSFT) AI CEO Mustafa Suleyman has unveiled his 15 Predictions for AI in 2027, forecasting a year defined by AI systems outsmarting humans, major medical breakthroughs, widespread automation of white-collar tasks, and escalating cybersecurity risks.\n\nThe 8:30 hosts, Julie Hyman and Jake Conley, welcome Interactive Brokers Chief Strategist Steve Sosnick to break down Suleyman's prediction",
-     "fecha": "2026-12-30T14:24:58Z",
-     "medio": "Yahoo Finance Video",
-     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/MSFT/"
@@ -665,15 +657,7 @@
      "sorpresa": 10.96
     }
    ],
-   "noticias": [
-    {
-     "titulo": "Tesla is on the cusp of record annual sales after 2 years of declines",
-     "resumen": "When Tesla (TSLA) reports its delivery numbers Saturday, the electric vehicle maker is expected to post its first annual sales growth in three years. It could even have its best year ever.",
-     "fecha": "2026-12-30T12:00:00Z",
-     "medio": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/technology/article/tesla-is-on-the-cusp-of-record-annual-sales-after-2-years-of-declines-120000552.html"
-    }
-   ],
+   "noticias": [],
    "fuente": {
     "nombre": "Yahoo Finance · calendario",
     "url": "https://finance.yahoo.com/quote/TSLA/"
