@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:50+00:00",
+ "actualizado": "2027-01-01T22:21+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-30T08:30+00:00",
    "tipo": "operacion",
    "cambio": 0.64,
-   "puntos": 7.28
+   "puntos": 6.92
   },
   {
    "empresa": "WEC Energy Group Inc",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
    "cambio": null,
-   "puntos": 5.48
+   "puntos": 5.13
   },
   {
    "empresa": "Antofagasta plc",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-31T09:02+00:00",
    "tipo": "movimiento",
    "cambio": 6.24,
-   "puntos": 4.3
+   "puntos": 3.94
   },
   {
    "empresa": "Airbus SE",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 4.28
+   "puntos": 3.93
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -74,8 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
    "fecha": "2026-12-30T08:36+00:00",
    "tipo": "dividendo",
-   "cambio": -0.85,
-   "puntos": 4.28
+   "cambio": null,
+   "puntos": 3.93
   },
   {
    "empresa": "Fiserv Inc.",
@@ -90,7 +90,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -0.83,
-   "puntos": 3.58
+   "puntos": 3.23
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -104,8 +104,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/hkma-demands-report-standard-chartered-022705228.html",
    "fecha": "2026-12-30T02:27+00:00",
    "tipo": "legal",
-   "cambio": null,
-   "puntos": 3.42
+   "cambio": 0.37,
+   "puntos": 3.07
   },
   {
    "empresa": "Glencore plc",
@@ -120,7 +120,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 2.85
+   "puntos": 2.5
   }
  ],
  "movimientos": [
@@ -223,6 +223,20 @@
  ],
  "generales": [
   {
+   "titulo": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+   "resumen": "PODCAST: British tobacco ban, Canada tariffs and AI hacking  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "fecha": "2027-01-01T15:39+00:00"
+  },
+  {
+   "titulo": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "resumen": "Britain becomes first in Europe to enforce generational tobacco sales ban  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+   "fecha": "2027-01-01T15:05+00:00"
+  },
+  {
    "titulo": "Indian shares end the week little changed; oil, Fed dent risk appetite",
    "resumen": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters",
    "medio": "Reuters",
@@ -235,6 +249,13 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
    "fecha": "2027-01-01T10:05+00:00"
+  },
+  {
+   "titulo": "US stocks stumble to end 2026, down for fourth straight day",
+   "resumen": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "fecha": "2027-01-01T00:46+00:00"
   },
   {
    "titulo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
@@ -270,27 +291,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
    "fecha": "2026-12-31T19:29+00:00"
-  },
-  {
-   "titulo": "Traders expect three Fed rate hikes by June as inflation risks rise",
-   "resumen": "Traders expect three Fed rate hikes by June as inflation risks rise  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-   "fecha": "2026-12-31T19:20+00:00"
-  },
-  {
-   "titulo": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
-   "resumen": "Oil and copper jump as Trump imposes tariffs, US stocks pull back  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-   "fecha": "2026-12-31T17:38+00:00"
-  },
-  {
-   "titulo": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-   "resumen": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-   "fecha": "2026-12-31T16:15+00:00"
   }
  ],
  "fuentes": {
