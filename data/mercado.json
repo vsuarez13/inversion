@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T21:59+00:00",
+ "actualizado": "2027-01-01T06:49+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-30T08:30+00:00",
    "tipo": "operacion",
    "cambio": 0.64,
-   "puntos": 7.94
+   "puntos": 7.57
   },
   {
    "empresa": "WEC Energy Group Inc",
@@ -30,37 +30,7 @@
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
    "cambio": -0.51,
-   "puntos": 6.14
-  },
-  {
-   "empresa": "Apple Inc.",
-   "isin": "US0378331005",
-   "simbolo": "AAPL",
-   "base": false,
-   "tam": 6,
-   "titulo": "What Apple needs to do — and not just say — about AI in 2027",
-   "resumen": "On its last earnings call, Apple talked about artificial intelligence more than it has in years. In 2027, the tech giant will have to prove it can do more than talk.",
-   "medio": "Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
-   "fecha": "2026-12-31T14:00+00:00",
-   "tipo": "resultados",
-   "cambio": -0.78,
-   "puntos": 5.47
-  },
-  {
-   "empresa": "Antofagasta plc",
-   "isin": "GB0000456144",
-   "simbolo": "ANTO.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "FTSE 100 today: Stocks inch up as Antofagasta leads miners; posts 6th yearly gain",
-   "resumen": "Investing.com -- British stocks were little changed Thursday, again closing just above the flatline, marking a sixth straight annual gain as a rally in miners led by Glencore and Antofagasta offset weakness elsewhere.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/news/ftse-100-today-stocks-eye-090209564.html",
-   "fecha": "2026-12-31T09:02+00:00",
-   "tipo": "movimiento",
-   "cambio": 6.24,
-   "puntos": 4.96
+   "puntos": 5.77
   },
   {
    "empresa": "Airbus SE",
@@ -75,7 +45,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 4.94
+   "puntos": 4.57
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -89,8 +59,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
    "fecha": "2026-12-30T08:36+00:00",
    "tipo": "dividendo",
-   "cambio": -0.85,
-   "puntos": 4.94
+   "cambio": 1.49,
+   "puntos": 4.57
   },
   {
    "empresa": "Fiserv Inc.",
@@ -105,7 +75,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -0.83,
-   "puntos": 4.24
+   "puntos": 3.88
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -119,8 +89,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/hkma-demands-report-standard-chartered-022705228.html",
    "fecha": "2026-12-30T02:27+00:00",
    "tipo": "legal",
-   "cambio": 0.37,
-   "puntos": 4.08
+   "cambio": null,
+   "puntos": 3.72
   },
   {
    "empresa": "Glencore plc",
@@ -135,7 +105,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 3.51
+   "puntos": 3.15
   }
  ],
  "movimientos": [
@@ -242,7 +212,21 @@
    "resumen": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "fecha": "2026-12-31T21:01+00:00"
+   "fecha": "2027-01-01T00:46+00:00"
+  },
+  {
+   "titulo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+   "resumen": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+   "fecha": "2026-12-31T22:05+00:00"
+  },
+  {
+   "titulo": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "resumen": "Oil top gainer among commodities in 2026, precious metals take a beating  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "fecha": "2026-12-31T20:21+00:00"
   },
   {
    "titulo": "Oil surges 7% as Trump weighs resuming Iran strikes",
@@ -292,20 +276,6 @@
    "medio": "CNBC",
    "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
    "fecha": "2026-12-31T16:15+00:00"
-  },
-  {
-   "titulo": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "resumen": "Experts forecast trends in the housing market for 2027, including how the artificial intelligence boom could reshape all aspects of residential real estate.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-   "fecha": "2026-12-31T15:27+00:00"
-  },
-  {
-   "titulo": "Israel aims to revive India-Middle East-Europe economic corridor plan",
-   "resumen": "Israel aims to revive India-Middle East-Europe economic corridor plan  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2xuR0VoZkFSeEJDdWZ3RWxKaW5YcWN6VVNVR2FnUDdXRHd0UG1rQ2dJcGQyemJnYWZUaUdRNmZ4cFI2X1lTbVRHem5fRGhQNEZIeVRoQ3Z4MVBid3JZWXlzTmYwN3hNTHlmdWJta29PWFc5bVR1QXFBbDZjcDdfSXd0bjN3SE9pSVlHMFRtRWkteTRoOE5veDA2czE5M1NacFFobzAzSWVoR3RJdmZjRURyMHVwU3EzMVRGag?oc=5",
-   "fecha": "2026-12-31T14:28+00:00"
   }
  ],
  "fuentes": {
