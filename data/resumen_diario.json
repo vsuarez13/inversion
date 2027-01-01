@@ -1,33 +1,22 @@
 {
- "fecha": "2026-12-31T08:04:31+01:00",
- "titular": "Último día del año con la Fed avisando de más subidas de tipos, el petróleo disparado por Irán y Wall Street a la baja por la tecnología",
+ "fecha": "2027-01-01T08:10:00+01:00",
+ "titular": "Año nuevo con las bolsas cerradas: 2026 acabó con Wall Street a la baja, el petróleo disparado por Irán y el mercado esperando más subidas de tipos de la Fed",
  "claves": [
   {
-   "titulo": "Las actas de la Fed apuntan a más subidas de tipos",
-   "texto": "La Reserva Federal (el banco central de EE. UU.) publicó ayer las actas de su reunión del 8 y 9 de diciembre: sus responsables ven más subidas de tipos por delante y algunos están abiertos a subidas mayores, según CNBC. Subir tipos encarece el crédito y suele pesar sobre las bolsas, sobre todo en las empresas de crecimiento; el dólar mantuvo sus ganancias tras las actas, según Reuters. No se pudieron abrir los artículos, así que no damos cifras del tipo de interés.",
+   "titulo": "Wall Street cierra 2026 con cuatro días seguidos de caídas",
+   "texto": "Según el titular de Reuters, la bolsa de EE. UU. terminó el año bajando por cuarta sesión consecutiva. En nuestros datos, el S&P 500 (las 500 mayores empresas de EE. UU.) cayó un 0,9 % en la última sesión y el Nasdaq 100 (las grandes tecnológicas) un 1,1 %. Hoy, 1 de enero, las bolsas están cerradas, así que no habrá cambios hasta el lunes 4 en Europa y EE. UU. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
    "empresas": [],
    "fuentes": [
     {
-     "nombre": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-    },
-    {
      "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Wall Street vuelve a caer; Europa y Asia suben algo",
-   "texto": "Según los datos de tu web, el 30 de diciembre el S&P 500 cayó un 0,84 % y el Nasdaq 100 un 0,72 %, mientras en Europa el Euro Stoxx 50 subió un 0,23 %, el DAX un 0,35 % y el Ibex 35 un 0,08 %. En Asia, el Nikkei ganó un 0,50 % y el Hang Seng un 1,52 %. Es una semana festiva con poco volumen (pocas operaciones), y en esas condiciones los movimientos pueden exagerarse.",
-   "empresas": [],
-   "fuentes": [],
-   "tuyo": false
-  },
-  {
-   "titulo": "El petróleo sube casi un 4 % por la tensión con Irán",
-   "texto": "Reuters informa de que el crudo sube cerca de un 4 % tras una información de que EE. UU. estudia nuevos ataques contra Irán, después de haber caído un 3 % el día anterior por el aumento de los inventarios (reservas almacenadas) en EE. UU.; aun así, acaba el año con una subida fuerte. Un petróleo más caro beneficia a petroleras como TotalEnergies, de tu base, pero alimenta la inflación. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "titulo": "El petróleo se dispara un 7 % por la amenaza de nuevos ataques a Irán",
+   "texto": "Reuters titula que el crudo subió un 7 % porque Trump estudia reanudar los ataques contra Irán, un gran productor de la zona del golfo Pérsico. Un petróleo más caro suele favorecer a las petroleras como TotalEnergies, de tu base, pero encarece el transporte y la energía y puede subir la inflación. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
    "empresas": [
     {
      "nombre": "TotalEnergies",
@@ -38,45 +27,94 @@
     {
      "nombre": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5"
-    },
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5"
     }
    ],
    "tuyo": true
   },
   {
-   "titulo": "Chips otra vez a la baja: Nvidia cae un 2,5 %",
-   "texto": "Nvidia, de tu base, cayó un 2,46 % el 30 de diciembre, y también bajaron otras empresas ligadas a los chips y la IA: Samsung Electronics (−2,76 %), SK hynix (−2,85 %), Applied Materials (−2,32 %) y Meta (−2,34 %). Son datos de tu web; no hemos podido verificar con una noticia el motivo concreto de la caída de ese día. Sigue la racha de debilidad de la tecnología de los últimos días.",
+   "titulo": "Aranceles de Trump: suben el petróleo y el cobre",
+   "texto": "Otro titular de Reuters dice que el petróleo y el cobre subieron tras imponer Trump nuevos aranceles (impuestos a las importaciones), mientras la bolsa de EE. UU. retrocedía. El resumen no detalla qué productos ni países afectan, así que ese dato no está verificado. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "El mercado ya espera tres subidas de tipos de la Fed antes de junio",
+   "texto": "Según Reuters, los operadores apuestan por tres subidas de tipos de interés de la Reserva Federal (el banco central de EE. UU.) antes de junio, por el riesgo de más inflación. Tipos más altos encarecen el crédito y suelen pesar sobre las acciones de crecimiento, como las tecnológicas, que tienen mucho peso en los fondos indexados globales. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "El dólar firma su mejor año en una década",
+   "texto": "Reuters titula que el dólar ha tenido su mejor año en diez años. Para un inversor en euros importa: cuando el dólar sube, lo que tienes invertido en EE. UU. vale más al pasarlo a euros, salvo en los fondos con cobertura de divisa (los que llevan «Hedged» o «H» en el nombre, como el Vanguard U.S. 500 € H de tu base), que eliminan ese efecto. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Los chips vuelven a caer: Micron, Lam Research y Sandisk a la baja",
+   "texto": "En la última sesión los fabricantes de semiconductores (chips) volvieron a bajar: Lam Research −2,7 %, Micron −2,6 % y Sandisk, de tu base, −2,1 %, según nuestros datos de precios; en Corea, SK hynix y Samsung Electronics cayeron alrededor de un 2,8 % el día 30. No hemos encontrado una noticia concreta que lo explique, más allá de la caída general de la tecnología en Wall Street.",
    "empresas": [
     {
-     "nombre": "NVIDIA Corporation",
-     "isin": "US67066G1040"
+     "nombre": "Sandisk Corporation",
+     "isin": "US80004C2008"
     },
     {
-     "nombre": "Samsung Electronics",
-     "isin": "KR7005930003"
+     "nombre": "Micron Technology, Inc.",
+     "isin": "US5951121038"
     },
     {
-     "nombre": "SK hynix",
+     "nombre": "Lam Research Corporation",
+     "isin": "US5128073062"
+    },
+    {
+     "nombre": "SK hynix Inc.",
      "isin": "KR7000660001"
     },
     {
-     "nombre": "Applied Materials",
-     "isin": "US0382221051"
-    },
-    {
-     "nombre": "Meta Platforms",
-     "isin": "US30303M1027"
+     "nombre": "Samsung Electronics Co., Ltd.",
+     "isin": "KR7005930003"
     }
    ],
-   "fuentes": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    }
+   ],
    "tuyo": true
   },
   {
-   "titulo": "Tesla publica sus entregas el sábado y apunta a un año récord",
-   "texto": "Tesla, de tu base, publicará el sábado 2 de enero sus entregas (coches vendidos) del cuarto trimestre, y según Yahoo Finance se espera que registre su primer crecimiento anual de ventas en tres años e incluso podría ser su mejor año. Es un dato que suele mover mucho la acción. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "titulo": "Balance de 2026: el petróleo gana y los metales preciosos sufren",
+   "texto": "Reuters titula que el petróleo fue la materia prima que más subió en 2026, mientras que los metales preciosos (oro, plata) tuvieron un mal año. Es un giro respecto a años anteriores, en los que el oro había servido de refugio. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "empresas": [],
+   "fuentes": [
+    {
+     "nombre": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5"
+    }
+   ],
+   "tuyo": false
+  },
+  {
+   "titulo": "Tesla publica mañana sus entregas del cuarto trimestre",
+   "texto": "Tesla, de tu base, publicará el sábado 2 de enero cuántos coches entregó (vendió) en el cuarto trimestre. Según un resumen de Yahoo Finance, podría cerrar su primer año de crecimiento de ventas tras dos de caídas; es un dato que suele mover mucho la acción, y se notará el lunes 4 al abrir la bolsa. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
    "empresas": [
     {
      "nombre": "Tesla, Inc.",
@@ -92,124 +130,32 @@
    "tuyo": true
   },
   {
-   "titulo": "Ciberseguridad al alza tras los avisos sobre ataques con IA",
-   "texto": "El consejero delegado de Rubrik advirtió de que algunas empresas podrían desaparecer por ciberataques hechos con IA en 2027; Rubrik subió un 10,17 % y también CrowdStrike (+3,41 %) y Palo Alto Networks (+3,0 %). El jefe de IA de Microsoft, de tu base, Mustafa Suleyman, publicó sus 15 predicciones para 2027, entre ellas más riesgos de ciberseguridad y más automatización del trabajo de oficina. La relación entre los avisos y las subidas no está confirmada. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
+   "titulo": "Reckitt paga hasta 425 millones de dólares y frena su recompra de acciones",
+   "texto": "La británica Reckitt Benckiser (Dettol, Durex) acordó pagar hasta 425 millones de dólares para cerrar la mayoría de demandas en EE. UU. por su leche de fórmula para bebés prematuros, y a cambio detiene lo que le quedaba de su recompra de acciones de 500 millones de libras (una recompra es cuando la empresa compra sus propias acciones, lo que suele apoyar la cotización). La acción subió más de un 2 % por el alivio. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
    "empresas": [
     {
-     "nombre": "Rubrik",
-     "isin": "US7811541090"
-    },
-    {
-     "nombre": "CrowdStrike",
-     "isin": "US22788C1053"
-    },
-    {
-     "nombre": "Palo Alto Networks",
-     "isin": "US6974351057"
-    },
-    {
-     "nombre": "Microsoft Corporation",
-     "isin": "US5949181045"
+     "nombre": "Reckitt Benckiser Group plc",
+     "isin": "GB00B24CGK77"
     }
    ],
    "fuentes": [
     {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html"
-    },
-    {
-     "nombre": "Yahoo Finance",
-     "url": "https://finance.yahoo.com/video/microsofts-ai-chief-makes-15-bold-predictions-for-2027-142541753.html"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "China promete apoyar su bolsa con inversores estatales",
-   "texto": "Según Reuters, las firmas de inversión del Estado chino se han comprometido a ayudar a estabilizar el mercado de acciones, es decir, a comprar si hay caídas fuertes. Afecta a los fondos indexados de emergentes, como el iShares Emerging Markets de tu base, donde China pesa mucho. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
-   "empresas": [
-    {
-     "nombre": "iShares EmergMkts Idx (IE) S Acc EUR"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5"
-    }
-   ],
-   "tuyo": true
-  },
-  {
-   "titulo": "El oro, camino de su peor año desde 2013",
-   "texto": "Reuters señala que el oro va hacia su peor año desde 2013 porque las subidas de tipos le restan atractivo (el oro no paga intereses, así que pierde frente a los bonos cuando estos rentan más), y que está en mínimos de cinco semanas por el tono duro de la Fed y la fortaleza del dólar. (No se pudo abrir la noticia: solo usamos su titular y su resumen.)",
-   "empresas": [],
-   "fuentes": [
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5"
-    },
-    {
-     "nombre": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5"
+     "nombre": "Investing.com (vía Yahoo Finance)",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html"
     }
    ],
    "tuyo": false
   },
   {
-   "titulo": "Stellantis vende a Samsung SDI su mitad de una fábrica de baterías",
-   "texto": "Stellantis ha acordado vender su 49 % de StarPlus Energy, su empresa conjunta de baterías, a Samsung SDI, que pasará a ser su único dueño; según los datos de la web, Samsung SDI subió un 0,64 %. Es otra señal de que los fabricantes de coches recortan su apuesta por las baterías del coche eléctrico. (No se pudo abrir la noticia: solo usamos su titular y su resumen.) No conocemos el precio.",
+   "titulo": "Redeia: ex-dividendo el lunes 5 y pago el jueves 7",
+   "texto": "Redeia, de tu base, reparte un dividendo a cuenta de 2026 de 0,2040 € brutos por acción. Para cobrarlo hay que tener las acciones antes del lunes 5 de enero (fecha ex-dividendo, cuando la acción cotiza ya sin ese derecho y suele bajar más o menos lo que paga); el pago llega el jueves 7.",
    "empresas": [
-    {
-     "nombre": "Samsung SDI",
-     "isin": "KR7006400006"
-    },
-    {
-     "nombre": "Stellantis"
-    }
-   ],
-   "fuentes": [
-    {
-     "nombre": "Investing.com vía Yahoo Finance",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-agrees-sell-49-starplus-083014527.html"
-    }
-   ],
-   "tuyo": false
-  },
-  {
-   "titulo": "Hoy, ex-dividendo de TotalEnergies; Redeia, el 5 de enero",
-   "texto": "Hoy, 31 de diciembre, es la fecha ex-dividendo del segundo dividendo a cuenta de 2026 de TotalEnergies: quien compre desde hoy ya no cobra ese pago, y la cotización suele bajar más o menos en esa cantidad. Redeia tiene la suya el 5 de enero (0,2040 € brutos por acción) y lo paga el 7 de enero. Además, en tu base, Amper subió un 4,97 % y Clínica Baviera un 2,59 % el 29 de diciembre, y AST SpaceMobile (−4,84 %) y Victoria's Secret (−4,43 %) cayeron el 30, sin noticia verificada que lo explique.",
-   "empresas": [
-    {
-     "nombre": "TotalEnergies",
-     "isin": "FR0000120271"
-    },
     {
      "nombre": "Redeia Corporación",
      "isin": "ES0173093024"
-    },
-    {
-     "nombre": "Amper, S.A.",
-     "isin": "ES0109260531"
-    },
-    {
-     "nombre": "Clínica Baviera",
-     "isin": "ES0119037010"
-    },
-    {
-     "nombre": "AST SpaceMobile",
-     "isin": "US00217D1000"
-    },
-    {
-     "nombre": "Victoria's Secret & Co.",
-     "isin": "US9264001028"
     }
    ],
    "fuentes": [
-    {
-     "nombre": "TotalEnergies · calendario financiero",
-     "url": "https://totalenergies.com/media/info/calendar"
-    },
     {
      "nombre": "Redeia · Dividendos",
      "url": "https://www.redeia.com/en/shareholders-and-investors/share/dividends"
@@ -218,5 +164,5 @@
    "tuyo": true
   }
  ],
- "proximos": "Semana festiva con muy pocos resultados: Constellation Brands y RPM International el 5 de enero, TD SYNNEX el 6 y Seven & i y Avenue Supermarts el 7 (fechas estimadas; en las tres primeras las fuentes no coinciden). En tu base no hay resultados en los próximos 7 días, pero Tesla publica sus entregas el 2 de enero y Redeia tiene ex-dividendo el 5 y pago el 7."
+ "proximos": "De tu base: Tesla publica entregas el sábado 2, Redeia cotiza sin dividendo el lunes 5 (pago el 7) y Vetoquinol da sus ventas anuales el 14. Entre las grandes, la próxima semana presentan resultados Constellation Brands y RPM (5 de enero), TD Synnex (6) y Seven & i (7); son fechas previstas por los proveedores de datos y alguna no coincide entre fuentes, así que pueden cambiar."
 }
