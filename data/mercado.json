@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T06:49+00:00",
+ "actualizado": "2027-01-01T13:50+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -15,7 +15,7 @@
    "fecha": "2026-12-30T08:30+00:00",
    "tipo": "operacion",
    "cambio": 0.64,
-   "puntos": 7.57
+   "puntos": 7.28
   },
   {
    "empresa": "WEC Energy Group Inc",
@@ -29,8 +29,23 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html",
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
-   "cambio": -0.51,
-   "puntos": 5.77
+   "cambio": null,
+   "puntos": 5.48
+  },
+  {
+   "empresa": "Antofagasta plc",
+   "isin": "GB0000456144",
+   "simbolo": "ANTO.L",
+   "base": false,
+   "tam": 5,
+   "titulo": "FTSE 100 today: Stocks inch up as Antofagasta leads miners; posts 6th yearly gain",
+   "resumen": "Investing.com -- British stocks were little changed Thursday, again closing just above the flatline, marking a sixth straight annual gain as a rally in miners led by Glencore and Antofagasta offset weakness elsewhere.",
+   "medio": "Investing.com",
+   "url": "https://finance.yahoo.com/news/ftse-100-today-stocks-eye-090209564.html",
+   "fecha": "2026-12-31T09:02+00:00",
+   "tipo": "movimiento",
+   "cambio": 6.24,
+   "puntos": 4.3
   },
   {
    "empresa": "Airbus SE",
@@ -45,7 +60,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 4.57
+   "puntos": 4.28
   },
   {
    "empresa": "Reckitt Benckiser Group plc",
@@ -59,8 +74,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
    "fecha": "2026-12-30T08:36+00:00",
    "tipo": "dividendo",
-   "cambio": 1.49,
-   "puntos": 4.57
+   "cambio": -0.85,
+   "puntos": 4.28
   },
   {
    "empresa": "Fiserv Inc.",
@@ -75,7 +90,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -0.83,
-   "puntos": 3.88
+   "puntos": 3.58
   },
   {
    "empresa": "Standard Chartered PLC",
@@ -90,7 +105,7 @@
    "fecha": "2026-12-30T02:27+00:00",
    "tipo": "legal",
    "cambio": null,
-   "puntos": 3.72
+   "puntos": 3.42
   },
   {
    "empresa": "Glencore plc",
@@ -105,7 +120,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 3.15
+   "puntos": 2.85
   }
  ],
  "movimientos": [
@@ -208,11 +223,18 @@
  ],
  "generales": [
   {
-   "titulo": "US stocks stumble to end 2026, down for fourth straight day",
-   "resumen": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
+   "titulo": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+   "resumen": "Indian shares end the week little changed; oil, Fed dent risk appetite  Reuters",
    "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "fecha": "2027-01-01T00:46+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+   "fecha": "2027-01-01T10:28+00:00"
+  },
+  {
+   "titulo": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+   "resumen": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+   "fecha": "2027-01-01T10:05+00:00"
   },
   {
    "titulo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
@@ -255,13 +277,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
    "fecha": "2026-12-31T19:20+00:00"
-  },
-  {
-   "titulo": "Precious metals market report will not be published on Friday, Jan 1",
-   "resumen": "Precious metals market report will not be published on Friday, Jan 1  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-   "fecha": "2026-12-31T19:03+00:00"
   },
   {
    "titulo": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
