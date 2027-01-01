@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T16:10+00:00",
+ "actualizado": "2027-01-01T13:36+00:00",
  "empresas": {
   "ES0118594417": {
    "nombre": "Indra Sistemas",
@@ -254,7 +254,7 @@
     },
     {
      "tipo": "ex_dividendo",
-     "fecha": "2026-12-31",
+     "fecha": "2027-03-31",
      "dividendo": 3.6
     }
    ],
@@ -392,7 +392,7 @@
    "moneda": "USD",
    "proximos": [
     {
-     "fecha": "2027-02-10T21:00+00:00",
+     "fecha": "2027-01-28T21:00+00:00",
      "bpa_est": 7.12,
      "bpa_real": null,
      "sorpresa": null,
@@ -626,7 +626,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 29135453040,
+     "ingresos_est": 29134046370,
      "bpa_alto": 0.88,
      "bpa_bajo": 0.36
     }
@@ -783,7 +783,7 @@
      "sorpresa": null,
      "tipo": "resultados",
      "hora_estimada": false,
-     "ingresos_est": 17056738549,
+     "ingresos_est": 17054088220,
      "bpa_alto": 3.05,
      "bpa_bajo": 2.86
     },
