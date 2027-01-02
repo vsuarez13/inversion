@@ -1,22 +1,7 @@
 {
- "actualizado": "2027-01-01T22:21+00:00",
+ "actualizado": "2027-01-02T10:31+00:00",
  "universo": 2237,
  "destacadas": [
-  {
-   "empresa": "Samsung SDI Co., Ltd.",
-   "isin": "KR7006400006",
-   "simbolo": "006400.KS",
-   "base": false,
-   "tam": 5,
-   "titulo": "Stellantis agrees to sell 49% of StarPlus Energy to Samsung SDI; shares climb",
-   "resumen": "Investing.com -- Stellantis announced on Wednesday that it has agreed to sell its 49% stake in battery joint venture StarPlus Energy to Samsung SDI, which will become the sole owner of the business.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-agrees-sell-49-starplus-083014527.html",
-   "fecha": "2026-12-30T08:30+00:00",
-   "tipo": "operacion",
-   "cambio": 0.64,
-   "puntos": 6.92
-  },
   {
    "empresa": "WEC Energy Group Inc",
    "isin": "US92939U1060",
@@ -30,7 +15,7 @@
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
    "cambio": null,
-   "puntos": 5.13
+   "puntos": 4.62
   },
   {
    "empresa": "Antofagasta plc",
@@ -45,7 +30,7 @@
    "fecha": "2026-12-31T09:02+00:00",
    "tipo": "movimiento",
    "cambio": 6.24,
-   "puntos": 3.94
+   "puntos": 3.44
   },
   {
    "empresa": "Airbus SE",
@@ -60,22 +45,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 3.93
-  },
-  {
-   "empresa": "Reckitt Benckiser Group plc",
-   "isin": "GB00B24CGK77",
-   "simbolo": "RKT.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "Reckitt shares gain on $425 mln U.S. formula settlement, buyback halted",
-   "resumen": "Investing.com -- Reckitt Benckiser (LON:RKT) shares jumped over 2% on Wednesday after the British company agreed to pay up to $425 million to settle most U.S. lawsuits over its formula for premature babies, a relief for investors that came at the cost of the rest of its £500 million share buyback.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/reckitt-shares-gain-425-mln-083652448.html",
-   "fecha": "2026-12-30T08:36+00:00",
-   "tipo": "dividendo",
-   "cambio": null,
-   "puntos": 3.93
+   "puntos": 3.42
   },
   {
    "empresa": "Fiserv Inc.",
@@ -90,22 +60,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -0.83,
-   "puntos": 3.23
-  },
-  {
-   "empresa": "Standard Chartered PLC",
-   "isin": "GB0004082847",
-   "simbolo": "STAN.L",
-   "base": false,
-   "tam": 5,
-   "titulo": "HKMA demands report from Standard Chartered after widespread outage",
-   "resumen": "Investing.com -- Hong Kong’s Monetary Authority has demanded an investigation and formal report from Standard Chartered Plc after a widespread service disruption affected its online and mobile banking operations across several markets.",
-   "medio": "Investing.com",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/hkma-demands-report-standard-chartered-022705228.html",
-   "fecha": "2026-12-30T02:27+00:00",
-   "tipo": "legal",
-   "cambio": 0.37,
-   "puntos": 3.07
+   "puntos": 2.72
   },
   {
    "empresa": "Glencore plc",
@@ -120,7 +75,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 2.5
+   "puntos": 1.99
   }
  ],
  "movimientos": [
@@ -223,6 +178,20 @@
  ],
  "generales": [
   {
+   "titulo": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "resumen": "Renewed attacks on Iran put fresh upward pressure on oil prices  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "fecha": "2027-01-02T08:31+00:00"
+  },
+  {
+   "titulo": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+   "resumen": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+   "fecha": "2027-01-02T07:58+00:00"
+  },
+  {
    "titulo": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
    "resumen": "PODCAST: British tobacco ban, Canada tariffs and AI hacking  Reuters",
    "medio": "Reuters",
@@ -235,6 +204,13 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
    "fecha": "2027-01-01T15:05+00:00"
+  },
+  {
+   "titulo": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027",
+   "resumen": "Foreign buying of Indian bonds jumps 65% in 2026; index inclusion key for 2027  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1N3aWYyekZJMlJINEhySzFoc2VwNXBVWjBKOTIzV0RrQlRVRnpVaDZRQkFNdUJtZUtPc2JjUHphQmxhM1VDQzlZQjNnSzF0ZlZUMWtkUTg4VjJxT3I3cUVqdTNobGZpakNKaE12bU93ejY3Szd5UWFxS1ZWd0ZWMTdROVdBV2R0RUwtU3BMLVA4YTV2cUVqMXpPWm1WV1dHR01lOFFrZURuQ1hYNXNWZjFWdG0?oc=5",
+   "fecha": "2027-01-01T11:31+00:00"
   },
   {
    "titulo": "Indian shares end the week little changed; oil, Fed dent risk appetite",
@@ -251,13 +227,6 @@
    "fecha": "2027-01-01T10:05+00:00"
   },
   {
-   "titulo": "US stocks stumble to end 2026, down for fourth straight day",
-   "resumen": "US stocks stumble to end 2026, down for fourth straight day  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "fecha": "2027-01-01T00:46+00:00"
-  },
-  {
    "titulo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
    "resumen": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports  Reuters",
    "medio": "Reuters",
@@ -265,32 +234,18 @@
    "fecha": "2026-12-31T22:05+00:00"
   },
   {
+   "titulo": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
+   "resumen": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
+   "fecha": "2026-12-31T20:26+00:00"
+  },
+  {
    "titulo": "Oil top gainer among commodities in 2026, precious metals take a beating",
    "resumen": "Oil top gainer among commodities in 2026, precious metals take a beating  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "fecha": "2026-12-31T20:21+00:00"
-  },
-  {
-   "titulo": "Oil surges 7% as Trump weighs resuming Iran strikes",
-   "resumen": "Oil surges 7% as Trump weighs resuming Iran strikes  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-   "fecha": "2026-12-31T20:03+00:00"
-  },
-  {
-   "titulo": "Dollar posts best year in a decade",
-   "resumen": "Dollar posts best year in a decade  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
-   "fecha": "2026-12-31T19:52+00:00"
-  },
-  {
-   "titulo": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "resumen": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "medio": "CNBC",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "fecha": "2026-12-31T19:29+00:00"
+   "fecha": "2026-12-31T19:58+00:00"
   }
  ],
  "fuentes": {
