@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T10:31+00:00",
+ "actualizado": "2027-01-02T12:27+00:00",
  "universo": 2237,
  "destacadas": [
   {
@@ -14,8 +14,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html",
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
-   "cambio": null,
-   "puntos": 4.62
+   "cambio": -0.51,
+   "puntos": 4.54
   },
   {
    "empresa": "Antofagasta plc",
@@ -30,7 +30,7 @@
    "fecha": "2026-12-31T09:02+00:00",
    "tipo": "movimiento",
    "cambio": 6.24,
-   "puntos": 3.44
+   "puntos": 3.36
   },
   {
    "empresa": "Airbus SE",
@@ -45,7 +45,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 3.42
+   "puntos": 3.34
   },
   {
    "empresa": "Fiserv Inc.",
@@ -60,7 +60,7 @@
    "fecha": "2026-12-30T15:53+00:00",
    "tipo": "resultados",
    "cambio": -0.83,
-   "puntos": 2.72
+   "puntos": 2.64
   },
   {
    "empresa": "Glencore plc",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 1.99
+   "puntos": 1.91
   }
  ],
  "movimientos": [
