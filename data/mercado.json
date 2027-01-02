@@ -1,7 +1,22 @@
 {
- "actualizado": "2027-01-02T12:27+00:00",
+ "actualizado": "2027-01-02T20:56+00:00",
  "universo": 2237,
  "destacadas": [
+  {
+   "empresa": "Tesla, Inc.",
+   "isin": "US88160R1014",
+   "simbolo": "TSLA",
+   "base": true,
+   "tam": 6,
+   "titulo": "Tesla outstrips delivery estimates as European recovery drives growth",
+   "resumen": "Jan 2 (Reuters) - Tesla reported its first annual rise in deliveries since 2023 on Saturday, beating fourth-quarter estimates as a rebound in Europe and strong exports from China offset weak demand",
+   "medio": "Reuters",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-beats-quarterly-delivery-estimates-142139040.html",
+   "fecha": "2027-01-02T17:19+00:00",
+   "tipo": "resultados",
+   "cambio": 0.63,
+   "puntos": 11.65
+  },
   {
    "empresa": "WEC Energy Group Inc",
    "isin": "US92939U1060",
@@ -14,8 +29,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/dividend-safety-check-pep-kmb-132421650.html",
    "fecha": "2026-12-31T13:24+00:00",
    "tipo": "dividendo",
-   "cambio": -0.51,
-   "puntos": 4.54
+   "cambio": null,
+   "puntos": 4.19
   },
   {
    "empresa": "Antofagasta plc",
@@ -30,7 +45,7 @@
    "fecha": "2026-12-31T09:02+00:00",
    "tipo": "movimiento",
    "cambio": 6.24,
-   "puntos": 3.36
+   "puntos": 3.0
   },
   {
    "empresa": "Airbus SE",
@@ -45,22 +60,7 @@
    "fecha": "2026-12-31T13:26+00:00",
    "tipo": "resultados",
    "cambio": -0.5,
-   "puntos": 3.34
-  },
-  {
-   "empresa": "Fiserv Inc.",
-   "isin": "US3377381088",
-   "simbolo": "FISV",
-   "base": false,
-   "tam": 5,
-   "titulo": "Fiserv Has Potential to Return to Earnings Growth in 2027, B. Riley Says",
-   "resumen": "Fiserv (FISV) has the potential to return to earnings growth in 2027 amid cost-saving initiatives an",
-   "medio": "MT Newswires",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/fiserv-potential-return-earnings-growth-155339223.html",
-   "fecha": "2026-12-30T15:53+00:00",
-   "tipo": "resultados",
-   "cambio": -0.83,
-   "puntos": 2.64
+   "puntos": 2.99
   },
   {
    "empresa": "Glencore plc",
@@ -75,7 +75,7 @@
    "fecha": "2026-12-30T22:20+00:00",
    "tipo": "movimiento",
    "cambio": 5.83,
-   "puntos": 1.91
+   "puntos": 1.56
   }
  ],
  "movimientos": [
@@ -178,11 +178,39 @@
  ],
  "generales": [
   {
-   "titulo": "Renewed attacks on Iran put fresh upward pressure on oil prices",
-   "resumen": "Renewed attacks on Iran put fresh upward pressure on oil prices  Reuters",
+   "titulo": "What I got wrong about the stock market heading into 2027",
+   "resumen": "Permit me to indulge in some self-flagellation as I recount what led me to commit capital at what now looks like an inopportune time.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2027/01/02/jim-cramer-what-i-got-wrong-about-the-stock-market-heading-into-2027.html",
+   "fecha": "2027-01-02T18:49+00:00"
+  },
+  {
+   "titulo": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit",
+   "resumen": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit  Reuters",
+   "medio": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+   "fecha": "2027-01-02T18:33+00:00"
+  },
+  {
+   "titulo": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+   "resumen": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+   "fecha": "2027-01-02T17:28+00:00"
+  },
+  {
+   "titulo": "I hosted more than 30 times during my first full year as a homeowner—what it taught me about the connections people crave",
+   "resumen": "In her first full year in her new home, Nicoletta Richardson hosted over 30 times. She shares what she learned about cultivating a real sense of belonging.",
+   "medio": "CNBC",
+   "url": "https://www.cnbc.com/make-it/2027/01/02/hosting-at-home-lessons-building-community.html",
+   "fecha": "2027-01-02T17:00+00:00"
+  },
+  {
+   "titulo": "Oil price seen surging towards $100 after US attacks on Iran",
+   "resumen": "Oil price seen surging towards $100 after US attacks on Iran  Reuters",
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
-   "fecha": "2027-01-02T08:31+00:00"
+   "fecha": "2027-01-02T12:22+00:00"
   },
   {
    "titulo": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
@@ -218,34 +246,6 @@
    "medio": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
    "fecha": "2027-01-01T10:28+00:00"
-  },
-  {
-   "titulo": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
-   "resumen": "Rupee starts 2027 on the defensive, slips on oil and dollar worries  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
-   "fecha": "2027-01-01T10:05+00:00"
-  },
-  {
-   "titulo": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
-   "resumen": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
-   "fecha": "2026-12-31T22:05+00:00"
-  },
-  {
-   "titulo": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III",
-   "resumen": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5",
-   "fecha": "2026-12-31T20:26+00:00"
-  },
-  {
-   "titulo": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "resumen": "Oil top gainer among commodities in 2026, precious metals take a beating  Reuters",
-   "medio": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-   "fecha": "2026-12-31T19:58+00:00"
   }
  ],
  "fuentes": {
